@@ -42,7 +42,7 @@ pilot_expert: brandeis
 | P0 | 文档基线 | NEEDS_REVIEW | 本套Markdown文档 | 用户 |
 | P1 | 独立实验环境 | NOT_STARTED | 本地目录、本地Git、AGENTS.md | 用户/Codex |
 | P2 | 现有架构审查 | NOT_STARTED | `INITIAL_ARCHITECTURE_REVIEW.md` | 用户 |
-| P3 | 数据模型与骨架 | NOT_STARTED | Schema、目录、类型、测试骨架 | 用户 |
+| P3 | 数据模型与骨架 | DONE | Schema、目录、类型、测试骨架 | 用户 |
 | P4 | Brandeis来源Manifest | NOT_STARTED | 候选来源和权利待审清单 | 用户 |
 | P5 | 来源人工审核 | NOT_STARTED | approved/rejected状态 | 用户/法律审核 |
 | P6 | 下载解析管线 | NOT_STARTED | Fetch、Parse、Normalize、日志 | 用户 |
@@ -137,16 +137,16 @@ pilot_expert: brandeis
 
 ## 8. P3：数据模型与骨架
 
-状态：`NOT_STARTED`
+状态：`DONE`
 
-- [ ] Source Manifest Schema
-- [ ] Chunk Schema
-- [ ] Case Card Schema
-- [ ] Methodology Candidate Schema
-- [ ] Approved Rule Schema
-- [ ] 验证脚本
-- [ ] 单元测试
-- [ ] 空接口
+- [x] Source Manifest Schema
+- [x] Chunk Schema
+- [x] Case Card Schema
+- [x] Methodology Candidate Schema
+- [x] Approved Rule Schema
+- [x] 验证脚本
+- [x] 单元测试
+- [x] 空接口
 
 验收：示例可通过、错误数据失败、无生产依赖、无联网。
 

@@ -1,0 +1,13 @@
+{
+  "name": "linghang-legal-methodology-schemas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline data contracts and validators for the legal methodology research lab.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module"
+}
