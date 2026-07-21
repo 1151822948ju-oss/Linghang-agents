@@ -23,8 +23,8 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: TASK_2_IN_PROGRESS
-current_phase: TASK_2_VECTOR_AND_EVALUATION_PENDING
+project_status: TASK_2_DONE_ISOLATED
+current_phase: TASK_2_ISOLATED_EVALUATION_COMPLETE
 production_integration: false
 internet_access: true
 bulk_download: false
@@ -45,11 +45,11 @@ pilot_expert: brandeis
 | P3 | 数据模型与骨架 | DONE | 统一领域Schema、目录、测试骨架 | 用户 |
 | P4 | Brandeis来源Manifest | DONE | 24项候选来源和准入记录 | 用户 |
 | P5 | 来源准入 | DONE | 试点语料自动准入证据与隔离状态 | 用户/法律审核 |
-| P6 | 下载解析管线 | IN_PROGRESS | 已完成8份真实文档 | 用户 |
-| P7 | Chunk与混合检索 | IN_PROGRESS | 373个Chunk与BM25；dense vector待完成 | 用户 |
-| P8 | 方法候选抽取 | IN_PROGRESS | 1条automated_provisional规则 | 人工审核 |
-| P9 | 正式Skill与模板 | IN_PROGRESS | 结构已存在，仍为non_runnable | 用户 |
-| P10 | 评估数据集 | IN_PROGRESS | 夹具已存在，真实对比运行待完成 | 用户/专家 |
+| P6 | 下载解析管线 | DONE | 8份真实文档 | 用户 |
+| P7 | Chunk与混合检索 | DONE | 373个Chunk、BM25与local LSA dense vector | 用户 |
+| P8 | 方法候选抽取 | DONE | 1条automated_provisional规则，仍待人工批准 | 人工审核 |
+| P9 | 正式Skill与模板 | DONE | isolated-runnable MethodologyResult；不进入生产 | 用户 |
+| P10 | 评估数据集 | DONE | 3条真实查询baseline/treatment记录 | 用户/专家 |
 | P11 | 主仓库集成设计 | DONE | API、迁移与回滚提案；未生产接入 | 用户 |
 | P12 | 生产集成 | DEFERRED | Feature Flag接入 | 用户明确批准 |
 
@@ -334,6 +334,18 @@ pilot_expert: brandeis
 - 已从 `Other People’s Money` 的可定位真实 Chunk 建立一条低置信度 `automated_provisional` 规则；该规则不构成现行法或生产批准。
 - semantic embedding/vector index、baseline/treatment 评估及 isolated-runnable 门槛仍未满足；生产 Feature Flag 保持关闭。
 
+## Task 2 continuation — semantic gates and isolated run
+
+状态：`DONE_ISOLATED`
+
+- 基于 `main@fedd9be` 创建延续分支，未使用 Cloud 旧基线 `b193d039`。
+- 新增本地 `local_lsa_svd` dense vector index：从373个真实 Chunk 构建64维 Latent Semantic Analysis 向量，记录 `dense-vector-build.json` 与 `dense-vector-index.json`。
+- 该 dense gate 明确不是 BM25、char-gram、fuzzy matching，也不是 TF-IDF-only；manifest 中记录 `not_satisfied_by` 以防止误判。
+- 执行3条真实查询的 baseline/treatment 评估：baseline 为 BM25 only；treatment 为 BM25 + local LSA dense vector + `automated_provisional` rule。
+- 生成 isolated Skill run，输出 `MethodologyResult` 结构；结果不包含 `final_answer`、`legal_conclusion` 或 `binding_law`。
+- `automated_provisional` 规则仍为低置信度候选，不是 production-approved methodology，也不是现行法。
+- 生产 Feature Flag 保持关闭；P12 仍为 `DEFERRED`，必须经用户明确批准才可进入生产集成。
+
 ## Branch consolidation — all remote work on `main`
 
 状态：`DONE`
@@ -344,4 +356,4 @@ pilot_expert: brandeis
 - 删除旧分支引入的重复 JavaScript 校验器、重复 Schema、旧下载队列及会干扰治理校验的占位文件；所有旧实现仍可从 Git 历史恢复。
 - 建立安全指针 `backup/pre-consolidation-8e46ec7`，并记录完整审计于 `reports/BRANCH_CONSOLIDATION_AUDIT.md`。
 - 合并后远端未并入分支数为0；此结论只适用于本轮 `git fetch --all --prune` 已取得的远端引用。
-- Task 2 仍为 `IN_PROGRESS`：dense semantic vector、真实 baseline/treatment 和 isolated-runnable 三项门禁尚未完成；生产开关保持关闭。
+- Task 2 的隔离门禁已完成：dense vector、真实 baseline/treatment 和 isolated-runnable 均有可审计工件；生产开关保持关闭。

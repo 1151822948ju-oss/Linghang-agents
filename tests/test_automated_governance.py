@@ -7,6 +7,6 @@ def test_policy_downgrades_missing_evidence():
 def test_policy_downgrades_bad_url():
  assert gate.source_decision({'canonical_url':'http://x.test','source_type':'brief','publisher':'p','access_basis':'public','processing_scope':'full_text_eligible'})==('quarantined',False)
 def test_current_state_is_safe():
- s=json.loads((ROOT/'project-state/legal-methodology-state.json').read_text()); b=s['experts']['brandeis']; assert b['skill_status']=='non_runnable' and not b['production_enabled'] and not any(s['feature_flags'].values())
+ s=json.loads((ROOT/'project-state/legal-methodology-state.json').read_text()); b=s['experts']['brandeis']; assert b['skill_status'] in {'non_runnable','isolated_runnable'} and b['rule_status']=='automated_provisional' and not b['production_enabled'] and not any(s['feature_flags'].values())
 def test_result_contract_bans_final_answer():
  schema=json.loads((ROOT/'src/legal-methodology/domain/legal_methodology.schema.json').read_text()); assert 'final_answer' in str(schema['$defs']['MethodologyResult']['not'])

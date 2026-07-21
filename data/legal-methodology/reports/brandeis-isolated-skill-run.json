@@ -1,0 +1,103 @@
+{
+  "applicability": "Use only as an isolated methodology lens for identifying factual, social, or economic premises.",
+  "confidence": 0.62,
+  "conflicts_with_base": [],
+  "counterarguments": [
+    "Historical Brandeis materials may overfit reform-era social evidence and must be checked against adverse authority."
+  ],
+  "current_law_retrieval_requests": [
+    "Retrieve current statutory, regulatory, and case-law authority before any legal conclusion."
+  ],
+  "evidence_gaps": [
+    "This historical methodology lens does not provide current law.",
+    "Any final answer must perform separate current-law retrieval."
+  ],
+  "expert_id": "brandeis",
+  "incremental_findings": [
+    {
+      "chunk_id": "brandeis-015-s6-c1",
+      "finding_id": "brandeis.finding.empirical-premise-register",
+      "locator": {
+        "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
+        "paragraph": 6,
+        "retrieved_at": "2026-07-21T09:33:51.397378+00:00",
+        "section": "6"
+      },
+      "observation": "The query should be decomposed into asserted legal proposition, empirical premise, affected group, evidentiary support, and counterexample.",
+      "source_id": "brandeis-015"
+    }
+  ],
+  "limitations": [
+    "Automated provisional rule remains low confidence.",
+    "No production feature flag is enabled.",
+    "This result is not a final legal answer."
+  ],
+  "methodology_evidence": [
+    {
+      "chunk_id": "brandeis-015-s54-c1",
+      "locator": {
+        "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
+        "paragraph": 54,
+        "retrieved_at": "2026-07-21T09:33:51.397378+00:00",
+        "section": "54"
+      },
+      "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+      "score": 0.8505024721812448,
+      "source_id": "brandeis-015",
+      "support_type": "retrieved_methodology_context"
+    },
+    {
+      "chunk_id": "brandeis-010-s2-c1",
+      "locator": {
+        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
+        "paragraph": 2,
+        "retrieved_at": "2026-07-21T09:33:51.374782+00:00",
+        "section": "2"
+      },
+      "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+      "score": 0.8465378184155131,
+      "source_id": "brandeis-010",
+      "support_type": "retrieved_methodology_context"
+    },
+    {
+      "chunk_id": "brandeis-010-s2-c33",
+      "locator": {
+        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
+        "paragraph": 2,
+        "retrieved_at": "2026-07-21T09:33:51.374782+00:00",
+        "section": "2"
+      },
+      "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+      "score": 0.8131889275391004,
+      "source_id": "brandeis-010",
+      "support_type": "retrieved_methodology_context"
+    },
+    {
+      "chunk_id": "brandeis-015-s6-c1",
+      "locator": {
+        "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
+        "paragraph": 6,
+        "retrieved_at": "2026-07-21T09:33:51.397378+00:00",
+        "section": "6"
+      },
+      "rule_id": "brandeis.automated_provisional.empirical_premise_register.v1",
+      "source_id": "brandeis-015",
+      "support_type": "automated_provisional_rule_basis"
+    }
+  ],
+  "new_questions": [
+    "Which empirical premise is doing work in the user's proposed legal analysis?",
+    "Which affected group or market consequence must be verified with current-law sources?"
+  ],
+  "recommended_next_steps": [
+    "Run current-law retrieval and compare whether the empirical premise remains legally material."
+  ],
+  "run_provenance": {
+    "generated_at": "2026-07-21T16:56:05.602031+00:00",
+    "query": "empirical evidence economic facts affected workers public policy premise register",
+    "retrieval_index": "bm25+local_lsa_svd:task2-lsa-v1",
+    "rule_status": "automated_provisional"
+  },
+  "skill_id": "brandeis-empirical-analysis",
+  "status": "isolated_runnable"
+}

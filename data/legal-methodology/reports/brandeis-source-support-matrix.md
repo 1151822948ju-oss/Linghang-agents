@@ -1,15 +1,23 @@
-# Brandeis Candidate Source-Support Matrix
+# Brandeis source support matrix
 
-**Status:** `human_review_pending` for every support relationship and candidate. This matrix maps approved-corpus identifiers; it does not attest to a proposition until a human reviewer verifies the cited chunks.
+| Artifact | Source | Chunk | Locator | Status |
+|---|---|---|---|---|
+| q1-empirical-premise-register | brandeis-015 | brandeis-015-s54-c1 | https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt | traceable |
+| q1-empirical-premise-register | brandeis-010 | brandeis-010-s2-c1 | https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf | traceable |
+| q1-empirical-premise-register | brandeis-010 | brandeis-010-s2-c33 | https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf | traceable |
+| q2-privacy-wiretap-social-facts | brandeis-010 | brandeis-010-s2-c4 | https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf | traceable |
+| q2-privacy-wiretap-social-facts | brandeis-010 | brandeis-010-s2-c43 | https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf | traceable |
+| q2-privacy-wiretap-social-facts | brandeis-010 | brandeis-010-s2-c19 | https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf | traceable |
+| q3-social-science-education | brandeis-012 | brandeis-012-s1-c15 | https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf | traceable |
+| q3-social-science-education | brandeis-012 | brandeis-012-s1-c1 | https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf | traceable |
+| q3-social-science-education | brandeis-012 | brandeis-012-s1-c7 | https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf | traceable |
+| isolated-skill-run | brandeis-015 | brandeis-015-s54-c1 | https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt | traceable |
+| isolated-skill-run | brandeis-010 | brandeis-010-s2-c1 | https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf | traceable |
+| isolated-skill-run | brandeis-010 | brandeis-010-s2-c33 | https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf | traceable |
+| isolated-skill-run | brandeis-015 | brandeis-015-s6-c1 | https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt | traceable |
 
-| Candidate | Muller brief (1908) | Bunting brief (1917) | Adams brief (1917) | Counterexample record | Human-review result |
-|---|---|---|---|---|---|
-| `empirical_premise_register` | candidate case behavior | candidate argument structure | candidate issue framing | `metadata-only-no-rule` | pending |
-| `source_quality_and_conflict_check` | candidate evidence organization | candidate case behavior | candidate argument structure | `conflicting-data-no-cherry-picking` | pending |
-| `affected_group_impact_map` | candidate issue framing | candidate evidence organization | candidate case behavior | `aggregate-data-masks-subgroups` | pending |
-
-## Traceability and limits
-
-- All three supporting references are distinct primary-source records in `brandeis.approved.sources.jsonl`.
-- This repository intentionally retains no downloadable text, quote, page, or chunk claim. A human reviewer must add locatable approved-corpus chunk IDs before approving any rule.
-- The `derived/approved-methodologies/` directory is intentionally absent: no candidate is an Approved Methodology Rule.
+Dense vector gate:
+- provider: `local_lsa_svd`
+- model_type: `latent_semantic_analysis`
+- chunk_count: `373`
+- production vector database selected: `false`

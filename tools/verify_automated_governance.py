@@ -17,7 +17,9 @@ def main():
  failures=[]
  state=json.loads((ROOT/'project-state/legal-methodology-state.json').read_text())
  if state['execution_mode']!='autonomous_fast_track' or any(state['feature_flags'].values()): failures+=['invalid machine state or feature flag']
- if state['experts']['brandeis']['skill_status']!='non_runnable': failures+=['unverified skill must be non-runnable']
+ brandeis=state['experts']['brandeis']
+ if brandeis['skill_status'] not in {'non_runnable','isolated_runnable'}: failures+=['invalid isolated skill status']
+ if brandeis.get('production_enabled') or brandeis.get('rule_status')=='approved': failures+=['isolated skill may not enable production or approve rules']
  legacy=rows(ROOT/'data/legal-methodology/manifests/legacy/brandeis.unverified-legacy-claims.jsonl')
  if len(legacy)!=3: failures+=['expected three legacy claims']
  for source in legacy:
@@ -31,5 +33,5 @@ def main():
  policy=(ROOT/'docs/legal-methodology/DOCUMENT_AUTHORITY_AND_AUTOMATED_STATE_POLICY.md').read_text()
  if 'sole human-readable progress tracker' not in policy or 'deprecated' not in root_tracker.lower() or not tracker: failures+=['tracker authority unresolved']
  if failures: raise SystemExit('Governance gate failed: '+ '; '.join(failures))
- print('Governance gate passed: 3 legacy claims quarantined; 0 full-text eligible, verified rules, or runnable skills.')
+ print('Governance gate passed: 3 legacy claims quarantined; 0 production-enabled skills or approved rules.')
 if __name__=='__main__': main()

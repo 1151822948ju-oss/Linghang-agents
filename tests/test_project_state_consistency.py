@@ -15,11 +15,14 @@ subprocess.run(
     check=True,
 )
 assert state["corpus_downloaded"] is True
-assert state["vector_index_built"] is False
-assert state["current_phase"] == "TASK_2_VECTOR_AND_EVALUATION_PENDING"
+assert state["vector_index_built"] is True
+assert state["current_phase"] == "TASK_2_ISOLATED_EVALUATION_COMPLETE"
 assert not state["production_integration"]
 assert not any(state["feature_flags"].values())
-assert state["experts"]["brandeis"]["skill_status"] == "non_runnable"
+assert state["experts"]["brandeis"]["skill_status"] == "isolated_runnable"
+assert state["experts"]["brandeis"]["evaluation_status"] == "recorded_real_retrieval_outputs"
+assert state["experts"]["brandeis"]["production_enabled"] is False
+assert state["blockers"] == []
 
 downloads = json.loads(
     (ROOT / "data/legal-methodology/manifests/brandeis.downloads.json").read_text()
@@ -36,6 +39,15 @@ assert len(downloads) == 8
 assert len(normalized) == 8
 assert len(chunks) == 373
 assert {row["source_id"] for row in downloads} == {row["source_id"] for row in chunks}
+
+dense_manifest = json.loads(
+    (ROOT / "data/legal-methodology/indexes/brandeis/dense-vector-build.json").read_text()
+)
+assert dense_manifest["provider"] == "local_lsa_svd"
+assert dense_manifest["model_type"] == "latent_semantic_analysis"
+assert dense_manifest["chunk_count"] == len(chunks)
+assert "bm25" in dense_manifest["not_satisfied_by"]
+assert "char_ngram" in dense_manifest["not_satisfied_by"]
 
 obsolete_runtime_paths = [
     "package.json",

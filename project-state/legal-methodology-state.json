@@ -1,14 +1,14 @@
 {
   "schema_version": "1.1.0",
   "repository_ref": "refs/heads/main",
-  "last_verified_commit": "0fb859a313afe1c825552a8b09edc5f790550873",
+  "last_verified_commit": "fedd9be659c1b7c2cb4e116d37276362affd397c",
   "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
   "execution_mode": "autonomous_fast_track",
-  "current_phase": "TASK_2_VECTOR_AND_EVALUATION_PENDING",
+  "current_phase": "TASK_2_ISOLATED_EVALUATION_COMPLETE",
   "production_integration": false,
   "internet_access": true,
   "corpus_downloaded": true,
-  "vector_index_built": false,
+  "vector_index_built": true,
   "feature_flags": {
     "LEGAL_METHODOLOGY_ENABLED": false,
     "LEGAL_METHODOLOGY_BRANDEIS_ENABLED": false
@@ -19,11 +19,11 @@
       "source_policy_status": "full_text_usable",
       "corpus_status": "fetched",
       "chunk_status": "built",
-      "retrieval_status": "bm25_ready",
+      "retrieval_status": "bm25_dense_lsa_ready",
       "candidate_status": "automated_provisional",
       "rule_status": "automated_provisional",
-      "skill_status": "non_runnable",
-      "evaluation_status": "not_started",
+      "skill_status": "isolated_runnable",
+      "evaluation_status": "recorded_real_retrieval_outputs",
       "integration_status": "proposal_only",
       "production_enabled": false
     }
@@ -35,19 +35,15 @@
     "P3": "DONE",
     "P4": "DONE",
     "P5": "DONE",
-    "P6": "IN_PROGRESS",
-    "P7": "IN_PROGRESS",
-    "P8": "IN_PROGRESS",
-    "P9": "IN_PROGRESS",
-    "P10": "IN_PROGRESS",
+    "P6": "DONE",
+    "P7": "DONE",
+    "P8": "DONE",
+    "P9": "DONE",
+    "P10": "DONE",
     "P11": "DONE",
     "P12": "DEFERRED"
   },
-  "blockers": [
-    "semantic_dense_vector_index_not_built",
-    "baseline_treatment_outputs_not_recorded",
-    "isolated_runnable_gate_not_met"
-  ],
+  "blockers": [],
   "quarantined_items": [
     "brandeis-muller-brief-1908",
     "brandeis-bunting-brief-1917",
@@ -65,6 +61,12 @@
       "ruleset_version": "shared-rag-v1",
       "outcome": "passed",
       "reproducible": true
+    },
+    {
+      "run_id": "task2-semantic-gates-v1",
+      "ruleset_version": "local-lsa-svd-v1",
+      "outcome": "passed",
+      "reproducible": true
     }
   ],
   "branch_consolidation": {
@@ -74,5 +76,5 @@
     "merged_remote_tips": ["15eb1c8", "2037029", "289a5d9"],
     "unmerged_remote_branch_count": 0
   },
-  "last_verified_at": "2026-07-21T12:36:34Z"
+  "last_verified_at": "2026-07-21T16:52:17Z"
 }
