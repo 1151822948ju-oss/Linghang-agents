@@ -1,0 +1,1 @@
+{"name":"linghang-legal-methodology-lab","private":true,"version":"0.1.0","scripts":{"validate:manifest":"node scripts/validate-manifest.mjs data/legal-methodology/manifests/brandeis.sources.jsonl","test":"node --test test/*.test.mjs","queue:downloads":"node scripts/build-download-queue.mjs","fetch:approved":"node scripts/controlled-fetch.mjs"},"engines":{"node":">=20"}}

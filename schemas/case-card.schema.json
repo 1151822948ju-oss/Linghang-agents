@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": true,
+  "title": "Case Card",
+  "required": [
+    "case_card_id",
+    "expert_id",
+    "source_ids",
+    "case_name",
+    "review_status"
+  ],
+  "properties": {
+    "case_card_id": {
+      "type": "string"
+    },
+    "expert_id": {
+      "type": "string"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "case_name": {
+      "type": "string"
+    },
+    "review_status": {
+      "type": "string"
+    }
+  }
+}

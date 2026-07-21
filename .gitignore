@@ -1,0 +1,15 @@
+# Local-only data and runtime artifacts
+data/legal-methodology/raw/**
+!data/legal-methodology/raw/.gitkeep
+data/legal-methodology/normalized/**
+!data/legal-methodology/normalized/.gitkeep
+data/legal-methodology/chunks/**
+!data/legal-methodology/chunks/.gitkeep
+data/legal-methodology/indexes/**
+!data/legal-methodology/indexes/.gitkeep
+data/legal-methodology/quarantine/**
+!data/legal-methodology/quarantine/.gitkeep
+data/legal-methodology/logs/*.jsonl
+node_modules/
+.env
+.DS_Store

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": true,
+  "title": "Methodology Candidate",
+  "required": [
+    "candidate_id",
+    "expert_id",
+    "candidate_name",
+    "source_support",
+    "human_review_status"
+  ],
+  "properties": {
+    "candidate_id": {
+      "type": "string"
+    },
+    "expert_id": {
+      "type": "string"
+    },
+    "candidate_name": {
+      "type": "string"
+    },
+    "source_support": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "human_review_status": {
+      "type": "string"
+    }
+  }
+}

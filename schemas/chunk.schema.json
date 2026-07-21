@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": true,
+  "title": "Chunk",
+  "required": [
+    "chunk_id",
+    "source_id",
+    "expert_id",
+    "text",
+    "content_hash"
+  ],
+  "properties": {
+    "chunk_id": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "expert_id": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "content_hash": {
+      "type": "string"
+    }
+  }
+}
