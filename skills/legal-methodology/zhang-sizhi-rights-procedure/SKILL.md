@@ -11,7 +11,7 @@ Preserve procedural objections, rights claims, defense ethics, and state-power c
 ## Round 3 Boundary
 
 This skill directory is a non-runnable skeleton. It defines source families,
-method axes, activation boundaries, and output prohibitions for future corpus
+method axes, explicit frontend mode-selection metadata, and output prohibitions for future corpus
 work. It must not be called as a retrieval-backed agent until rights review,
 source ingestion, semantic chunking, indexing, and isolated evaluation pass.
 

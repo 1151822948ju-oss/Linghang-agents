@@ -4,6 +4,7 @@ Generated: 2026-07-21T19:30:00+00:00
 
 Round 3 creates non-runnable skeletons for the five non-Brandeis methodology agents.
 Each skeleton has a machine-readable agent card, source-map skeleton, source-family manifest, and SKILL boundary file.
+Agent cards use explicit frontend/user mode selection metadata rather than automatic invocation rules.
 
 | Expert | Skill directory | Source families | Lifecycle | Production |
 |---|---|---:|---|---|

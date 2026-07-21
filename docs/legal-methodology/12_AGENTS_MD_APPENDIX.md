@@ -26,7 +26,7 @@ It is not the Linghang production repository.
 10. Preserve original URL, retrieval time, content type, hash, rights status, and provenance.
 11. AI-generated methodology candidates must remain `human_review_pending` until approved.
 12. Every approved methodology rule must be traceable to registered source chunks.
-13. Every skill must define trigger conditions, non-trigger conditions, stop conditions, evidence requirements, and an output contract.
+13. Every skill must define frontend mode explanations, explicit selection policy, pre-execution checks, evidence requirements, and an output contract.
 14. Do not modify Linghang UI, Legacy Prompt, provider routing, or production runtime unless explicitly authorized in a separate task.
 15. All runtime integration must remain behind a disabled-by-default feature flag.
 16. Do not select a production vector database during the initial architecture phase.

@@ -16,7 +16,7 @@ and cannot approve methodology rules.
 
 - agent identity and lifecycle status
 - corpus and retrieval stack
-- trigger, non-trigger, and stop conditions
+- explicit selection policy, mode explanations, and pre-execution checks
 - required and optional inputs
 - MethodologyResult output contract
 - forbidden fields
@@ -77,7 +77,7 @@ The agent must stop or downgrade when:
 Round 2 adds tests for:
 
 - agent card schema and lifecycle status
-- trigger, non-trigger, and stop conditions
+- explicit selection policy, mode explanations, and pre-execution checks
 - Linghang chain boundaries
 - forbidden output fields
 - production-disabled and automated-provisional status

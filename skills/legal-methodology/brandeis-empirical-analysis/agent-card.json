@@ -1,9 +1,9 @@
 {
-  "schema_version": "agent-card.v0.2",
+  "schema_version": "agent-card.v0.3",
   "agent_id": "methodology.brandeis.empirical_analysis",
   "expert_id": "brandeis",
   "display_name": "Brandeis empirical-premise methodology agent",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "lifecycle_status": "isolated_runnable",
   "production_enabled": false,
   "rule_status": "automated_provisional",
@@ -20,6 +20,22 @@
     "source_map": "skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json"
   },
   "primary_role": "Audit whether a base legal analysis depends on a material real-world premise, then identify evidence gaps, competing explanations, and methodology observations with source/chunk/locator traceability.",
+  "frontend_mode": {
+    "availability": "isolated_preview_only",
+    "best_for": [
+      "A legal, policy, risk, or fairness explanation depends on a real-world social, economic, medical, industry, market, operational, or affected-population premise.",
+      "The user wants to test whether a rule or institutional practice works differently in reality than it appears on paper.",
+      "The answer needs an evidence-gap map, affected-group map, or competing-explanation check before final composition."
+    ],
+    "display_label": "Brandeis empirical-premise review",
+    "mode_id": "methodology.brandeis.empirical_analysis",
+    "not_for": [
+      "Pure current-law lookup without a material empirical or institutional premise.",
+      "Tasks that only need filing, formatting, translation, extraction, or straightforward statute retrieval.",
+      "Situations where no jurisdiction-specific base legal analysis exists yet."
+    ],
+    "user_facing_summary": "Checks whether the legal answer depends on real-world facts, affected groups, institutional behavior, or evidence gaps before final explanation."
+  },
   "not_a_role": [
     "current-law retrieval provider",
     "jurisdiction resolver",
@@ -53,61 +69,44 @@
       "production_feature_flags"
     ]
   },
-  "activation_policy": {
-    "trigger_conditions": [
+  "selection_policy": {
+    "automatic_invocation_allowed": false,
+    "execution_availability": "isolated_runnable_not_production",
+    "pre_execution_checks": [
       {
-        "id": "empirical-premise-present",
-        "description": "A legal, policy, risk, or fairness conclusion materially relies on a social, economic, medical, industry, market, operational, or population-impact premise."
+        "id": "selected-mode",
+        "status": "required",
+        "description": "Proceed only when the user or frontend explicitly selects this methodology mode."
       },
       {
-        "id": "real-world-operation-question",
-        "description": "The user asks whether a legal rule, platform policy, business practice, or institutional decision operates differently in practice than it appears on paper."
+        "id": "base-current-law-analysis-present",
+        "status": "required",
+        "description": "Require a jurisdiction-specific base legal analysis before methodology review."
       },
-      {
-        "id": "evidence-gap-request",
-        "description": "The base answer needs an evidence plan, affected-group map, or counter-explanation check before a confident final explanation can be composed."
-      }
-    ],
-    "non_trigger_conditions": [
-      {
-        "id": "pure-current-law",
-        "description": "The user only asks what current law says and no material empirical or institutional premise affects the answer."
-      },
-      {
-        "id": "missing-base-analysis",
-        "description": "No jurisdiction-specific base legal analysis exists yet."
-      },
-      {
-        "id": "ministerial-task",
-        "description": "The task is only filing, formatting, translation, extraction, or a clear statute lookup."
-      },
-      {
-        "id": "fact-free-hypothetical",
-        "description": "The user gives no concrete facts and the answer would require inventing the social or market context."
-      }
-    ],
-    "stop_conditions": [
       {
         "id": "no-material-empirical-premise",
         "status": "not_applicable",
-        "description": "Stop when the base analysis contains no material real-world premise."
+        "description": "Return not_applicable when the selected mode finds no material real-world premise in the base analysis."
       },
       {
         "id": "insufficient-known-facts",
         "status": "insufficient_facts",
-        "description": "Stop when the available record cannot identify the asserted premise, affected population, or factual setting."
+        "description": "Return insufficient_facts when the available record cannot identify the asserted premise, affected population, or factual setting."
       },
       {
         "id": "insufficient-locatable-sources",
         "status": "insufficient_sources",
-        "description": "Stop when methodology observations cannot be tied to source_id, chunk_id, and locator."
+        "description": "Return insufficient_sources when methodology observations cannot be tied to source_id, chunk_id, and locator."
       },
       {
         "id": "current-law-needed-first",
         "status": "partial",
-        "description": "Stop or defer when a current-law proposition has not yet been retrieved from a jurisdiction-specific legal source."
+        "description": "Return partial when a current-law proposition has not yet been retrieved from a jurisdiction-specific legal source."
       }
-    ]
+    ],
+    "router_may_suggest_mode": true,
+    "router_must_respect_user_selection": true,
+    "selection_mode": "explicit_user_or_frontend_mode_selection"
   },
   "required_inputs": [
     "jurisdiction",

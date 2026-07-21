@@ -41,8 +41,8 @@ version:
 status:
 purpose:
 user_value:
-trigger_conditions:
-non_trigger_conditions:
+frontend_mode:
+selection_policy:
 required_inputs:
 optional_inputs:
 methodology_rules:
@@ -50,7 +50,7 @@ reasoning_steps:
 retrieval_plan:
 evidence_requirements:
 counter_checks:
-stop_conditions:
+pre_execution_checks:
 output_contract:
 citation_policy:
 disclaimer:
@@ -61,13 +61,13 @@ evaluation_suite:
 
 ## 4. 字段解释
 
-### `trigger_conditions`
+### `frontend_mode`
 
-什么情况下应调用，例如问题涉及公共政策后果、行业惯例或社会事实。
+前端展示的模式说明，包括 mode_id、display_label、user_facing_summary、best_for、not_for 和 availability。`best_for` 与 `not_for` 是用户理解模式的说明，不是后台自动触发条件。
 
-### `non_trigger_conditions`
+### `selection_policy`
 
-什么情况下不应调用，例如只查明确法条、没有现实影响判断或只需要办理入口。
+调用方式。当前统一要求 `selection_mode=explicit_user_or_frontend_mode_selection`，即只有用户或前端显式选择该模式后，router 才能进入前置校验；不得根据模型推断自动调用 methodology agent。
 
 ### `required_inputs`
 
@@ -93,9 +93,9 @@ evaluation_suite:
 
 强制寻找的反方、反例和替代解释。
 
-### `stop_conditions`
+### `pre_execution_checks`
 
-何时停止，不继续生成强结论。
+显式选择后仍需检查的执行条件。检查失败时返回 `not_applicable`、`insufficient_facts`、`insufficient_sources` 或 `partial`，不继续生成强结论。
 
 ### `output_contract`
 
@@ -115,16 +115,24 @@ status: experimental
 purpose:
   检查基础法律分析是否依赖未经验证的现实假设，并制定社会事实补证计划。
 
-trigger_conditions:
-  - 结论依赖社会影响
-  - 用户主张行业惯例
-  - 涉及公共政策
-  - 法律文本与实际运行可能不一致
+frontend_mode:
+  mode_id: methodology.brandeis.empirical_analysis
+  display_label: Brandeis现实数据与社会事实审视
+  user_facing_summary: 检查法律分析是否依赖现实假设、社会事实、群体影响或证据缺口。
+  best_for:
+    - 结论依赖社会影响
+    - 用户主张行业惯例
+    - 涉及公共政策
+    - 法律文本与实际运行可能不一致
+  not_for:
+    - 单纯查找明确法条
+    - 没有事实争议
+    - 仅需要行政办理流程
 
-non_trigger_conditions:
-  - 单纯查找明确法条
-  - 没有事实争议
-  - 仅需要行政办理流程
+selection_policy:
+  selection_mode: explicit_user_or_frontend_mode_selection
+  automatic_invocation_allowed: false
+  router_may_suggest_mode: true
 
 required_inputs:
   - jurisdiction
@@ -151,11 +159,12 @@ reasoning_steps:
   - 说明现实材料如何影响法律结论
   - 标记无法确认的部分
 
-stop_conditions:
-  - 关键数据来源不明
-  - 数据明显过时
-  - 方法论资料无法追溯
-  - 当前问题实际只需要明确法条
+pre_execution_checks:
+  - 用户或前端已显式选择本模式
+  - 关键数据来源可追溯
+  - 数据年代与法域具有相关性
+  - 方法论资料可追溯
+  - 当前问题不只是明确法条查询
 
 output_contract:
   sections:

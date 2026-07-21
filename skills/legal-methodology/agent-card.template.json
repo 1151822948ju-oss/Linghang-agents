@@ -17,7 +17,8 @@
     "primary_role",
     "not_a_role",
     "linghang_chain_position",
-    "activation_policy",
+    "frontend_mode",
+    "selection_policy",
     "required_inputs",
     "output_contract",
     "method_axes",
@@ -25,5 +26,6 @@
     "evaluation_gates"
   ],
   "round3_requirement": "Non-Brandeis agents remain corpus_skeleton until rights review, source ingestion, chunking, index build, and isolated evaluation pass.",
-  "schema_version": "agent-card.v0.2"
+  "router_policy": "Agents are selected only through explicit user or frontend mode selection. The router must not auto-invoke methodology agents from inferred user intent.",
+  "schema_version": "agent-card.v0.3"
 }

@@ -23,23 +23,26 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: ROUND_3_AGENT_SKELETONS_DONE
-current_phase: ROUND_3_AGENT_SKELETONS_COMPLETE
+project_status: ROUND_4_ROUTER_REGISTRY_DONE
+current_phase: ROUND_4_ROUTER_REGISTRY_COMPLETE
 production_integration: false
 internet_access: true
 bulk_download: false
 vector_database_selected: false
 feature_flag_enabled: false
 pilot_expert: brandeis
-six_round_plan_status: ROUND_3_OF_6_COMPLETE
+six_round_plan_status: ROUND_4_OF_6_COMPLETE
 brandeis_corpus_version: v0.2
 normalized_sources: 30
 chunks: 591
 evaluation_queries: 5
-brandeis_agent_card_version: v0.2
-brandeis_methodology_schema_version: v0.2
+brandeis_agent_card_version: v0.3
+brandeis_methodology_schema_version: v0.3
 non_brandeis_agent_skeletons: 5
 round3_source_skeletons: 15
+router_registry: skills/legal-methodology/router-registry.json
+router_selection_mode: explicit_user_or_frontend_mode_selection
+automatic_methodology_invocation: false
 ```
 
 ---
@@ -66,6 +69,48 @@ round3_source_skeletons: 15
 
 > 当前状态以第2—3节及文末最新任务记录为准；第5—15节保留早期
 > 基线与历史运行记录，不得用于覆盖当前机器状态。
+
+## Latest Run: Round 4 Router Registry v0.1
+
+日期：2026-07-21
+执行分支：`main`
+开始状态：`ROUND_3_AGENT_SKELETONS_COMPLETE`
+结束状态：`ROUND_4_ROUTER_REGISTRY_COMPLETE`
+
+### 完成
+
+- 将 agent-card 当前口径从自动触发式 `activation_policy` 改为显式选择式 `selection_policy`。
+- 新增 `frontend_mode` 字段，用于前端展示每个方法模式的说明、擅长问题、不适合问题和可用状态。
+- 新增 `skills/legal-methodology/router-registry.json`，统一登记六个 methodology agents：
+  - Brandeis：`isolated_preview_only`，可在显式选择后进行 isolated run；
+  - Zhang Sizhi、Takano、Marshall、Born、Lipton：`visible_disabled_until_corpus_ready`，只能展示模式说明，不能执行。
+- 新增 `tools/build_round4_router_registry.py`，可复现生成 router registry 与 Round 4 报告。
+- 新增 `tests/test_round4_router_registry.py`，强制检查：
+  - router 不允许自动调用 methodology agent；
+  - 前端必须展示 mode explanations；
+  - 六个 agents 全部登记；
+  - 五个无 RAG 语料的 skeleton agents 必须阻断执行；
+  - 当前 agent cards 不得继续使用 `activation_policy`、`trigger_conditions`、`non_trigger_conditions` 或 `stop_conditions`。
+
+### 当前调用链
+
+1. 前端展示 methodology modes 与说明，记录用户显式选择。
+2. 领航主链路收集用户目标、事实、法域、程序阶段和 source inventory。
+3. current-law provider chain 先完成现行法基础分析。
+4. methodology router 读取 `router-registry.json` 与被选 agent card。
+5. Brandeis 若被选择，可返回 isolated `MethodologyResult`；五个 skeleton agents 返回阻断状态和说明。
+6. 领航主链路负责最终答案组合，methodology agent 不输出最终答案、法律结论或 binding law。
+
+### 当前边界
+
+- 没有下载其他五个 agents 的大量文本材料。
+- 其他五个 agents 没有 chunks、BM25、dense vector、source-map real corpus 或 isolated evaluation。
+- 生产 Feature Flag 仍关闭。
+- 任何 methodology agent 都不得自动调用、不得生成 `final_answer`、`legal_conclusion` 或 `binding_law`。
+
+### 下一轮建议
+
+Round 5：选择一个非 Brandeis agent 作为第二试点，先做 rights review 与可下载公开语料清单，再执行语义 chunking、索引、评估和 isolated run；不要一次性批量下载五位材料。
 
 ## Latest Run: Round 3 Agent Skeletons v0.1
 
@@ -99,7 +144,7 @@ round3_source_skeletons: 15
 
 ### 下一轮建议
 
-Round 4：建立六个 agents 的统一调用链、router registry 和 selection rules，明确 Brandeis isolated-runnable 与五个 corpus-skeleton agents 在领航问答内的不同状态。
+已由 Round 4 完成：建立六个 agents 的统一调用链、router registry 和 explicit selection rules，明确 Brandeis isolated-runnable 与五个 corpus-skeleton agents 在领航问答内的不同状态。
 
 ## Latest Run: Round 2 Semantic Chunking Repair v0.2
 
@@ -142,7 +187,7 @@ Round 4：建立六个 agents 的统一调用链、router registry 和 selection
 - 将 `reasoning-template.yaml` 升级至 `template.v0.2.0`，新增 base-analysis 前置检查、RAG 检索步骤和 forbidden-field boundary check。
 - 更新 `SKILL.md`，明确此 agent 是 isolated methodology agent，不是 current-law provider、final-answer generator 或 persona simulator。
 - 更新领域 schema，使 `MethodologySkillManifest.status` 显式支持 `isolated_runnable`。
-- 新增 Round 2 测试，覆盖 agent card、触发/停止条件、领航链路边界、禁止字段、生产关闭和 rule provisional 状态。
+- 新增 Round 2 测试，覆盖 agent card、当时的调用边界、领航链路边界、禁止字段、生产关闭和 rule provisional 状态。该调用边界已在 Round 4 升级为显式 `selection_policy`。
 
 ### 当前边界
 

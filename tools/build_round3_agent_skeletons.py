@@ -1,7 +1,8 @@
 """Build Round 3 skeletons for the remaining legal methodology agents.
 
 The generated files are intentionally non-runnable. They establish source
-families, agent-card contracts, and safety boundaries for later corpus work.
+families, agent-card contracts, explicit mode-selection metadata, and safety
+boundaries for later corpus work.
 """
 from __future__ import annotations
 
@@ -77,12 +78,12 @@ AGENTS = [
             "appeal",
             "human_dignity",
         ],
-        "trigger_conditions": [
+        "best_for": [
             "A dispute turns on procedural fairness, defense rights, evidence sufficiency, or state-power constraints.",
             "The user needs to separate legal responsibility from political or moral characterization.",
             "The answer needs a record-preservation or appeal-oriented issue map.",
         ],
-        "non_trigger_conditions": [
+        "not_for": [
             "The request is a pure statute lookup with no procedural or rights-method issue.",
             "The user asks for private case files, client materials, or non-public archives.",
             "The answer requires current Chinese law retrieval before any methodology comparison.",
@@ -108,12 +109,12 @@ AGENTS = [
             "closing_argument",
             "trial_sequence",
         ],
-        "trigger_conditions": [
+        "best_for": [
             "The answer needs a defense theory, proof map, or reasonable-doubt structure.",
             "The user asks how testimony, contradictions, or witness credibility should be tested.",
             "The case needs trial-stage sequencing from opening through cross-examination and closing.",
         ],
-        "non_trigger_conditions": [
+        "not_for": [
             "The dispute is not criminal or evidence-centered.",
             "The user asks for jurisdiction-specific evidentiary admissibility without current-law retrieval.",
             "The request would require non-public criminal files or personal witness data.",
@@ -139,12 +140,12 @@ AGENTS = [
             "social_science",
             "remedy_and_enforcement",
         ],
-        "trigger_conditions": [
+        "best_for": [
             "The user asks how a sequence of cases can change a rule or institution over time.",
             "The analysis needs test-case selection, factual record design, or adverse-precedent risk control.",
             "The answer needs to distinguish single-case relief from scalable institutional change.",
         ],
-        "non_trigger_conditions": [
+        "not_for": [
             "The user only needs an immediate single-case answer.",
             "No current-law or jurisdiction-specific baseline exists.",
             "The request asks the agent to guarantee a court strategy or outcome.",
@@ -174,12 +175,12 @@ AGENTS = [
             "recognition",
             "enforcement",
         ],
-        "trigger_conditions": [
+        "best_for": [
             "The user has a cross-border contract, arbitration clause, seat, institution, enforcement, or non-signatory issue.",
             "The answer needs to separate arbitral jurisdiction from court jurisdiction and enforcement venue.",
             "The analysis needs a treaty/rules/source-of-law checklist before current-law advice.",
         ],
-        "non_trigger_conditions": [
+        "not_for": [
             "The dispute is purely domestic and has no arbitration clause or award issue.",
             "The request asks for copyrighted treatise text rather than public-source methodology.",
             "Current treaty, institutional-rule, or seat-law retrieval has not yet been performed.",
@@ -205,12 +206,12 @@ AGENTS = [
             "deal_timetable",
             "negotiation_leverage",
         ],
-        "trigger_conditions": [
+        "best_for": [
             "The user asks about board power, takeover defense, activist pressure, or corporate transaction strategy.",
             "The analysis needs to map fiduciary-duty risk against deal timing, voting, financing, and negotiation leverage.",
             "The answer needs both board-centered and shareholder-centered counterarguments.",
         ],
-        "non_trigger_conditions": [
+        "not_for": [
             "The request is a pure corporate filing or disclosure-format task.",
             "No company, transaction, jurisdiction, or governance posture is known.",
             "The answer requires current Delaware, SEC, or exchange-rule retrieval first.",
@@ -238,7 +239,7 @@ def build_template() -> None:
     write_json(
         SKILLS / "agent-card.template.json",
         {
-            "schema_version": "agent-card.v0.2",
+            "schema_version": "agent-card.v0.3",
             "required_top_level_fields": [
                 "agent_id",
                 "expert_id",
@@ -252,7 +253,8 @@ def build_template() -> None:
                 "primary_role",
                 "not_a_role",
                 "linghang_chain_position",
-                "activation_policy",
+                "frontend_mode",
+                "selection_policy",
                 "required_inputs",
                 "output_contract",
                 "method_axes",
@@ -260,6 +262,7 @@ def build_template() -> None:
                 "evaluation_gates",
             ],
             "allowed_lifecycle_status": ["corpus_skeleton", "isolated_runnable", "production_enabled"],
+            "router_policy": "Agents are selected only through explicit user or frontend mode selection. The router must not auto-invoke methodology agents from inferred user intent.",
             "round3_requirement": "Non-Brandeis agents remain corpus_skeleton until rights review, source ingestion, chunking, index build, and isolated evaluation pass.",
         },
     )
@@ -267,11 +270,11 @@ def build_template() -> None:
 
 def agent_card(agent: dict) -> dict:
     return {
-        "schema_version": "agent-card.v0.2",
+        "schema_version": "agent-card.v0.3",
         "agent_id": f"methodology.{agent['expert_id']}",
         "expert_id": agent["expert_id"],
         "display_name": agent["display_name"],
-        "version": "0.1.0-skeleton",
+        "version": "0.3.0-skeleton",
         "lifecycle_status": "corpus_skeleton",
         "production_enabled": False,
         "rule_status": "not_started",
@@ -286,6 +289,15 @@ def agent_card(agent: dict) -> dict:
             "source_map": f"skills/legal-methodology/{agent['slug']}/source-map.skeleton.json",
         },
         "primary_role": agent["short_role"],
+        "frontend_mode": {
+            "mode_id": f"methodology.{agent['expert_id']}",
+            "display_label": agent["display_name"],
+            "user_facing_summary": agent["short_role"],
+            "best_for": agent["best_for"],
+            "not_for": agent["not_for"],
+            "availability": "visible_disabled_until_corpus_ready",
+            "disabled_reason": "Round 3 created only source skeletons. This mode needs rights review, source ingestion, semantic chunking, indexing, and isolated evaluation before execution.",
+        },
         "not_a_role": [
             "current-law retrieval provider",
             "jurisdiction resolver",
@@ -294,19 +306,17 @@ def agent_card(agent: dict) -> dict:
             "historical-persona simulator",
         ],
         "linghang_chain_position": COMMON_CHAIN,
-        "activation_policy": {
-            "trigger_conditions": [
-                {"id": f"trigger-{i}", "description": text}
-                for i, text in enumerate(agent["trigger_conditions"], 1)
-            ],
-            "non_trigger_conditions": [
-                {"id": f"non-trigger-{i}", "description": text}
-                for i, text in enumerate(agent["non_trigger_conditions"], 1)
-            ],
-            "stop_conditions": [
-                {"id": "no-source-corpus", "status": "insufficient_sources", "description": "Stop because Round 3 only creates source skeletons and no executable corpus."},
-                {"id": "current-law-needed-first", "status": "partial", "description": "Stop or defer when current-law retrieval is needed before methodology comparison."},
-                {"id": "private-or-restricted-material", "status": "not_applicable", "description": "Stop when the requested source would require non-public or restricted materials."},
+        "selection_policy": {
+            "selection_mode": "explicit_user_or_frontend_mode_selection",
+            "automatic_invocation_allowed": False,
+            "router_may_suggest_mode": True,
+            "router_must_respect_user_selection": True,
+            "execution_availability": "blocked_until_corpus_ready",
+            "pre_execution_checks": [
+                {"id": "selected-mode", "status": "required", "description": "Proceed only when the user or frontend explicitly selects this methodology mode."},
+                {"id": "no-source-corpus", "status": "insufficient_sources", "description": "Block execution because Round 3 only creates source skeletons and no executable corpus."},
+                {"id": "current-law-needed-first", "status": "partial", "description": "Defer methodology comparison when current-law retrieval is needed first."},
+                {"id": "private-or-restricted-material", "status": "not_applicable", "description": "Block when the requested source would require non-public or restricted materials."},
             ],
         },
         "required_inputs": [
@@ -400,7 +410,7 @@ rule_status: not_started
 ## Round 3 Boundary
 
 This skill directory is a non-runnable skeleton. It defines source families,
-method axes, activation boundaries, and output prohibitions for future corpus
+method axes, explicit frontend mode-selection metadata, and output prohibitions for future corpus
 work. It must not be called as a retrieval-backed agent until rights review,
 source ingestion, semantic chunking, indexing, and isolated evaluation pass.
 
@@ -434,6 +444,7 @@ def build_report() -> None:
         "",
         "Round 3 creates non-runnable skeletons for the five non-Brandeis methodology agents.",
         "Each skeleton has a machine-readable agent card, source-map skeleton, source-family manifest, and SKILL boundary file.",
+        "Agent cards use explicit frontend/user mode selection metadata rather than automatic invocation rules.",
         "",
         "| Expert | Skill directory | Source families | Lifecycle | Production |",
         "|---|---|---:|---|---|",

@@ -288,12 +288,12 @@ expert_id:
 version:
 name:
 purpose:
-trigger_conditions:
+applicability_notes:
 required_inputs:
 analysis_steps:
 evidence_preferences:
 counter_checks:
-stop_conditions:
+pre_execution_checks:
 output_contract:
 source_support:
 approved_by:

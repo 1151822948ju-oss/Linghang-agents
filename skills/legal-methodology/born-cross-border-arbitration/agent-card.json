@@ -1,51 +1,4 @@
 {
-  "activation_policy": {
-    "non_trigger_conditions": [
-      {
-        "description": "The dispute is purely domestic and has no arbitration clause or award issue.",
-        "id": "non-trigger-1"
-      },
-      {
-        "description": "The request asks for copyrighted treatise text rather than public-source methodology.",
-        "id": "non-trigger-2"
-      },
-      {
-        "description": "Current treaty, institutional-rule, or seat-law retrieval has not yet been performed.",
-        "id": "non-trigger-3"
-      }
-    ],
-    "stop_conditions": [
-      {
-        "description": "Stop because Round 3 only creates source skeletons and no executable corpus.",
-        "id": "no-source-corpus",
-        "status": "insufficient_sources"
-      },
-      {
-        "description": "Stop or defer when current-law retrieval is needed before methodology comparison.",
-        "id": "current-law-needed-first",
-        "status": "partial"
-      },
-      {
-        "description": "Stop when the requested source would require non-public or restricted materials.",
-        "id": "private-or-restricted-material",
-        "status": "not_applicable"
-      }
-    ],
-    "trigger_conditions": [
-      {
-        "description": "The user has a cross-border contract, arbitration clause, seat, institution, enforcement, or non-signatory issue.",
-        "id": "trigger-1"
-      },
-      {
-        "description": "The answer needs to separate arbitral jurisdiction from court jurisdiction and enforcement venue.",
-        "id": "trigger-2"
-      },
-      {
-        "description": "The analysis needs a treaty/rules/source-of-law checklist before current-law advice.",
-        "id": "trigger-3"
-      }
-    ]
-  },
   "agent_id": "methodology.born",
   "corpus_version": "born-corpus-skeleton-v0.1",
   "display_name": "Gary Born cross-border arbitration methodology agent",
@@ -58,6 +11,23 @@
     "rule_status_not_approved"
   ],
   "expert_id": "born",
+  "frontend_mode": {
+    "availability": "visible_disabled_until_corpus_ready",
+    "best_for": [
+      "The user has a cross-border contract, arbitration clause, seat, institution, enforcement, or non-signatory issue.",
+      "The answer needs to separate arbitral jurisdiction from court jurisdiction and enforcement venue.",
+      "The analysis needs a treaty/rules/source-of-law checklist before current-law advice."
+    ],
+    "disabled_reason": "Round 3 created only source skeletons. This mode needs rights review, source ingestion, semantic chunking, indexing, and isolated evaluation before execution.",
+    "display_label": "Gary Born cross-border arbitration methodology agent",
+    "mode_id": "methodology.born",
+    "not_for": [
+      "The dispute is purely domestic and has no arbitration clause or award issue.",
+      "The request asks for copyrighted treatise text rather than public-source methodology.",
+      "Current treaty, institutional-rule, or seat-law retrieval has not yet been performed."
+    ],
+    "user_facing_summary": "Structure arbitration agreement, seat, governing-law, jurisdiction, non-signatory, interim-measure, award, and enforcement issues."
+  },
   "lifecycle_status": "corpus_skeleton",
   "linghang_chain_position": {
     "may_modify": [
@@ -163,6 +133,35 @@
     "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.skeleton.json"
   },
   "rule_status": "not_started",
-  "schema_version": "agent-card.v0.2",
-  "version": "0.1.0-skeleton"
+  "schema_version": "agent-card.v0.3",
+  "selection_policy": {
+    "automatic_invocation_allowed": false,
+    "execution_availability": "blocked_until_corpus_ready",
+    "pre_execution_checks": [
+      {
+        "description": "Proceed only when the user or frontend explicitly selects this methodology mode.",
+        "id": "selected-mode",
+        "status": "required"
+      },
+      {
+        "description": "Block execution because Round 3 only creates source skeletons and no executable corpus.",
+        "id": "no-source-corpus",
+        "status": "insufficient_sources"
+      },
+      {
+        "description": "Defer methodology comparison when current-law retrieval is needed first.",
+        "id": "current-law-needed-first",
+        "status": "partial"
+      },
+      {
+        "description": "Block when the requested source would require non-public or restricted materials.",
+        "id": "private-or-restricted-material",
+        "status": "not_applicable"
+      }
+    ],
+    "router_may_suggest_mode": true,
+    "router_must_respect_user_selection": true,
+    "selection_mode": "explicit_user_or_frontend_mode_selection"
+  },
+  "version": "0.3.0-skeleton"
 }

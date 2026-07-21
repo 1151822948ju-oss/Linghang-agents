@@ -1,11 +1,11 @@
-template_id: methodology.brandeis.empirical_analysis.template.v0.2.0
+template_id: methodology.brandeis.empirical_analysis.template.v0.3.0
 visibility: auditable_workpaper_not_hidden_reasoning
 agent_card: agent-card.json
-methodology_version: 0.2.0
+methodology_version: 0.3.0
 corpus_version: brandeis-corpus-v0.2
 steps:
   - id: route
-    action: "Check agent-card trigger, non-trigger, and stop conditions; record a status without forcing invocation."
+    action: "Confirm explicit user or frontend mode selection, then apply pre-execution checks without auto-invoking the agent from inferred intent."
   - id: require_base
     action: "Confirm jurisdiction, procedural stage, known facts, source inventory, and base legal analysis exist before methodology review."
   - id: retrieve
@@ -19,7 +19,7 @@ steps:
   - id: challenge
     action: "Record a genuine counterargument or competing explanation for every material premise."
   - id: constrain
-    action: "Apply stop conditions and downgrade unsupported conclusions."
+    action: "Apply pre-execution and evidence checks; return not_applicable, insufficient_facts, insufficient_sources, or partial when required."
   - id: boundary_check
     action: "Reject final_answer, legal_conclusion, binding_law, persona imitation, and current-law authority claims from methodology sources."
   - id: report

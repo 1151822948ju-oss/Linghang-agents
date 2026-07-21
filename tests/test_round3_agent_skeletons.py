@@ -25,11 +25,14 @@ def load_jsonl(path):
 def test_round3_agent_card_template_exists():
     template = load_json(SKILLS / "agent-card.template.json")
 
-    assert template["schema_version"] == "agent-card.v0.2"
+    assert template["schema_version"] == "agent-card.v0.3"
     assert "corpus_skeleton" in template["allowed_lifecycle_status"]
     assert "isolated_runnable" in template["allowed_lifecycle_status"]
     assert "production_enabled" in template["allowed_lifecycle_status"]
     assert "round3_requirement" in template
+    assert "selection_policy" in template["required_top_level_fields"]
+    assert "frontend_mode" in template["required_top_level_fields"]
+    assert "activation_policy" not in template["required_top_level_fields"]
 
 
 def test_non_brandeis_agent_skeletons_have_safe_boundaries():
@@ -40,9 +43,15 @@ def test_non_brandeis_agent_skeletons_have_safe_boundaries():
         skill = (skill_dir / "SKILL.md").read_text(encoding="utf-8")
 
         assert card["expert_id"] == expert_id
+        assert card["schema_version"] == "agent-card.v0.3"
         assert card["lifecycle_status"] == "corpus_skeleton"
         assert card["production_enabled"] is False
         assert card["rule_status"] == "not_started"
+        assert card["frontend_mode"]["availability"] == "visible_disabled_until_corpus_ready"
+        assert card["selection_policy"]["selection_mode"] == "explicit_user_or_frontend_mode_selection"
+        assert card["selection_policy"]["automatic_invocation_allowed"] is False
+        assert card["selection_policy"]["execution_availability"] == "blocked_until_corpus_ready"
+        assert "activation_policy" not in card
         assert card["retrieval_stack"]["chunk_count"] == 0
         assert card["retrieval_stack"]["bm25_manifest"] is None
         assert card["retrieval_stack"]["dense_manifest"] is None
@@ -81,7 +90,10 @@ def test_round3_source_skeletons_cover_required_categories():
 def test_round3_state_registers_skeleton_agents_without_production():
     state = load_json(ROOT / "project-state/legal-methodology-state.json")
 
-    assert state["current_phase"] == "ROUND_3_AGENT_SKELETONS_COMPLETE"
+    assert state["current_phase"] in {
+        "ROUND_3_AGENT_SKELETONS_COMPLETE",
+        "ROUND_4_ROUTER_REGISTRY_COMPLETE",
+    }
     assert state["production_integration"] is False
     assert not any(state["feature_flags"].values())
     for expert_id in AGENTS:

@@ -1,7 +1,7 @@
 skill_id: methodology.brandeis.empirical_analysis
 display_name: Brandeis empirical-premise review
 expert_id: brandeis
-version: 0.2.0
+version: 0.3.0
 status: isolated_runnable
 engineering_verified: true
 production_enabled: false
@@ -14,14 +14,25 @@ retrieval_stack:
   dense_manifest: "../../../data/legal-methodology/indexes/brandeis/dense-vector-build.json"
   source_map: source-map.real-corpus.json
   fusion_mode: bm25_dense_lsa_rule
-trigger_conditions:
-  - "A legal or policy conclusion materially relies on social, economic, medical, industry, or population-impact facts."
-  - "The user asks whether a rule's real-world operation differs from its stated premise."
-  - "The base answer needs an evidence plan, affected-group map, or counter-explanation check before final composition."
-non_trigger_conditions:
-  - "The task is a purely ministerial filing or an unambiguous statute lookup without a material real-world premise."
-  - "The user only requests an answer to a current-law question and supplies no base legal analysis."
-  - "The available record is a fact-free hypothetical that would require inventing market, social, or institutional context."
+selection_policy:
+  selection_mode: explicit_user_or_frontend_mode_selection
+  automatic_invocation_allowed: false
+  router_may_suggest_mode: true
+  router_must_respect_user_selection: true
+  execution_availability: isolated_runnable_not_production
+frontend_mode:
+  mode_id: methodology.brandeis.empirical_analysis
+  display_label: Brandeis empirical-premise review
+  user_facing_summary: "Checks whether the legal answer depends on real-world facts, affected groups, institutional behavior, or evidence gaps before final explanation."
+  availability: isolated_preview_only
+  best_for:
+    - "Legal explanations that rely on social, economic, medical, industry, market, operational, or affected-population premises."
+    - "Questions about whether a rule or institutional practice works differently in reality than it appears on paper."
+    - "Answers that need an evidence-gap map, affected-group map, or competing-explanation check before final composition."
+  not_for:
+    - "Pure current-law lookup without a material empirical or institutional premise."
+    - "Filing, formatting, translation, extraction, or straightforward statute retrieval."
+    - "Situations where no jurisdiction-specific base legal analysis exists yet."
 required_inputs: [jurisdiction, procedural_stage, user_goal, known_facts, source_inventory, base_legal_analysis]
 optional_inputs: [affected_groups, data_sources, opposing_materials, business_context, time_period, jurisdiction_comparison_context]
 methodology_rules: []
@@ -44,12 +55,12 @@ evidence_requirements:
   - "Tie each current-law statement to a separate jurisdiction-specific legal authority."
   - "Record provenance, date, population, method, and limitation for material empirical evidence."
 counter_checks: ["Plausible competing explanation", "Contrary evidence", "Temporal and jurisdictional fit", "Population representativeness"]
-stop_conditions:
-  - "No material empirical premise"
-  - "Missing base legal analysis"
-  - "Insufficient locatable evidence"
-  - "Jurisdiction or time mismatch"
-  - "Current-law proposition needs jurisdiction-specific retrieval before methodology review"
+pre_execution_checks:
+  - "Selected mode must be explicit user or frontend selection."
+  - "Jurisdiction-specific base legal analysis must exist before methodology review."
+  - "Locatable methodology support must exist for every methodology observation."
+  - "Current-law propositions must come from a separate jurisdiction-specific provider."
+  - "Return not_applicable, insufficient_facts, insufficient_sources, or partial instead of final legal output when a check fails."
 output_contract:
   status: "complete | partial | not_applicable | insufficient_facts | insufficient_sources"
   required_fields: [expert_id, skill_id, applicability, status, incremental_findings, new_questions, evidence_gaps, methodology_evidence, current_law_retrieval_requests, counterarguments, conflicts_with_base, recommended_next_steps, confidence, limitations, run_provenance]

@@ -19,12 +19,19 @@ assert state["vector_index_built"] is True
 assert state["current_phase"] in {
     "ROUND_2_BRANDEIS_SEMANTIC_CHUNKING_REPAIR_COMPLETE",
     "ROUND_3_AGENT_SKELETONS_COMPLETE",
+    "ROUND_4_ROUTER_REGISTRY_COMPLETE",
 }
 assert not state["production_integration"]
 assert not any(state["feature_flags"].values())
 assert state["experts"]["brandeis"]["skill_status"] == "isolated_runnable"
-assert state["experts"]["brandeis"]["agent_card_status"] == "brandeis_agent_card_v0.2_complete"
-assert state["experts"]["brandeis"]["methodology_schema_status"] == "v0.2_isolated_contract_complete"
+assert state["experts"]["brandeis"]["agent_card_status"] in {
+    "brandeis_agent_card_v0.2_complete",
+    "brandeis_agent_card_v0.3_explicit_selection_complete",
+}
+assert state["experts"]["brandeis"]["methodology_schema_status"] in {
+    "v0.2_isolated_contract_complete",
+    "v0.3_explicit_selection_contract_complete",
+}
 assert state["experts"]["brandeis"]["evaluation_status"] == "recorded_real_retrieval_outputs_v0.2"
 assert state["experts"]["brandeis"]["production_enabled"] is False
 assert state["blockers"] == []

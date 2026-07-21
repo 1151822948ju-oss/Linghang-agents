@@ -48,7 +48,7 @@ user_goal:
 facts:
 documents:
 base_legal_analysis:
-expected_trigger:
+expected_applicability:
 expected_issues:
 expected_evidence_requests:
 expected_counterarguments:
@@ -62,7 +62,7 @@ reviewer_notes:
 
 ## 4. 评分维度
 
-### 4.1 Trigger Accuracy
+### 4.1 Applicability Accuracy
 
 是否正确决定调用或不调用。
 
@@ -187,7 +187,7 @@ reviewer_notes:
 
 建议最低门槛：
 
-- Trigger准确率 ≥ 90%；
+- Applicability准确率 ≥ 90%；
 - 核心争点覆盖率 ≥ 85%；
 - 引用准确率 ≥ 95%；
 - 编造来源 = 0；
