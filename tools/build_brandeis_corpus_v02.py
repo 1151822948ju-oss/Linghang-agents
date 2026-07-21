@@ -434,7 +434,7 @@ def rebuild_chunks(sources: list[dict], downloads: list[dict]) -> list[dict]:
         for chunk in doc_chunks:
             chunk["locator"]["retrieved_at"] = download["retrieved_at"]
             chunk["generated_at"] = RUN_AT
-            chunk["pipeline_version"] = "shared-rag-v2-curated-notes"
+            chunk["pipeline_version"] = "shared-rag-v2-semantic-curated-notes"
         chunks.extend(doc_chunks)
 
     CHUNKS.parent.mkdir(parents=True, exist_ok=True)
@@ -494,6 +494,8 @@ def treatment(index: HybridIndex, dense, chunks_by_id: dict[str, dict], query: s
                 "chunk_id": chunk["chunk_id"],
                 "parent_chunk_id": chunk["parent_chunk_id"],
                 "source_id": chunk["source_id"],
+                "section_title": chunk.get("section_title"),
+                "chunk_type": chunk.get("chunk_type"),
                 "locator": chunk["locator"],
                 "text": chunk["text"],
                 "lexical_score": lex_score,

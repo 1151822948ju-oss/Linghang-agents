@@ -21,7 +21,15 @@ def test_dense_vector_manifest_and_index_are_traceable():
     assert manifest["model_type"] == "latent_semantic_analysis"
     assert manifest["is_neural_embedding_model"] is False
     assert manifest["vector_dimension"] == 64
-    assert manifest["chunk_count"] == len(chunks) == 395
+    assert manifest["chunk_count"] == len(chunks)
+    assert len(chunks) >= 500
+    assert min(row["token_count"] for row in chunks) >= 25
+    assert max(row["token_count"] for row in chunks) <= 450
+    assert all(row["section_type"] == "semantic_section" for row in chunks)
+    assert all(row.get("section_title") for row in chunks)
+    assert all(row.get("chunk_type") for row in chunks)
+    assert any(row["chunk_type"] == "semantic_sentence_window" for row in chunks)
+    assert any(row["chunk_type"] == "semantic_merged_short_unit" for row in chunks)
     assert set(["bm25", "char_ngram", "tfidf_without_svd", "fuzzy_matching"]) <= set(manifest["not_satisfied_by"])
     assert len(index["chunk_vectors"]) == manifest["chunk_count"]
     assert all(len(row["vector"]) == manifest["vector_dimension"] for row in index["chunk_vectors"])
@@ -48,6 +56,7 @@ def test_real_evaluation_replaces_fixture_gate():
         assert all(row["retrieval_mode"] == "baseline_bm25_only" for row in case["baseline"]["retrieval_results"])
         assert all(row["retrieval_mode"] == "treatment_bm25_dense_lsa_rule" for row in case["treatment"]["retrieval_results"])
         assert all(row["source_id"] and row["chunk_id"] and row["locator"]["canonical_url"] for row in case["treatment"]["retrieval_results"])
+        assert all(row.get("section_title") and row.get("chunk_type") for row in case["treatment"]["retrieval_results"])
 
     for metrics in (evaluation["baseline"]["metrics"], evaluation["treatment"]["metrics"]):
         assert metrics["recall_at_5"] >= 0.8

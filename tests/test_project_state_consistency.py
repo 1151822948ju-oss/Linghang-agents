@@ -16,7 +16,10 @@ subprocess.run(
 )
 assert state["corpus_downloaded"] is True
 assert state["vector_index_built"] is True
-assert state["current_phase"] == "ROUND_2_BRANDEIS_AGENT_SCHEMA_COMPLETE"
+assert state["current_phase"] in {
+    "ROUND_2_BRANDEIS_SEMANTIC_CHUNKING_REPAIR_COMPLETE",
+    "ROUND_3_AGENT_SKELETONS_COMPLETE",
+}
 assert not state["production_integration"]
 assert not any(state["feature_flags"].values())
 assert state["experts"]["brandeis"]["skill_status"] == "isolated_runnable"
@@ -39,8 +42,15 @@ chunks = [
 ]
 assert len(downloads) == 30
 assert len(normalized) == 30
-assert len(chunks) == 395
+assert len(chunks) >= 500
 assert {row["source_id"] for row in downloads} == {row["source_id"] for row in chunks}
+assert all(row["section_type"] == "semantic_section" for row in chunks)
+assert all(row.get("section_title") for row in chunks)
+assert all(row.get("chunk_type") for row in chunks)
+assert min(row["token_count"] for row in chunks) >= 25
+assert max(row["token_count"] for row in chunks) <= 450
+assert any(row["chunk_type"] == "semantic_sentence_window" for row in chunks)
+assert any(row["chunk_type"] == "semantic_merged_short_unit" for row in chunks)
 assert sum(row.get("access_classification") == "full_text_usable" for row in downloads) == 8
 assert sum(row.get("note_only") is True for row in downloads) == 22
 

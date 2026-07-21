@@ -11,7 +11,7 @@
 | Normalized sources in RAG | 30 |
 | Full-text ingested sources retained from v0.1 | 8 |
 | Curated method notes added for v0.2 | 22 |
-| Chunks | 395 |
+| Chunks | 591 |
 | S1 core primary/archive candidates | 12 |
 | S2 case-result candidates | 10 |
 | S4 secondary/context/critique candidates | 8 |

@@ -23,8 +23,8 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: ROUND_2_BRANDEIS_AGENT_SCHEMA_DONE
-current_phase: ROUND_2_BRANDEIS_AGENT_SCHEMA_COMPLETE
+project_status: ROUND_2_BRANDEIS_SEMANTIC_CHUNKING_REPAIR_DONE
+current_phase: ROUND_2_BRANDEIS_SEMANTIC_CHUNKING_REPAIR_COMPLETE
 production_integration: false
 internet_access: true
 bulk_download: false
@@ -34,7 +34,7 @@ pilot_expert: brandeis
 six_round_plan_status: ROUND_2_OF_6_COMPLETE
 brandeis_corpus_version: v0.2
 normalized_sources: 30
-chunks: 395
+chunks: 591
 evaluation_queries: 5
 brandeis_agent_card_version: v0.2
 brandeis_methodology_schema_version: v0.2
@@ -53,7 +53,7 @@ brandeis_methodology_schema_version: v0.2
 | P4 | Brandeis来源Manifest | DONE | 30项候选来源和准入记录 | 用户 |
 | P5 | 来源准入 | DONE | 试点语料自动准入证据与隔离状态 | 用户/法律审核 |
 | P6 | 下载解析管线 | DONE | 8份全文材料 + 22份curated method notes | 用户 |
-| P7 | Chunk与混合检索 | DONE | 395个Chunk、BM25与local LSA dense vector | 用户 |
+| P7 | Chunk与混合检索 | DONE | 591个语义Chunk、BM25与local LSA dense vector | 用户 |
 | P8 | 方法候选抽取 | DONE | 1条automated_provisional规则，仍待人工批准 | 人工审核 |
 | P9 | 正式Skill与模板 | DONE | isolated-runnable MethodologyResult；不进入生产 | 用户 |
 | P10 | 评估数据集 | DONE | 5条真实查询baseline/treatment记录 | 用户/专家 |
@@ -64,6 +64,32 @@ brandeis_methodology_schema_version: v0.2
 
 > 当前状态以第2—3节及文末最新任务记录为准；第5—15节保留早期
 > 基线与历史运行记录，不得用于覆盖当前机器状态。
+
+## Latest Run: Round 2 Semantic Chunking Repair v0.2
+
+日期：2026-07-21
+执行分支：`main`
+开始状态：`ROUND_2_BRANDEIS_AGENT_SCHEMA_COMPLETE`
+结束状态：`ROUND_2_BRANDEIS_SEMANTIC_CHUNKING_REPAIR_COMPLETE`
+
+### 完成
+
+- 废弃“每个 section 再按约 300 英文 token 机械切分”的旧规则。
+- 将 `structural_chunks()` 改为语义优先切分：
+  - 先保留文本段落边界；
+  - 再按标题行识别 semantic section；
+  - section 内优先按段落组形成 chunk；
+  - 只有单个段落过长时才按句子窗口拆分；
+  - 低于 25 token 的短残片合并进相邻语义块。
+- 重建 Brandeis corpus v0.2 工件：chunk manifest、BM25 manifest、dense vector index、baseline/treatment evaluation、isolated run、source map 与报告。
+- 当前 RAG 覆盖：30 个 normalized source，591 个 semantic chunk；最小 chunk 25 tokens，最大 chunk 447 tokens。
+- 评估保持通过：Recall@5=1.0，MRR@10=1.0，citation traceability=1.0。
+
+### 当前边界
+
+- 生产 Feature Flag 仍关闭。
+- `automated_provisional` 仍未升级为 `approved`。
+- Brandeis agent 仍只作为 isolated methodology agent，不输出现行法结论或最终答案。
 
 ## Latest Run: Round 2 Brandeis Agent Schema v0.2
 
@@ -403,7 +429,7 @@ Round 2 前不得进入生产集成，不得开启 Feature Flag，不得把 Bran
 - 其中 8 个来源为上一轮保留的 full-text material，22 个新增来源为 `curated_method_note_usable`，用于方法轴定位、来源族导航与 RAG 扩容，不等同于全文 ingestion 或现行法依据。
 - 新增方法轴覆盖：privacy contextualism、constitutional avoidance、institutional experimentation、institutional authority、professional responsibility、archive navigation、social-science caution。
 - 新增并执行 `tools/build_brandeis_corpus_v02.py`，可复现生成 source manifest、downloads manifest、normalized notes、chunks、BM25 manifest、dense vector index、evaluation run、retrieval examples、isolated run、source support matrix 和 source map。
-- 已重建 395 个 Chunk 和 64维 `local_lsa_svd` dense vector index。
+- 已重建语义修复后的 591 个 Chunk 和 64维 `local_lsa_svd` dense vector index；早期 395 个机械长度 Chunk 已被 Round 2 semantic chunking repair 取代。
 - 已将 evaluation 从 3 条真实查询扩展为 5 条真实查询；baseline 为 BM25 only，treatment 为 BM25 + local LSA dense vector + `automated_provisional` rule。
 - 当前 baseline 与 treatment 均为 Recall@5 = 1.0、MRR@10 = 1.0、citation traceability = 1.0；本轮不伪造 dense fusion 收益。
 - isolated Skill run 仍只输出 MethodologyResult，不包含 `final_answer`、`legal_conclusion` 或 `binding_law`。

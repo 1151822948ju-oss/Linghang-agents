@@ -12,15 +12,7 @@
   "sources": [
     {
       "chunk_ids": [
-        "brandeis-003-s1-c1"
-      ],
-      "current_law_authority": false,
-      "role": "isolated methodology support only",
-      "source_id": "brandeis-003"
-    },
-    {
-      "chunk_ids": [
-        "brandeis-004-s1-c1"
+        "brandeis-004-s3-c1"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",
@@ -28,8 +20,16 @@
     },
     {
       "chunk_ids": [
-        "brandeis-009-s3-c2",
-        "brandeis-009-s3-c3"
+        "brandeis-005-s2-c1"
+      ],
+      "current_law_authority": false,
+      "role": "isolated methodology support only",
+      "source_id": "brandeis-005"
+    },
+    {
+      "chunk_ids": [
+        "brandeis-009-s6-c2",
+        "brandeis-009-s6-c3"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",
@@ -37,9 +37,8 @@
     },
     {
       "chunk_ids": [
-        "brandeis-010-s2-c16",
-        "brandeis-010-s2-c4",
-        "brandeis-010-s2-c9"
+        "brandeis-010-s2-c1",
+        "brandeis-010-s6-c1"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",
@@ -47,7 +46,7 @@
     },
     {
       "chunk_ids": [
-        "brandeis-012-s1-c15"
+        "brandeis-012-s11-c1"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",
@@ -55,15 +54,7 @@
     },
     {
       "chunk_ids": [
-        "brandeis-015-s34-c4"
-      ],
-      "current_law_authority": false,
-      "role": "isolated methodology support only",
-      "source_id": "brandeis-015"
-    },
-    {
-      "chunk_ids": [
-        "brandeis-020-s1-c1"
+        "brandeis-020-s2-c1"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",
@@ -71,7 +62,7 @@
     },
     {
       "chunk_ids": [
-        "brandeis-023-s1-c1"
+        "brandeis-023-s2-c1"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",
@@ -79,7 +70,17 @@
     },
     {
       "chunk_ids": [
-        "brandeis-027-s1-c1"
+        "brandeis-025-s2-c1"
+      ],
+      "current_law_authority": false,
+      "role": "isolated methodology support only",
+      "source_id": "brandeis-025"
+    },
+    {
+      "chunk_ids": [
+        "brandeis-027-s2-c1",
+        "brandeis-027-s3-c1",
+        "brandeis-027-s5-c1"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",
@@ -87,7 +88,7 @@
     },
     {
       "chunk_ids": [
-        "brandeis-028-s1-c1"
+        "brandeis-028-s2-c1"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",

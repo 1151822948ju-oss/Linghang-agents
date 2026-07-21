@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
   "repository_ref": "refs/heads/main",
-  "last_verified_commit": "fedd9be659c1b7c2cb4e116d37276362affd397c",
+  "last_verified_commit": "8152a0de48ce26810af1b0e79ec65949d1eba100",
   "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
   "execution_mode": "autonomous_fast_track",
-  "current_phase": "ROUND_2_BRANDEIS_AGENT_SCHEMA_COMPLETE",
+  "current_phase": "ROUND_2_BRANDEIS_SEMANTIC_CHUNKING_REPAIR_COMPLETE",
   "production_integration": false,
   "internet_access": true,
   "corpus_downloaded": true,
@@ -18,7 +18,7 @@
       "manifest_status": "engineering_verified",
       "source_policy_status": "mixed_full_text_and_curated_method_notes",
       "corpus_status": "brandeis_corpus_v0.2_expanded",
-      "chunk_status": "built_v0.2_395_chunks",
+      "chunk_status": "built_v0.2_591_semantic_chunks",
       "retrieval_status": "bm25_dense_lsa_ready_v0.2",
       "candidate_status": "automated_provisional",
       "rule_status": "automated_provisional",
@@ -79,6 +79,12 @@
     {
       "run_id": "round2-brandeis-agent-card-v0.2",
       "ruleset_version": "brandeis-agent-card-v0.2",
+      "outcome": "passed",
+      "reproducible": true
+    },
+    {
+      "run_id": "round2-brandeis-semantic-chunking-repair-v0.2",
+      "ruleset_version": "shared-rag-v2-semantic-curated-notes",
       "outcome": "passed",
       "reproducible": true
     }

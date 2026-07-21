@@ -54,7 +54,7 @@ It must not modify:
 The agent uses Brandeis corpus v0.2:
 
 - 30 normalized sources
-- 395 chunks
+- 591 semantic chunks
 - BM25 manifest
 - local LSA dense vector manifest
 - source map with source/chunk/locator traceability
@@ -82,4 +82,3 @@ Round 2 adds tests for:
 - forbidden output fields
 - production-disabled and automated-provisional status
 - methodology/template alignment with corpus v0.2
-

@@ -9,7 +9,10 @@
   "rule_status": "automated_provisional",
   "corpus_version": "brandeis-corpus-v0.2",
   "retrieval_stack": {
-    "chunk_count": 395,
+    "chunk_count": 591,
+    "chunking_strategy": "semantic_section_paragraph_sentence_window",
+    "minimum_chunk_tokens": 25,
+    "maximum_chunk_tokens": 447,
     "bm25_manifest": "data/legal-methodology/indexes/brandeis/bm25-build.json",
     "dense_manifest": "data/legal-methodology/indexes/brandeis/dense-vector-build.json",
     "dense_provider": "local_lsa_svd",

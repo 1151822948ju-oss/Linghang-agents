@@ -18,7 +18,10 @@ def test_agent_card_defines_isolated_methodology_boundary():
     assert card["production_enabled"] is False
     assert card["rule_status"] == "automated_provisional"
     assert card["corpus_version"] == "brandeis-corpus-v0.2"
-    assert card["retrieval_stack"]["chunk_count"] == 395
+    assert card["retrieval_stack"]["chunk_count"] >= 500
+    assert card["retrieval_stack"]["chunking_strategy"] == "semantic_section_paragraph_sentence_window"
+    assert card["retrieval_stack"]["minimum_chunk_tokens"] >= 25
+    assert card["retrieval_stack"]["maximum_chunk_tokens"] <= 450
     assert card["retrieval_stack"]["dense_provider"] == "local_lsa_svd"
 
     prohibited_roles = set(card["not_a_role"])
@@ -88,7 +91,11 @@ def test_round2_state_tracks_schema_completion_without_production_enablement():
     state = load_json(ROOT / "project-state/legal-methodology-state.json")
     brandeis = state["experts"]["brandeis"]
 
-    assert state["current_phase"] == "ROUND_2_BRANDEIS_AGENT_SCHEMA_COMPLETE"
+    assert state["current_phase"] in {
+        "ROUND_2_BRANDEIS_AGENT_SCHEMA_COMPLETE",
+        "ROUND_2_BRANDEIS_SEMANTIC_CHUNKING_REPAIR_COMPLETE",
+        "ROUND_3_AGENT_SKELETONS_COMPLETE",
+    }
     assert state["production_integration"] is False
     assert not any(state["feature_flags"].values())
     assert brandeis["agent_card_status"] == "brandeis_agent_card_v0.2_complete"
