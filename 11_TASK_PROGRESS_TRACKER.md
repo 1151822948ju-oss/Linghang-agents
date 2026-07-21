@@ -23,8 +23,8 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: DESIGN_READY
-current_phase: P0_DOCUMENT_BASELINE
+project_status: OFFLINE_ARTIFACTS_AWAITING_HUMAN_REVIEW
+current_phase: P8_P11_OFFLINE_BRANDEIS_DELIVERABLES
 production_integration: false
 internet_access: false
 bulk_download: false
@@ -47,10 +47,10 @@ pilot_expert: brandeis
 | P5 | 来源人工审核 | NOT_STARTED | approved/rejected状态 | 用户/法律审核 |
 | P6 | 下载解析管线 | NOT_STARTED | Fetch、Parse、Normalize、日志 | 用户 |
 | P7 | Chunk与混合检索 | NOT_STARTED | 索引、检索测试 | 用户 |
-| P8 | 方法候选抽取 | NOT_STARTED | Case Cards、候选规则 | 人工审核 |
-| P9 | 正式Skill与模板 | NOT_STARTED | Skill、模板、来源映射 | 用户 |
-| P10 | 评估数据集 | NOT_STARTED | 测试案例、评分和报告 | 用户/专家 |
-| P11 | 主仓库集成设计 | NOT_STARTED | API和迁移方案 | 用户 |
+| P8 | 方法候选抽取 | NEEDS_REVIEW | Case Cards、候选规则、支持矩阵、反例 | 人工审核 |
+| P9 | 正式Skill与模板 | NEEDS_REVIEW | 受审核约束的Skill、模板、来源映射 | 用户 |
+| P10 | 评估数据集 | NEEDS_REVIEW | 离线评估集、Baseline/Treatment记录、结构验证 | 用户/专家 |
+| P11 | 主仓库集成设计 | NEEDS_REVIEW | 仅提案、API、迁移和回滚方案 | 用户 |
 | P12 | 生产集成 | DEFERRED | Feature Flag接入 | 用户明确批准 |
 
 ---
@@ -99,6 +99,48 @@ pilot_expert: brandeis
 ### P0完成标准
 
 用户确认核心边界，无重大文档冲突。
+
+## Run 1
+
+日期：2026-07-21
+
+执行环境：隔离的 `Linghang-agents` 实验仓库；未联网、未下载、未修改外部目录。
+
+任务范围：基于已批准 Brandeis 语料引用建立离线 P8—P11 工件；候选保持人工审核待定。
+开始状态：`P0_DOCUMENT_BASELINE`。
+
+### 完成
+- 建立三个 Case Cards、三个方法候选、来源支持矩阵和五项反例约束记录。
+- 建立 `brandeis-empirical-analysis` Skill、可审计模板和来源映射；`methodology_rules` 明确为空，所有候选均为 `human_review_pending`。
+- 建立覆盖正常、边界、不适用、证据不足、反方强、跨法域和引用诱骗的离线评估集。
+- 记录 Baseline/Treatment 对比合同；由于没有模型输出和双层人工签署，所有指标为 `null`，发布门槛为 `not_evaluated`。
+- 仅创建主仓库集成提案、API 合同、迁移与回滚方案；没有生产集成，两个 Feature Flag 均保持 `false`。
+
+### 未完成
+- 审核人尚未对任何来源片段、案例卡、候选支持关系或反例作出确认。
+- 尚无真实 Baseline/Treatment 输出，无法验证触发准确率、争点覆盖率、引用准确率、零编造来源和零一票否决错误。
+- 尚未达到发布门槛，严禁将候选写入 `Approved Methodology Rules` 或实施集成提案。
+
+### 文件变更
+- 根目录执行约束、离线来源/派生工件、Skill、评估与集成提案（详见 Git diff）。
+
+### 测试
+- `python3 tools/verify_brandeis_offline_artifacts.py`：通过结构性约束检查；该检查不替代人工评估。
+
+### 风险
+- 该仓库没有保留可定位的语料 chunk；任何候选的三来源支持都只是待人工核验的映射，不能视为已证实。
+- 评估夹具不是模型表现证据，且不得被解释为门槛通过。
+
+### 人工决定
+- 审核源文本和 chunk 定位，决定是否批准任一候选规则。
+- 运行并双层审阅真实离线 Baseline/Treatment 结果。
+- 如且仅如全部门槛达标，单独书面授权后续生产工作。
+
+### 结束状态
+- `P8—P11: NEEDS_REVIEW`；`P12: DEFERRED`；生产 Feature Flag 保持关闭。
+
+### 下一轮建议
+- 先进行来源片段和候选规则人工审核；不要执行生产集成。
 
 ---
 

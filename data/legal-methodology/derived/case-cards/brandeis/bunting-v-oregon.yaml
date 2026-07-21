@@ -1,0 +1,21 @@
+case_card_id: brandeis.bunting-v-oregon.1917
+expert_id: brandeis
+source_ids: [brandeis-bunting-brief-1917]
+case_name: Bunting v. Oregon
+jurisdiction: US
+time_period: "1917"
+client_or_side: defendant in error
+matter_type: labor-hours regulation
+known_facts: ["The approved corpus identifies a primary brief concerning a working-hours regulation."]
+unknown_facts: ["Specific evidentiary propositions and court treatment require chunk-level confirmation."]
+legal_issues: ["Whether the regulation was legally sustainable."]
+opponent_theory: "Do not infer from this fixture."
+expert_strategy: "Candidate observation: organize empirical material around the legal proposition that depends on a real-world premise."
+evidence_used: ["Approved-source reference only."]
+argument_sequence: ["Make the premise testable.", "Assess support quality.", "Preserve counterevidence and limits."]
+court_response: "Not asserted from metadata-only fixture."
+outcome: "Not used as a rule source without human verification."
+later_impact: "Requires historian review."
+methodology_candidates: [brandeis.candidate.source-quality-and-conflict]
+limitations: ["Historical and jurisdiction-specific context.", "No source text is stored in this repository."]
+review_status: human_review_pending

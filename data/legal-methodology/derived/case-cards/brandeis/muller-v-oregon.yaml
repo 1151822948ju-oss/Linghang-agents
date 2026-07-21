@@ -1,0 +1,21 @@
+case_card_id: brandeis.muller-v-oregon.1908
+expert_id: brandeis
+source_ids: [brandeis-muller-brief-1908]
+case_name: Muller v. Oregon
+jurisdiction: US
+time_period: "1908"
+client_or_side: defendant in error
+matter_type: labor-hours regulation
+known_facts: ["The approved corpus identifies a challenge involving working-hours regulation.", "The brief is a primary source in the approved corpus."]
+unknown_facts: ["Full evidentiary record and all cited material require human source-chunk verification."]
+legal_issues: ["Whether the regulation was legally sustainable."]
+opponent_theory: "Recorded only after source-chunk review; no inference is promoted to fact."
+expert_strategy: "Candidate observation: connect legal justification to social and health facts rather than relying solely on abstract doctrine."
+evidence_used: ["Approved-source reference; underlying categories and propositions require chunk-level review."]
+argument_sequence: ["Identify the real-world premise.", "Request empirical support.", "Relate qualified findings to the legal question."]
+court_response: "Not asserted from metadata-only fixture."
+outcome: "Not used as a rule source without human verification."
+later_impact: "Requires historian review."
+methodology_candidates: [brandeis.candidate.empirical-premise-register]
+limitations: ["Historical and jurisdiction-specific context.", "No source text is stored in this repository."]
+review_status: human_review_pending
