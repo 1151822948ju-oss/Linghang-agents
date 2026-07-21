@@ -1,0 +1,65 @@
+[
+  {
+    "query": "social economic evidence factual premise",
+    "expert_id": "brandeis",
+    "lexical_score": 5.185310474909433,
+    "vector_score": 0.5483870967741935,
+    "fusion_score": 5.733697571683626,
+    "rerank_score": 5.733697571683626,
+    "rank": 1,
+    "chunk_id": "brandeis-015-s64-c3",
+    "parent_chunk_id": "brandeis-015-s64",
+    "source_id": "brandeis-015",
+    "locator": {
+      "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
+      "section": "64",
+      "paragraph": 64,
+      "retrieved_at": "2026-07-21T09:33:51.397378+00:00"
+    },
+    "retrieval_run_id": "47c1e29cc085",
+    "index_version": "shared-rag-v1-bm25-chargram",
+    "text": "establish over-the-counter home markets for their bonds and would be greatly aided in this by the supervision now being exercised by some state commissions over the issue of securities by such corporations Such corporations would gain thereby not only in freedom from banker-control and exactions but in the winning of valuable local support The investor's money would be followed by his sym- pathy In things economic as well as in things political wisdom and safety lie in direct appeals to the people The Pennsylvania Raiboad now relies largely upon its stockholders for new capital But a 132 OTHER PEOPLE'S MONEY corporation with its long-continued success and reputation for stability should have much wider financial support and should eliminate the banker altogether With the 2 700 stations on its system the Pennsylvania could with a slight expense create nearly as many avenues through which money would be obtainable to meet its growing needs"
+  },
+  {
+    "query": "social economic evidence factual premise",
+    "expert_id": "brandeis",
+    "lexical_score": 5.204161140813061,
+    "vector_score": 0.4594594594594595,
+    "fusion_score": 5.6636206002725205,
+    "rerank_score": 5.6636206002725205,
+    "rank": 2,
+    "chunk_id": "brandeis-010-s2-c20",
+    "parent_chunk_id": "brandeis-010-s2",
+    "source_id": "brandeis-010",
+    "locator": {
+      "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
+      "section": "2",
+      "paragraph": 2,
+      "retrieved_at": "2026-07-21T09:33:51.374782+00:00"
+    },
+    "retrieval_run_id": "47c1e29cc085",
+    "index_version": "shared-rag-v1-bm25-chargram",
+    "text": "The telephone has become part and parcel of the social and business intercourse of the people of the United States and the telephone system offers a means of espio- nage compared to which general warrants and writs of assistance were the puniest instruments of tyranny and oppression The telephone companies deplore the use of their facili- ties in furtherance of any criminal or wrongful enterprise But it was not solicitude for law breakers that caused the people of the United States to ordain the Fourth and OLMSTEAD v UNITED STATES 438 Opinion of the Court Fifth Amendments as part of the Constitution Crimi- nals will not escape detection and conviction merely be- cause evidence obtained by tapping wires of a public tele- phone system is inadmissible if it should be so held but in any event it is better that a few criminals escape than that the privacies of life of all the people be exposed to the agents of the Government who will act at their own discretion the honest and the dishonest unauthorized and unrestrained by the courts Legislation making wire tapping a crime will not suffice if the courts nevertheless hold the evidence to be lawful Writs of assistance might have been abolished by statute but the people were wise to abolish them by the Bill of Rights MR GumF JUSTICE TAFT delivered the opinion of the Court These cases are here by certiorari from the Circuit Court of Appeals for the Ninth Circuit 19 F 2d 842 and 850 The petition in No 493 was filed August 30 1927 in Nos 532 and 533 September 9 1927 They were granted with the distinct limitation that the hear- ing should be confined to the single question whether the use of evidence of private telephone conversations be- tween"
+  },
+  {
+    "query": "social economic evidence factual premise",
+    "expert_id": "brandeis",
+    "lexical_score": 4.504236770964322,
+    "vector_score": 0.6071428571428571,
+    "fusion_score": 5.111379628107179,
+    "rerank_score": 5.111379628107179,
+    "rank": 3,
+    "chunk_id": "brandeis-015-s29-c3",
+    "parent_chunk_id": "brandeis-015-s29",
+    "source_id": "brandeis-015",
+    "locator": {
+      "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
+      "section": "29",
+      "paragraph": 29,
+      "retrieved_at": "2026-07-21T09:33:51.397378+00:00"
+    },
+    "retrieval_run_id": "47c1e29cc085",
+    "index_version": "shared-rag-v1-bm25-chargram",
+    "text": "a large part of our professional men have some- thing to sell to or must buy something from the great corporations to which the control or influence of the money lords extends directly or from or to affiliated interests Sometimes it is merchandise sometimes it is service sometimes 50 OTHER PEOPLE'S MONEY they have nothing either to buy or to sell but desire political or social advancement Some- times they want merely peace Experience shows that it is not healthy to buck against a locomo- We and Business is business Here and there you will find a hero red- blooded and courageous loving manhood more than wealth place or security who dared to fight for independence and won Here and there you may find the mart T who resisted in silence and suffered with resignation But America which seeks the greatest good of the greatest number cannot be content with conditions that fit only the hero the martyr or the slave"
+  }
+]

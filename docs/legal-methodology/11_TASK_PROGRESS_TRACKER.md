@@ -322,3 +322,11 @@ pilot_expert: brandeis
 - 已探测 Library of Congress、公开判例站点、政府、公共档案馆及大学域名；每项均在 CONNECT 隧道阶段返回 403，未取得 HTTP 响应，未下载或保存正文。
 - 该失败被记录为环境出站限制，不被解释为来源权利状态或来源永久不可访问。完整逐域名矩阵见 `reports/NETWORK_ACCESS_MATRIX.md`。
 - 共享离线 RAG 原语仍可复用；真实 Brandeis 语料、向量索引、由真实 Chunk 支持的规则和隔离运行评估尚未产生，不能声称完成。
+
+## Task 2 continuation — real public corpus
+
+状态：`IN_PROGRESS`
+
+- 成功获取并解析 8 份公开材料（7 份 Library of Congress U.S. Reports PDF 与 1 份 Internet Archive 公有领域 Brandeis 文本）；生成 8 份 normalized documents、373 个真实结构 Chunk 和非空 BM25 构建清单。
+- 已从 `Other People’s Money` 的可定位真实 Chunk 建立一条低置信度 `automated_provisional` 规则；该规则不构成现行法或生产批准。
+- semantic embedding/vector index、baseline/treatment 评估及 isolated-runnable 门槛仍未满足；生产 Feature Flag 保持关闭。

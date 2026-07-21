@@ -1,0 +1,82 @@
+[
+  {
+    "source_id": "brandeis-003",
+    "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep208/usrep208412/usrep208412.pdf",
+    "retrieved_at": "2026-07-21T09:32:53.670562+00:00",
+    "sha256": "f5e5112ffbd0dc74a486af6d811b01e987bd95e94eaf693df343da7ba55c0318",
+    "byte_size": 467097,
+    "mime_type": "application/pdf",
+    "access_classification": "full_text_usable",
+    "downloader_version": "task2-v1"
+  },
+  {
+    "source_id": "brandeis-007",
+    "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep239/usrep239033/usrep239033.pdf",
+    "retrieved_at": "2026-07-21T09:32:53.862265+00:00",
+    "sha256": "0e2fb6b7f37ccf838407a48c20b074e3dd81998b179652893a14eca9f0776eab",
+    "byte_size": 412048,
+    "mime_type": "application/pdf",
+    "access_classification": "full_text_usable",
+    "downloader_version": "task2-v1"
+  },
+  {
+    "source_id": "brandeis-008",
+    "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep249/usrep249047/usrep249047.pdf",
+    "retrieved_at": "2026-07-21T09:32:54.218780+00:00",
+    "sha256": "2e26f45f598e9eacb08796ca2fc322f30c8e39a87461f110565d86d0669ab5c1",
+    "byte_size": 244730,
+    "mime_type": "application/pdf",
+    "access_classification": "full_text_usable",
+    "downloader_version": "task2-v1"
+  },
+  {
+    "source_id": "brandeis-009",
+    "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep274/usrep274200/usrep274200.pdf",
+    "retrieved_at": "2026-07-21T09:32:54.358701+00:00",
+    "sha256": "a925801a1072508cb15c6fa923766dfcc271851410e18359411f89ff64c30cea",
+    "byte_size": 327565,
+    "mime_type": "application/pdf",
+    "access_classification": "full_text_usable",
+    "downloader_version": "task2-v1"
+  },
+  {
+    "source_id": "brandeis-010",
+    "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
+    "retrieved_at": "2026-07-21T09:32:54.536642+00:00",
+    "sha256": "430877e105da337390008704daf654b5b458e3c426ee66167ee11e099cee9cbe",
+    "byte_size": 1774073,
+    "mime_type": "application/pdf",
+    "access_classification": "full_text_usable",
+    "downloader_version": "task2-v1"
+  },
+  {
+    "source_id": "brandeis-011",
+    "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep278/usrep278116/usrep278116.pdf",
+    "retrieved_at": "2026-07-21T09:32:54.743668+00:00",
+    "sha256": "3aec250a861e58ac9abb359e11cf95590414e909909b285f8852b8b42e19d069",
+    "byte_size": 271157,
+    "mime_type": "application/pdf",
+    "access_classification": "full_text_usable",
+    "downloader_version": "task2-v1"
+  },
+  {
+    "source_id": "brandeis-012",
+    "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+    "retrieved_at": "2026-07-21T09:32:54.912542+00:00",
+    "sha256": "7021074961cffdafdddac07c25c6b21c6a689d1ff118966f5b53bb3a48163ec1",
+    "byte_size": 462758,
+    "mime_type": "application/pdf",
+    "access_classification": "full_text_usable",
+    "downloader_version": "task2-v1"
+  },
+  {
+    "source_id": "brandeis-015",
+    "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
+    "retrieved_at": "2026-07-21T09:32:55.829595+00:00",
+    "sha256": "75ebbbaa5e100fb7fa3e20c0a2bf044c8fe67dc68b07dd1355308f5a89e2afad",
+    "byte_size": 323907,
+    "mime_type": "text/plain",
+    "access_classification": "full_text_usable",
+    "downloader_version": "task2-v1"
+  }
+]
