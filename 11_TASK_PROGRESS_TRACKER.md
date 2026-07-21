@@ -1,3 +1,9 @@
+# Deprecated Progress-Tracker Archive
+
+> **Deprecated:** The sole authoritative human-readable tracker is [`docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md`](docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md). This file preserves historical Run records only and must not be used for current status.
+
+---
+
 # Legal Methodology RAG Task Progress Tracker
 
 版本：v1.0
