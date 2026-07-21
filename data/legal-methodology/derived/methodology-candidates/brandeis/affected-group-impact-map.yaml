@@ -1,0 +1,26 @@
+candidate_id: brandeis.candidate.affected-group-impact-map
+expert_id: brandeis
+candidate_name: affected_group_impact_map
+candidate_description: "Candidate workflow: identify directly and indirectly affected groups, separate group-specific evidence from aggregate claims, and surface unequal or unknown effects."
+pattern_type: issue_spotting
+source_support:
+  - source_id: brandeis-muller-brief-1908
+    support_type: candidate_issue_framing
+    verification_status: human_review_pending
+  - source_id: brandeis-bunting-brief-1917
+    support_type: candidate_evidence_organization
+    verification_status: human_review_pending
+  - source_id: brandeis-adams-brief-1917
+    support_type: candidate_case_behavior
+    verification_status: human_review_pending
+recurrence_count: 3
+supporting_cases: [brandeis.muller-v-oregon.1908, brandeis.bunting-v-oregon.1917, brandeis.adams-v-tanner.1917]
+contradicting_cases: []
+counterexample_record_ids: [brandeis.counterexample.aggregate-data-masks-subgroups]
+applicable_conditions: ["The asserted effect may differ by population, occupation, geography, or access to resources."]
+non_applicable_conditions: ["The requested answer is confined to a party-specific contractual term with no asserted wider impact."]
+stop_conditions: ["The affected population is not defined well enough to support a group-level inference."]
+risk_of_overgeneralization: "Do not essentialize protected groups or infer individual outcomes from aggregate data."
+generated_by: offline_distillation_fixture
+generated_at: "2026-07-21"
+human_review_status: human_review_pending

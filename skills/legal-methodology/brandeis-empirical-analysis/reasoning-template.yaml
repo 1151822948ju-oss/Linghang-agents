@@ -1,0 +1,18 @@
+template_id: methodology.brandeis.empirical_analysis.template.v0.1.0
+visibility: auditable_workpaper_not_hidden_reasoning
+steps:
+  - id: route
+    action: "Check trigger and non-trigger conditions; record a status without forcing invocation."
+  - id: separate
+    action: "Label each statement as known fact, inference, methodology observation, or current-law proposition."
+  - id: register
+    action: "Convert each material real-world assertion into a testable premise and specify evidence needed."
+  - id: assess
+    action: "Assess provenance, date, population, method, representativeness, and relevance of available evidence."
+  - id: challenge
+    action: "Record a genuine counterargument or competing explanation for every material premise."
+  - id: constrain
+    action: "Apply stop conditions and downgrade unsupported conclusions."
+  - id: report
+    action: "Return only incremental findings, evidence gaps, source mappings, and next steps."
+run_log_fields: [template_version, methodology_version, source_index_version, legal_provider_version, started_at, completed_at, retrieval_count, citation_count, status, errors]

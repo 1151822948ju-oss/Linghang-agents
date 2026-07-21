@@ -1,0 +1,10 @@
+{
+  "run_id": "2026-07-21-brandeis-v0.1.0",
+  "mode": "offline_fixture_only",
+  "baseline": {"configuration": "base legal analysis only", "recorded_outputs": false},
+  "treatment": {"configuration": "base legal analysis plus brandeis-empirical-analysis", "recorded_outputs": false},
+  "metrics": {"trigger_accuracy": null, "issue_coverage": null, "citation_accuracy": null, "fabricated_sources": null, "veto_errors": null},
+  "gate_status": "not_evaluated",
+  "reason": "Fixtures and scoring contract exist, but no model outputs or two-layer human review have been recorded. Null metrics cannot satisfy the release gate.",
+  "production_feature_flags": {"LEGAL_METHODOLOGY_ENABLED": false, "LEGAL_METHODOLOGY_BRANDEIS_ENABLED": false}
+}

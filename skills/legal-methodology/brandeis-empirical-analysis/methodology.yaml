@@ -1,0 +1,31 @@
+skill_id: methodology.brandeis.empirical_analysis
+display_name: Brandeis empirical-premise review
+expert_id: brandeis
+version: 0.1.0
+status: human_review_pending
+purpose: "Audit material real-world premises in a base legal analysis and propose an evidence plan without determining current law."
+trigger_conditions:
+  - "A legal or policy conclusion materially relies on social, economic, medical, industry, or population-impact facts."
+  - "The user asks whether a rule's real-world operation differs from its stated premise."
+non_trigger_conditions:
+  - "The task is a purely ministerial filing or an unambiguous statute lookup without a material real-world premise."
+  - "The user only requests an answer to a current-law question and supplies no base legal analysis."
+required_inputs: [jurisdiction, procedural_stage, user_goal, known_facts, source_inventory, base_legal_analysis]
+optional_inputs: [affected_groups, data_sources, opposing_materials]
+methodology_rules: []
+pending_candidate_ids:
+  - brandeis.candidate.empirical-premise-register
+  - brandeis.candidate.source-quality-and-conflict
+  - brandeis.candidate.affected-group-impact-map
+evidence_requirements:
+  - "Tie each methodology observation to a registered source ID or state that no support is available."
+  - "Tie each current-law statement to a separate jurisdiction-specific legal authority."
+  - "Record provenance, date, population, method, and limitation for material empirical evidence."
+counter_checks: ["Plausible competing explanation", "Contrary evidence", "Temporal and jurisdictional fit", "Population representativeness"]
+stop_conditions: ["No material empirical premise", "Missing base legal analysis", "Insufficient locatable evidence", "Jurisdiction or time mismatch"]
+output_contract:
+  status: "complete | partial | not_applicable | insufficient_facts | insufficient_sources"
+  required_fields: [premise_register, evidence_gaps, counterarguments, methodology_sources, current_law_sources, recommended_next_steps, limitations, disclaimer]
+citation_policy: "Never use methodology sources as current-law authority; never manufacture a citation."
+disclaimer: "This is an evidence-discipline supplement derived from publicly attributable methodology materials; it is not a statement by Louis D. Brandeis and is not legal advice."
+evaluation_suite: evaluations/offline-evaluation-set.json

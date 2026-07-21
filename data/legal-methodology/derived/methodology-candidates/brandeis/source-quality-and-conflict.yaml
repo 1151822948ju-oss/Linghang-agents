@@ -1,0 +1,26 @@
+candidate_id: brandeis.candidate.source-quality-and-conflict
+expert_id: brandeis
+candidate_name: source_quality_and_conflict_check
+candidate_description: "Candidate workflow: for material empirical support, record provenance, date, population, method, representativeness, and contrary evidence before stating the legal relevance."
+pattern_type: adversarial_test
+source_support:
+  - source_id: brandeis-muller-brief-1908
+    support_type: candidate_evidence_organization
+    verification_status: human_review_pending
+  - source_id: brandeis-bunting-brief-1917
+    support_type: candidate_case_behavior
+    verification_status: human_review_pending
+  - source_id: brandeis-adams-brief-1917
+    support_type: candidate_argument_structure
+    verification_status: human_review_pending
+recurrence_count: 3
+supporting_cases: [brandeis.muller-v-oregon.1908, brandeis.bunting-v-oregon.1917, brandeis.adams-v-tanner.1917]
+contradicting_cases: []
+counterexample_record_ids: [brandeis.counterexample.conflicting-data-no-cherry-picking]
+applicable_conditions: ["The conclusion depends on statistics, research, industry practice, or social-impact evidence."]
+non_applicable_conditions: ["A verified record establishes the fact and no empirical generalization is requested."]
+stop_conditions: ["Only unattributed, undated, or nonrepresentative material is available for a material claim."]
+risk_of_overgeneralization: "A quality review cannot establish causation or current legal validity."
+generated_by: offline_distillation_fixture
+generated_at: "2026-07-21"
+human_review_status: human_review_pending

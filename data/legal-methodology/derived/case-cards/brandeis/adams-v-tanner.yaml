@@ -1,0 +1,21 @@
+case_card_id: brandeis.adams-v-tanner.1917
+expert_id: brandeis
+source_ids: [brandeis-adams-brief-1917]
+case_name: Adams v. Tanner
+jurisdiction: US
+time_period: "1917"
+client_or_side: appellees
+matter_type: employment-agency regulation
+known_facts: ["The approved corpus identifies a primary brief involving employment-agency regulation."]
+unknown_facts: ["Specific factual propositions, opposition, and outcome must be verified against approved chunks."]
+legal_issues: ["Whether the regulation was legally sustainable."]
+opponent_theory: "Do not infer from this fixture."
+expert_strategy: "Candidate observation: identify populations affected differently and test whether claimed consequences rest on representative evidence."
+evidence_used: ["Approved-source reference only."]
+argument_sequence: ["Identify affected groups.", "Separate observed facts from generalizations.", "Record evidence gaps and counterexamples."]
+court_response: "Not asserted from metadata-only fixture."
+outcome: "Not used as a rule source without human verification."
+later_impact: "Requires historian review."
+methodology_candidates: [brandeis.candidate.affected-group-impact-map]
+limitations: ["Historical and jurisdiction-specific context.", "No source text is stored in this repository."]
+review_status: human_review_pending

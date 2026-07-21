@@ -1,0 +1,26 @@
+candidate_id: brandeis.candidate.empirical-premise-register
+expert_id: brandeis
+candidate_name: empirical_premise_register
+candidate_description: "Candidate workflow: translate each material real-world proposition in a base legal analysis into a testable premise, label its evidence state, and lower confidence when the premise is unverified."
+pattern_type: problem_framing
+source_support:
+  - source_id: brandeis-muller-brief-1908
+    support_type: candidate_case_behavior
+    verification_status: human_review_pending
+  - source_id: brandeis-bunting-brief-1917
+    support_type: candidate_argument_structure
+    verification_status: human_review_pending
+  - source_id: brandeis-adams-brief-1917
+    support_type: candidate_issue_framing
+    verification_status: human_review_pending
+recurrence_count: 3
+supporting_cases: [brandeis.muller-v-oregon.1908, brandeis.bunting-v-oregon.1917, brandeis.adams-v-tanner.1917]
+contradicting_cases: []
+counterexample_record_ids: [brandeis.counterexample.metadata-only-no-rule]
+applicable_conditions: ["A material legal or policy conclusion relies on a factual proposition about real-world effects.", "Jurisdiction and base legal analysis are supplied."]
+non_applicable_conditions: ["The request only asks for an unambiguous statutory filing step.", "No real-world premise is material to the requested answer."]
+stop_conditions: ["No approved, locatable evidence supports a material premise.", "Current-law analysis is missing.", "The evidence cannot be fitted to the relevant jurisdiction or time period."]
+risk_of_overgeneralization: "Do not treat historical advocacy as a universal rule or a substitute for current law."
+generated_by: offline_distillation_fixture
+generated_at: "2026-07-21"
+human_review_status: human_review_pending
