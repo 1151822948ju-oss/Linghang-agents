@@ -1,7 +1,7 @@
 # Legal Methodology RAG Task Progress Tracker
 
-版本：v1.0  
-文档性质：唯一任务进程总表  
+版本：v1.0
+文档性质：唯一任务进程总表
 更新规则：每轮Codex任务结束后必须更新；不得删除历史记录。
 
 ---
@@ -120,9 +120,9 @@ pilot_expert: brandeis
 
 ## Run 001
 
-日期：2026-07-21  
-执行环境：`/workspace/Linghang-agents`（独立本地 Git 仓库）  
-任务范围：P1 独立实验环境初始化  
+日期：2026-07-21
+执行环境：`/workspace/Linghang-agents`（独立本地 Git 仓库）
+任务范围：P1 独立实验环境初始化
 开始状态：`P1 NOT_STARTED`
 
 ### 完成
@@ -291,3 +291,17 @@ pilot_expert: brandeis
 > P1建立独立本地实验环境，然后执行P2只读文档审查。
 
 在P2验收前，不开始来源联网检索和下载。
+
+---
+
+## Task 1 — Automated governance foundation
+
+**Status:** `DONE`
+**Execution mode:** `autonomous_fast_track`
+
+- Established the machine state and its schema under `project-state/`.
+- Established reusable domain contracts under `src/legal-methodology/domain/` and an offline deterministic governance gate.
+- Reclassified the three legacy “approved” records as `unverified_legacy_claim` and quarantined them because they lack canonical URLs and machine-verifiable access bases.
+- Brandeis counts: candidate sources 24; policy-eligible metadata 0; citation-only 0; full-text eligible 0; quarantined 3; downloaded/normalized/chunks/indexed chunks 0; methodology candidates 3; verified rules 0; runnable skills 0; completed evaluation runs 0.
+- P2 is complete based on the recorded architecture review. P3 is complete for Task 1 contracts. P4 is `QUARANTINED`; P5 automated policy gate is complete; P6/P7 are `NOT_STARTED`; P8–P11 are `IN_PROGRESS`; P12 is `NOT_STARTED`.
+- Production integration and both feature flags remain false. No legal source text was downloaded and no production system was changed.

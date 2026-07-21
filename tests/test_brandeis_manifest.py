@@ -9,3 +9,8 @@ assert all(set(x) == {'source_id','url','metadata','source_level','source_priori
 assert all(x['url'].startswith('https://') for x in rows)
 assert sum(x['source_priority'] <= 2 for x in rows) > len(rows) / 2
 assert {'S1','S2','S4'} <= {x['source_level'] for x in rows}
+legacy=Path('data/legal-methodology/manifests/legacy/brandeis.unverified-legacy-claims.jsonl')
+claims=[json.loads(x) for x in legacy.read_text().splitlines() if x]
+assert len(claims)==3
+assert all(x['legacy_status']=='unverified_legacy_claim' and x['source_policy_status']=='quarantined' for x in claims)
+assert all(not x['processing_allowed'] for x in claims)
