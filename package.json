@@ -1,8 +1,0 @@
-{
-  "name": "linghang-legal-methodology-lab",
-  "version": "0.1.0",
-  "private": true,
-  "description": "Offline-only legal methodology data contracts and validators.",
-  "scripts": { "test": "node --test tests/**/*.test.js" },
-  "engines": { "node": ">=20" }
-}

@@ -23,10 +23,10 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: DESIGN_READY
-current_phase: P1_ISOLATED_EXPERIMENT_ENVIRONMENT
+project_status: TASK_2_IN_PROGRESS
+current_phase: TASK_2_VECTOR_AND_EVALUATION_PENDING
 production_integration: false
-internet_access: false
+internet_access: true
 bulk_download: false
 vector_database_selected: false
 feature_flag_enabled: false
@@ -39,21 +39,24 @@ pilot_expert: brandeis
 
 | 阶段 | 名称 | 状态 | 主要交付物 | 验收人 |
 |---|---|---|---|---|
-| P0 | 文档基线 | NEEDS_REVIEW | 本套Markdown文档 | 用户 |
+| P0 | 文档基线 | DONE | 本套Markdown文档 | 用户 |
 | P1 | 独立实验环境 | DONE | 本地目录、本地Git、AGENTS.md | 用户/Codex |
-| P2 | 现有架构审查 | NOT_STARTED | `INITIAL_ARCHITECTURE_REVIEW.md` | 用户 |
-| P3 | 数据模型与骨架 | NOT_STARTED | Schema、目录、类型、测试骨架 | 用户 |
-| P4 | Brandeis来源Manifest | NOT_STARTED | 候选来源和权利待审清单 | 用户 |
-| P5 | 来源人工审核 | NOT_STARTED | approved/rejected状态 | 用户/法律审核 |
-| P6 | 下载解析管线 | NOT_STARTED | Fetch、Parse、Normalize、日志 | 用户 |
-| P7 | Chunk与混合检索 | NOT_STARTED | 索引、检索测试 | 用户 |
-| P8 | 方法候选抽取 | NOT_STARTED | Case Cards、候选规则 | 人工审核 |
-| P9 | 正式Skill与模板 | NOT_STARTED | Skill、模板、来源映射 | 用户 |
-| P10 | 评估数据集 | NOT_STARTED | 测试案例、评分和报告 | 用户/专家 |
-| P11 | 主仓库集成设计 | NOT_STARTED | API和迁移方案 | 用户 |
+| P2 | 现有架构审查 | DONE | `INITIAL_ARCHITECTURE_REVIEW.md` | 用户 |
+| P3 | 数据模型与骨架 | DONE | 统一领域Schema、目录、测试骨架 | 用户 |
+| P4 | Brandeis来源Manifest | DONE | 24项候选来源和准入记录 | 用户 |
+| P5 | 来源准入 | DONE | 试点语料自动准入证据与隔离状态 | 用户/法律审核 |
+| P6 | 下载解析管线 | IN_PROGRESS | 已完成8份真实文档 | 用户 |
+| P7 | Chunk与混合检索 | IN_PROGRESS | 373个Chunk与BM25；dense vector待完成 | 用户 |
+| P8 | 方法候选抽取 | IN_PROGRESS | 1条automated_provisional规则 | 人工审核 |
+| P9 | 正式Skill与模板 | IN_PROGRESS | 结构已存在，仍为non_runnable | 用户 |
+| P10 | 评估数据集 | IN_PROGRESS | 夹具已存在，真实对比运行待完成 | 用户/专家 |
+| P11 | 主仓库集成设计 | DONE | API、迁移与回滚提案；未生产接入 | 用户 |
 | P12 | 生产集成 | DEFERRED | Feature Flag接入 | 用户明确批准 |
 
 ---
+
+> 当前状态以第2—3节及文末最新任务记录为准；第5—15节保留早期
+> 基线与历史运行记录，不得用于覆盖当前机器状态。
 
 ## 4. 当前禁止执行
 
@@ -330,3 +333,15 @@ pilot_expert: brandeis
 - 成功获取并解析 8 份公开材料（7 份 Library of Congress U.S. Reports PDF 与 1 份 Internet Archive 公有领域 Brandeis 文本）；生成 8 份 normalized documents、373 个真实结构 Chunk 和非空 BM25 构建清单。
 - 已从 `Other People’s Money` 的可定位真实 Chunk 建立一条低置信度 `automated_provisional` 规则；该规则不构成现行法或生产批准。
 - semantic embedding/vector index、baseline/treatment 评估及 isolated-runnable 门槛仍未满足；生产 Feature Flag 保持关闭。
+
+## Branch consolidation — all remote work on `main`
+
+状态：`DONE`
+
+- 已先将本地 `main` 快进到 `origin/main@8e46ec7`，确认 Task 2 的共享 RAG、网络治理和真实语料成果已经通过 PR #10—#12 进入主线。
+- 将此前仍未进入主线的三个远端分支 `15eb1c8`、`2037029`、`289a5d9` 逐一以显式 merge commit 并入本地 `main`。
+- 冲突统一保留当前 `AGENTS.md`、权威进度表、24项来源 Manifest、Python RAG 管线和统一领域 Schema。
+- 删除旧分支引入的重复 JavaScript 校验器、重复 Schema、旧下载队列及会干扰治理校验的占位文件；所有旧实现仍可从 Git 历史恢复。
+- 建立安全指针 `backup/pre-consolidation-8e46ec7`，并记录完整审计于 `reports/BRANCH_CONSOLIDATION_AUDIT.md`。
+- 合并后远端未并入分支数为0；此结论只适用于本轮 `git fetch --all --prune` 已取得的远端引用。
+- Task 2 仍为 `IN_PROGRESS`：dense semantic vector、真实 baseline/treatment 和 isolated-runnable 三项门禁尚未完成；生产开关保持关闭。

@@ -1,12 +1,13 @@
 {
-  "schema_version": "1.0.0",
-  "repository_head": "e9c8edb8e3a2ae68b4f0cf627d8c0471b24602fd",
+  "schema_version": "1.1.0",
+  "repository_ref": "refs/heads/main",
+  "last_verified_commit": "0fb859a313afe1c825552a8b09edc5f790550873",
   "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
   "execution_mode": "autonomous_fast_track",
-  "current_phase": "TASK_2_REAL_CORPUS_PARTIAL",
+  "current_phase": "TASK_2_VECTOR_AND_EVALUATION_PENDING",
   "production_integration": false,
-  "internet_access": false,
-  "corpus_downloaded": false,
+  "internet_access": true,
+  "corpus_downloaded": true,
   "vector_index_built": false,
   "feature_flags": {
     "LEGAL_METHODOLOGY_ENABLED": false,
@@ -32,17 +33,21 @@
     "P1": "DONE",
     "P2": "DONE",
     "P3": "DONE",
-    "P4": "QUARANTINED",
+    "P4": "DONE",
     "P5": "DONE",
-    "P6": "NOT_STARTED",
-    "P7": "NOT_STARTED",
+    "P6": "IN_PROGRESS",
+    "P7": "IN_PROGRESS",
     "P8": "IN_PROGRESS",
     "P9": "IN_PROGRESS",
     "P10": "IN_PROGRESS",
-    "P11": "IN_PROGRESS",
-    "P12": "NOT_STARTED"
+    "P11": "DONE",
+    "P12": "DEFERRED"
   },
-  "blockers": [],
+  "blockers": [
+    "semantic_dense_vector_index_not_built",
+    "baseline_treatment_outputs_not_recorded",
+    "isolated_runnable_gate_not_met"
+  ],
   "quarantined_items": [
     "brandeis-muller-brief-1908",
     "brandeis-bunting-brief-1917",
@@ -62,5 +67,12 @@
       "reproducible": true
     }
   ],
-  "last_verified_at": "2026-07-21T09:35:00Z"
+  "branch_consolidation": {
+    "canonical_branch": "main",
+    "published_base": "8e46ec7",
+    "safety_branch": "backup/pre-consolidation-8e46ec7",
+    "merged_remote_tips": ["15eb1c8", "2037029", "289a5d9"],
+    "unmerged_remote_branch_count": 0
+  },
+  "last_verified_at": "2026-07-21T12:36:34Z"
 }
