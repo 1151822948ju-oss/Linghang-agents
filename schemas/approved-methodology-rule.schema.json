@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": true,
+  "title": "Approved Methodology Rule",
+  "required": [
+    "methodology_rule_id",
+    "expert_id",
+    "name",
+    "source_support",
+    "status"
+  ],
+  "properties": {
+    "methodology_rule_id": {
+      "type": "string"
+    },
+    "expert_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "source_support": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "type": "string"
+    }
+  }
+}
