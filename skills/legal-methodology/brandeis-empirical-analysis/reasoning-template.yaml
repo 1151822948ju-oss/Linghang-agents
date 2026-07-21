@@ -14,5 +14,5 @@ steps:
   - id: constrain
     action: "Apply stop conditions and downgrade unsupported conclusions."
   - id: report
-    action: "Return only incremental findings, evidence gaps, source mappings, and next steps."
+    action: "Return the MethodologyResult contract only: incremental findings, questions, gaps, retrieval requests, source mappings, counterarguments, conflicts, next steps, limitations, and run provenance; never a final legal answer."
 run_log_fields: [template_version, methodology_version, source_index_version, legal_provider_version, started_at, completed_at, retrieval_count, citation_count, status, errors]
