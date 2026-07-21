@@ -251,3 +251,41 @@ pilot_expert: brandeis
 > P1建立独立本地实验环境，然后执行P2只读文档审查。
 
 在P2验收前，不开始来源联网检索和下载。
+
+---
+
+## Run 1
+
+日期：2026-07-21
+执行环境：独立实验仓库；离线；未访问网络、未下载资料、未接入生产系统、未启用 Feature Flag。
+任务范围：P2 架构审查与 P3 最小数据模型/验证器/离线测试。
+
+### 完成
+- 已阅读 00–12 号设计基线，并在 `docs/legal-methodology/reviews/INITIAL_ARCHITECTURE_REVIEW.md` 记录字段、状态机、未来接口边界和最小目录结构审查。
+- 已实现 Source Manifest、Chunk、Case Card、Methodology Candidate 与 Approved Rule 的 JSON Schema 和零依赖离线验证器。
+- 已将 `approved_for_research_processing` 与 `research_internal_fulltext` 写入 Source Manifest 的 `governance_status` 枚举和状态迁移校验。
+- 已新增合法和非法离线单元测试。
+
+### 未完成
+- 未创建或下载任何来源 Manifest、原始资料、解析结果、索引或嵌入。
+- 未实现跨记录引用完整性、持久化状态变更审计事件或任何领航运行时适配器。
+
+### 文件变更
+- 新增审查文档、JSON Schema、验证器、测试、最小空数据目录及本地测试清单。
+- 更新本进程文件。
+
+### 测试
+- `npm test`：6 个离线单元测试通过。
+
+### 风险
+- 文档 02 的治理状态与 04 的操作状态术语不同；当前以独立 `governance_status` 保留两者语义，等待人工确认。
+- Schema 之间的 ID 引用尚未进行仓库级存在性校验。
+
+### 人工决定
+- 请确认 `research_internal_fulltext` 是否应保持为治理状态名称，以及是否需要增加结构化 transition-audit 记录。
+
+### 结束状态
+- P2：`NEEDS_REVIEW`；P3：`NEEDS_REVIEW`。未推进到 P4 或后续任何采集/生产阶段。
+
+### 下一轮建议
+- 审核本次状态术语与最小契约；确认后再建立不含下载的候选来源 Manifest。
