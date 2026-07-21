@@ -2,7 +2,10 @@ skill_id: methodology.brandeis.empirical_analysis
 display_name: Brandeis empirical-premise review
 expert_id: brandeis
 version: 0.1.0
-status: human_review_pending
+status: non_runnable
+engineering_verified: true
+production_enabled: false
+runnable_reason: "No verified methodology rules or eligible full-text evidence."
 purpose: "Audit material real-world premises in a base legal analysis and propose an evidence plan without determining current law."
 trigger_conditions:
   - "A legal or policy conclusion materially relies on social, economic, medical, industry, or population-impact facts."
@@ -25,7 +28,9 @@ counter_checks: ["Plausible competing explanation", "Contrary evidence", "Tempor
 stop_conditions: ["No material empirical premise", "Missing base legal analysis", "Insufficient locatable evidence", "Jurisdiction or time mismatch"]
 output_contract:
   status: "complete | partial | not_applicable | insufficient_facts | insufficient_sources"
-  required_fields: [premise_register, evidence_gaps, counterarguments, methodology_sources, current_law_sources, recommended_next_steps, limitations, disclaimer]
+  required_fields: [expert_id, skill_id, applicability, status, incremental_findings, new_questions, evidence_gaps, methodology_evidence, current_law_retrieval_requests, counterarguments, conflicts_with_base, recommended_next_steps, confidence, limitations, run_provenance]
+  forbidden_fields: [final_answer, legal_conclusion, binding_law]
+  methodology_sources_are_current_law_authority: false
 citation_policy: "Never use methodology sources as current-law authority; never manufacture a citation."
 disclaimer: "This is an evidence-discipline supplement derived from publicly attributable methodology materials; it is not a statement by Louis D. Brandeis and is not legal advice."
 evaluation_suite: evaluations/offline-evaluation-set.json

@@ -6,13 +6,13 @@ pattern_type: issue_spotting
 source_support:
   - source_id: brandeis-muller-brief-1908
     support_type: candidate_issue_framing
-    verification_status: human_review_pending
+    verification_status: automated_pending_evidence
   - source_id: brandeis-bunting-brief-1917
     support_type: candidate_evidence_organization
-    verification_status: human_review_pending
+    verification_status: automated_pending_evidence
   - source_id: brandeis-adams-brief-1917
     support_type: candidate_case_behavior
-    verification_status: human_review_pending
+    verification_status: automated_pending_evidence
 recurrence_count: 3
 supporting_cases: [brandeis.muller-v-oregon.1908, brandeis.bunting-v-oregon.1917, brandeis.adams-v-tanner.1917]
 contradicting_cases: []
@@ -23,4 +23,4 @@ stop_conditions: ["The affected population is not defined well enough to support
 risk_of_overgeneralization: "Do not essentialize protected groups or infer individual outcomes from aggregate data."
 generated_by: offline_distillation_fixture
 generated_at: "2026-07-21"
-human_review_status: human_review_pending
+human_review_status: automated_pending_evidence

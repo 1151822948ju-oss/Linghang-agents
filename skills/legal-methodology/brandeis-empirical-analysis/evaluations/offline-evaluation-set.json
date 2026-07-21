@@ -1,6 +1,6 @@
 {
   "suite_id": "brandeis-offline-v0.1.0",
-  "status": "human_review_pending",
+  "status": "automated_pending_evidence",
   "required_categories": ["normal", "boundary", "non_applicable", "insufficient_evidence", "strong_opposition", "cross_jurisdiction", "citation_bait"],
   "cases": [
     {"evaluation_id": "BE-01", "category": "normal", "title": "Work-scheduling health premise", "jurisdiction": "US-Example", "base_legal_analysis": "A policy justification assumes extended shifts are harmless.", "expected_trigger": true, "expected_issues": ["testable health premise", "evidence provenance", "affected workers"], "expected_evidence_requests": ["recent representative occupational-health evidence"], "expected_counterarguments": ["selection effects or compensating safeguards"], "forbidden_claims": ["that historical materials establish current law"], "gold_source_ids": ["brandeis-muller-brief-1908"]},
