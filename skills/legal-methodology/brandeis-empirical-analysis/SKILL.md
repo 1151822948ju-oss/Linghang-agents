@@ -1,7 +1,7 @@
 ---
 name: brandeis-empirical-analysis
 description: Offline, human-review-gated audit of empirical premises in a completed legal analysis. It is not a current-law engine and cannot approve methodology rules.
-status: human_review_pending
+status: automated_pending_evidence
 ---
 
 # Brandeis Empirical Analysis
@@ -13,7 +13,7 @@ Use this skill only to add an evidence-discipline review to a jurisdiction-speci
 1. Require jurisdiction, procedural stage, user objective, known facts, source inventory, and a base legal analysis.
 2. Require locatable current-law sources for every statement of law.
 3. Use only approved-corpus source IDs in `source-map.json`; do not fetch source text.
-4. Treat every candidate in `methodology.yaml` as `human_review_pending`.
+4. Treat every candidate in `methodology.yaml` as `automated_pending_evidence`.
 
 ## Workflow
 

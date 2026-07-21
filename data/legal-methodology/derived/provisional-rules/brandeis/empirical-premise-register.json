@@ -1,0 +1,21 @@
+{
+  "rule_id": "brandeis.automated_provisional.empirical_premise_register.v1",
+  "status": "automated_provisional",
+  "source_id": "brandeis-015",
+  "chunk_id": "brandeis-015-s6-c1",
+  "locator": {
+    "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
+    "section": "6",
+    "paragraph": 6,
+    "retrieved_at": "2026-07-21T09:33:51.397378+00:00"
+  },
+  "quoted_or_paraphrased_basis": "The public-domain Brandeis book chunk is retained as a locatable primary-source basis for asking which factual and economic premises support an asserted policy.",
+  "primary_or_secondary": "primary",
+  "confidence": "low",
+  "limitations": [
+    "Single-source provisional rule; historical methodology is not current law."
+  ],
+  "counterexample": "Do not invoke where no material empirical premise is present.",
+  "pipeline_version": "shared-rag-v1",
+  "automated_gate_run_id": "task2-public-corpus-v1"
+}

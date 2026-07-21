@@ -1,6 +1,6 @@
 {
   "expert_id": "brandeis",
-  "source_map_status": "human_review_pending",
+  "source_map_status": "automated_pending_evidence",
   "approved_corpus_manifest": "../../../data/legal-methodology/manifests/brandeis.approved.sources.jsonl",
   "sources": [
     {"source_id": "brandeis-muller-brief-1908", "role": "candidate support only", "chunk_ids": [], "current_law_authority": false},

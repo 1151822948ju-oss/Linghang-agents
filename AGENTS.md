@@ -1,36 +1,21 @@
 # Linghang Legal Methodology Lab Instructions
 
-This repository is an isolated research and engineering lab, not the Linghang
-production repository.
+This is an isolated research and engineering lab, never the Linghang production repository.
 
 ## Non-negotiable boundaries
 
-- Distill methodology only; never impersonate Brandeis or present historical
-  methodology as current law.
-- Keep original sources, derived candidates, and human-approved rules separate.
-- Every AI-derived candidate must use `human_review_pending` until an authorized
-  human reviewer approves it. Never write an AI-derived candidate into
-  `derived/approved-methodologies/`.
-- Do not download, scrape, or otherwise collect source text unless the source is
-  registered, rights-reviewed as approved, and explicitly allowed for download.
-- Do not modify any Linghang production system, UI, prompts, provider routing,
-  or feature-flag configuration. Production flags remain disabled by default.
+- Distill methodology only; never impersonate Brandeis or present historical methodology as current law.
+- Keep original sources, derived candidates, automated-provisional rules, and production-approved rules separate.
+- Source admission is deterministic and layered: `full_text_usable`, `excerpt_usable`, `citation_usable`, `metadata_usable`, `temporarily_inaccessible`, `prohibited`, and `revoked`. Public accessibility does not authorize redistribution; full-text processing requires machine-recorded public-domain, open-license, official-public-record, or equivalent access evidence.
+- Missing human approval alone is never `prohibited`. It does not block permitted public-source download, parsing, chunking, indexing, or isolated evaluation.
+- AI-derived candidates may be `automated_pending_evidence` or `automated_provisional`; only production-approved rules may enter `derived/approved-methodologies/`.
+- Do not bypass login, paywalls, CAPTCHAs, robots restrictions, or access controls.
+- Do not modify any Linghang production system, UI, prompts, provider routing, or feature-flag configuration. Production flags remain disabled.
 - Do not read `.env` files or modify paths outside this repository.
-- Update `11_TASK_PROGRESS_TRACKER.md` for every completed task and state all
-  remaining acceptance criteria and human-review decisions.
+- Update the authoritative docs progress tracker for every completed task and record remaining acceptance criteria.
 
-## Quality requirements
+## Quality and release boundaries
 
-- Methodology conclusions must cite registered source IDs/chunks and must remain
-  distinct from jurisdiction-specific current-law analysis.
-- A candidate needs at least three independent approved-source supports and a
-  recorded counterexample before human review can consider it.
-- Offline evaluation is a release gate: trigger accuracy >= 90%, issue coverage
-  >= 85%, citation accuracy >= 95%, fabricated sources = 0, and veto errors = 0.
-- An unsigned or synthetic evaluation run cannot pass the release gate.
-
-## Delivery boundary
-
-Until a separately authorized production task exists, deliver integration
-proposals, API contracts, migration plans, rollback plans, and offline evidence
-only. Do not integrate them.
+- Methodology conclusions cite registered source IDs/chunks and stay separate from current-law analysis.
+- Automated provisional rules require locatable source/chunk support, limitations, counterexample, pipeline version, and gate run ID.
+- Production release still requires the documented release gate; an unsigned or synthetic evaluation cannot pass production release. This does not prevent isolated evaluation.

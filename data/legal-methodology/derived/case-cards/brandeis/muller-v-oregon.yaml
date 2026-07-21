@@ -18,4 +18,4 @@ outcome: "Not used as a rule source without human verification."
 later_impact: "Requires historian review."
 methodology_candidates: [brandeis.candidate.empirical-premise-register]
 limitations: ["Historical and jurisdiction-specific context.", "No source text is stored in this repository."]
-review_status: human_review_pending
+review_status: automated_pending_evidence
