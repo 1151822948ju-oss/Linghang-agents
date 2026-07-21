@@ -1,0 +1,36 @@
+{
+  "corpus_version": "zhang_sizhi-corpus-skeleton-v0.1",
+  "current_law_authority": false,
+  "expert_id": "zhang_sizhi",
+  "limitations": [
+    "Skeleton sources are planning records only.",
+    "No chunk, index, or retrieval result exists for this agent yet.",
+    "Any future ingestion requires rights review and locator verification."
+  ],
+  "production_approved": false,
+  "schema_version": "source-map.skeleton.v0.1",
+  "source_map_status": "round3_skeleton_no_chunks",
+  "sources": [
+    {
+      "category": "primary",
+      "chunk_ids": [],
+      "current_law_authority": false,
+      "role": "rights-procedure primary writings",
+      "source_id": "zhang_sizhi-skeleton-01"
+    },
+    {
+      "category": "case_result",
+      "chunk_ids": [],
+      "current_law_authority": false,
+      "role": "case outcome and procedural posture",
+      "source_id": "zhang_sizhi-skeleton-02"
+    },
+    {
+      "category": "secondary_context",
+      "chunk_ids": [],
+      "current_law_authority": false,
+      "role": "historical and critical context",
+      "source_id": "zhang_sizhi-skeleton-03"
+    }
+  ]
+}

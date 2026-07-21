@@ -1,0 +1,164 @@
+{
+  "activation_policy": {
+    "non_trigger_conditions": [
+      {
+        "description": "The dispute is not criminal or evidence-centered.",
+        "id": "non-trigger-1"
+      },
+      {
+        "description": "The user asks for jurisdiction-specific evidentiary admissibility without current-law retrieval.",
+        "id": "non-trigger-2"
+      },
+      {
+        "description": "The request would require non-public criminal files or personal witness data.",
+        "id": "non-trigger-3"
+      }
+    ],
+    "stop_conditions": [
+      {
+        "description": "Stop because Round 3 only creates source skeletons and no executable corpus.",
+        "id": "no-source-corpus",
+        "status": "insufficient_sources"
+      },
+      {
+        "description": "Stop or defer when current-law retrieval is needed before methodology comparison.",
+        "id": "current-law-needed-first",
+        "status": "partial"
+      },
+      {
+        "description": "Stop when the requested source would require non-public or restricted materials.",
+        "id": "private-or-restricted-material",
+        "status": "not_applicable"
+      }
+    ],
+    "trigger_conditions": [
+      {
+        "description": "The answer needs a defense theory, proof map, or reasonable-doubt structure.",
+        "id": "trigger-1"
+      },
+      {
+        "description": "The user asks how testimony, contradictions, or witness credibility should be tested.",
+        "id": "trigger-2"
+      },
+      {
+        "description": "The case needs trial-stage sequencing from opening through cross-examination and closing.",
+        "id": "trigger-3"
+      }
+    ]
+  },
+  "agent_id": "methodology.takano",
+  "corpus_version": "takano-corpus-skeleton-v0.1",
+  "display_name": "Takano criminal-evidence and trial-technique methodology agent",
+  "evaluation_gates": [
+    "source_family_completeness",
+    "rights_review_required",
+    "source_chunk_locator_integrity",
+    "forbidden_field_absence",
+    "production_flag_disabled",
+    "rule_status_not_approved"
+  ],
+  "expert_id": "takano",
+  "lifecycle_status": "corpus_skeleton",
+  "linghang_chain_position": {
+    "may_modify": [
+      "methodology_observations",
+      "evidence_gap_list",
+      "counterargument_list",
+      "current_law_retrieval_requests",
+      "confidence_downgrade_reasons"
+    ],
+    "must_not_modify": [
+      "jurisdiction_determination",
+      "binding_rule_statement",
+      "legal_conclusion",
+      "final_answer",
+      "production_feature_flags"
+    ],
+    "runs_after": [
+      "user_intent_and_fact_collection",
+      "jurisdiction_routing",
+      "base_current_law_analysis",
+      "source_inventory_collection"
+    ],
+    "runs_before": [
+      "final_answer_composition",
+      "lawyer_referral_or_document_packaging"
+    ]
+  },
+  "method_axes": [
+    "case_theory",
+    "proof_proposition",
+    "witness_credibility",
+    "cross_examination",
+    "reasonable_doubt",
+    "opening_statement",
+    "closing_argument",
+    "trial_sequence"
+  ],
+  "negative_boundaries": [
+    "Do not treat skeleton sources as retrievable evidence.",
+    "Do not produce final legal advice, current-law conclusions, or binding-law claims.",
+    "Do not simulate the historical lawyer's personality or guarantee an outcome.",
+    "Do not ingest private, restricted, or copyright-protected materials without rights review."
+  ],
+  "not_a_role": [
+    "current-law retrieval provider",
+    "jurisdiction resolver",
+    "final-answer generator",
+    "legal conclusion writer",
+    "historical-persona simulator"
+  ],
+  "optional_inputs": [
+    "opposing_materials",
+    "time_period",
+    "institutional_context"
+  ],
+  "output_contract": {
+    "forbidden_fields": [
+      "final_answer",
+      "legal_conclusion",
+      "binding_law"
+    ],
+    "required_fields": [
+      "expert_id",
+      "skill_id",
+      "applicability",
+      "status",
+      "incremental_findings",
+      "new_questions",
+      "evidence_gaps",
+      "methodology_evidence",
+      "current_law_retrieval_requests",
+      "counterarguments",
+      "conflicts_with_base",
+      "recommended_next_steps",
+      "confidence",
+      "limitations",
+      "run_provenance"
+    ],
+    "traceability_requirement": "Every methodology observation must carry source_id, chunk_id, and locator after corpus ingestion. Skeleton sources are not executable evidence.",
+    "type": "MethodologyResult"
+  },
+  "primary_role": "Map criminal case theory, proof propositions, witness credibility, cross-examination, and reasonable doubt.",
+  "production_enabled": false,
+  "required_inputs": [
+    "jurisdiction",
+    "procedural_stage",
+    "user_goal",
+    "known_facts",
+    "source_inventory",
+    "base_legal_analysis"
+  ],
+  "retrieval_stack": {
+    "bm25_manifest": null,
+    "chunk_count": 0,
+    "chunking_strategy": "semantic_section_paragraph_sentence_window_planned",
+    "dense_manifest": null,
+    "dense_provider": null,
+    "fusion_mode": null,
+    "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.skeleton.json"
+  },
+  "rule_status": "not_started",
+  "schema_version": "agent-card.v0.2",
+  "version": "0.1.0-skeleton"
+}

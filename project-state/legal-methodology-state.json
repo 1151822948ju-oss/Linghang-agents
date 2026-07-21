@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
   "repository_ref": "refs/heads/main",
-  "last_verified_commit": "8152a0de48ce26810af1b0e79ec65949d1eba100",
+  "last_verified_commit": "fede30c55e55436749532eacfff135fa8339444c",
   "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
   "execution_mode": "autonomous_fast_track",
-  "current_phase": "ROUND_2_BRANDEIS_SEMANTIC_CHUNKING_REPAIR_COMPLETE",
+  "current_phase": "ROUND_3_AGENT_SKELETONS_COMPLETE",
   "production_integration": false,
   "internet_access": true,
   "corpus_downloaded": true,
@@ -26,6 +26,81 @@
       "agent_card_status": "brandeis_agent_card_v0.2_complete",
       "methodology_schema_status": "v0.2_isolated_contract_complete",
       "evaluation_status": "recorded_real_retrieval_outputs_v0.2",
+      "integration_status": "proposal_only",
+      "production_enabled": false
+    },
+    "zhang_sizhi": {
+      "manifest_status": "round3_source_skeleton_created",
+      "source_policy_status": "rights_review_required",
+      "corpus_status": "skeleton_only",
+      "chunk_status": "not_started",
+      "retrieval_status": "not_started",
+      "candidate_status": "not_started",
+      "rule_status": "not_started",
+      "skill_status": "corpus_skeleton",
+      "agent_card_status": "skeleton_v0.1_created",
+      "methodology_schema_status": "not_started",
+      "evaluation_status": "not_started",
+      "integration_status": "proposal_only",
+      "production_enabled": false
+    },
+    "takano": {
+      "manifest_status": "round3_source_skeleton_created",
+      "source_policy_status": "rights_review_required",
+      "corpus_status": "skeleton_only",
+      "chunk_status": "not_started",
+      "retrieval_status": "not_started",
+      "candidate_status": "not_started",
+      "rule_status": "not_started",
+      "skill_status": "corpus_skeleton",
+      "agent_card_status": "skeleton_v0.1_created",
+      "methodology_schema_status": "not_started",
+      "evaluation_status": "not_started",
+      "integration_status": "proposal_only",
+      "production_enabled": false
+    },
+    "marshall": {
+      "manifest_status": "round3_source_skeleton_created",
+      "source_policy_status": "rights_review_required",
+      "corpus_status": "skeleton_only",
+      "chunk_status": "not_started",
+      "retrieval_status": "not_started",
+      "candidate_status": "not_started",
+      "rule_status": "not_started",
+      "skill_status": "corpus_skeleton",
+      "agent_card_status": "skeleton_v0.1_created",
+      "methodology_schema_status": "not_started",
+      "evaluation_status": "not_started",
+      "integration_status": "proposal_only",
+      "production_enabled": false
+    },
+    "born": {
+      "manifest_status": "round3_source_skeleton_created",
+      "source_policy_status": "rights_review_required",
+      "corpus_status": "skeleton_only",
+      "chunk_status": "not_started",
+      "retrieval_status": "not_started",
+      "candidate_status": "not_started",
+      "rule_status": "not_started",
+      "skill_status": "corpus_skeleton",
+      "agent_card_status": "skeleton_v0.1_created",
+      "methodology_schema_status": "not_started",
+      "evaluation_status": "not_started",
+      "integration_status": "proposal_only",
+      "production_enabled": false
+    },
+    "lipton": {
+      "manifest_status": "round3_source_skeleton_created",
+      "source_policy_status": "rights_review_required",
+      "corpus_status": "skeleton_only",
+      "chunk_status": "not_started",
+      "retrieval_status": "not_started",
+      "candidate_status": "not_started",
+      "rule_status": "not_started",
+      "skill_status": "corpus_skeleton",
+      "agent_card_status": "skeleton_v0.1_created",
+      "methodology_schema_status": "not_started",
+      "evaluation_status": "not_started",
       "integration_status": "proposal_only",
       "production_enabled": false
     }
@@ -85,6 +160,12 @@
     {
       "run_id": "round2-brandeis-semantic-chunking-repair-v0.2",
       "ruleset_version": "shared-rag-v2-semantic-curated-notes",
+      "outcome": "passed",
+      "reproducible": true
+    },
+    {
+      "run_id": "round3-agent-skeletons-v0.1",
+      "ruleset_version": "agent-card-skeleton-v0.1",
       "outcome": "passed",
       "reproducible": true
     }

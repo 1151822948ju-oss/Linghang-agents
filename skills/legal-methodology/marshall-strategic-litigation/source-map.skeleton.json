@@ -1,0 +1,36 @@
+{
+  "corpus_version": "marshall-corpus-skeleton-v0.1",
+  "current_law_authority": false,
+  "expert_id": "marshall",
+  "limitations": [
+    "Skeleton sources are planning records only.",
+    "No chunk, index, or retrieval result exists for this agent yet.",
+    "Any future ingestion requires rights review and locator verification."
+  ],
+  "production_approved": false,
+  "schema_version": "source-map.skeleton.v0.1",
+  "source_map_status": "round3_skeleton_no_chunks",
+  "sources": [
+    {
+      "category": "primary",
+      "chunk_ids": [],
+      "current_law_authority": false,
+      "role": "strategic-litigation primary sources",
+      "source_id": "marshall-skeleton-01"
+    },
+    {
+      "category": "case_result",
+      "chunk_ids": [],
+      "current_law_authority": false,
+      "role": "precedent sequence",
+      "source_id": "marshall-skeleton-02"
+    },
+    {
+      "category": "secondary_context",
+      "chunk_ids": [],
+      "current_law_authority": false,
+      "role": "strategy context and critique",
+      "source_id": "marshall-skeleton-03"
+    }
+  ]
+}

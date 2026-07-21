@@ -23,21 +23,23 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: ROUND_2_BRANDEIS_SEMANTIC_CHUNKING_REPAIR_DONE
-current_phase: ROUND_2_BRANDEIS_SEMANTIC_CHUNKING_REPAIR_COMPLETE
+project_status: ROUND_3_AGENT_SKELETONS_DONE
+current_phase: ROUND_3_AGENT_SKELETONS_COMPLETE
 production_integration: false
 internet_access: true
 bulk_download: false
 vector_database_selected: false
 feature_flag_enabled: false
 pilot_expert: brandeis
-six_round_plan_status: ROUND_2_OF_6_COMPLETE
+six_round_plan_status: ROUND_3_OF_6_COMPLETE
 brandeis_corpus_version: v0.2
 normalized_sources: 30
 chunks: 591
 evaluation_queries: 5
 brandeis_agent_card_version: v0.2
 brandeis_methodology_schema_version: v0.2
+non_brandeis_agent_skeletons: 5
+round3_source_skeletons: 15
 ```
 
 ---
@@ -64,6 +66,40 @@ brandeis_methodology_schema_version: v0.2
 
 > 当前状态以第2—3节及文末最新任务记录为准；第5—15节保留早期
 > 基线与历史运行记录，不得用于覆盖当前机器状态。
+
+## Latest Run: Round 3 Agent Skeletons v0.1
+
+日期：2026-07-21
+执行分支：`main`
+开始状态：`ROUND_2_BRANDEIS_SEMANTIC_CHUNKING_REPAIR_COMPLETE`
+结束状态：`ROUND_3_AGENT_SKELETONS_COMPLETE`
+
+### 完成
+
+- 新增 `tools/build_round3_agent_skeletons.py`，可复现生成非 Brandeis 五个 methodology agent 的骨架。
+- 新增统一 `skills/legal-methodology/agent-card.template.json`。
+- 为以下五个 agents 建立目录、agent card、source-map skeleton、SKILL 边界文件和 source skeleton manifest：
+  - `zhang_sizhi`：权利与程序；
+  - `takano`：刑事证据与法庭技术；
+  - `marshall`：战略诉讼；
+  - `born`：跨境仲裁；
+  - `lipton`：企业治理与交易战略。
+- 每个 agent 均包含三类基础材料入口：
+  - `primary`：本人/机构公开材料或方法原始材料；
+  - `case_result`：案件结果、判决、程序链或执行结果材料；
+  - `secondary_context`：二级研究、批评、制度背景和反方立场。
+- 新增 `data/legal-methodology/reports/round3-agent-skeletons-report.md`，汇总五个 skeleton 的状态和边界。
+
+### 当前边界
+
+- 五个新增 agents 均为 `corpus_skeleton`，不可运行。
+- 五个新增 agents 均无 chunks、BM25、dense vector、approved rule 或 isolated evaluation。
+- 所有新增 source skeleton 均为 `rights_status=not_reviewed`、`ingestion_status=not_started`。
+- 生产 Feature Flag 仍关闭。
+
+### 下一轮建议
+
+Round 4：建立六个 agents 的统一调用链、router registry 和 selection rules，明确 Brandeis isolated-runnable 与五个 corpus-skeleton agents 在领航问答内的不同状态。
 
 ## Latest Run: Round 2 Semantic Chunking Repair v0.2
 

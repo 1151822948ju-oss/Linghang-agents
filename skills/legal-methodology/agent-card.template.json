@@ -1,0 +1,29 @@
+{
+  "allowed_lifecycle_status": [
+    "corpus_skeleton",
+    "isolated_runnable",
+    "production_enabled"
+  ],
+  "required_top_level_fields": [
+    "agent_id",
+    "expert_id",
+    "display_name",
+    "version",
+    "lifecycle_status",
+    "production_enabled",
+    "rule_status",
+    "corpus_version",
+    "retrieval_stack",
+    "primary_role",
+    "not_a_role",
+    "linghang_chain_position",
+    "activation_policy",
+    "required_inputs",
+    "output_contract",
+    "method_axes",
+    "negative_boundaries",
+    "evaluation_gates"
+  ],
+  "round3_requirement": "Non-Brandeis agents remain corpus_skeleton until rights review, source ingestion, chunking, index build, and isolated evaluation pass.",
+  "schema_version": "agent-card.v0.2"
+}
