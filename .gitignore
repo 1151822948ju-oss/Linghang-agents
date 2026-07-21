@@ -1,36 +1,8 @@
-# Local secrets and environment configuration
-.env
-.env.*
-!.env.example
-
-# Dependencies and package-manager state
-node_modules/
-.pnpm-store/
-.npm/
-.yarn/
-
-# Local databases, caches, and runtime state
-*.sqlite
-*.sqlite3
-*.db
-*.db-journal
-*.db-wal
-*.db-shm
-.data/
-data/
-cache/
-tmp/
-logs/
-
-# Local ports and process state
-*.pid
-*.pid.lock
-*.port
-
-# Build, coverage, and editor artifacts
-dist/
-build/
-coverage/
-.DS_Store
-.vscode/
-.idea/
+# Local research artifacts; manifests and reviewed fixtures remain versioned.
+data/legal-methodology/raw/
+data/legal-methodology/normalized/
+data/legal-methodology/chunks/
+data/legal-methodology/indexes/
+data/legal-methodology/logs/
+evaluations/runs/*/reviewer-signoff.json
+__pycache__/

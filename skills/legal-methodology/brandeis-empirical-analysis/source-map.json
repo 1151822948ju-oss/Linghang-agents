@@ -1,0 +1,15 @@
+{
+  "expert_id": "brandeis",
+  "source_map_status": "human_review_pending",
+  "approved_corpus_manifest": "../../../data/legal-methodology/manifests/brandeis.approved.sources.jsonl",
+  "sources": [
+    {"source_id": "brandeis-muller-brief-1908", "role": "candidate support only", "chunk_ids": [], "current_law_authority": false},
+    {"source_id": "brandeis-bunting-brief-1917", "role": "candidate support only", "chunk_ids": [], "current_law_authority": false},
+    {"source_id": "brandeis-adams-brief-1917", "role": "candidate support only", "chunk_ids": [], "current_law_authority": false}
+  ],
+  "constraints": [
+    "Empty chunk_ids means no candidate can be approved.",
+    "No source in this map may be cited as current law.",
+    "No source text is fetched or included in this repository."
+  ]
+}
