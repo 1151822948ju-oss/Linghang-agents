@@ -314,3 +314,11 @@ pilot_expert: brandeis
 - 未下载或收集正文：没有任何来源同时满足已登记、权利审核批准和明确允许下载的条件。
 - 当前没有真实 Brandeis Chunk、索引、规则、isolated-runnable Skill 或真实 baseline/treatment 评估；不得用测试夹具或相似度基线声称达到这些能力。
 - 剩余验收条件：取得至少一个符合来源治理条件且技术可访问的来源后，才可执行真实解析、Chunk、索引、规则和离线评估。
+
+## Task 2 continuation — network evidence
+
+状态：`BLOCKED_EXTERNAL`
+
+- 已探测 Library of Congress、公开判例站点、政府、公共档案馆及大学域名；每项均在 CONNECT 隧道阶段返回 403，未取得 HTTP 响应，未下载或保存正文。
+- 该失败被记录为环境出站限制，不被解释为来源权利状态或来源永久不可访问。完整逐域名矩阵见 `reports/NETWORK_ACCESS_MATRIX.md`。
+- 共享离线 RAG 原语仍可复用；真实 Brandeis 语料、向量索引、由真实 Chunk 支持的规则和隔离运行评估尚未产生，不能声称完成。

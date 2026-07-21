@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-PENDING='human_review_pending'
+PENDING='automated_pending_evidence'
 def load(relative):
  with (ROOT/relative).open(encoding='utf-8') as f:return json.load(f)
 def main():

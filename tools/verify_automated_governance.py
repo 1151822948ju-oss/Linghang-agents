@@ -21,10 +21,10 @@ def main():
  legacy=rows(ROOT/'data/legal-methodology/manifests/legacy/brandeis.unverified-legacy-claims.jsonl')
  if len(legacy)!=3: failures+=['expected three legacy claims']
  for source in legacy:
-  if source.get('review_status')=='approved' or source.get('methodology_status')!='human_review_pending': failures+=['legacy claims retain invalid approval or candidate boundary']
+  if source.get('review_status')=='approved' or source.get('methodology_status')!='automated_pending_evidence': failures+=['legacy claims retain invalid approval or candidate boundary']
   if source_decision({'source_id':source['source_id']}) != ('quarantined',False): failures+=['legacy claim not quarantined']
  candidates=list((ROOT/'data/legal-methodology/derived/methodology-candidates/brandeis').glob('*.yaml'))
- if len(candidates)!=3 or any('human_review_pending' not in p.read_text() for p in candidates): failures+=['candidate boundary broken']
+ if len(candidates)!=3 or any('automated_pending_evidence' not in p.read_text() for p in candidates): failures+=['candidate boundary broken']
  if (ROOT/'data/legal-methodology/derived/approved-methodologies').exists() and any((ROOT/'data/legal-methodology/derived/approved-methodologies').iterdir()): failures+=['approved rules must be zero']
  tracker=(ROOT/'docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md').read_text()
  root_tracker=(ROOT/'11_TASK_PROGRESS_TRACKER.md').read_text()
