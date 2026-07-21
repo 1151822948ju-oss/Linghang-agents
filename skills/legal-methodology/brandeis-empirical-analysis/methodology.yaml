@@ -1,36 +1,71 @@
 skill_id: methodology.brandeis.empirical_analysis
 display_name: Brandeis empirical-premise review
 expert_id: brandeis
-version: 0.1.0
-status: non_runnable
+version: 0.2.0
+status: isolated_runnable
 engineering_verified: true
 production_enabled: false
-runnable_reason: "No verified methodology rules or eligible full-text evidence."
+runnable_reason: "Brandeis corpus v0.2 has traceable chunks, BM25 + local LSA dense retrieval, and isolated MethodologyResult gates; production remains disabled."
 purpose: "Audit material real-world premises in a base legal analysis and propose an evidence plan without determining current law."
+agent_card: agent-card.json
+corpus_version: brandeis-corpus-v0.2
+retrieval_stack:
+  bm25_manifest: "../../../data/legal-methodology/indexes/brandeis/bm25-build.json"
+  dense_manifest: "../../../data/legal-methodology/indexes/brandeis/dense-vector-build.json"
+  source_map: source-map.real-corpus.json
+  fusion_mode: bm25_dense_lsa_rule
 trigger_conditions:
   - "A legal or policy conclusion materially relies on social, economic, medical, industry, or population-impact facts."
   - "The user asks whether a rule's real-world operation differs from its stated premise."
+  - "The base answer needs an evidence plan, affected-group map, or counter-explanation check before final composition."
 non_trigger_conditions:
   - "The task is a purely ministerial filing or an unambiguous statute lookup without a material real-world premise."
   - "The user only requests an answer to a current-law question and supplies no base legal analysis."
+  - "The available record is a fact-free hypothetical that would require inventing market, social, or institutional context."
 required_inputs: [jurisdiction, procedural_stage, user_goal, known_facts, source_inventory, base_legal_analysis]
-optional_inputs: [affected_groups, data_sources, opposing_materials]
+optional_inputs: [affected_groups, data_sources, opposing_materials, business_context, time_period, jurisdiction_comparison_context]
 methodology_rules: []
 pending_candidate_ids:
   - brandeis.candidate.empirical-premise-register
   - brandeis.candidate.source-quality-and-conflict
   - brandeis.candidate.affected-group-impact-map
+automated_provisional_method_axes:
+  - empirical_premise_register
+  - source_quality_and_conflict
+  - affected_group_impact_map
+  - constitutional_avoidance_boundary
+  - institutional_experimentation
+  - institutional_authority_and_competence
+  - professional_responsibility
+  - privacy_contextualism
+  - social_science_caution
 evidence_requirements:
   - "Tie each methodology observation to a registered source ID or state that no support is available."
   - "Tie each current-law statement to a separate jurisdiction-specific legal authority."
   - "Record provenance, date, population, method, and limitation for material empirical evidence."
 counter_checks: ["Plausible competing explanation", "Contrary evidence", "Temporal and jurisdictional fit", "Population representativeness"]
-stop_conditions: ["No material empirical premise", "Missing base legal analysis", "Insufficient locatable evidence", "Jurisdiction or time mismatch"]
+stop_conditions:
+  - "No material empirical premise"
+  - "Missing base legal analysis"
+  - "Insufficient locatable evidence"
+  - "Jurisdiction or time mismatch"
+  - "Current-law proposition needs jurisdiction-specific retrieval before methodology review"
 output_contract:
   status: "complete | partial | not_applicable | insufficient_facts | insufficient_sources"
   required_fields: [expert_id, skill_id, applicability, status, incremental_findings, new_questions, evidence_gaps, methodology_evidence, current_law_retrieval_requests, counterarguments, conflicts_with_base, recommended_next_steps, confidence, limitations, run_provenance]
   forbidden_fields: [final_answer, legal_conclusion, binding_law]
   methodology_sources_are_current_law_authority: false
+linghang_main_skill_boundary:
+  runs_after: [user_intent_and_fact_collection, jurisdiction_routing, base_current_law_analysis, source_inventory_collection]
+  runs_before: [final_answer_composition, lawyer_referral_or_document_packaging]
+  may_modify: [methodology_observations, evidence_gap_list, counterargument_list, current_law_retrieval_requests, confidence_downgrade_reasons]
+  must_not_modify: [jurisdiction_determination, binding_rule_statement, legal_conclusion, final_answer, production_feature_flags]
+negative_boundaries:
+  - "Do not claim that Brandeis would decide a present dispute in a particular way."
+  - "Do not treat historical methodology sources as current law."
+  - "Do not infer individual outcomes from aggregate data without record support."
+  - "Do not convert curated method notes into quoted primary text."
+  - "Do not upgrade automated_provisional rules to approved rules without human review."
 citation_policy: "Never use methodology sources as current-law authority; never manufacture a citation."
 disclaimer: "This is an evidence-discipline supplement derived from publicly attributable methodology materials; it is not a statement by Louis D. Brandeis and is not legal advice."
 evaluation_suite: evaluations/offline-evaluation-set.json

@@ -16,10 +16,12 @@ subprocess.run(
 )
 assert state["corpus_downloaded"] is True
 assert state["vector_index_built"] is True
-assert state["current_phase"] == "ROUND_1_BRANDEIS_CORPUS_V02_COMPLETE"
+assert state["current_phase"] == "ROUND_2_BRANDEIS_AGENT_SCHEMA_COMPLETE"
 assert not state["production_integration"]
 assert not any(state["feature_flags"].values())
 assert state["experts"]["brandeis"]["skill_status"] == "isolated_runnable"
+assert state["experts"]["brandeis"]["agent_card_status"] == "brandeis_agent_card_v0.2_complete"
+assert state["experts"]["brandeis"]["methodology_schema_status"] == "v0.2_isolated_contract_complete"
 assert state["experts"]["brandeis"]["evaluation_status"] == "recorded_real_retrieval_outputs_v0.2"
 assert state["experts"]["brandeis"]["production_enabled"] is False
 assert state["blockers"] == []

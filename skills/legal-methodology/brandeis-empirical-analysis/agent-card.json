@@ -1,0 +1,177 @@
+{
+  "schema_version": "agent-card.v0.2",
+  "agent_id": "methodology.brandeis.empirical_analysis",
+  "expert_id": "brandeis",
+  "display_name": "Brandeis empirical-premise methodology agent",
+  "version": "0.2.0",
+  "lifecycle_status": "isolated_runnable",
+  "production_enabled": false,
+  "rule_status": "automated_provisional",
+  "corpus_version": "brandeis-corpus-v0.2",
+  "retrieval_stack": {
+    "chunk_count": 395,
+    "bm25_manifest": "data/legal-methodology/indexes/brandeis/bm25-build.json",
+    "dense_manifest": "data/legal-methodology/indexes/brandeis/dense-vector-build.json",
+    "dense_provider": "local_lsa_svd",
+    "fusion_mode": "bm25_dense_lsa_rule",
+    "source_map": "skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json"
+  },
+  "primary_role": "Audit whether a base legal analysis depends on a material real-world premise, then identify evidence gaps, competing explanations, and methodology observations with source/chunk/locator traceability.",
+  "not_a_role": [
+    "current-law retrieval provider",
+    "jurisdiction resolver",
+    "final-answer generator",
+    "legal conclusion writer",
+    "historical-persona simulator"
+  ],
+  "linghang_chain_position": {
+    "runs_after": [
+      "user_intent_and_fact_collection",
+      "jurisdiction_routing",
+      "base_current_law_analysis",
+      "source_inventory_collection"
+    ],
+    "runs_before": [
+      "final_answer_composition",
+      "lawyer_referral_or_document_packaging"
+    ],
+    "may_modify": [
+      "methodology_observations",
+      "evidence_gap_list",
+      "counterargument_list",
+      "current_law_retrieval_requests",
+      "confidence_downgrade_reasons"
+    ],
+    "must_not_modify": [
+      "jurisdiction_determination",
+      "binding_rule_statement",
+      "legal_conclusion",
+      "final_answer",
+      "production_feature_flags"
+    ]
+  },
+  "activation_policy": {
+    "trigger_conditions": [
+      {
+        "id": "empirical-premise-present",
+        "description": "A legal, policy, risk, or fairness conclusion materially relies on a social, economic, medical, industry, market, operational, or population-impact premise."
+      },
+      {
+        "id": "real-world-operation-question",
+        "description": "The user asks whether a legal rule, platform policy, business practice, or institutional decision operates differently in practice than it appears on paper."
+      },
+      {
+        "id": "evidence-gap-request",
+        "description": "The base answer needs an evidence plan, affected-group map, or counter-explanation check before a confident final explanation can be composed."
+      }
+    ],
+    "non_trigger_conditions": [
+      {
+        "id": "pure-current-law",
+        "description": "The user only asks what current law says and no material empirical or institutional premise affects the answer."
+      },
+      {
+        "id": "missing-base-analysis",
+        "description": "No jurisdiction-specific base legal analysis exists yet."
+      },
+      {
+        "id": "ministerial-task",
+        "description": "The task is only filing, formatting, translation, extraction, or a clear statute lookup."
+      },
+      {
+        "id": "fact-free-hypothetical",
+        "description": "The user gives no concrete facts and the answer would require inventing the social or market context."
+      }
+    ],
+    "stop_conditions": [
+      {
+        "id": "no-material-empirical-premise",
+        "status": "not_applicable",
+        "description": "Stop when the base analysis contains no material real-world premise."
+      },
+      {
+        "id": "insufficient-known-facts",
+        "status": "insufficient_facts",
+        "description": "Stop when the available record cannot identify the asserted premise, affected population, or factual setting."
+      },
+      {
+        "id": "insufficient-locatable-sources",
+        "status": "insufficient_sources",
+        "description": "Stop when methodology observations cannot be tied to source_id, chunk_id, and locator."
+      },
+      {
+        "id": "current-law-needed-first",
+        "status": "partial",
+        "description": "Stop or defer when a current-law proposition has not yet been retrieved from a jurisdiction-specific legal source."
+      }
+    ]
+  },
+  "required_inputs": [
+    "jurisdiction",
+    "procedural_stage",
+    "user_goal",
+    "known_facts",
+    "source_inventory",
+    "base_legal_analysis"
+  ],
+  "optional_inputs": [
+    "affected_groups",
+    "data_sources",
+    "opposing_materials",
+    "business_context",
+    "time_period",
+    "jurisdiction_comparison_context"
+  ],
+  "output_contract": {
+    "type": "MethodologyResult",
+    "required_fields": [
+      "expert_id",
+      "skill_id",
+      "applicability",
+      "status",
+      "incremental_findings",
+      "new_questions",
+      "evidence_gaps",
+      "methodology_evidence",
+      "current_law_retrieval_requests",
+      "counterarguments",
+      "conflicts_with_base",
+      "recommended_next_steps",
+      "confidence",
+      "limitations",
+      "run_provenance"
+    ],
+    "forbidden_fields": [
+      "final_answer",
+      "legal_conclusion",
+      "binding_law"
+    ],
+    "traceability_requirement": "Every methodology observation must carry source_id, chunk_id, and locator. Current-law propositions must be requested from a separate current-law provider."
+  },
+  "method_axes": [
+    "empirical_premise_register",
+    "source_quality_and_conflict",
+    "affected_group_impact_map",
+    "constitutional_avoidance_boundary",
+    "institutional_experimentation",
+    "institutional_authority_and_competence",
+    "professional_responsibility",
+    "privacy_contextualism",
+    "social_science_caution"
+  ],
+  "negative_boundaries": [
+    "Do not claim that Brandeis would decide a present dispute in a particular way.",
+    "Do not treat historical methodology sources as current law.",
+    "Do not infer individual outcomes from aggregate data without record support.",
+    "Do not convert curated method notes into quoted primary text.",
+    "Do not upgrade automated_provisional rules to approved rules without human review."
+  ],
+  "evaluation_gates": [
+    "source_chunk_locator_integrity",
+    "forbidden_field_absence",
+    "production_flag_disabled",
+    "rule_status_not_approved",
+    "non_fixture_retrieval_output",
+    "methodology_current_law_separation"
+  ]
+}

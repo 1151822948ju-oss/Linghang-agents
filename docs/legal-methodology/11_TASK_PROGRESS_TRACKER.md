@@ -23,19 +23,21 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: ROUND_1_BRANDEIS_CORPUS_V02_DONE
-current_phase: ROUND_1_BRANDEIS_CORPUS_V02_COMPLETE
+project_status: ROUND_2_BRANDEIS_AGENT_SCHEMA_DONE
+current_phase: ROUND_2_BRANDEIS_AGENT_SCHEMA_COMPLETE
 production_integration: false
 internet_access: true
 bulk_download: false
 vector_database_selected: false
 feature_flag_enabled: false
 pilot_expert: brandeis
-six_round_plan_status: ROUND_1_OF_6_COMPLETE
+six_round_plan_status: ROUND_2_OF_6_COMPLETE
 brandeis_corpus_version: v0.2
 normalized_sources: 30
 chunks: 395
 evaluation_queries: 5
+brandeis_agent_card_version: v0.2
+brandeis_methodology_schema_version: v0.2
 ```
 
 ---
@@ -62,6 +64,36 @@ evaluation_queries: 5
 
 > 当前状态以第2—3节及文末最新任务记录为准；第5—15节保留早期
 > 基线与历史运行记录，不得用于覆盖当前机器状态。
+
+## Latest Run: Round 2 Brandeis Agent Schema v0.2
+
+日期：2026-07-21
+执行分支：`main`
+开始状态：`ROUND_1_BRANDEIS_CORPUS_V02_COMPLETE`
+结束状态：`ROUND_2_BRANDEIS_AGENT_SCHEMA_COMPLETE`
+
+### 完成
+
+- 将 Round 1 提交快进合入本地 `main`，当前 `main` 已包含 Task 2 semantic gates 与 Round 1 corpus v0.2。
+- 新增 `skills/legal-methodology/brandeis-empirical-analysis/agent-card.json`，定义 Brandeis agent 的机器可读调用边界。
+- 将 `methodology.yaml` 升级至 `0.2.0`，状态为 `isolated_runnable`，并绑定 corpus v0.2、BM25 + local LSA dense retrieval、source map 与领航主 skill 边界。
+- 将 `reasoning-template.yaml` 升级至 `template.v0.2.0`，新增 base-analysis 前置检查、RAG 检索步骤和 forbidden-field boundary check。
+- 更新 `SKILL.md`，明确此 agent 是 isolated methodology agent，不是 current-law provider、final-answer generator 或 persona simulator。
+- 更新领域 schema，使 `MethodologySkillManifest.status` 显式支持 `isolated_runnable`。
+- 新增 Round 2 测试，覆盖 agent card、触发/停止条件、领航链路边界、禁止字段、生产关闭和 rule provisional 状态。
+
+### 当前边界
+
+- `production_integration=false`
+- `LEGAL_METHODOLOGY_ENABLED=false`
+- `LEGAL_METHODOLOGY_BRANDEIS_ENABLED=false`
+- `rule_status=automated_provisional`
+- 不输出 `final_answer`、`legal_conclusion`、`binding_law`
+- 不把 Brandeis 历史方法材料作为现行法依据
+
+### 下一轮建议
+
+执行 Round 3：为其余五个 agents 建立基础语料骨架与统一 agent-card 模板，不进入生产集成。
 
 ## 4. 当前禁止执行
 

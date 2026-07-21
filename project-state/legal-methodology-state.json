@@ -4,7 +4,7 @@
   "last_verified_commit": "fedd9be659c1b7c2cb4e116d37276362affd397c",
   "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
   "execution_mode": "autonomous_fast_track",
-  "current_phase": "ROUND_1_BRANDEIS_CORPUS_V02_COMPLETE",
+  "current_phase": "ROUND_2_BRANDEIS_AGENT_SCHEMA_COMPLETE",
   "production_integration": false,
   "internet_access": true,
   "corpus_downloaded": true,
@@ -23,6 +23,8 @@
       "candidate_status": "automated_provisional",
       "rule_status": "automated_provisional",
       "skill_status": "isolated_runnable",
+      "agent_card_status": "brandeis_agent_card_v0.2_complete",
+      "methodology_schema_status": "v0.2_isolated_contract_complete",
       "evaluation_status": "recorded_real_retrieval_outputs_v0.2",
       "integration_status": "proposal_only",
       "production_enabled": false
@@ -73,6 +75,12 @@
       "ruleset_version": "brandeis-corpus-v0.2-local-lsa",
       "outcome": "passed",
       "reproducible": true
+    },
+    {
+      "run_id": "round2-brandeis-agent-card-v0.2",
+      "ruleset_version": "brandeis-agent-card-v0.2",
+      "outcome": "passed",
+      "reproducible": true
     }
   ],
   "branch_consolidation": {
@@ -82,5 +90,5 @@
     "merged_remote_tips": ["15eb1c8", "2037029", "289a5d9"],
     "unmerged_remote_branch_count": 0
   },
-  "last_verified_at": "2026-07-21T18:15:00Z"
+  "last_verified_at": "2026-07-21T18:55:00Z"
 }

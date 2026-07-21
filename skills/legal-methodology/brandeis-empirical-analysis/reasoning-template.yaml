@@ -1,8 +1,15 @@
-template_id: methodology.brandeis.empirical_analysis.template.v0.1.0
+template_id: methodology.brandeis.empirical_analysis.template.v0.2.0
 visibility: auditable_workpaper_not_hidden_reasoning
+agent_card: agent-card.json
+methodology_version: 0.2.0
+corpus_version: brandeis-corpus-v0.2
 steps:
   - id: route
-    action: "Check trigger and non-trigger conditions; record a status without forcing invocation."
+    action: "Check agent-card trigger, non-trigger, and stop conditions; record a status without forcing invocation."
+  - id: require_base
+    action: "Confirm jurisdiction, procedural stage, known facts, source inventory, and base legal analysis exist before methodology review."
+  - id: retrieve
+    action: "Run BM25 + local LSA dense retrieval over Brandeis corpus v0.2 and retain only chunks with source_id, chunk_id, and locator."
   - id: separate
     action: "Label each statement as known fact, inference, methodology observation, or current-law proposition."
   - id: register
@@ -13,6 +20,8 @@ steps:
     action: "Record a genuine counterargument or competing explanation for every material premise."
   - id: constrain
     action: "Apply stop conditions and downgrade unsupported conclusions."
+  - id: boundary_check
+    action: "Reject final_answer, legal_conclusion, binding_law, persona imitation, and current-law authority claims from methodology sources."
   - id: report
     action: "Return the MethodologyResult contract only: incremental findings, questions, gaps, retrieval requests, source mappings, counterarguments, conflicts, next steps, limitations, and run provenance; never a final legal answer."
-run_log_fields: [template_version, methodology_version, source_index_version, legal_provider_version, started_at, completed_at, retrieval_count, citation_count, status, errors]
+run_log_fields: [template_version, methodology_version, agent_card_version, corpus_version, source_index_version, legal_provider_version, started_at, completed_at, retrieval_count, citation_count, status, errors]
