@@ -1,0 +1,23 @@
+{
+  "build_time": "2026-07-21T18:37:11.529782+00:00",
+  "chunk_count": 64,
+  "embedding_artifact_hash": "ec20ba4991bf79ec547b0463463e23758dd2ac600b5b1f3a3429bdef9d91c759",
+  "input_chunk_manifest_hash": "7a1e34f93fd4419a1112848d669d94c7331688b89bd71427f061f3db0cf4af18",
+  "is_neural_embedding_model": false,
+  "metric": "cosine",
+  "model_artifact_source": "local deterministic build; no network download",
+  "model_name": "local-lsa-tfidf-svd",
+  "model_type": "latent_semantic_analysis",
+  "model_version": "task2-lsa-v1",
+  "not_satisfied_by": [
+    "bm25",
+    "char_ngram",
+    "tfidf_without_svd",
+    "fuzzy_matching"
+  ],
+  "provider": "local_lsa_svd",
+  "reproducibility_notes": "Rebuild from brandeis.chunks.jsonl with numpy SVD; no production vector DB selected.",
+  "vector_dimension": 48,
+  "vocabulary_size": 1124,
+  "whether_model_artifact_is_local_or_downloaded": "local"
+}

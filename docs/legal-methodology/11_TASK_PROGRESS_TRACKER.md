@@ -23,26 +23,34 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_DONE
-current_phase: ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE
+project_status: ROUND_6_MARSHALL_SEMANTIC_CORPUS_DONE
+current_phase: ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE
 production_integration: false
 internet_access: true
 bulk_download: rights_gated_partial_only
 vector_database_selected: false
 feature_flag_enabled: false
-pilot_expert: brandeis
-six_round_plan_status: ROUND_5_OF_6_COMPLETE
+pilot_expert: brandeis_and_marshall
+six_round_plan_status: ROUND_6_OF_6_COMPLETE
 brandeis_corpus_version: v0.2
 normalized_sources: 30
 chunks: 591
 evaluation_queries: 5
 brandeis_agent_card_version: v0.3
 brandeis_methodology_schema_version: v0.3
-non_brandeis_agent_skeletons: 5
+marshall_corpus_version: v0.1
+marshall_normalized_sources: 5
+marshall_chunks: 64
+marshall_evaluation_queries: 5
+marshall_agent_card_version: v0.4
+isolated_preview_agents: 2
+remaining_disabled_skeleton_agents: 4
 round3_source_skeletons: 15
 round5_registered_sources: 25
 round5_full_text_downloads: 5
 round5_skipped_not_authorized: 20
+round6_structure_analysis: data/legal-methodology/reports/round6-marshall-structure-analysis.json
+round6_marshall_source_map: skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json
 round5_download_audit: data/legal-methodology/manifests/round5.downloads.json
 router_registry: skills/legal-methodology/router-registry.json
 router_selection_mode: explicit_user_or_frontend_mode_selection
@@ -102,14 +110,14 @@ automatic_methodology_invocation: false
   - 五位都进入 Round 5 manifest；
   - 只有 public-domain court opinions 可下载；
   - citation-only/metadata-only 来源不得下载；
-  - 五个非 Brandeis agents 仍无 chunk、无索引、不可运行、不能生产接入。
+- Round 5 结束时五个非 Brandeis agents 仍无 chunk、无索引、不可运行、不能生产接入。
 
 ### 当前边界
 
 - Round 5 是来源登记与权利闸门，不是 RAG 完成。
 - Marshall 只有原始 PDF 已下载，尚未解析、语义 chunk、BM25、dense vector 或 isolated evaluation。
 - Zhang Sizhi、Takano、Born、Lipton 目前只有候选来源与权利审查记录，没有全文下载。
-- Router registry 仍必须阻断所有五个非 Brandeis agents 的执行。
+- Round 5 结束时 router registry 仍必须阻断所有五个非 Brandeis agents 的执行；该边界已由 Round 6 更新为：Marshall 可 isolated preview，Zhang Sizhi、Takano、Born、Lipton 继续阻断。
 - 生产 Feature Flag 仍关闭。
 
 ### 下一轮建议
@@ -144,7 +152,7 @@ Round 6：以 Marshall 作为第二试点，把 5 份官方 PDF 解析为 normal
 2. 领航主链路收集用户目标、事实、法域、程序阶段和 source inventory。
 3. current-law provider chain 先完成现行法基础分析。
 4. methodology router 读取 `router-registry.json` 与被选 agent card。
-5. Brandeis 若被选择，可返回 isolated `MethodologyResult`；五个 skeleton agents 返回阻断状态和说明。
+5. Brandeis 与 Marshall 若被选择，可返回 isolated `MethodologyResult`；Zhang Sizhi、Takano、Born、Lipton 返回阻断状态和说明。
 6. 领航主链路负责最终答案组合，methodology agent 不输出最终答案、法律结论或 binding law。
 
 ### 当前边界
@@ -580,3 +588,20 @@ Round 2 前不得进入生产集成，不得开启 Feature Flag，不得把 Bran
 ### 下一轮建议
 
 Round 2 应只处理 Brandeis 方法 schema 固化：六维方法轴、触发/不触发条件、输出字段、禁止字段、反例边界、agent card 和人工审核清单。不进入其他五位 agent 的批量建设。
+
+## Round 6 - Marshall Semantic Corpus
+
+Status: `COMPLETE`
+
+Round 6 promoted Marshall from source skeleton to isolated preview corpus. The build first extracted the five authorized Library of Congress U.S. Reports PDFs, cropped adjacent reporter material when detected, identified court-opinion structure, wrote normalized text with semantic headings, and only then created semantic chunks.
+
+Key results:
+
+- Normalized Marshall sources: `5`
+- Semantic Marshall chunks: `70`
+- Chunking strategy: `pdf_structure_understanding_then_semantic_section_paragraph_sentence_window`
+- Retrieval: `BM25 + local LSA/SVD`
+- Production integration: `false`
+- Current-law authority: `false`
+
+Boundary: Marshall may now run only as an explicitly selected isolated methodology preview. It still cannot write final legal conclusions, binding-law statements, or production answers. Zhang Sizhi, Takano, Born, and Lipton remain blocked because they do not yet have full-text RAG corpora.

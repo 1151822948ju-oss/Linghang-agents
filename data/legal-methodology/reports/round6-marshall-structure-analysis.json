@@ -1,0 +1,313 @@
+{
+  "generated_at": "2026-07-21T22:10:00+00:00",
+  "sources": [
+    {
+      "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep305/usrep305337/usrep305337.pdf",
+      "crop_info": {
+        "end_line": 744,
+        "start_line": 1,
+        "trimmed_adjacent_material": false
+      },
+      "detected_sections": [
+        {
+          "section_title": "Syllabus",
+          "semantic_role": "official_reporter_summary_and_holding",
+          "token_count": 1064
+        },
+        {
+          "section_title": "Counsel and Argument",
+          "semantic_role": "advocacy_team_and_argument_context",
+          "token_count": 882
+        },
+        {
+          "section_title": "Opinion of the Court",
+          "semantic_role": "court_reasoning_and_record_use",
+          "token_count": 3341
+        },
+        {
+          "section_title": "Separate Opinion",
+          "semantic_role": "separate_judicial_position",
+          "token_count": 586
+        }
+      ],
+      "method_axis_marker_hits": {
+        "adverse_precedent_control": [
+          "equal protection",
+          "plessy",
+          "substantially equal"
+        ],
+        "institutional_change": [
+          "graduate",
+          "professional"
+        ],
+        "record_building": [
+          "facilities",
+          "found",
+          "record"
+        ],
+        "remedy_timing": [
+          "mandamus",
+          "remanded",
+          "reversed"
+        ],
+        "test_case_sequence": [
+          "missouri ex rel. gaines"
+        ]
+      },
+      "normalized_text_hash": "78cd52fabfdeec7adc496b5fec43807f58f057a02e992b363bd39fe390687167",
+      "raw_local_path": "data/legal-methodology/raw/marshall/marshall-round5-001.pdf",
+      "raw_pdf_sha256": "2ceff33fbacb493e6871217383808176c29d5aa93aa6af339870f25ceae3c43a",
+      "raw_text_hash": "083d2b43fa5f3850926caa4ced9d93c6803000d7a63808fade3af161bbe0d5d8",
+      "source_id": "marshall-round5-001",
+      "title": "Missouri ex rel. Gaines v. Canada, 305 U.S. 337",
+      "understanding_before_chunking": {
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true,
+        "strategy": "case_caption_syllabus_counsel_opinion_then_method_axis_detection"
+      }
+    },
+    {
+      "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep332/usrep332631/usrep332631.pdf",
+      "crop_info": {
+        "end_line": 85,
+        "start_line": 27,
+        "trimmed_adjacent_material": true
+      },
+      "detected_sections": [
+        {
+          "section_title": "Case Caption and Procedural Posture",
+          "semantic_role": "case_identity_and_procedure",
+          "token_count": 229
+        },
+        {
+          "section_title": "Opinion of the Court",
+          "semantic_role": "court_reasoning_and_record_use",
+          "token_count": 143
+        }
+      ],
+      "method_axis_marker_hits": {
+        "adverse_precedent_control": [
+          "equal protection"
+        ],
+        "institutional_change": [
+          "graduate",
+          "professional"
+        ],
+        "remedy_timing": [
+          "as soon as",
+          "mandamus",
+          "reversed"
+        ],
+        "test_case_sequence": [
+          "sipuel"
+        ]
+      },
+      "normalized_text_hash": "7ad2750c9b9cf0ffa3c56bd812e0cc38e86a2879a9eb86217d487b58a47caf78",
+      "raw_local_path": "data/legal-methodology/raw/marshall/marshall-round5-002.pdf",
+      "raw_pdf_sha256": "37d59369f9aac14d81fe96407c187564b25e250aa2ef9f47a40f5b7d81d8d64c",
+      "raw_text_hash": "0cbd304332468d4f2cddd6100c1d8effe76e7c19d02eabaa925b3f4e2dd1c75e",
+      "source_id": "marshall-round5-002",
+      "title": "Sipuel v. Board of Regents, 332 U.S. 631",
+      "understanding_before_chunking": {
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true,
+        "strategy": "case_caption_syllabus_counsel_opinion_then_method_axis_detection"
+      }
+    },
+    {
+      "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339629/usrep339629.pdf",
+      "crop_info": {
+        "end_line": 311,
+        "start_line": 1,
+        "trimmed_adjacent_material": false
+      },
+      "detected_sections": [
+        {
+          "section_title": "Case Caption and Procedural Posture",
+          "semantic_role": "case_identity_and_procedure",
+          "token_count": 3
+        },
+        {
+          "section_title": "Syllabus",
+          "semantic_role": "official_reporter_summary_and_holding",
+          "token_count": 607
+        },
+        {
+          "section_title": "Opinion of the Court",
+          "semantic_role": "court_reasoning_and_record_use",
+          "token_count": 1691
+        }
+      ],
+      "method_axis_marker_hits": {
+        "adverse_precedent_control": [
+          "equal protection",
+          "plessy",
+          "substantially equal"
+        ],
+        "institutional_change": [
+          "community",
+          "graduate",
+          "professional"
+        ],
+        "record_building": [
+          "facilities",
+          "facts",
+          "faculty",
+          "found",
+          "library",
+          "record"
+        ],
+        "remedy_timing": [
+          "as soon as",
+          "mandamus",
+          "remanded",
+          "reversed"
+        ],
+        "test_case_sequence": [
+          "mclaurin",
+          "missouri ex rel. gaines",
+          "sipuel",
+          "sweatt"
+        ]
+      },
+      "normalized_text_hash": "a544ed82310a92bbcf1428eb1625f2d238707db2dfd92dce70bbc77c70547f52",
+      "raw_local_path": "data/legal-methodology/raw/marshall/marshall-round5-003.pdf",
+      "raw_pdf_sha256": "2eb9d87a00f95a4bd858278eaa3d893413a3e29614ded18150c4eb1385a6ceea",
+      "raw_text_hash": "9ea2a7849870d75b6618a45aae43a493841b122cd56999daf05cabbc4d1d44c8",
+      "source_id": "marshall-round5-003",
+      "title": "Sweatt v. Painter, 339 U.S. 629",
+      "understanding_before_chunking": {
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true,
+        "strategy": "case_caption_syllabus_counsel_opinion_then_method_axis_detection"
+      }
+    },
+    {
+      "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339637/usrep339637.pdf",
+      "crop_info": {
+        "end_line": 235,
+        "start_line": 1,
+        "trimmed_adjacent_material": false
+      },
+      "detected_sections": [
+        {
+          "section_title": "Syllabus",
+          "semantic_role": "official_reporter_summary_and_holding",
+          "token_count": 636
+        },
+        {
+          "section_title": "Opinion of the Court",
+          "semantic_role": "court_reasoning_and_record_use",
+          "token_count": 1091
+        }
+      ],
+      "method_axis_marker_hits": {
+        "adverse_precedent_control": [
+          "equal protection",
+          "substantially equal"
+        ],
+        "institutional_change": [
+          "graduate",
+          "intellectual commingling",
+          "professional"
+        ],
+        "record_building": [
+          "facilities",
+          "library",
+          "record"
+        ],
+        "remedy_timing": [
+          "as soon as",
+          "injunction",
+          "reversed"
+        ],
+        "test_case_sequence": [
+          "mclaurin",
+          "sipuel",
+          "sweatt"
+        ]
+      },
+      "normalized_text_hash": "52695e095fe99faa06236560a8359782d4125644732c81dd273bb523d5625859",
+      "raw_local_path": "data/legal-methodology/raw/marshall/marshall-round5-004.pdf",
+      "raw_pdf_sha256": "c551373d87a0099efd9d238ab923abff945f633f545f1f8a701870065be995c8",
+      "raw_text_hash": "01a1d3e8ed27f387dba99bb19d2dee31b5892053de69b2eed770301f1c5a3a17",
+      "source_id": "marshall-round5-004",
+      "title": "McLaurin v. Oklahoma State Regents, 339 U.S. 637",
+      "understanding_before_chunking": {
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true,
+        "strategy": "case_caption_syllabus_counsel_opinion_then_method_axis_detection"
+      }
+    },
+    {
+      "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+      "crop_info": {
+        "end_line": 605,
+        "start_line": 1,
+        "trimmed_adjacent_material": false
+      },
+      "detected_sections": [
+        {
+          "section_title": "Syllabus",
+          "semantic_role": "official_reporter_summary_and_holding",
+          "token_count": 674
+        },
+        {
+          "section_title": "Counsel and Argument",
+          "semantic_role": "advocacy_team_and_argument_context",
+          "token_count": 667
+        },
+        {
+          "section_title": "Opinion of the Court",
+          "semantic_role": "court_reasoning_and_record_use",
+          "token_count": 3451
+        }
+      ],
+      "method_axis_marker_hits": {
+        "adverse_precedent_control": [
+          "equal protection",
+          "plessy",
+          "separate but equal",
+          "substantially equal"
+        ],
+        "institutional_change": [
+          "community",
+          "graduate",
+          "professional",
+          "public education"
+        ],
+        "record_building": [
+          "curricula",
+          "facilities",
+          "facts",
+          "found",
+          "psychological",
+          "record",
+          "transportation"
+        ],
+        "remedy_timing": [
+          "injunction",
+          "remanded"
+        ],
+        "test_case_sequence": [
+          "brown",
+          "mclaurin",
+          "missouri ex rel. gaines",
+          "sipuel",
+          "sweatt"
+        ]
+      },
+      "normalized_text_hash": "b0d984e993233d086119d2e79bc1011927fdca7126b8a147f26724f15dea7c4e",
+      "raw_local_path": "data/legal-methodology/raw/marshall/marshall-round5-005.pdf",
+      "raw_pdf_sha256": "7021074961cffdafdddac07c25c6b21c6a689d1ff118966f5b53bb3a48163ec1",
+      "raw_text_hash": "cce43beee5a89b06bc16c4599b43890fb0ae2ef2c8c8315c852577c689720b3d",
+      "source_id": "marshall-round5-005",
+      "title": "Brown v. Board of Education, 347 U.S. 483",
+      "understanding_before_chunking": {
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true,
+        "strategy": "case_caption_syllabus_counsel_opinion_then_method_axis_detection"
+      }
+    }
+  ]
+}

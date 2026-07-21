@@ -44,8 +44,12 @@ def test_router_registry_blocks_skeleton_agents_until_corpus_ready():
     assert agents["brandeis"]["retrieval_available"] is True
     assert agents["brandeis"]["frontend_availability"] == "isolated_preview_only"
     assert agents["brandeis"]["route_action"] == "execute_isolated_only_after_explicit_selection"
+    assert agents["marshall"]["retrieval_available"] is True
+    assert agents["marshall"]["frontend_availability"] == "isolated_preview_only"
+    assert agents["marshall"]["execution_availability"] == "isolated_runnable_not_production"
+    assert agents["marshall"]["route_action"] == "execute_isolated_only_after_explicit_selection"
 
-    for expert_id in {"zhang_sizhi", "takano", "marshall", "born", "lipton"}:
+    for expert_id in {"zhang_sizhi", "takano", "born", "lipton"}:
         entry = agents[expert_id]
         assert entry["retrieval_available"] is False
         assert entry["lifecycle_status"] == "corpus_skeleton"

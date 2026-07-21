@@ -4,7 +4,7 @@
   "last_verified_commit": "fede30c55e55436749532eacfff135fa8339444c",
   "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
   "execution_mode": "autonomous_fast_track",
-  "current_phase": "ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE",
+  "current_phase": "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
   "production_integration": false,
   "internet_access": true,
   "corpus_downloaded": true,
@@ -63,19 +63,19 @@
       "production_enabled": false
     },
     "marshall": {
+      "agent_card_status": "marshall_agent_card_v0.4_isolated_preview_complete",
+      "candidate_status": "automated_provisional",
+      "chunk_status": "built_v0.1_64_semantic_chunks",
+      "corpus_status": "marshall_corpus_v0.1_structure_understood",
+      "evaluation_status": "recorded_real_retrieval_outputs_v0.1",
+      "integration_status": "round6_router_registry_isolated_preview",
       "manifest_status": "round5_source_queue_created",
-      "source_policy_status": "public_domain_court_opinions_downloaded",
-      "corpus_status": "round5_raw_public_records_downloaded",
-      "chunk_status": "not_started",
-      "retrieval_status": "not_started",
-      "candidate_status": "not_started",
-      "rule_status": "not_started",
-      "skill_status": "corpus_skeleton",
-      "agent_card_status": "skeleton_v0.3_explicit_selection_created",
-      "methodology_schema_status": "not_started",
-      "evaluation_status": "not_started",
-      "integration_status": "round4_router_registry_blocked_until_corpus_ready",
-      "production_enabled": false
+      "methodology_schema_status": "v0.3_explicit_selection_contract_reused",
+      "production_enabled": false,
+      "retrieval_status": "bm25_dense_lsa_ready_v0.1",
+      "rule_status": "automated_provisional",
+      "skill_status": "isolated_runnable",
+      "source_policy_status": "public_domain_court_opinions_downloaded"
     },
     "born": {
       "manifest_status": "round5_source_queue_created",
@@ -183,14 +183,26 @@
       "ruleset_version": "rights-gated-download-queue-v0.1",
       "outcome": "passed",
       "reproducible": true
+    },
+    {
+      "run_id": "round6-marshall-semantic-corpus-v0.1",
+      "ruleset_version": "marshall-round6-structure-aware-semantic",
+      "outcome": "passed",
+      "reproducible": true
     }
   ],
   "branch_consolidation": {
     "canonical_branch": "main",
     "published_base": "8e46ec7",
     "safety_branch": "backup/pre-consolidation-8e46ec7",
-    "merged_remote_tips": ["15eb1c8", "2037029", "289a5d9"],
+    "merged_remote_tips": [
+      "15eb1c8",
+      "2037029",
+      "289a5d9"
+    ],
     "unmerged_remote_branch_count": 0
   },
-  "last_verified_at": "2026-07-21T21:10:00Z"
+  "last_verified_at": "2026-07-21T22:10:00Z",
+  "non_brandeis_round6_marshall_normalized_sources": 5,
+  "non_brandeis_round6_marshall_semantic_chunks": 64
 }

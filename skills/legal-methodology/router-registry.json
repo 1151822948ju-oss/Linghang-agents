@@ -96,12 +96,12 @@
     {
       "agent_card": "skills/legal-methodology/marshall-strategic-litigation/agent-card.json",
       "agent_id": "methodology.marshall",
-      "corpus_version": "marshall-corpus-skeleton-v0.1",
+      "corpus_version": "marshall-corpus-v0.1",
       "display_label": "Thurgood Marshall strategic-litigation methodology agent",
-      "execution_availability": "blocked_until_corpus_ready",
+      "execution_availability": "isolated_runnable_not_production",
       "expert_id": "marshall",
-      "frontend_availability": "visible_disabled_until_corpus_ready",
-      "lifecycle_status": "corpus_skeleton",
+      "frontend_availability": "isolated_preview_only",
+      "lifecycle_status": "isolated_runnable",
       "mode_explanation": {
         "best_for": [
           "The user asks how a sequence of cases can change a rule or institution over time.",
@@ -117,12 +117,12 @@
       },
       "mode_id": "methodology.marshall",
       "production_enabled": false,
-      "retrieval_available": false,
-      "route_action": "show_mode_explanation_and_block_execution",
-      "rule_status": "not_started",
+      "retrieval_available": true,
+      "route_action": "execute_isolated_only_after_explicit_selection",
+      "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/marshall-strategic-litigation/SKILL.md",
-      "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.skeleton.json"
+      "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json"
     },
     {
       "agent_card": "skills/legal-methodology/born-cross-border-arbitration/agent-card.json",

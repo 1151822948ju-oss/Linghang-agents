@@ -1,0 +1,216 @@
+{
+  "corpus_version": "marshall-corpus-v0.1",
+  "current_law_retrieval_requests": [
+    "Retrieve current jurisdiction-specific law before applying any historical equal-protection reasoning.",
+    "Check whether the user's procedural posture allows strategic sequencing, record building, or broad institutional relief."
+  ],
+  "expert_id": "marshall",
+  "forbidden_fields_absent": [
+    "final_answer",
+    "legal_conclusion",
+    "binding_law"
+  ],
+  "incremental_findings": [
+    {
+      "chunk_id": "marshall-round5-003-s3-c5",
+      "finding_id": "marshall-v01-f1",
+      "locator": {
+        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339629/usrep339629.pdf",
+        "paragraph": 14,
+        "retrieved_at": "2026-07-21T22:10:00+00:00",
+        "section": "3",
+        "section_title": "Opinion of the Court"
+      },
+      "observation": "Map the litigation sequence, factual record, remedy timing, and adverse-precedent pressure before drawing any current-law or strategy conclusion.",
+      "source_id": "marshall-round5-003"
+    },
+    {
+      "chunk_id": "marshall-round5-003-s1-c1",
+      "finding_id": "marshall-v01-f2",
+      "locator": {
+        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339629/usrep339629.pdf",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-21T22:10:00+00:00",
+        "section": "1",
+        "section_title": "Marshall Round 6 Normalized Court Opinion"
+      },
+      "observation": "Map the litigation sequence, factual record, remedy timing, and adverse-precedent pressure before drawing any current-law or strategy conclusion.",
+      "source_id": "marshall-round5-003"
+    },
+    {
+      "chunk_id": "marshall-round5-005-s4-c10",
+      "finding_id": "marshall-v01-f3",
+      "locator": {
+        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+        "paragraph": 23,
+        "retrieved_at": "2026-07-21T22:10:00+00:00",
+        "section": "4",
+        "section_title": "Opinion of the Court"
+      },
+      "observation": "Map the litigation sequence, factual record, remedy timing, and adverse-precedent pressure before drawing any current-law or strategy conclusion.",
+      "source_id": "marshall-round5-005"
+    },
+    {
+      "chunk_id": "marshall-round5-003-s2-c1",
+      "finding_id": "marshall-v01-f4",
+      "locator": {
+        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339629/usrep339629.pdf",
+        "paragraph": 2,
+        "retrieved_at": "2026-07-21T22:10:00+00:00",
+        "section": "2",
+        "section_title": "Case Caption and Procedural Posture / Syllabus"
+      },
+      "observation": "Map the litigation sequence, factual record, remedy timing, and adverse-precedent pressure before drawing any current-law or strategy conclusion.",
+      "source_id": "marshall-round5-003"
+    },
+    {
+      "chunk_id": "marshall-round5-005-s4-c8",
+      "finding_id": "marshall-v01-f5",
+      "locator": {
+        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+        "paragraph": 21,
+        "retrieved_at": "2026-07-21T22:10:00+00:00",
+        "section": "4",
+        "section_title": "Opinion of the Court"
+      },
+      "observation": "Map the litigation sequence, factual record, remedy timing, and adverse-precedent pressure before drawing any current-law or strategy conclusion.",
+      "source_id": "marshall-round5-005"
+    }
+  ],
+  "methodology_evidence": [
+    {
+      "chunk_id": "marshall-round5-003-s3-c5",
+      "chunk_type": "semantic_merged_short_unit",
+      "expert_id": "marshall",
+      "fusion_score": 0.8934707,
+      "index_version": "marshall-round6-bm25+local_lsa_svd",
+      "lexical_score": 1.0,
+      "locator": {
+        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339629/usrep339629.pdf",
+        "paragraph": 14,
+        "retrieved_at": "2026-07-21T22:10:00+00:00",
+        "section": "3",
+        "section_title": "Opinion of the Court"
+      },
+      "parent_chunk_id": "marshall-round5-003-s3",
+      "provisional_rule_applied": true,
+      "query": "intangible qualities law school alumni reputation legal education Sweatt",
+      "rank": 1,
+      "rerank_score": 0.8934707,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "8a9d19fa4119",
+      "section_title": "Opinion of the Court",
+      "semantic_dense_score": 0.7336767490224982,
+      "source_id": "marshall-round5-003",
+      "text": "review and similar activities, the University of Texas Law School is superior. What is more important, the University of Texas Law School possesses to a far greater degree those qualities which are incapable of objective measurement but which make for greatness ina law school. Such qualities, to name but a few, include reputation of the faculty, experience of the administration, position and influence of the alumni, standing in the community, traditions and prestige. It is difficult to believe that one who had a free choice between these law schools would consider the question close. Moreover, although the law is a highly learned profession, we are well aware that it is an intensely practical one. The law school, the proving ground for legal learning and practice, cannot be effective in isolation from the individuals and institutions with which the law interacts. Few students and no one who has practiced law would choose to study in an academic vacuum, removed from the interplay of ideas and the exchange of views with which the law is concerned. The law school to which Texas is willing to admit petitioner excludes from its student body members of the racial groups which number 85% of the population of the State and include most of the lawyers, witnesses, jurors, judges and other officials with whom petitioner will inevitably be dealing when he becomes a member of the Texas Bar. With such a substantial and significant segment of society excluded, we cannot conclude that the education offered petitioner is substantially equal to that which he would receive if admitted to the University of Texas Law School. It may be argued that excluding petitioner from that school is no different from excluding white students from the new law school. This contention overlooks realities. It is unlikely that a member of a group so decisively in the majority, attending a school with rich traditions and\n\nSWEATT v. PAINTER. 629 Opinion of the Court."
+    },
+    {
+      "chunk_id": "marshall-round5-003-s1-c1",
+      "chunk_type": "semantic_paragraph_group",
+      "expert_id": "marshall",
+      "fusion_score": 0.63194785,
+      "index_version": "marshall-round6-bm25+local_lsa_svd",
+      "lexical_score": 0.8950067858048569,
+      "locator": {
+        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339629/usrep339629.pdf",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-21T22:10:00+00:00",
+        "section": "1",
+        "section_title": "Marshall Round 6 Normalized Court Opinion"
+      },
+      "parent_chunk_id": "marshall-round5-003-s1",
+      "provisional_rule_applied": true,
+      "query": "intangible qualities law school alumni reputation legal education Sweatt",
+      "rank": 2,
+      "rerank_score": 0.63194785,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "8a9d19fa4119",
+      "section_title": "Marshall Round 6 Normalized Court Opinion",
+      "semantic_dense_score": 0.2373594499158289,
+      "source_id": "marshall-round5-003",
+      "text": "Source ID: marshall-round5-003 Title: Sweatt v. Painter, 339 U.S. 629 Canonical URL: https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339629/usrep339629.pdf Rights status: public_domain Method relevance: record building on intangible inequality"
+    },
+    {
+      "chunk_id": "marshall-round5-005-s4-c10",
+      "chunk_type": "semantic_paragraph_group",
+      "expert_id": "marshall",
+      "fusion_score": 0.53555079,
+      "index_version": "marshall-round6-bm25+local_lsa_svd",
+      "lexical_score": 0.5307904910775363,
+      "locator": {
+        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+        "paragraph": 23,
+        "retrieved_at": "2026-07-21T22:10:00+00:00",
+        "section": "4",
+        "section_title": "Opinion of the Court"
+      },
+      "parent_chunk_id": "marshall-round5-005-s4",
+      "provisional_rule_applied": true,
+      "query": "intangible qualities law school alumni reputation legal education Sweatt",
+      "rank": 3,
+      "rerank_score": 0.53555079,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "8a9d19fa4119",
+      "section_title": "Opinion of the Court",
+      "semantic_dense_score": 0.5426912357653183,
+      "source_id": "marshall-round5-005",
+      "text": "the Nation. Only in this way can it be determined if segregation in public schools deprives these plaintiffs of the equal protection of the laws. Today, education is perhaps the most important function of state and local governments. Compulsory school attendance laws and the great expenditures for education both demonstrate our recognition of the importance of education to our democratic society. It is required in the performance of our most basic public responsibilities, even service in the armed forces. It is the very foundation of good citizenship. Today it is a principal instrument in awakening the child to cultural values, in preparing him for later professional training, and in helping him to adjust normally to his environment. In these days, it is doubtful that any child may reasonably be expected to succeed in life if he is denied the opportunity of an education. Such an opportunity, where the state has undertaken to provide it, is a right which must be made available to all on equal terms. We come then to the question presented: Does segregation of children in public schools solely on the basis of race, even though the physical facilities and other \"tangible\" factors may be equal, deprive the children of the minority group of equal educational opportunities? We believe that it does. In Sweatt v. Painter,supra, in finding that a segregated law school for Negroes could not provide them equal educational opportunities, this Court relied in large part on \"those qualities which are incapable of objective measurement but which make for greatness in a law school.\" In McLaurin v. Oklahoma State Regents, supra, the Court, in requiring that a Negro admitted to a white graduate school be treated like all other students, again resorted to intangible considerations: \"... his ability to study, to engage in discussions and exchange views with other students, and, in general, to learn his profession.\""
+    },
+    {
+      "chunk_id": "marshall-round5-003-s2-c1",
+      "chunk_type": "semantic_paragraph_group",
+      "expert_id": "marshall",
+      "fusion_score": 0.42857554,
+      "index_version": "marshall-round6-bm25+local_lsa_svd",
+      "lexical_score": 0.30787196448303883,
+      "locator": {
+        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339629/usrep339629.pdf",
+        "paragraph": 2,
+        "retrieved_at": "2026-07-21T22:10:00+00:00",
+        "section": "2",
+        "section_title": "Case Caption and Procedural Posture / Syllabus"
+      },
+      "parent_chunk_id": "marshall-round5-003-s2",
+      "provisional_rule_applied": true,
+      "query": "intangible qualities law school alumni reputation legal education Sweatt",
+      "rank": 4,
+      "rerank_score": 0.42857554,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "8a9d19fa4119",
+      "section_title": "Case Caption and Procedural Posture / Syllabus",
+      "semantic_dense_score": 0.6096308998717392,
+      "source_id": "marshall-round5-003",
+      "text": "SWEATT v. PAINTER.\n\nSWEATT v. PAINTER ET AL. CERTIORARI TO THE SUPREME COURT OF TEXAS.\n\nNo. 44. Argued April 4, 1950.-Decided June 5, 1950.\n\nPetitioner was denied admission to the state-supported University of Texas Law School, solely because he is a Negro and state law forbids the admission of Negroes to that Law School. He was offered, but he refused, enrollment in a separate law school newly established by the State for Negroes. The University of Texas Law School has 16 full-time and three part-time professors, 850 students, a library of 65,000 volumes, a law review, moot court facilities, scholarship funds, an Order of the Coif affiliation, many distingui;hed alumni, and much tradition and prestige. The separate law school for Negroes has five full-time professors, 23 student,,, a library of 16,500 volumes, a practice court, a legal aid association and one alumnus admitted to the Texas Bar; but it excludes from its student body members of racial groups which nuinber 85%\" of the population of the State and which include most of the lawyers, witnesses, jurors, judges, and other officials with whom petitioner would deal as a member of the Texas Bar. Held: The legal education offered petitioner is not substantially equal to that which he would receive if admitted to the University of Texas Law School; and the Equal Protection Clause of the Fourteenth Amendment requires that he be admitted to the University of Texas Law School. Pp. 631-636. Reversed."
+    },
+    {
+      "chunk_id": "marshall-round5-005-s4-c8",
+      "chunk_type": "semantic_merged_short_unit",
+      "expert_id": "marshall",
+      "fusion_score": 0.18881154,
+      "index_version": "marshall-round6-bm25+local_lsa_svd",
+      "lexical_score": 0.18079990308043256,
+      "locator": {
+        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+        "paragraph": 21,
+        "retrieved_at": "2026-07-21T22:10:00+00:00",
+        "section": "4",
+        "section_title": "Opinion of the Court"
+      },
+      "parent_chunk_id": "marshall-round5-005-s4",
+      "provisional_rule_applied": true,
+      "query": "intangible qualities law school alumni reputation legal education Sweatt",
+      "rank": 5,
+      "rerank_score": 0.18881154,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "8a9d19fa4119",
+      "section_title": "Opinion of the Court",
+      "semantic_dense_score": 0.2008289934451133,
+      "source_id": "marshall-round5-005",
+      "text": "level, inequality was found in that specific benefits enjoyed by white students were denied to Negro students of the same educational qualifications. Missouri ex rel. Gaines v. Canada,305 U. S. 337; Sipuel v. Oklahoma, 332 U. S. 631; Sweatt v. Painter,339 U. S. 629; McLaurin v. Oklahoma State Regents, 339 U. S. 637. In none of these cases was it necessary to re-examine the doctrine to grant relief to the Negro plaintiff. And in Sweatt V. Painter, supra, the Court expressly reserved decision on the question whether Plessy v. Ferguson should be held inapplicable to public education. In the instant cases, that question is directly presented. Here, unlike Sweatt v. Painter,there are findings below that the Negro and white schools involved have been equalized, or are being equalized, with respect to buildings, curricula, qualifications and salaries of teachers, and other \"tangible\" factors.\" Our decision, therefore, cannot turn on merely a comparison of these tangible factors in the Negro and white schools involved in each of the -cases. We must look instead to the effect of segregation itself on public education. In approaching this problem, we cannot turn the clock back to 1868 when the Amendment was adopted, or even to 1896 when Piessy v. Ferguson was written. '\"We must consider public education in the light of its full development and its present place in American life throughout 9 In the Kansas case, the court below found substantial equality as to all such factors. 98 F. Supp. 797, 798. In the South Carolina case, the court below found that the defendants were proceeding \"promptly and in good faith to comply with the court's decree.\" 103 F. Supp. 920, 921. In the Virginia case, the court below noted that the equalization program was already \"afoot and progressing\" (103 F. Supp. 337, 341); since then, we have been advised, in the Virginia Attorney General's brief on reargument, that the program has now been completed. In the Delaware case, the court below similarly noted that the state's equalization program was well under way. 91 A. 2d 137, 149.\n\n483 Opinion of the Court."
+    }
+  ],
+  "production_enabled": false,
+  "query": "intangible qualities law school alumni reputation legal education Sweatt",
+  "skill_id": "marshall-strategic-litigation",
+  "status": "isolated_runnable"
+}

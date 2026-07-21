@@ -12,6 +12,12 @@ AGENTS = {
     "born": "born-cross-border-arbitration",
     "lipton": "lipton-corporate-governance",
 }
+STILL_SKELETON_AGENTS = {
+    "zhang_sizhi": "zhang-sizhi-rights-procedure",
+    "takano": "takano-criminal-evidence",
+    "born": "born-cross-border-arbitration",
+    "lipton": "lipton-corporate-governance",
+}
 
 
 def load_json(path):
@@ -36,7 +42,7 @@ def test_round3_agent_card_template_exists():
 
 
 def test_non_brandeis_agent_skeletons_have_safe_boundaries():
-    for expert_id, slug in AGENTS.items():
+    for expert_id, slug in STILL_SKELETON_AGENTS.items():
         skill_dir = SKILLS / slug
         card = load_json(skill_dir / "agent-card.json")
         source_map = load_json(skill_dir / "source-map.skeleton.json")
@@ -72,6 +78,11 @@ def test_non_brandeis_agent_skeletons_have_safe_boundaries():
         assert "production_enabled: false" in skill
         assert "final_answer" in skill
 
+    marshall = load_json(SKILLS / "marshall-strategic-litigation/agent-card.json")
+    assert marshall["expert_id"] == "marshall"
+    assert marshall["production_enabled"] is False
+    assert marshall["lifecycle_status"] in {"corpus_skeleton", "isolated_runnable"}
+
 
 def test_round3_source_skeletons_cover_required_categories():
     required = {"primary", "case_result", "secondary_context"}
@@ -94,10 +105,11 @@ def test_round3_state_registers_skeleton_agents_without_production():
         "ROUND_3_AGENT_SKELETONS_COMPLETE",
         "ROUND_4_ROUTER_REGISTRY_COMPLETE",
         "ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE",
+        "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
     }
     assert state["production_integration"] is False
     assert not any(state["feature_flags"].values())
-    for expert_id in AGENTS:
+    for expert_id in STILL_SKELETON_AGENTS:
         expert = state["experts"][expert_id]
         assert expert["skill_status"] == "corpus_skeleton"
         assert expert["source_policy_status"] in {
@@ -109,3 +121,7 @@ def test_round3_state_registers_skeleton_agents_without_production():
         assert expert["retrieval_status"] == "not_started"
         assert expert["rule_status"] == "not_started"
         assert expert["production_enabled"] is False
+
+    marshall = state["experts"]["marshall"]
+    assert marshall["production_enabled"] is False
+    assert marshall["skill_status"] in {"corpus_skeleton", "isolated_runnable"}

@@ -1,0 +1,7 @@
+{
+  "build_time": "2026-07-21T22:10:00+00:00",
+  "chunk_count": 64,
+  "document_count": 5,
+  "notes": "BM25 baseline over structure-understood Marshall official court opinions.",
+  "version": "marshall-round6-bm25-baseline"
+}

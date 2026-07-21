@@ -1,6 +1,6 @@
 {
   "agent_id": "methodology.marshall",
-  "corpus_version": "marshall-corpus-skeleton-v0.1",
+  "corpus_version": "marshall-corpus-v0.1",
   "display_name": "Thurgood Marshall strategic-litigation methodology agent",
   "evaluation_gates": [
     "source_family_completeness",
@@ -12,13 +12,13 @@
   ],
   "expert_id": "marshall",
   "frontend_mode": {
-    "availability": "visible_disabled_until_corpus_ready",
+    "availability": "isolated_preview_only",
     "best_for": [
       "The user asks how a sequence of cases can change a rule or institution over time.",
       "The analysis needs test-case selection, factual record design, or adverse-precedent risk control.",
       "The answer needs to distinguish single-case relief from scalable institutional change."
     ],
-    "disabled_reason": "Round 3 created only source skeletons. This mode needs rights review, source ingestion, semantic chunking, indexing, and isolated evaluation before execution.",
+    "disabled_reason": null,
     "display_label": "Thurgood Marshall strategic-litigation methodology agent",
     "mode_id": "methodology.marshall",
     "not_for": [
@@ -28,7 +28,7 @@
     ],
     "user_facing_summary": "Plan test-case sequencing, factual record building, adverse-precedent control, and institutional-change litigation."
   },
-  "lifecycle_status": "corpus_skeleton",
+  "lifecycle_status": "isolated_runnable",
   "linghang_chain_position": {
     "may_modify": [
       "methodology_observations",
@@ -66,7 +66,7 @@
     "remedy_and_enforcement"
   ],
   "negative_boundaries": [
-    "Do not treat skeleton sources as retrievable evidence.",
+    "Use only Round 6 traceable public-domain court-opinion chunks as methodology evidence.",
     "Do not produce final legal advice, current-law conclusions, or binding-law claims.",
     "Do not simulate the historical lawyer's personality or guarantee an outcome.",
     "Do not ingest private, restricted, or copyright-protected materials without rights review."
@@ -106,7 +106,7 @@
       "limitations",
       "run_provenance"
     ],
-    "traceability_requirement": "Every methodology observation must carry source_id, chunk_id, and locator after corpus ingestion. Skeleton sources are not executable evidence.",
+    "traceability_requirement": "Every methodology observation must carry source_id, chunk_id, and locator. Marshall remains isolated and cannot emit final legal advice.",
     "type": "MethodologyResult"
   },
   "primary_role": "Plan test-case sequencing, factual record building, adverse-precedent control, and institutional-change litigation.",
@@ -120,19 +120,19 @@
     "base_legal_analysis"
   ],
   "retrieval_stack": {
-    "bm25_manifest": null,
-    "chunk_count": 0,
-    "chunking_strategy": "semantic_section_paragraph_sentence_window_planned",
-    "dense_manifest": null,
-    "dense_provider": null,
-    "fusion_mode": null,
-    "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.skeleton.json"
+    "bm25_manifest": "data/legal-methodology/indexes/marshall/bm25-build.json",
+    "chunk_count": 64,
+    "chunking_strategy": "pdf_structure_understanding_then_semantic_section_paragraph_sentence_window",
+    "dense_manifest": "data/legal-methodology/indexes/marshall/dense-vector-build.json",
+    "dense_provider": "local_lsa_svd",
+    "fusion_mode": "bm25_plus_local_lsa_svd",
+    "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json"
   },
-  "rule_status": "not_started",
+  "rule_status": "automated_provisional",
   "schema_version": "agent-card.v0.3",
   "selection_policy": {
     "automatic_invocation_allowed": false,
-    "execution_availability": "blocked_until_corpus_ready",
+    "execution_availability": "isolated_runnable_not_production",
     "pre_execution_checks": [
       {
         "description": "Proceed only when the user or frontend explicitly selects this methodology mode.",
@@ -140,9 +140,9 @@
         "status": "required"
       },
       {
-        "description": "Block execution because Round 3 only creates source skeletons and no executable corpus.",
-        "id": "no-source-corpus",
-        "status": "insufficient_sources"
+        "description": "Round 6 built a structure-understood public-domain court-opinion corpus, semantic chunks, and isolated retrieval indexes.",
+        "id": "source-corpus-ready",
+        "status": "satisfied"
       },
       {
         "description": "Defer methodology comparison when current-law retrieval is needed first.",
@@ -159,5 +159,6 @@
     "router_must_respect_user_selection": true,
     "selection_mode": "explicit_user_or_frontend_mode_selection"
   },
-  "version": "0.3.0-skeleton"
+  "skill_status": "isolated_runnable",
+  "version": "0.4.0-isolated-preview"
 }

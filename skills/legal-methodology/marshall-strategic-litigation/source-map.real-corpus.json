@@ -1,0 +1,63 @@
+{
+  "constraints": [
+    "Source map supports methodology observations only.",
+    "Corpus contains official historical court opinions and case-result material.",
+    "Current law must be retrieved by separate jurisdiction providers."
+  ],
+  "corpus_version": "marshall-corpus-v0.1",
+  "current_law_authority": false,
+  "expert_id": "marshall",
+  "production_approved": false,
+  "source_map_status": "isolated_real_corpus_trace_v0.1",
+  "sources": [
+    {
+      "chunk_ids": [
+        "marshall-round5-001-s3-c3",
+        "marshall-round5-001-s4-c12"
+      ],
+      "current_law_authority": false,
+      "role": "strategic litigation methodology support only",
+      "source_id": "marshall-round5-001"
+    },
+    {
+      "chunk_ids": [
+        "marshall-round5-002-s2-c1"
+      ],
+      "current_law_authority": false,
+      "role": "strategic litigation methodology support only",
+      "source_id": "marshall-round5-002"
+    },
+    {
+      "chunk_ids": [
+        "marshall-round5-003-s1-c1",
+        "marshall-round5-003-s3-c5",
+        "marshall-round5-003-s3-c7"
+      ],
+      "current_law_authority": false,
+      "role": "strategic litigation methodology support only",
+      "source_id": "marshall-round5-003"
+    },
+    {
+      "chunk_ids": [
+        "marshall-round5-004-s2-c2",
+        "marshall-round5-004-s3-c1",
+        "marshall-round5-004-s3-c3",
+        "marshall-round5-004-s3-c5"
+      ],
+      "current_law_authority": false,
+      "role": "strategic litigation methodology support only",
+      "source_id": "marshall-round5-004"
+    },
+    {
+      "chunk_ids": [
+        "marshall-round5-005-s2-c2",
+        "marshall-round5-005-s4-c10",
+        "marshall-round5-005-s4-c2",
+        "marshall-round5-005-s4-c8"
+      ],
+      "current_law_authority": false,
+      "role": "strategic litigation methodology support only",
+      "source_id": "marshall-round5-005"
+    }
+  ]
+}

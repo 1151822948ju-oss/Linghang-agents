@@ -63,12 +63,22 @@ def test_round5_download_audit_records_only_authorized_downloads():
 def test_round5_state_keeps_non_brandeis_agents_non_runnable():
     state = load_json(ROOT / "project-state/legal-methodology-state.json")
 
-    assert state["current_phase"] == "ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE"
+    assert state["current_phase"] in {
+        "ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE",
+        "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
+    }
     assert state["production_integration"] is False
-    for expert_id in AGENTS:
+    for expert_id in {"zhang_sizhi", "takano", "born", "lipton"}:
         expert = state["experts"][expert_id]
         assert expert["production_enabled"] is False
         assert expert["chunk_status"] == "not_started"
         assert expert["retrieval_status"] == "not_started"
         assert expert["rule_status"] == "not_started"
         assert expert["integration_status"] == "round4_router_registry_blocked_until_corpus_ready"
+
+    marshall = state["experts"]["marshall"]
+    assert marshall["production_enabled"] is False
+    assert marshall["skill_status"] in {"corpus_skeleton", "isolated_runnable"}
+    if state["current_phase"] == "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE":
+        assert marshall["chunk_status"].startswith("built_v0.1_")
+        assert marshall["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"
