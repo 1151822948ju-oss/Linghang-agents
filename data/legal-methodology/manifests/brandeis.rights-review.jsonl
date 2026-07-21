@@ -1,0 +1,5 @@
+# Human-only rights review register. One JSON object per manifest source_id after review.
+# No entry has been decided by automation. Valid rights_status values:
+# public_domain, research_internal_fulltext, public_access_citation_only, metadata_only,
+# permission_required, prohibited, unknown.
+# An approved review additionally requires teaching_research_processing_allowed: true.

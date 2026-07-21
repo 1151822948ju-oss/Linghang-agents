@@ -1,8 +1,2 @@
-# Local research artifacts; manifests and reviewed fixtures remain versioned.
-data/legal-methodology/raw/
-data/legal-methodology/normalized/
-data/legal-methodology/chunks/
-data/legal-methodology/indexes/
-data/legal-methodology/logs/
-evaluations/runs/*/reviewer-signoff.json
 __pycache__/
+*.py[cod]

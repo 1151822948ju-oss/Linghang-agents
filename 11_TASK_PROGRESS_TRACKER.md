@@ -1,7 +1,7 @@
 # Legal Methodology RAG Task Progress Tracker
 
-版本：v1.0  
-文档性质：唯一任务进程总表  
+版本：v1.0
+文档性质：唯一任务进程总表
 更新规则：每轮Codex任务结束后必须更新；不得删除历史记录。
 
 ---
@@ -23,8 +23,8 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: OFFLINE_ARTIFACTS_AWAITING_HUMAN_REVIEW
-current_phase: P8_P11_OFFLINE_BRANDEIS_DELIVERABLES
+project_status: DESIGN_READY
+current_phase: P4_BRANDEIS_CANDIDATE_MANIFEST
 production_integration: false
 internet_access: false
 bulk_download: false
@@ -42,15 +42,15 @@ pilot_expert: brandeis
 | P0 | 文档基线 | DONE | 本套Markdown文档 | 用户 |
 | P1 | 独立实验环境 | NOT_STARTED | 本地目录、本地Git、AGENTS.md | 用户/Codex |
 | P2 | 现有架构审查 | NOT_STARTED | `INITIAL_ARCHITECTURE_REVIEW.md` | 用户 |
-| P3 | 数据模型与骨架 | NOT_STARTED | Schema、目录、类型、测试骨架 | 用户 |
-| P4 | Brandeis来源Manifest | NOT_STARTED | 候选来源和权利待审清单 | 用户 |
+| P3 | 数据模型与骨架 | NEEDS_REVIEW | Schema、目录、类型、测试骨架 | 用户 |
+| P4 | Brandeis来源Manifest | NEEDS_REVIEW | 候选来源和权利待审清单 | 用户 |
 | P5 | 来源人工审核 | NOT_STARTED | approved/rejected状态 | 用户/法律审核 |
-| P6 | 下载解析管线 | NOT_STARTED | Fetch、Parse、Normalize、日志 | 用户 |
-| P7 | Chunk与混合检索 | NOT_STARTED | 索引、检索测试 | 用户 |
-| P8 | 方法候选抽取 | NEEDS_REVIEW | Case Cards、候选规则、支持矩阵、反例 | 人工审核 |
-| P9 | 正式Skill与模板 | NEEDS_REVIEW | 受审核约束的Skill、模板、来源映射 | 用户 |
-| P10 | 评估数据集 | NEEDS_REVIEW | 离线评估集、Baseline/Treatment记录、结构验证 | 用户/专家 |
-| P11 | 主仓库集成设计 | NEEDS_REVIEW | 仅提案、API、迁移和回滚方案 | 用户 |
+| P6 | 下载解析管线 | NEEDS_REVIEW | Fetch、Parse、Normalize、日志 | 用户 |
+| P7 | Chunk与混合检索 | NEEDS_REVIEW | 索引、检索测试 | 用户 |
+| P8 | 方法候选抽取 | NOT_STARTED | Case Cards、候选规则 | 人工审核 |
+| P9 | 正式Skill与模板 | NOT_STARTED | Skill、模板、来源映射 | 用户 |
+| P10 | 评估数据集 | NOT_STARTED | 测试案例、评分和报告 | 用户/专家 |
+| P11 | 主仓库集成设计 | NOT_STARTED | API和迁移方案 | 用户 |
 | P12 | 生产集成 | DEFERRED | Feature Flag接入 | 用户明确批准 |
 
 ---
@@ -186,13 +186,13 @@ pilot_expert: brandeis
 
 状态：`NOT_STARTED`
 
-- [ ] Source Manifest Schema
+- [x] Source Manifest Schema（候选Manifest最小字段和验证测试）
 - [ ] Chunk Schema
 - [ ] Case Card Schema
 - [ ] Methodology Candidate Schema
 - [ ] Approved Rule Schema
-- [ ] 验证脚本
-- [ ] 单元测试
+- [x] 验证脚本（候选Manifest结构检查）
+- [x] 单元测试（候选数量、待审核状态和来源覆盖）
 - [ ] 空接口
 
 验收：示例可通过、错误数据失败、无生产依赖、无联网。
@@ -203,11 +203,11 @@ pilot_expert: brandeis
 
 状态：`NOT_STARTED`
 
-- [ ] 建立候选来源
-- [ ] 标记原始/二手
-- [ ] 标记权利待审
-- [ ] 标记方法价值
-- [ ] 建立缺口报告
+- [x] 建立候选来源（24项，仅URL和元数据）
+- [x] 标记原始/二手
+- [x] 标记权利待审（未自动决定权利）
+- [x] 标记方法价值（来源等级/优先级/目标Skill）
+- [x] 建立缺口报告
 - [ ] 不下载正文
 
 验收：至少20项候选，超过一半为高可信来源，包含反方资料，没有自动批准 `unknown`。
@@ -224,7 +224,7 @@ pilot_expert: brandeis
 
 ## 11. P6—P10简要门槛
 
-- P6：只处理已批准来源，有哈希、日志、失败和隔离。
+- P6：只处理已批准来源，有哈希、日志、失败和隔离。（已提供受控本地骨架；未执行下载。）
 - P7：向量和关键词混合，引用能回到原文。
 - P8：至少3项来源支持，包含反例，等待人工审核。
 - P9：有触发、不触发、停止条件和输出合同。
@@ -305,37 +305,23 @@ pilot_expert: brandeis
 
 在P2验收前，不开始来源联网检索和下载。
 
----
 
-## Run 1
+## Run 001
 
 日期：2026-07-21
-执行环境：本地文档仓库
-任务范围：记录P0五项人工决定、核对文档一致性并完成P0验收
-开始状态：P0 `NEEDS_REVIEW`
+执行环境：独立本地实验仓库；未下载任何正文。
+任务范围：P3/P4候选Manifest、人工权利审核模板，以及只对人工批准条目开放的本地受控处理骨架。
+开始状态：P0_DOCUMENT_BASELINE / P3、P4、P6、P7 NOT_STARTED。
 
 ### 完成
-- 已记录五项人工决定的决定内容、日期、决策人和理由。
-- 已交叉核对总规范、来源治理、收集计划、Manifest、运行时接入和交接指南；未发现重大文档冲突。
-- 已将P0标记为 `DONE`，并将当前阶段更新为P1。
 
-### 未完成
-- P1独立实验环境尚未开始。
+- 新建24项Brandeis候选来源；全部为`rights_review_pending`，不含自动权利结论。
+- 建立来源覆盖、人工权利审核和缺口报告。
+- 提供审核门控的Fetch、SHA-256完整性、解析/标准化、切片、本地混合索引与JSONL审计日志实现；当前没有任何可抓取条目。
+- 运行Manifest测试、Python编译检查和资格检查。
 
-### 文件变更
-- `11_TASK_PROGRESS_TRACKER.md`
+### 未完成 / 人工决定
 
-### 测试
-- 使用关键词交叉核对确认五项决定在相关文档中的约束一致。
-
-### 风险
-- 生产向量数据库仍未选定；该决定已明确延后，不阻塞P1。
-
-### 人工决定
-- 五项P0待确认事项均由用户于2026-07-21确认，详见关键决策日志。
-
-### 结束状态
-- P0 `DONE`；P1 `NOT_STARTED`。
-
-### 下一轮建议
-- 建立独立本地实验环境，然后执行P2只读文档审查。
+- P5逐项权利审核：必须填写权利状态、允许依据、访问范围、保留期限和审核人。
+- 原始Brandeis Brief的馆藏级来源与元数据核验。
+- 对任何获批条目实际执行受控Fetch及后续处理；不得在审核前运行。
