@@ -1,0 +1,177 @@
+[
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "zhang_sizhi",
+    "rights_status": "public_access_citation_only",
+    "source_id": "zhang_sizhi-round5-001"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "zhang_sizhi",
+    "rights_status": "public_access_citation_only",
+    "source_id": "zhang_sizhi-round5-002"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "zhang_sizhi",
+    "rights_status": "public_access_citation_only",
+    "source_id": "zhang_sizhi-round5-003"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "zhang_sizhi",
+    "rights_status": "metadata_only",
+    "source_id": "zhang_sizhi-round5-004"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "zhang_sizhi",
+    "rights_status": "metadata_only",
+    "source_id": "zhang_sizhi-round5-005"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "takano",
+    "rights_status": "public_access_citation_only",
+    "source_id": "takano-round5-001"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "takano",
+    "rights_status": "public_access_citation_only",
+    "source_id": "takano-round5-002"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "takano",
+    "rights_status": "public_access_citation_only",
+    "source_id": "takano-round5-003"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "takano",
+    "rights_status": "metadata_only",
+    "source_id": "takano-round5-004"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "takano",
+    "rights_status": "public_access_citation_only",
+    "source_id": "takano-round5-005"
+  },
+  {
+    "byte_size": 578769,
+    "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep305/usrep305337/usrep305337.pdf",
+    "download_status": "downloaded",
+    "expert_id": "marshall",
+    "local_path": "data/legal-methodology/raw/marshall/marshall-round5-001.pdf",
+    "mime_type": "application/pdf",
+    "retrieved_at": "2026-07-21T18:18:36.487843+00:00",
+    "sha256": "2ceff33fbacb493e6871217383808176c29d5aa93aa6af339870f25ceae3c43a",
+    "source_id": "marshall-round5-001"
+  },
+  {
+    "byte_size": 91880,
+    "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep332/usrep332631/usrep332631.pdf",
+    "download_status": "downloaded",
+    "expert_id": "marshall",
+    "local_path": "data/legal-methodology/raw/marshall/marshall-round5-002.pdf",
+    "mime_type": "application/pdf",
+    "retrieved_at": "2026-07-21T18:18:44.023100+00:00",
+    "sha256": "37d59369f9aac14d81fe96407c187564b25e250aa2ef9f47a40f5b7d81d8d64c",
+    "source_id": "marshall-round5-002"
+  },
+  {
+    "byte_size": 229426,
+    "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339629/usrep339629.pdf",
+    "download_status": "downloaded",
+    "expert_id": "marshall",
+    "local_path": "data/legal-methodology/raw/marshall/marshall-round5-003.pdf",
+    "mime_type": "application/pdf",
+    "retrieved_at": "2026-07-21T18:18:47.218077+00:00",
+    "sha256": "2eb9d87a00f95a4bd858278eaa3d893413a3e29614ded18150c4eb1385a6ceea",
+    "source_id": "marshall-round5-003"
+  },
+  {
+    "byte_size": 172516,
+    "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339637/usrep339637.pdf",
+    "download_status": "downloaded",
+    "expert_id": "marshall",
+    "local_path": "data/legal-methodology/raw/marshall/marshall-round5-004.pdf",
+    "mime_type": "application/pdf",
+    "retrieved_at": "2026-07-21T18:18:50.180401+00:00",
+    "sha256": "c551373d87a0099efd9d238ab923abff945f633f545f1f8a701870065be995c8",
+    "source_id": "marshall-round5-004"
+  },
+  {
+    "byte_size": 462758,
+    "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+    "download_status": "downloaded",
+    "expert_id": "marshall",
+    "local_path": "data/legal-methodology/raw/marshall/marshall-round5-005.pdf",
+    "mime_type": "application/pdf",
+    "retrieved_at": "2026-07-21T18:18:53.196697+00:00",
+    "sha256": "7021074961cffdafdddac07c25c6b21c6a689d1ff118966f5b53bb3a48163ec1",
+    "source_id": "marshall-round5-005"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "born",
+    "rights_status": "public_access_citation_only",
+    "source_id": "born-round5-001"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "born",
+    "rights_status": "public_access_citation_only",
+    "source_id": "born-round5-002"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "born",
+    "rights_status": "public_access_citation_only",
+    "source_id": "born-round5-003"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "born",
+    "rights_status": "public_access_citation_only",
+    "source_id": "born-round5-004"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "born",
+    "rights_status": "metadata_only",
+    "source_id": "born-round5-005"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "lipton",
+    "rights_status": "public_access_citation_only",
+    "source_id": "lipton-round5-001"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "lipton",
+    "rights_status": "metadata_only",
+    "source_id": "lipton-round5-002"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "lipton",
+    "rights_status": "metadata_only",
+    "source_id": "lipton-round5-003"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "lipton",
+    "rights_status": "public_access_citation_only",
+    "source_id": "lipton-round5-004"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "lipton",
+    "rights_status": "public_access_citation_only",
+    "source_id": "lipton-round5-005"
+  }
+]

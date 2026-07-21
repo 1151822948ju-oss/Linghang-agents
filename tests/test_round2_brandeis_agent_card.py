@@ -109,6 +109,7 @@ def test_round2_state_tracks_schema_completion_without_production_enablement():
         "ROUND_2_BRANDEIS_SEMANTIC_CHUNKING_REPAIR_COMPLETE",
         "ROUND_3_AGENT_SKELETONS_COMPLETE",
         "ROUND_4_ROUTER_REGISTRY_COMPLETE",
+        "ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE",
     }
     assert state["production_integration"] is False
     assert not any(state["feature_flags"].values())

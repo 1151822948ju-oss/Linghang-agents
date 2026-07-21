@@ -4,10 +4,13 @@
   "last_verified_commit": "fede30c55e55436749532eacfff135fa8339444c",
   "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
   "execution_mode": "autonomous_fast_track",
-  "current_phase": "ROUND_4_ROUTER_REGISTRY_COMPLETE",
+  "current_phase": "ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE",
   "production_integration": false,
   "internet_access": true,
   "corpus_downloaded": true,
+  "non_brandeis_round5_registered_sources": 25,
+  "non_brandeis_round5_downloaded_full_texts": 5,
+  "non_brandeis_round5_skipped_not_authorized": 20,
   "vector_index_built": true,
   "feature_flags": {
     "LEGAL_METHODOLOGY_ENABLED": false,
@@ -30,9 +33,9 @@
       "production_enabled": false
     },
     "zhang_sizhi": {
-      "manifest_status": "round3_source_skeleton_created",
-      "source_policy_status": "rights_review_required",
-      "corpus_status": "skeleton_only",
+      "manifest_status": "round5_source_queue_created",
+      "source_policy_status": "metadata_and_citation_only_pending_rights_review",
+      "corpus_status": "registered_sources_no_full_text_download",
       "chunk_status": "not_started",
       "retrieval_status": "not_started",
       "candidate_status": "not_started",
@@ -45,9 +48,9 @@
       "production_enabled": false
     },
     "takano": {
-      "manifest_status": "round3_source_skeleton_created",
-      "source_policy_status": "rights_review_required",
-      "corpus_status": "skeleton_only",
+      "manifest_status": "round5_source_queue_created",
+      "source_policy_status": "metadata_and_citation_only_pending_rights_review",
+      "corpus_status": "registered_sources_no_full_text_download",
       "chunk_status": "not_started",
       "retrieval_status": "not_started",
       "candidate_status": "not_started",
@@ -60,9 +63,9 @@
       "production_enabled": false
     },
     "marshall": {
-      "manifest_status": "round3_source_skeleton_created",
-      "source_policy_status": "rights_review_required",
-      "corpus_status": "skeleton_only",
+      "manifest_status": "round5_source_queue_created",
+      "source_policy_status": "public_domain_court_opinions_downloaded",
+      "corpus_status": "round5_raw_public_records_downloaded",
       "chunk_status": "not_started",
       "retrieval_status": "not_started",
       "candidate_status": "not_started",
@@ -75,9 +78,9 @@
       "production_enabled": false
     },
     "born": {
-      "manifest_status": "round3_source_skeleton_created",
-      "source_policy_status": "rights_review_required",
-      "corpus_status": "skeleton_only",
+      "manifest_status": "round5_source_queue_created",
+      "source_policy_status": "metadata_and_citation_only_pending_rights_review",
+      "corpus_status": "registered_sources_no_full_text_download",
       "chunk_status": "not_started",
       "retrieval_status": "not_started",
       "candidate_status": "not_started",
@@ -90,9 +93,9 @@
       "production_enabled": false
     },
     "lipton": {
-      "manifest_status": "round3_source_skeleton_created",
-      "source_policy_status": "rights_review_required",
-      "corpus_status": "skeleton_only",
+      "manifest_status": "round5_source_queue_created",
+      "source_policy_status": "metadata_and_citation_only_pending_rights_review",
+      "corpus_status": "registered_sources_no_full_text_download",
       "chunk_status": "not_started",
       "retrieval_status": "not_started",
       "candidate_status": "not_started",
@@ -174,6 +177,12 @@
       "ruleset_version": "explicit-selection-router-registry-v0.1",
       "outcome": "passed",
       "reproducible": true
+    },
+    {
+      "run_id": "round5-five-agent-download-queue-v0.1",
+      "ruleset_version": "rights-gated-download-queue-v0.1",
+      "outcome": "passed",
+      "reproducible": true
     }
   ],
   "branch_consolidation": {
@@ -183,5 +192,5 @@
     "merged_remote_tips": ["15eb1c8", "2037029", "289a5d9"],
     "unmerged_remote_branch_count": 0
   },
-  "last_verified_at": "2026-07-21T20:15:00Z"
+  "last_verified_at": "2026-07-21T21:10:00Z"
 }

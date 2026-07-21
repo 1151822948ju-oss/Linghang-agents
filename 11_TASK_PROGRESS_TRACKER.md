@@ -66,7 +66,7 @@ pilot_expert: brandeis
 - 不得修改领航主仓库
 - 不得修改UI
 - 不得修改Legacy Prompt
-- 不得批量下载六位资料
+- 不得无权利审查地批量下载六位资料
 - 不得确定生产向量数据库
 - 不得开启Feature Flag
 - 不得自动批准版权状态

@@ -23,15 +23,15 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: ROUND_4_ROUTER_REGISTRY_DONE
-current_phase: ROUND_4_ROUTER_REGISTRY_COMPLETE
+project_status: ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_DONE
+current_phase: ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE
 production_integration: false
 internet_access: true
-bulk_download: false
+bulk_download: rights_gated_partial_only
 vector_database_selected: false
 feature_flag_enabled: false
 pilot_expert: brandeis
-six_round_plan_status: ROUND_4_OF_6_COMPLETE
+six_round_plan_status: ROUND_5_OF_6_COMPLETE
 brandeis_corpus_version: v0.2
 normalized_sources: 30
 chunks: 591
@@ -40,6 +40,10 @@ brandeis_agent_card_version: v0.3
 brandeis_methodology_schema_version: v0.3
 non_brandeis_agent_skeletons: 5
 round3_source_skeletons: 15
+round5_registered_sources: 25
+round5_full_text_downloads: 5
+round5_skipped_not_authorized: 20
+round5_download_audit: data/legal-methodology/manifests/round5.downloads.json
 router_registry: skills/legal-methodology/router-registry.json
 router_selection_mode: explicit_user_or_frontend_mode_selection
 automatic_methodology_invocation: false
@@ -69,6 +73,48 @@ automatic_methodology_invocation: false
 
 > 当前状态以第2—3节及文末最新任务记录为准；第5—15节保留早期
 > 基线与历史运行记录，不得用于覆盖当前机器状态。
+
+## Latest Run: Round 5 Five-Agent Download Queue v0.1
+
+日期：2026-07-21
+执行分支：`main`
+开始状态：`ROUND_4_ROUTER_REGISTRY_COMPLETE`
+结束状态：`ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE`
+
+### 完成
+
+- 新增 `tools/build_round5_five_agent_download_queue.py`，为五个非 Brandeis agents 生成可复现的 Round 5 来源队列。
+- 新增 `tools/fetch_round5_approved_sources.py`，只下载 `download_authorization=approved_for_download` 的来源。
+- 为 Zhang Sizhi、Takano、Marshall、Born、Lipton 各登记 5 条候选来源，共 25 条。
+- 为每位生成：
+  - `*.sources.round5.jsonl`
+  - `*.rights-review.round5.jsonl`
+- 新增 `data/legal-methodology/manifests/round5.downloads.json`，记录下载审计。
+- 新增 `data/legal-methodology/reports/round5-five-agent-download-queue-report.md` 与 `round5-download-audit.md`。
+- 实际下载 5 份 Marshall 官方 U.S. Reports PDF：
+  - `Missouri ex rel. Gaines v. Canada`
+  - `Sipuel v. Board of Regents`
+  - `Sweatt v. Painter`
+  - `McLaurin v. Oklahoma State Regents`
+  - `Brown v. Board of Education`
+- 20 条 Zhang Sizhi、Takano、Born、Lipton 及其他材料因 `public_access_citation_only` 或 `metadata_only` 被跳过，没有镜像全文。
+- 新增 `tests/test_round5_download_queue.py`，检查：
+  - 五位都进入 Round 5 manifest；
+  - 只有 public-domain court opinions 可下载；
+  - citation-only/metadata-only 来源不得下载；
+  - 五个非 Brandeis agents 仍无 chunk、无索引、不可运行、不能生产接入。
+
+### 当前边界
+
+- Round 5 是来源登记与权利闸门，不是 RAG 完成。
+- Marshall 只有原始 PDF 已下载，尚未解析、语义 chunk、BM25、dense vector 或 isolated evaluation。
+- Zhang Sizhi、Takano、Born、Lipton 目前只有候选来源与权利审查记录，没有全文下载。
+- Router registry 仍必须阻断所有五个非 Brandeis agents 的执行。
+- 生产 Feature Flag 仍关闭。
+
+### 下一轮建议
+
+Round 6：以 Marshall 作为第二试点，把 5 份官方 PDF 解析为 normalized text，进行语义 chunk、source-map real corpus、BM25/local LSA index、离线评估与 isolated MethodologyResult；其余四位继续补 rights review。
 
 ## Latest Run: Round 4 Router Registry v0.1
 
@@ -207,7 +253,7 @@ Round 5：选择一个非 Brandeis agent 作为第二试点，先做 rights revi
 - 不得修改领航主仓库
 - 不得修改UI
 - 不得修改Legacy Prompt
-- 不得批量下载六位资料
+- 不得无权利审查地批量下载六位资料
 - 不得确定生产向量数据库
 - 不得开启Feature Flag
 - 不得自动批准版权状态

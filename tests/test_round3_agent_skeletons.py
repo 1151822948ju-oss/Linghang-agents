@@ -93,13 +93,18 @@ def test_round3_state_registers_skeleton_agents_without_production():
     assert state["current_phase"] in {
         "ROUND_3_AGENT_SKELETONS_COMPLETE",
         "ROUND_4_ROUTER_REGISTRY_COMPLETE",
+        "ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE",
     }
     assert state["production_integration"] is False
     assert not any(state["feature_flags"].values())
     for expert_id in AGENTS:
         expert = state["experts"][expert_id]
         assert expert["skill_status"] == "corpus_skeleton"
-        assert expert["source_policy_status"] == "rights_review_required"
+        assert expert["source_policy_status"] in {
+            "rights_review_required",
+            "metadata_and_citation_only_pending_rights_review",
+            "public_domain_court_opinions_downloaded",
+        }
         assert expert["chunk_status"] == "not_started"
         assert expert["retrieval_status"] == "not_started"
         assert expert["rule_status"] == "not_started"
