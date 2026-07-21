@@ -23,14 +23,19 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: TASK_2_DONE_ISOLATED
-current_phase: TASK_2_ISOLATED_EVALUATION_COMPLETE
+project_status: ROUND_1_BRANDEIS_CORPUS_V02_DONE
+current_phase: ROUND_1_BRANDEIS_CORPUS_V02_COMPLETE
 production_integration: false
 internet_access: true
 bulk_download: false
 vector_database_selected: false
 feature_flag_enabled: false
 pilot_expert: brandeis
+six_round_plan_status: ROUND_1_OF_6_COMPLETE
+brandeis_corpus_version: v0.2
+normalized_sources: 30
+chunks: 395
+evaluation_queries: 5
 ```
 
 ---
@@ -43,13 +48,13 @@ pilot_expert: brandeis
 | P1 | 独立实验环境 | DONE | 本地目录、本地Git、AGENTS.md | 用户/Codex |
 | P2 | 现有架构审查 | DONE | `INITIAL_ARCHITECTURE_REVIEW.md` | 用户 |
 | P3 | 数据模型与骨架 | DONE | 统一领域Schema、目录、测试骨架 | 用户 |
-| P4 | Brandeis来源Manifest | DONE | 24项候选来源和准入记录 | 用户 |
+| P4 | Brandeis来源Manifest | DONE | 30项候选来源和准入记录 | 用户 |
 | P5 | 来源准入 | DONE | 试点语料自动准入证据与隔离状态 | 用户/法律审核 |
-| P6 | 下载解析管线 | DONE | 8份真实文档 | 用户 |
-| P7 | Chunk与混合检索 | DONE | 373个Chunk、BM25与local LSA dense vector | 用户 |
+| P6 | 下载解析管线 | DONE | 8份全文材料 + 22份curated method notes | 用户 |
+| P7 | Chunk与混合检索 | DONE | 395个Chunk、BM25与local LSA dense vector | 用户 |
 | P8 | 方法候选抽取 | DONE | 1条automated_provisional规则，仍待人工批准 | 人工审核 |
 | P9 | 正式Skill与模板 | DONE | isolated-runnable MethodologyResult；不进入生产 | 用户 |
-| P10 | 评估数据集 | DONE | 3条真实查询baseline/treatment记录 | 用户/专家 |
+| P10 | 评估数据集 | DONE | 5条真实查询baseline/treatment记录 | 用户/专家 |
 | P11 | 主仓库集成设计 | DONE | API、迁移与回滚提案；未生产接入 | 用户 |
 | P12 | 生产集成 | DEFERRED | Feature Flag接入 | 用户明确批准 |
 
@@ -291,9 +296,9 @@ pilot_expert: brandeis
 
 当前只执行：
 
-> P1建立独立本地实验环境，然后执行P2只读文档审查。
+> Round 2：固化 Brandeis 方法论 schema、触发条件、停止条件、反面边界和 agent card。
 
-在P2验收前，不开始来源联网检索和下载。
+Round 2 前不得进入生产集成，不得开启 Feature Flag，不得把 Brandeis 历史方法当作现行法。
 
 ---
 
@@ -357,3 +362,36 @@ pilot_expert: brandeis
 - 建立安全指针 `backup/pre-consolidation-8e46ec7`，并记录完整审计于 `reports/BRANCH_CONSOLIDATION_AUDIT.md`。
 - 合并后远端未并入分支数为0；此结论只适用于本轮 `git fetch --all --prune` 已取得的远端引用。
 - Task 2 的隔离门禁已完成：dense vector、真实 baseline/treatment 和 isolated-runnable 均有可审计工件；生产开关保持关闭。
+
+## Round 1 — Brandeis corpus v0.2 expansion
+
+状态：`DONE`
+
+- 已将 Brandeis 试点从 Task 2 的 8 份全文材料扩展为 30 个 normalized source。
+- 其中 8 个来源为上一轮保留的 full-text material，22 个新增来源为 `curated_method_note_usable`，用于方法轴定位、来源族导航与 RAG 扩容，不等同于全文 ingestion 或现行法依据。
+- 新增方法轴覆盖：privacy contextualism、constitutional avoidance、institutional experimentation、institutional authority、professional responsibility、archive navigation、social-science caution。
+- 新增并执行 `tools/build_brandeis_corpus_v02.py`，可复现生成 source manifest、downloads manifest、normalized notes、chunks、BM25 manifest、dense vector index、evaluation run、retrieval examples、isolated run、source support matrix 和 source map。
+- 已重建 395 个 Chunk 和 64维 `local_lsa_svd` dense vector index。
+- 已将 evaluation 从 3 条真实查询扩展为 5 条真实查询；baseline 为 BM25 only，treatment 为 BM25 + local LSA dense vector + `automated_provisional` rule。
+- 当前 baseline 与 treatment 均为 Recall@5 = 1.0、MRR@10 = 1.0、citation traceability = 1.0；本轮不伪造 dense fusion 收益。
+- isolated Skill run 仍只输出 MethodologyResult，不包含 `final_answer`、`legal_conclusion` 或 `binding_law`。
+- 生产 Feature Flag 保持关闭；P12 仍为 `DEFERRED`。
+
+### 文件变更摘要
+
+- `tools/build_brandeis_corpus_v02.py`
+- `data/legal-methodology/normalized/brandeis/brandeis-001.txt` 至 `brandeis-030.txt` 的 v0.2 增补材料
+- `data/legal-methodology/manifests/brandeis.sources.jsonl`
+- `data/legal-methodology/manifests/brandeis.downloads.json`
+- `data/legal-methodology/chunks/brandeis/brandeis.chunks.jsonl`
+- `data/legal-methodology/indexes/brandeis/`
+- `evaluations/runs/2026-07-21-brandeis-v0.2.0/baseline-treatment-comparison.json`
+- `data/legal-methodology/reports/brandeis-*.json` 与 `brandeis-*.md`
+- `skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json`
+- `project-state/legal-methodology-state.json`
+- `tests/test_project_state_consistency.py`
+- `tests/test_task2_semantic_gates.py`
+
+### 下一轮建议
+
+Round 2 应只处理 Brandeis 方法 schema 固化：六维方法轴、触发/不触发条件、输出字段、禁止字段、反例边界、agent card 和人工审核清单。不进入其他五位 agent 的批量建设。

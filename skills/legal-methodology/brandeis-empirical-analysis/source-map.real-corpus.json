@@ -1,17 +1,18 @@
 {
   "constraints": [
-    "No source in this map is current law.",
-    "No production feature flag is enabled.",
-    "Automated provisional rule remains low confidence."
+    "Source map supports methodology observations only.",
+    "Curated method notes are not full-text legal authorities.",
+    "Current law must be retrieved by separate jurisdiction providers."
   ],
+  "corpus_version": "brandeis-corpus-v0.2",
   "current_law_authority": false,
   "expert_id": "brandeis",
   "production_approved": false,
-  "source_map_status": "isolated_real_corpus_trace",
+  "source_map_status": "isolated_real_corpus_trace_v0.2",
   "sources": [
     {
       "chunk_ids": [
-        "brandeis-003-s1-c12"
+        "brandeis-003-s1-c1"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",
@@ -19,21 +20,26 @@
     },
     {
       "chunk_ids": [
-        "brandeis-007-s3-c12"
+        "brandeis-004-s1-c1"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",
-      "source_id": "brandeis-007"
+      "source_id": "brandeis-004"
     },
     {
       "chunk_ids": [
-        "brandeis-010-s2-c1",
+        "brandeis-009-s3-c2",
+        "brandeis-009-s3-c3"
+      ],
+      "current_law_authority": false,
+      "role": "isolated methodology support only",
+      "source_id": "brandeis-009"
+    },
+    {
+      "chunk_ids": [
         "brandeis-010-s2-c16",
-        "brandeis-010-s2-c19",
-        "brandeis-010-s2-c33",
         "brandeis-010-s2-c4",
-        "brandeis-010-s2-c43",
-        "brandeis-010-s2-c7"
+        "brandeis-010-s2-c9"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",
@@ -41,11 +47,7 @@
     },
     {
       "chunk_ids": [
-        "brandeis-012-s1-c1",
-        "brandeis-012-s1-c10",
-        "brandeis-012-s1-c15",
-        "brandeis-012-s1-c16",
-        "brandeis-012-s1-c7"
+        "brandeis-012-s1-c15"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",
@@ -53,11 +55,43 @@
     },
     {
       "chunk_ids": [
-        "brandeis-015-s54-c1"
+        "brandeis-015-s34-c4"
       ],
       "current_law_authority": false,
       "role": "isolated methodology support only",
       "source_id": "brandeis-015"
+    },
+    {
+      "chunk_ids": [
+        "brandeis-020-s1-c1"
+      ],
+      "current_law_authority": false,
+      "role": "isolated methodology support only",
+      "source_id": "brandeis-020"
+    },
+    {
+      "chunk_ids": [
+        "brandeis-023-s1-c1"
+      ],
+      "current_law_authority": false,
+      "role": "isolated methodology support only",
+      "source_id": "brandeis-023"
+    },
+    {
+      "chunk_ids": [
+        "brandeis-027-s1-c1"
+      ],
+      "current_law_authority": false,
+      "role": "isolated methodology support only",
+      "source_id": "brandeis-027"
+    },
+    {
+      "chunk_ids": [
+        "brandeis-028-s1-c1"
+      ],
+      "current_law_authority": false,
+      "role": "isolated methodology support only",
+      "source_id": "brandeis-028"
     }
   ]
 }

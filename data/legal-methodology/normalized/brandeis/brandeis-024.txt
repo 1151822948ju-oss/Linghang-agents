@@ -1,0 +1,18 @@
+BRANDEIS CORPUS V0.2 CURATED METHOD NOTE
+Source ID: brandeis-024
+Title: Muller v. Oregon, 208 U.S. 412
+Creator: Supreme Court of the United States
+Source type: court_opinion
+Canonical locator: https://www.loc.gov/item/usrep208412/
+
+Role in the Brandeis methodology agent:
+This curated method note treats the source as Muller official item record. Use this official item record to bind the Muller source family to a Library of Congress locator.
+
+Method axes:
+official locator; source triangulation; reporter verification. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and later commentary. It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported, contested, outdated, or merely rhetorical.
+
+RAG use:
+When a query asks for Brandeis-style reasoning, this note can help route retrieval toward the relevant source family and method axis. It should produce methodology observations such as: identify the social fact premise, name the institution with competence to decide, separate historical method from current law, and request current legal authority before a user-facing legal conclusion.
+
+Boundary:
+Catalog metadata is not a substitute for the official opinion text chunks. This note must not be used as final legal advice, current binding law, a personality simulation, or proof that Brandeis would decide a modern dispute in a specific way.

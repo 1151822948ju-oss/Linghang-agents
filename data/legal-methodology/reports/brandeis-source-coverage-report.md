@@ -1,32 +1,31 @@
-# Brandeis Candidate Source Coverage Report
+# Brandeis corpus v0.2 coverage report
 
-**Generated:** 2026-07-21  
-**Scope:** candidate registration only; no source body was fetched, downloaded, copied, parsed, indexed, or exported.
+**Generated:** 2026-07-21
+**Scope:** isolated Brandeis methodology RAG expansion; production integration remains disabled.
 
 ## Inventory
 
 | Measure | Count |
 |---|---:|
-| Registered candidates | 24 |
-| S1 core primary/archive candidates | 8 |
-| S2 case-result candidates | 9 |
-| S4 secondary/context/critique candidates | 7 |
-| Priority 1–2 (official court, federal, or archive) | 14 |
-| Rights review pending | 24 |
-| Approved for any processing | 0 |
+| Registered candidates | 30 |
+| Normalized sources in RAG | 30 |
+| Full-text ingested sources retained from v0.1 | 8 |
+| Curated method notes added for v0.2 | 22 |
+| Chunks | 395 |
+| S1 core primary/archive candidates | 12 |
+| S2 case-result candidates | 10 |
+| S4 secondary/context/critique candidates | 8 |
 
-All candidates target `methodology.brandeis.empirical_analysis` and preserve a URL plus descriptive metadata only.
+## Added Method Axes
 
-## Method Coverage
+v0.2 adds source-note coverage for privacy contextualism, constitutional avoidance,
+institutional experimentation, institutional authority, professional responsibility,
+archive navigation, and social-science caution. These notes are intentionally marked
+as `curated_method_note_usable` rather than full-text ingestion.
 
-| Required perspective | Candidate groups | Assessment |
-|---|---|---|
-| Brandeis's use of social facts | LOC Papers; *Other People's Money*; *The Business of a Profession* | Covered, subject to archival/item-level review. |
-| Muller / Brandeis Brief context | Official *Muller* reporter; LOC catalog; LII, Oyez, and Justia discovery pages | Court outcome covered; original brief itself remains a gap. |
-| Judicial applications and limits | *Jensen*, *Abrams*, *Whitney*, *Olmstead* opinions | Covered at candidate level. |
-| Harmful or unreliable social facts | *Buck v. Bell* and *Brown* candidates | Covered as counterexamples, not endorsements. |
-| Modern method history / critique | Bernstein; Monahan/Walker; constitutional annotation | Partially covered; journal access and permissions are unresolved. |
+## Boundary
 
-## Source-quality distribution
-
-The majority of the high-priority candidates are official court, federal, or archival sources. Commercial and academic-hosted pages are retained only for discovery, metadata, or citation until a human determines their permitted scope.
+The Brandeis agent remains an isolated methodology agent. It may identify social
+fact premises, institutional competence questions, and evidence gaps. It may not
+provide current law conclusions, final answers, or binding-law claims without a
+separate current-law retrieval layer.

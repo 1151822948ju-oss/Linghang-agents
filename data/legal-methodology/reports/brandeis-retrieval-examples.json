@@ -1,65 +1,610 @@
-[
-  {
-    "query": "social economic evidence factual premise",
-    "expert_id": "brandeis",
-    "lexical_score": 5.185310474909433,
-    "vector_score": 0.5483870967741935,
-    "fusion_score": 5.733697571683626,
-    "rerank_score": 5.733697571683626,
-    "rank": 1,
-    "chunk_id": "brandeis-015-s64-c3",
-    "parent_chunk_id": "brandeis-015-s64",
-    "source_id": "brandeis-015",
-    "locator": {
-      "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
-      "section": "64",
-      "paragraph": 64,
-      "retrieved_at": "2026-07-21T09:33:51.397378+00:00"
+{
+  "corpus_version": "brandeis-corpus-v0.2",
+  "examples": [
+    {
+      "query": "empirical evidence economic facts affected workers public policy premise register",
+      "query_id": "q1-empirical-premise-register",
+      "top_treatment_results": [
+        {
+          "chunk_id": "brandeis-027-s1-c1",
+          "expert_id": "brandeis",
+          "fusion_score": 0.92714794,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 1.0,
+          "locator": {
+            "canonical_url": "https://supreme.justia.com/cases/federal/us/285/262/",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T18:15:00+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-027-s1",
+          "provisional_rule_applied": true,
+          "query": "empirical evidence economic facts affected workers public policy premise register",
+          "rank": 1,
+          "rerank_score": 0.92714794,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "dd7d15940f05",
+          "semantic_dense_score": 0.8381065237741195,
+          "source_id": "brandeis-027",
+          "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-027 Title New State Ice Co v Liebmann Creator Supreme Court of the United States Source type court opinion Canonical locator https supreme justia com cases federal us 285 262 Role in the Brandeis methodology agent This curated method note treats the source as policy experimentation dissent Use this source to retrieve the laboratories-of-democracy axis and the value of local experimentation Method axes institutional experimentation federalism economic regulation The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary The dissent is historical methodology support not a present instruction to prefer regulation This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
+        },
+        {
+          "chunk_id": "brandeis-004-s1-c1",
+          "expert_id": "brandeis",
+          "fusion_score": 0.77063121,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.7140706851178223,
+          "locator": {
+            "canonical_url": "https://supreme.justia.com/cases/federal/us/208/412/",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T18:15:00+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-004-s1",
+          "provisional_rule_applied": true,
+          "query": "empirical evidence economic facts affected workers public policy premise register",
+          "rank": 2,
+          "rerank_score": 0.77063121,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "dd7d15940f05",
+          "semantic_dense_score": 0.8397607483746669,
+          "source_id": "brandeis-004",
+          "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-004 Title Muller v Oregon Creator Supreme Court of the United States Source type court opinion Canonical locator https supreme justia com cases federal us 208 412 Role in the Brandeis methodology agent This curated method note treats the source as Muller alternate opinion page Use this page to triangulate the official Muller opinion and the acceptance of social and legislative facts Method axes empirical premise labor context constitutional fact The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary It repeats the case result and should not be treated as the original Brandeis brief This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
+        },
+        {
+          "chunk_id": "brandeis-020-s1-c1",
+          "expert_id": "brandeis",
+          "fusion_score": 0.76096486,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.7059190820626827,
+          "locator": {
+            "canonical_url": "https://www.jstor.org/stable/1289323",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T18:15:00+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-020-s1",
+          "provisional_rule_applied": true,
+          "query": "empirical evidence economic facts affected workers public policy premise register",
+          "rank": 3,
+          "rerank_score": 0.76096486,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "dd7d15940f05",
+          "semantic_dense_score": 0.8282430248853763,
+          "source_id": "brandeis-020",
+          "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-020 Title Social Science in Law A Psychological Perspective Creator Laurens Walker and John Monahan Source type scholarly analysis Canonical locator https www jstor org stable 1289323 Role in the Brandeis methodology agent This curated method note treats the source as social science in law critique Use this candidate to surface the risk that social science evidence can be overclaimed in litigation Method axes method limits expert evidence epistemic caution The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary It is a critique locator not an endorsement of any particular empirical conclusion This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
+        },
+        {
+          "chunk_id": "brandeis-005-s1-c1",
+          "expert_id": "brandeis",
+          "fusion_score": 0.75971836,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.6995612154221841,
+          "locator": {
+            "canonical_url": "https://www.oyez.org/cases/1900-1940/208us412",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T18:15:00+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-005-s1",
+          "provisional_rule_applied": true,
+          "query": "empirical evidence economic facts affected workers public policy premise register",
+          "rank": 4,
+          "rerank_score": 0.75971836,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "dd7d15940f05",
+          "semantic_dense_score": 0.8332437546853763,
+          "source_id": "brandeis-005",
+          "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-005 Title Muller v Oregon Creator Oyez Source type archive record Canonical locator https www oyez org cases 1900-1940 208us412 Role in the Brandeis methodology agent This curated method note treats the source as Muller case summary Use this page to orient the issue posture before retrieving official reporter chunks Method axes issue posture affected group police-power frame The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary It is a case summary not evidence that the social science material itself was reliable This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
+        },
+        {
+          "chunk_id": "brandeis-030-s1-c1",
+          "expert_id": "brandeis",
+          "fusion_score": 0.73108466,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.6512884688596239,
+          "locator": {
+            "canonical_url": "https://law.louisville.edu/lawlibrary/special-collections/louis-d-brandeis-collection/writings-louis-d-brandeis/business-profession",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T18:15:00+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-030-s1",
+          "provisional_rule_applied": true,
+          "query": "empirical evidence economic facts affected workers public policy premise register",
+          "rank": 5,
+          "rerank_score": 0.73108466,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "dd7d15940f05",
+          "semantic_dense_score": 0.8286133404650823,
+          "source_id": "brandeis-030",
+          "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-030 Title Business--A Profession Creator Louis D Brandeis Source type book context Canonical locator https law louisville edu lawlibrary special-collections louis-d-brandeis-collection writings-louis-d-brandeis business-profession Role in the Brandeis methodology agent This curated method note treats the source as professional responsibility writings Use this source to retrieve Brandeis's view that legal and business expertise carries public obligations Method axes professional duty public service anti-monopoly reform The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary It supplies method vocabulary not an enforceable professional conduct rule This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
+        }
+      ]
     },
-    "retrieval_run_id": "47c1e29cc085",
-    "index_version": "shared-rag-v1-bm25-chargram",
-    "text": "establish over-the-counter home markets for their bonds and would be greatly aided in this by the supervision now being exercised by some state commissions over the issue of securities by such corporations Such corporations would gain thereby not only in freedom from banker-control and exactions but in the winning of valuable local support The investor's money would be followed by his sym- pathy In things economic as well as in things political wisdom and safety lie in direct appeals to the people The Pennsylvania Raiboad now relies largely upon its stockholders for new capital But a 132 OTHER PEOPLE'S MONEY corporation with its long-continued success and reputation for stability should have much wider financial support and should eliminate the banker altogether With the 2 700 stations on its system the Pennsylvania could with a slight expense create nearly as many avenues through which money would be obtainable to meet its growing needs"
-  },
-  {
-    "query": "social economic evidence factual premise",
-    "expert_id": "brandeis",
-    "lexical_score": 5.204161140813061,
-    "vector_score": 0.4594594594594595,
-    "fusion_score": 5.6636206002725205,
-    "rerank_score": 5.6636206002725205,
-    "rank": 2,
-    "chunk_id": "brandeis-010-s2-c20",
-    "parent_chunk_id": "brandeis-010-s2",
-    "source_id": "brandeis-010",
-    "locator": {
-      "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
-      "section": "2",
-      "paragraph": 2,
-      "retrieved_at": "2026-07-21T09:33:51.374782+00:00"
+    {
+      "query": "privacy changing technology wiretap telephone right to be let alone analogy",
+      "query_id": "q2-privacy-technology-analogy",
+      "top_treatment_results": [
+        {
+          "chunk_id": "brandeis-010-s2-c4",
+          "expert_id": "brandeis",
+          "fusion_score": 0.88151917,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 1.0,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
+            "paragraph": 2,
+            "retrieved_at": "2026-07-21T09:32:54.536642+00:00",
+            "section": "2"
+          },
+          "parent_chunk_id": "brandeis-010-s2",
+          "provisional_rule_applied": true,
+          "query": "privacy changing technology wiretap telephone right to be let alone analogy",
+          "rank": 1,
+          "rerank_score": 0.88151917,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "fb0b0e46e4a0",
+          "semantic_dense_score": 0.7367092746043875,
+          "source_id": "brandeis-010",
+          "text": "Amendments It is not necessary that the act complained of be strictly a search or seizure if its effect be to compel a man to fur- nish the evidence to convict himself of crime and the act be one of governmental agency See Village of Euclid v Ambler Realty Co 272 U S 365 These principles apply to all invasions on the priva- cies of life No exact definition of this term has been found but obviously it is a comprehensive term and surely includes the right to be let alone The right to the exclusive enjoyment of a telephone free of interference from anybody is a right of privacy No government agent has a right to interpose an earpiece upon it any more than he has a right to raise the curtain and peek through another's window If two persons are OLMSTEAD v UNITED STATES 438 Argument for Petitioners conversing in a room of one of them an intrusion therein by a government agent secretly is an intrusion upon their right of privacy Is it any the less so if they are in sep- arate rooms connected by a telephone and some interloper listens in by means of tapping the wire Such con- duct constitutes an invasion of the privacies of life and when done by a government agent falls within the con- demnation of the Boyd case and evidence thereby se- cured is inadmissible for the purpose of securing a convic- tion in a criminal case Mr Frank R Jeffery for petitioner in No 533 and some of the petitioners in No 532 This Court has held that the Fourth and Fifth Amend- ments were inspired by the same abuses preceding the adoption of the Constitution and they must be liberally construed in favor of the citizen and"
+        },
+        {
+          "chunk_id": "brandeis-010-s2-c16",
+          "expert_id": "brandeis",
+          "fusion_score": 0.55076743,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.4599588657048923,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
+            "paragraph": 2,
+            "retrieved_at": "2026-07-21T09:32:54.536642+00:00",
+            "section": "2"
+          },
+          "parent_chunk_id": "brandeis-010-s2",
+          "provisional_rule_applied": true,
+          "query": "privacy changing technology wiretap telephone right to be let alone analogy",
+          "rank": 2,
+          "rerank_score": 0.55076743,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "fb0b0e46e4a0",
+          "semantic_dense_score": 0.6617556691673437,
+          "source_id": "brandeis-010",
+          "text": "This Court has frequently said that the Fourth and Fifth Amendments should be construed liberally but it is submitted that by no liberality of construction can a conversation passing over a telephone wire become a house no more can it become a person a paper or an effect Effects is the least definite of the four words This Court has said of effects that-- when the word is used alone or simpliciter it means all kinds of personal estate But if there be some word used with it restraining its meaning then it is gov- erned by that or means something ejusdem generis Planters Bank v Sharp 6 How 301 321 Giving to the word its literal import the sense in which it is generally understood its natural significance taken in connection with the context in which it appears it does not seem possible to include within its meaning anything other than tangible personal property or to extend it to include a telephone conversation or any intangible right of privacy of the parties with respect to such conversation Petitioners are urging the extension of the Fourth Amendment into a new field the limits of which are difficult to define If evidence obtained by tapping tele- phone wires at points not in private dwellings is excluded on constitutional grounds on the same principle would not all manner of evidence gathered by ruse or entrap- ment have to be excluded Suppose an officer obtains access to a telephone on a party line and listens to in- criminating conversations of other parties having tele- phones on the line suppose that instead of tapping a wire he goes to the telephone exchange and wih or without permission of the operator plugs in on a private OCTOBER TERM 1927 Argument for Telephone Companies 277 U"
+        },
+        {
+          "chunk_id": "brandeis-010-s2-c9",
+          "expert_id": "brandeis",
+          "fusion_score": 0.52426683,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.3884426356444951,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
+            "paragraph": 2,
+            "retrieved_at": "2026-07-21T09:32:54.536642+00:00",
+            "section": "2"
+          },
+          "parent_chunk_id": "brandeis-010-s2",
+          "provisional_rule_applied": true,
+          "query": "privacy changing technology wiretap telephone right to be let alone analogy",
+          "rank": 3,
+          "rerank_score": 0.52426683,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "fb0b0e46e4a0",
+          "semantic_dense_score": 0.6902741774107324,
+          "source_id": "brandeis-010",
+          "text": "v UNITED STATES 438 Argument for Petitioners tion of government agents in seeking and obtaining evi- dence against those suspected of crime by means of tap- ping private telephone lines the door is opened wide for the great mass of citizens using the telephone for lawful purposes to have their private and confidential communi- cations relating to business and family subjected to the scrutiny of government agents Such a system of espion- age would become deplorable and unbearable It would deprive the citizenship of the country of the personal se- curity and the enjoyment of the privacies of life guaran- teed by the Constitution and subject them to an espion- age unequalled by the conditions prevailing under the King's officers prior to the Revolution Messrs Arthur E Griffin George F Vanderveer and Samuei B Bassett on a brief for petitioners in No 532 The right to use the telephone and the right of privacy in its enjoyment are property rights which the courts have repeatedly upheld It was precisely this right of privacy or secrecy in business matters which this Court protected in the Boyd case The same was true in Weeks v United States 232 U S 383 where the article involved was a canceled lottery ticket having no pecuniary value what- ever and which had been seized by government agents solely for evidential purposes In both of these cases this Court said that each of these Amendments threw much light upon the other because they were designed to remedy the same abuses And it has always been held that any search and seizure was unreasonable under the provisions of the Fourth Amendment which had for its purpose the compulsory extortion of evidence no matter what the form of the evidence to be used in violation of the Fifth"
+        },
+        {
+          "chunk_id": "brandeis-010-s2-c10",
+          "expert_id": "brandeis",
+          "fusion_score": 0.52236996,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.4991432772128125,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
+            "paragraph": 2,
+            "retrieved_at": "2026-07-21T09:32:54.536642+00:00",
+            "section": "2"
+          },
+          "parent_chunk_id": "brandeis-010-s2",
+          "provisional_rule_applied": true,
+          "query": "privacy changing technology wiretap telephone right to be let alone analogy",
+          "rank": 4,
+          "rerank_score": 0.52236996,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "fb0b0e46e4a0",
+          "semantic_dense_score": 0.5507581295175745,
+          "source_id": "brandeis-010",
+          "text": "Amendment In the Gouled case it was held immaterial whether the seizure of a man's papers was accompanied by force or threat of force or whether it was accomplished by stealth OCTOBER TERM 1927 Argument for Petitioners 277 U S Ex parte Jackson condemned the bare inspection of letters in the mail entirely without reference to the ques- tion whether the owner was thereby deprived of his papers or not It was the violation of their privacy that was obnoxious to the law See Cooley Const Lim 7th ed p 424 Ex parte Brown 7 Mo App 484 Silver- thorne Lumber Co v United States 251 U S 385 None of these decisions can be reconciled with the narrow in- terpretation which the Solicitor General would place upon these Amendments It is doubtless true that a message transmitted by telephone is in no sense a paper But it is also true that privacy is as essential to the conduct of business by tele- phone or telegraph as by mail and the courts have always been as ready to protect privacy in the one case as in the other The Constitution was not written for a day or a year nor can it be re-written to meet every changing cir- cumstance of our lives For this reason Constitutions deal with principles The Government suggests that the case can not be dis- tinguished from a case where a federal officer on a public street overhears conversations within a citizen's private residence or where a federal officer joins a band of con- spirators and listens from day to day tp conversations in their homes and elsewhere But it seems to us that both these cases are clearly distinguishable from the case at bar on the precise basis that in neither of them was"
+        },
+        {
+          "chunk_id": "brandeis-010-s2-c7",
+          "expert_id": "brandeis",
+          "fusion_score": 0.51746398,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.2853277878713561,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
+            "paragraph": 2,
+            "retrieved_at": "2026-07-21T09:32:54.536642+00:00",
+            "section": "2"
+          },
+          "parent_chunk_id": "brandeis-010-s2",
+          "provisional_rule_applied": true,
+          "query": "privacy changing technology wiretap telephone right to be let alone analogy",
+          "rank": 5,
+          "rerank_score": 0.51746398,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "fb0b0e46e4a0",
+          "semantic_dense_score": 0.8011859873682392,
+          "source_id": "brandeis-010",
+          "text": "as if the defendants had been required to produce in court private messages sent by letter of exactly the same import as the messages sent by phone The result is to compel the defendants to become the un- willing source of evidence to convict them of crime which this Court in the Boyd case held to be a violation of the defendants' right under the Fifth Amendment It would indeed be difficult to attempt to enumerate all of those things coming within the phrase the priva- cies of life but it would be equally difficult to suggest any more sacred or any greater privacy of life under present conditions than that of using a private telephone line for transmitting private and confidential communica- tions to one's family and business associates What greater invasion of this privacy of life could be contem- plated than to have one's private and confidential com- munications intercepted and overheard by promiscuous government agents by means of secretly tapping one's telephone The telephone as a means of communication was not known to the world at the time of Lord Camden's judgment or at the time of the adoption of the Fourth and Fifth Amendments or even at the time of the deci- sion of this Court in the Boyd case The only means of communication at that time was by letter and the right to transmit a secret message in a letter without having it intercepted and read by government agents was de- OCTOBER TERM 1927 Argument for Petitioners 277 U S clared by this Court in no uncertain language in the case of Ex parte Jackson 96 U S 727 It is not the paper which is protected by the constitu- tional inhibitions but it is the message contained in the letter In the same"
+        }
+      ]
     },
-    "retrieval_run_id": "47c1e29cc085",
-    "index_version": "shared-rag-v1-bm25-chargram",
-    "text": "The telephone has become part and parcel of the social and business intercourse of the people of the United States and the telephone system offers a means of espio- nage compared to which general warrants and writs of assistance were the puniest instruments of tyranny and oppression The telephone companies deplore the use of their facili- ties in furtherance of any criminal or wrongful enterprise But it was not solicitude for law breakers that caused the people of the United States to ordain the Fourth and OLMSTEAD v UNITED STATES 438 Opinion of the Court Fifth Amendments as part of the Constitution Crimi- nals will not escape detection and conviction merely be- cause evidence obtained by tapping wires of a public tele- phone system is inadmissible if it should be so held but in any event it is better that a few criminals escape than that the privacies of life of all the people be exposed to the agents of the Government who will act at their own discretion the honest and the dishonest unauthorized and unrestrained by the courts Legislation making wire tapping a crime will not suffice if the courts nevertheless hold the evidence to be lawful Writs of assistance might have been abolished by statute but the people were wise to abolish them by the Bill of Rights MR GumF JUSTICE TAFT delivered the opinion of the Court These cases are here by certiorari from the Circuit Court of Appeals for the Ninth Circuit 19 F 2d 842 and 850 The petition in No 493 was filed August 30 1927 in Nos 532 and 533 September 9 1927 They were granted with the distinct limitation that the hear- ing should be confined to the single question whether the use of evidence of private telephone conversations be- tween"
-  },
-  {
-    "query": "social economic evidence factual premise",
-    "expert_id": "brandeis",
-    "lexical_score": 4.504236770964322,
-    "vector_score": 0.6071428571428571,
-    "fusion_score": 5.111379628107179,
-    "rerank_score": 5.111379628107179,
-    "rank": 3,
-    "chunk_id": "brandeis-015-s29-c3",
-    "parent_chunk_id": "brandeis-015-s29",
-    "source_id": "brandeis-015",
-    "locator": {
-      "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
-      "section": "29",
-      "paragraph": 29,
-      "retrieved_at": "2026-07-21T09:33:51.397378+00:00"
+    {
+      "query": "social science evidence education segregation psychological harm method limits",
+      "query_id": "q3-social-science-evidence-limits",
+      "top_treatment_results": [
+        {
+          "chunk_id": "brandeis-023-s1-c1",
+          "expert_id": "brandeis",
+          "fusion_score": 0.82610802,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 1.0,
+          "locator": {
+            "canonical_url": "https://www.law.cornell.edu/constitution-conan/amendment-14/section-1/brown-v-board-of-education",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T18:15:00+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-023-s1",
+          "provisional_rule_applied": true,
+          "query": "social science evidence education segregation psychological harm method limits",
+          "rank": 1,
+          "rerank_score": 0.82610802,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "57d2aee61bbc",
+          "semantic_dense_score": 0.6135733798422093,
+          "source_id": "brandeis-023",
+          "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-023 Title Brown v Board of Education and Social Science Evidence Creator Congressional Research Service Source type scholarly analysis Canonical locator https www law cornell edu constitution-conan amendment-14 section-1 brown-v-board-of-education Role in the Brandeis methodology agent This curated method note treats the source as Brown social science annotation Use this constitutional annotation to compare Brandeis-style social fact reasoning with later social science evidence Method axes social science evidence education harm methodological analogy The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary Brown is not Brandeis-authored and must be framed as a later comparison not his method itself This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
+        },
+        {
+          "chunk_id": "brandeis-012-s1-c15",
+          "expert_id": "brandeis",
+          "fusion_score": 0.82122129,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.9194697972030152,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T09:32:54.912542+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-012-s1",
+          "provisional_rule_applied": true,
+          "query": "social science evidence education segregation psychological harm method limits",
+          "rank": 2,
+          "rerank_score": 0.82122129,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "57d2aee61bbc",
+          "semantic_dense_score": 0.7011397874205919,
+          "source_id": "brandeis-012",
+          "text": "law therefore has a tendency to re- tard the educational and mental development of negro children and to deprive them of some of the benefits they would receive in a racial ly integrated school system 10 Whatever may have been the extent of psychological knowledge at the time of Plessy v Ferguson this finding is amply supported by modern authority 1 Any lan- 0 oA similar finding was made in the Delaware case I conclude from the testimony that in our Delaware society State-imposed segregation in education itself results in the Negro children as a class receiving' educational opportunities which are substantially inferior to those available to white children otherwise similarly situated 87 A 2d 862 865 11 K B Clark Effect of Prejudice and Discrimination on Personal- ity Development Midcentury White House Conference on Children and Youth 1950 Witmer and Kotinsky Personality in the Making 1952 c VI Deutscher and Chein The Psychological Effects of Enforced Segregation A Survey of Social Science Opinion 26 J Psychol 259 1948 Chein What are the Psychological Effects of 494 BROWN v BOARD OF EDUCATION 483 Opinion of the Court guage in Ple88y v Ferguon contrary to this finding is rejected We conclude that in the field of public education the doctrine of separate but equal has no place Separate educational facilities are inherently unequal Therefore we hold that the plaintiffs and others similarly situated for whom the actions have been brought are by reason of the segregation complained of deprived of the equal protection of the laws guaranteed by the Fourteenth Amendment rhis disposition makes unnecessary any discussion whether such segregation also violates the Due Process Clause of the Fourteenth Amendment 12 Because these are class actions because of the wide applicability of this decision and because of the great variety of"
+        },
+        {
+          "chunk_id": "brandeis-020-s1-c1",
+          "expert_id": "brandeis",
+          "fusion_score": 0.79193646,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.9694789350263674,
+          "locator": {
+            "canonical_url": "https://www.jstor.org/stable/1289323",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T18:15:00+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-020-s1",
+          "provisional_rule_applied": true,
+          "query": "social science evidence education segregation psychological harm method limits",
+          "rank": 3,
+          "rerank_score": 0.79193646,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "57d2aee61bbc",
+          "semantic_dense_score": 0.5749401047785191,
+          "source_id": "brandeis-020",
+          "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-020 Title Social Science in Law A Psychological Perspective Creator Laurens Walker and John Monahan Source type scholarly analysis Canonical locator https www jstor org stable 1289323 Role in the Brandeis methodology agent This curated method note treats the source as social science in law critique Use this candidate to surface the risk that social science evidence can be overclaimed in litigation Method axes method limits expert evidence epistemic caution The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary It is a critique locator not an endorsement of any particular empirical conclusion This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
+        },
+        {
+          "chunk_id": "brandeis-019-s1-c1",
+          "expert_id": "brandeis",
+          "fusion_score": 0.57246323,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.5751995660491216,
+          "locator": {
+            "canonical_url": "https://www.jstor.org/stable/1228527",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T18:15:00+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-019-s1",
+          "provisional_rule_applied": true,
+          "query": "social science evidence education segregation psychological harm method limits",
+          "rank": 4,
+          "rerank_score": 0.57246323,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "57d2aee61bbc",
+          "semantic_dense_score": 0.5691188222602801,
+          "source_id": "brandeis-019",
+          "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-019 Title The Brandeis Brief A Legal and Social Science Perspective Creator John Monahan and Laurens Walker Source type scholarly analysis Canonical locator https www jstor org stable 1228527 Role in the Brandeis methodology agent This curated method note treats the source as Brandeis brief social science perspective Use this secondary candidate to test whether legal advocacy borrowed social science responsibly Method axes evidence reliability social science in law adversarial testing The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary It is not approved for full-text processing and cannot independently support findings This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
+        },
+        {
+          "chunk_id": "brandeis-005-s1-c1",
+          "expert_id": "brandeis",
+          "fusion_score": 0.50047865,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.45119716879734495,
+          "locator": {
+            "canonical_url": "https://www.oyez.org/cases/1900-1940/208us412",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T18:15:00+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-005-s1",
+          "provisional_rule_applied": true,
+          "query": "social science evidence education segregation psychological harm method limits",
+          "rank": 5,
+          "rerank_score": 0.50047865,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "57d2aee61bbc",
+          "semantic_dense_score": 0.5607115632315451,
+          "source_id": "brandeis-005",
+          "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-005 Title Muller v Oregon Creator Oyez Source type archive record Canonical locator https www oyez org cases 1900-1940 208us412 Role in the Brandeis methodology agent This curated method note treats the source as Muller case summary Use this page to orient the issue posture before retrieving official reporter chunks Method axes issue posture affected group police-power frame The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary It is a case summary not evidence that the social science material itself was reliable This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
+        }
+      ]
     },
-    "retrieval_run_id": "47c1e29cc085",
-    "index_version": "shared-rag-v1-bm25-chargram",
-    "text": "a large part of our professional men have some- thing to sell to or must buy something from the great corporations to which the control or influence of the money lords extends directly or from or to affiliated interests Sometimes it is merchandise sometimes it is service sometimes 50 OTHER PEOPLE'S MONEY they have nothing either to buy or to sell but desire political or social advancement Some- times they want merely peace Experience shows that it is not healthy to buck against a locomo- We and Business is business Here and there you will find a hero red- blooded and courageous loving manhood more than wealth place or security who dared to fight for independence and won Here and there you may find the mart T who resisted in silence and suffered with resignation But America which seeks the greatest good of the greatest number cannot be content with conditions that fit only the hero the martyr or the slave"
-  }
-]
+    {
+      "query": "state laboratory policy experimentation economic regulation federalism dissent",
+      "query_id": "q4-laboratories-policy-experiment",
+      "top_treatment_results": [
+        {
+          "chunk_id": "brandeis-027-s1-c1",
+          "expert_id": "brandeis",
+          "fusion_score": 0.55,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 1.0,
+          "locator": {
+            "canonical_url": "https://supreme.justia.com/cases/federal/us/285/262/",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T18:15:00+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-027-s1",
+          "provisional_rule_applied": true,
+          "query": "state laboratory policy experimentation economic regulation federalism dissent",
+          "rank": 1,
+          "rerank_score": 0.55,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "ceb1c3c53d16",
+          "semantic_dense_score": 0.0,
+          "source_id": "brandeis-027",
+          "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-027 Title New State Ice Co v Liebmann Creator Supreme Court of the United States Source type court opinion Canonical locator https supreme justia com cases federal us 285 262 Role in the Brandeis methodology agent This curated method note treats the source as policy experimentation dissent Use this source to retrieve the laboratories-of-democracy axis and the value of local experimentation Method axes institutional experimentation federalism economic regulation The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary The dissent is historical methodology support not a present instruction to prefer regulation This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
+        },
+        {
+          "chunk_id": "brandeis-015-s34-c4",
+          "expert_id": "brandeis",
+          "fusion_score": 0.36054425,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.1929614164899776,
+          "locator": {
+            "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
+            "paragraph": 34,
+            "retrieved_at": "2026-07-21T09:32:55.829595+00:00",
+            "section": "34"
+          },
+          "parent_chunk_id": "brandeis-015-s34",
+          "provisional_rule_applied": true,
+          "query": "state laboratory policy experimentation economic regulation federalism dissent",
+          "rank": 2,
+          "rerank_score": 0.36054425,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "ceb1c3c53d16",
+          "semantic_dense_score": 0.5653677196426483,
+          "source_id": "brandeis-015",
+          "text": "have adverted and others are not sufficient to warrant the State in taking the whole business of banking under its control On the contrary we are of opinion that it may go on from regulation to prohibition except upon such con- ditions as it may prescribe"
+        },
+        {
+          "chunk_id": "brandeis-003-s1-c1",
+          "expert_id": "brandeis",
+          "fusion_score": 0.31589886,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.17381409003203702,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep208/usrep208412/usrep208412.pdf",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T09:32:53.670562+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-003-s1",
+          "provisional_rule_applied": true,
+          "query": "state laboratory policy experimentation economic regulation federalism dissent",
+          "rank": 3,
+          "rerank_score": 0.31589886,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "ceb1c3c53d16",
+          "semantic_dense_score": 0.4895580229825663,
+          "source_id": "brandeis-003",
+          "text": "OCTOBER TERM 1907 Statement of the Case 208 U S v United States 164 U S 227 Insurance Company v Middle- port 124 U S 534 Sheldon on Subrogation 240 See also United States Fidelity Co v Kenyon 204 U S 349 356 357 The decree of the Circuit Court of Appeals is Afrmed MULLER PLAINTIF e IN ERROR v THE STATE OF OREGON ERROR TO THE SUPREME COURT OF THE STATE OF OREGON No 107 Argued January 15 1908 Decided February 24 1908 The peculiar value of a written constitution is that it places in unchanging form limitations upon legislative action questions relating to which are not settled by even a consensus of public opinion but when the extent of one of those limitations is affected by a question of fact which is debatable and debated a widespread and long continued belief concerning that fact is worthy of consideration This court takes judicial cognizance of all matters of general knowledge- such as the fact that woman's physical structure and the performance of maternal functions place her at a disadvantage which justifies a difference in legislation in regard to some of the burdens which rest upon her As healthy mothers are essential to vigorous offspring the physical well- being of woman is an object of public interest The regulation of her hours of labor falls within the police power of the State and a statute directed exclusively to such regulation does not conflict with the due process or equal protection clauses of the Fourteenth Amendment The right of a State to regulate the working hours of women rests on the police power and the right to preserve the health of the women of the State and is not affected by other laws of the State granting or denying to women"
+        },
+        {
+          "chunk_id": "brandeis-007-s3-c8",
+          "expert_id": "brandeis",
+          "fusion_score": 0.25674643,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.12314196853833177,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep239/usrep239033/usrep239033.pdf",
+            "paragraph": 3,
+            "retrieved_at": "2026-07-21T09:32:53.862265+00:00",
+            "section": "3"
+          },
+          "parent_chunk_id": "brandeis-007-s3",
+          "provisional_rule_applied": true,
+          "query": "state laboratory policy experimentation economic regulation federalism dissent",
+          "rank": 4,
+          "rerank_score": 0.25674643,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "ceb1c3c53d16",
+          "semantic_dense_score": 0.4200407702278322,
+          "source_id": "brandeis-007",
+          "text": "have no adequate remedy and hence we think that the case falls within the class in which if the unconstitutionality of the act is shown equitable relief may be had The question then is whether the act assailed is repug- nant to the Fourteenth Amendment Upon the allegations of the bill it must be assumed that the complainant a native of Austria has been admitted to the United States under the Federal law He was thus admitted with the privilege of entering and abiding in the United States and hence of entering and abiding in any State in the Union See Gegiow v Uhl Commissioner decided October 25 1915 ante p 3 Being lawfully an inhabitant of Arizona the complainant is entitled under the Four- teenth Amendment to the equal protection of its laws The description-'any person within its jurisdiction'-as it has frequently been held includes aliens These pro- visions said the court in Yick Wo v Hopkins 118 U S 356 369 referring to the due process and equal protection clauses of the Amendment are universal in their applica- tion to all persons within the territorial jurisdiction with- out regard to any differences of race of color or of na- tionality and the equal protection of the laws is a pledge of the protection of equal laws See also Wong Wing v United States 163 U S 228 242 United States v Wong Kim Ark 169 U S 649 695 The discrimination defined by the act does not pertain to the regulation or dis- tribution of the public domain or of the common prop- erty or resources of the people of the State the enjoy- ment of which may be limited to its citizens as against OCTOBER TERM 1915 Opinion of the Court 239 U S both aliens and"
+        },
+        {
+          "chunk_id": "brandeis-003-s1-c12",
+          "expert_id": "brandeis",
+          "fusion_score": 0.24127931,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.12352322084176713,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep208/usrep208412/usrep208412.pdf",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T09:32:53.670562+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-003-s1",
+          "provisional_rule_applied": true,
+          "query": "state laboratory policy experimentation economic regulation federalism dissent",
+          "rank": 5,
+          "rerank_score": 0.24127931,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "ceb1c3c53d16",
+          "semantic_dense_score": 0.3852034128172562,
+          "source_id": "brandeis-003",
+          "text": "is the peculiar value of a written constitution that it places in- unchanging forin limitations upon legislative action and thus gives a permanence and stability to popular government which otherwise would be lacking At the same time when a question of fact is debiated and debatable and the extent to of Glarus 1848 Federal Law 1877 art 2 1 1 Austria 1855 Acts 1897 art 96a 111 1-3 Holland 1889 art 5 11 Italy June 19 1902 art 7 Germany Laws 1891 Then follow extracts from over ninety reports of committees bureaus of statistics' commissioners of hygiene inspectors of factories both in this country and in Europe to the effect that long hours of labor aredangerous for women' primarily becaus' of their special physical organization The matter is discussed in these reports in different aspects but all agree as to th- Janger It would of course take too much space to give these reports in detail Following them are extracts from similar reports discussing the general benefits of short hours from an economic aspect of the question In many of these reports individual instances are given tending to support the general conclusion Perhaps the general scope and character of all these reports may be summed up in what an inspector for Hanover says The reasons for the reduction of the working day to ten hours- a the physical organization of women b her maternal functions c the rearing and education of the children d the maintenance of the home-are all so important and so far reaching that the need for such reduction need hardly- be discussed MULLER v OREGON 208 U S Opinion of the Court which a special constitutional limitation goes is affected by the truth in respect to that fact a widespread and long con- tinued belief concerning"
+        }
+      ]
+    },
+    {
+      "query": "constitutional avoidance judicial restraint standing advisory question Ashwander rules",
+      "query_id": "q5-constitutional-avoidance-restraint",
+      "top_treatment_results": [
+        {
+          "chunk_id": "brandeis-028-s1-c1",
+          "expert_id": "brandeis",
+          "fusion_score": 0.55,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 1.0,
+          "locator": {
+            "canonical_url": "https://supreme.justia.com/cases/federal/us/297/288/",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T18:15:00+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-028-s1",
+          "provisional_rule_applied": true,
+          "query": "constitutional avoidance judicial restraint standing advisory question Ashwander rules",
+          "rank": 1,
+          "rerank_score": 0.55,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "d1fbf673e23f",
+          "semantic_dense_score": 0.0,
+          "source_id": "brandeis-028",
+          "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-028 Title Ashwander v Tennessee Valley Authority Creator Supreme Court of the United States Source type court opinion Canonical locator https supreme justia com cases federal us 297 288 Role in the Brandeis methodology agent This curated method note treats the source as constitutional avoidance concurrence Use this source to retrieve judicial restraint standing ripeness and avoidance method Method axes institutional restraint constitutional avoidance procedural gatekeeping The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary Avoidance is a method frame and not a merits answer to the user's legal problem This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
+        },
+        {
+          "chunk_id": "brandeis-009-s3-c3",
+          "expert_id": "brandeis",
+          "fusion_score": 0.51114787,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.4464375561426916,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep274/usrep274200/usrep274200.pdf",
+            "paragraph": 3,
+            "retrieved_at": "2026-07-21T09:32:54.358701+00:00",
+            "section": "3"
+          },
+          "parent_chunk_id": "brandeis-009-s3",
+          "provisional_rule_applied": true,
+          "query": "constitutional avoidance judicial restraint standing advisory question Ashwander rules",
+          "rank": 2,
+          "rerank_score": 0.51114787,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "d1fbf673e23f",
+          "semantic_dense_score": 0.5902382458015126,
+          "source_id": "brandeis-009",
+          "text": "to everyone with life is protected by the provision in question The operation of salpingectomy clearly comes within the definition It is a surgical operation consisting of the opening of the abdominal cavity and the cutting of the Fallopian tubes with the result that sterility is produced It is true the Act of Assembly does provide for a hearing before the ster- ilization operation can be performed and that that hearing may be in a court of law in case of appeal but this fact standing alone does not meet the constitutional require- ment of due process of law In determining whether the constitutional requirement has been observed we must look to the substance rather than the form of the law Chicago R Co v Chicago' 166 U S 226-' Simmons v Craft 182 U S 427 for form of the procedure cannot convert the process used into due process of law if the result is to illegally deprive a citizen of some constitutional right Chicago R Co v Chicago supra Neither can the State make a proceeding due process of law by declaring it to be such If this were not so there could be no restraint on the power of the legis- lature Murry v Hoboken L I Co 18 How 272 OCTOBER TERM 1926 Argument for Plaintiff in Error 274 U S Hurtado v California 110 U S 516 The test of due process of law is that the proceedings shall be legal pre- serving the liberty of the citizen The inherent right of mankind to go through life without mutilation of organs of generation needs no constitutional declaration The Act denies to the plaintiff and other inmates of the state colony for epileptics and feeble minded the equal protection of the laws guaranteed by the Fourteenth"
+        },
+        {
+          "chunk_id": "brandeis-009-s3-c2",
+          "expert_id": "brandeis",
+          "fusion_score": 0.47715983,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.383534434537591,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep274/usrep274200/usrep274200.pdf",
+            "paragraph": 3,
+            "retrieved_at": "2026-07-21T09:32:54.358701+00:00",
+            "section": "3"
+          },
+          "parent_chunk_id": "brandeis-009-s3",
+          "provisional_rule_applied": true,
+          "query": "constitutional avoidance judicial restraint standing advisory question Ashwander rules",
+          "rank": 3,
+          "rerank_score": 0.47715983,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "d1fbf673e23f",
+          "semantic_dense_score": 0.5915908600174873,
+          "source_id": "brandeis-009",
+          "text": "true the Act of Assembly does provide for a hearing before the ster- ilization operation can be performed and that that hearing may be in a court of law in case of appeal but this fact standing alone does not meet the constitutional require- ment of due process of law In determining whether the constitutional requirement has been observed we must look to the substance rather than the form of the law Chicago R Co v Chicago 166 U S 226-'Simmons v Craft 182 U S 427 for form of the procedure cannot convert the process used into due process of law if the result is to illegally deprive a citizen of some constitutional right Chicago R Co v Chicago supra Neither can the State make a proceeding due process of law by declaring it to be such If this were not so there could be no restraint on the power of the legis- lature Murry v Hoboken L I Co 18 How 272 BUCK v BELL 201 200 Argument for Plaintiff in Error ing the Superintendent of the State Colony of Epileptics and Feeble Minded to perform the operation of salpingec- tomy on Carrie Buck the plaintiff in error Mr I P Whitehead for plaintiff in error The plaintiff in error contends that the operation of salpingectomy as provided for in the Act of Assembly is illegal in that it violates her constitutional right of bodily integrity and is therefore repugnant to the due process of law clause of the Fourteenth Amendment In Munn v Illinois 94 U S 143 this Court in defining the meaning of deprivation of life said The inhibition against its deprivation extends to all those limbs and faculties by which life is enjoyed The deprivation not only of life but whatever God has given"
+        },
+        {
+          "chunk_id": "brandeis-003-s1-c10",
+          "expert_id": "brandeis",
+          "fusion_score": 0.38608268,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.25840316694802246,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep208/usrep208412/usrep208412.pdf",
+            "paragraph": 1,
+            "retrieved_at": "2026-07-21T09:32:53.670562+00:00",
+            "section": "1"
+          },
+          "parent_chunk_id": "brandeis-003-s1",
+          "provisional_rule_applied": true,
+          "query": "constitutional avoidance judicial restraint standing advisory question Ashwander rules",
+          "rank": 4,
+          "rerank_score": 0.38608268,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "d1fbf673e23f",
+          "semantic_dense_score": 0.542135423859672,
+          "source_id": "brandeis-003",
+          "text": "State but an unreasonable unnecessary and arbitrary interference with the right' and liberty of the individual to contract in relation to his'labor and as such was in conflict with and void under the Federal ConStitution That decision is invoked by plaintiff in error as decisive of the question before us But this assumes that the difference be- tween the sexes does not justify a different rule respecting a restriction of the hours of labor In patent cases counsel are apt to open the argument with a discussion of the state of the art It may not be amiss in the present case before examining the constitutional question to notice the course of legislation as well as expressions of opin- ion from other than judicial sources In the brief filed by Mr Louis D Brandeis for the defendant in error is a very copious collection of all these matters an epitome of which is found in the margin The following legislation of the States impose restrictions in some form or another upon the hours of labor that may be required of women Massa- chusetts chap 221 1874 Rev Laws 1902 chap 106 24 Rhode Island 1885 Acts and Resolves 1902 chap 994 p 73 Louisiana 4 Act 43 p 55 Laws of 1886 Rev Laws 1904 vol 1 p 989 Connecticut 1887 Gen Stat revision 1902 j 4691 Main6 chap 139 1887 Rev Stat 1903 chap 40 48 p 401 New Hampshire 1887 Laws 1907 chap 94 p 95 Mary Iand chap 455 1888 Pub Gen Laws 1903 art 100 1 1 Virginia p 150 1889-1890 Code 1904 tit 51A chap 178A 3657b Pennsylyania No 26 p 30 1897 Laws 1905 No 226 p 352 New York Laws 1899 1 1 chap 560 p 752 Laws 1907 chap 507 77 subdiv"
+        },
+        {
+          "chunk_id": "brandeis-010-s2-c2",
+          "expert_id": "brandeis",
+          "fusion_score": 0.31484817,
+          "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+          "lexical_score": 0.2269534071087081,
+          "locator": {
+            "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
+            "paragraph": 2,
+            "retrieved_at": "2026-07-21T09:32:54.536642+00:00",
+            "section": "2"
+          },
+          "parent_chunk_id": "brandeis-010-s2",
+          "provisional_rule_applied": true,
+          "query": "constitutional avoidance judicial restraint standing advisory question Ashwander rules",
+          "rank": 5,
+          "rerank_score": 0.31484817,
+          "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+          "retrieval_run_id": "d1fbf673e23f",
+          "semantic_dense_score": 0.4222751087247406,
+          "source_id": "brandeis-010",
+          "text": "specific question does not deprive the Court of jurisdiction to decide other questions presented by the record P 466 6 The common law of evidence having prevailed in the State of Washington since a time antedating her transformation from a OLMSTEAD v UNITED STATES 438 Argument for Petitioners Territory to a State those rules apply in the trials of criminal cases in the federal courts sitting in that State P 466 7 Under the common law the admissibility of evidence is not af- fected by the fact of its having been obtained illegally P 467 8 The rule excluding from the federal courts evidence of crime pro- cured by government officers by methods forbidden by the Fourth and Fifth Amendments is an exception to the common law rule Id 9 Without the sanction of an Act of Congress federal courts have no discretion to exclude evidence the admission of which is not uncon- stitutional because it was unethically procured P 468 10 The statute of Washington adopted in 1909 making the inter- ception of telephone messages a misdemeanor cannot affect the rules of evidence applicable in federal courts in criminal cases Id 19 F 2d 842 848 850 affirmed CERTIORARI 276 U S 609 to judgments of the Circuit Court of Appeals affirming convictions of conspiracy to violate the Prohibition Act See 5 F 2d 712 7 F 2d 756 760 The order granting certiorari confined the hearing to the question whether the use in evidence of private telephone conversations intercepted by means of wire tapping violated the Fourth and Fifth Amend- ments Mr John F Dore with whom Messrs F C Reagan and J L Finch were on the brief for petitioners in No 493 The principles controlling this case were first an- nounced by this Court in Boyd"
+        }
+      ]
+    }
+  ]
+}

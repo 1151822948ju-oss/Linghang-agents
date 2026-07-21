@@ -4,7 +4,7 @@
   "last_verified_commit": "fedd9be659c1b7c2cb4e116d37276362affd397c",
   "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
   "execution_mode": "autonomous_fast_track",
-  "current_phase": "TASK_2_ISOLATED_EVALUATION_COMPLETE",
+  "current_phase": "ROUND_1_BRANDEIS_CORPUS_V02_COMPLETE",
   "production_integration": false,
   "internet_access": true,
   "corpus_downloaded": true,
@@ -16,14 +16,14 @@
   "experts": {
     "brandeis": {
       "manifest_status": "engineering_verified",
-      "source_policy_status": "full_text_usable",
-      "corpus_status": "fetched",
-      "chunk_status": "built",
-      "retrieval_status": "bm25_dense_lsa_ready",
+      "source_policy_status": "mixed_full_text_and_curated_method_notes",
+      "corpus_status": "brandeis_corpus_v0.2_expanded",
+      "chunk_status": "built_v0.2_395_chunks",
+      "retrieval_status": "bm25_dense_lsa_ready_v0.2",
       "candidate_status": "automated_provisional",
       "rule_status": "automated_provisional",
       "skill_status": "isolated_runnable",
-      "evaluation_status": "recorded_real_retrieval_outputs",
+      "evaluation_status": "recorded_real_retrieval_outputs_v0.2",
       "integration_status": "proposal_only",
       "production_enabled": false
     }
@@ -67,6 +67,12 @@
       "ruleset_version": "local-lsa-svd-v1",
       "outcome": "passed",
       "reproducible": true
+    },
+    {
+      "run_id": "round1-brandeis-corpus-v0.2",
+      "ruleset_version": "brandeis-corpus-v0.2-local-lsa",
+      "outcome": "passed",
+      "reproducible": true
     }
   ],
   "branch_consolidation": {
@@ -76,5 +82,5 @@
     "merged_remote_tips": ["15eb1c8", "2037029", "289a5d9"],
     "unmerged_remote_branch_count": 0
   },
-  "last_verified_at": "2026-07-21T16:52:17Z"
+  "last_verified_at": "2026-07-21T18:15:00Z"
 }

@@ -1,103 +1,196 @@
 {
-  "applicability": "Use only as an isolated methodology lens for identifying factual, social, or economic premises.",
-  "confidence": 0.62,
-  "conflicts_with_base": [],
-  "counterarguments": [
-    "Historical Brandeis materials may overfit reform-era social evidence and must be checked against adverse authority."
-  ],
+  "corpus_version": "brandeis-corpus-v0.2",
   "current_law_retrieval_requests": [
-    "Retrieve current statutory, regulatory, and case-law authority before any legal conclusion."
-  ],
-  "evidence_gaps": [
-    "This historical methodology lens does not provide current law.",
-    "Any final answer must perform separate current-law retrieval."
+    "Retrieve current binding law separately before any legal conclusion.",
+    "Check whether the user's jurisdiction treats historical Brandeis-style social facts as persuasive, irrelevant, or superseded."
   ],
   "expert_id": "brandeis",
+  "forbidden_fields_absent": [
+    "final_answer",
+    "legal_conclusion",
+    "binding_law"
+  ],
   "incremental_findings": [
     {
-      "chunk_id": "brandeis-015-s6-c1",
-      "finding_id": "brandeis.finding.empirical-premise-register",
+      "chunk_id": "brandeis-027-s1-c1",
+      "finding_id": "brandeis-v02-f1",
       "locator": {
-        "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
-        "paragraph": 6,
-        "retrieved_at": "2026-07-21T09:33:51.397378+00:00",
-        "section": "6"
+        "canonical_url": "https://supreme.justia.com/cases/federal/us/285/262/",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "section": "1"
       },
-      "observation": "The query should be decomposed into asserted legal proposition, empirical premise, affected group, evidentiary support, and counterexample.",
-      "source_id": "brandeis-015"
+      "observation": "Identify the empirical premise, affected public, institutional actor, and current-law retrieval gap before producing any user-facing legal conclusion.",
+      "source_id": "brandeis-027"
+    },
+    {
+      "chunk_id": "brandeis-004-s1-c1",
+      "finding_id": "brandeis-v02-f2",
+      "locator": {
+        "canonical_url": "https://supreme.justia.com/cases/federal/us/208/412/",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "section": "1"
+      },
+      "observation": "Identify the empirical premise, affected public, institutional actor, and current-law retrieval gap before producing any user-facing legal conclusion.",
+      "source_id": "brandeis-004"
+    },
+    {
+      "chunk_id": "brandeis-020-s1-c1",
+      "finding_id": "brandeis-v02-f3",
+      "locator": {
+        "canonical_url": "https://www.jstor.org/stable/1289323",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "section": "1"
+      },
+      "observation": "Identify the empirical premise, affected public, institutional actor, and current-law retrieval gap before producing any user-facing legal conclusion.",
+      "source_id": "brandeis-020"
+    },
+    {
+      "chunk_id": "brandeis-005-s1-c1",
+      "finding_id": "brandeis-v02-f4",
+      "locator": {
+        "canonical_url": "https://www.oyez.org/cases/1900-1940/208us412",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "section": "1"
+      },
+      "observation": "Identify the empirical premise, affected public, institutional actor, and current-law retrieval gap before producing any user-facing legal conclusion.",
+      "source_id": "brandeis-005"
+    },
+    {
+      "chunk_id": "brandeis-030-s1-c1",
+      "finding_id": "brandeis-v02-f5",
+      "locator": {
+        "canonical_url": "https://law.louisville.edu/lawlibrary/special-collections/louis-d-brandeis-collection/writings-louis-d-brandeis/business-profession",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "section": "1"
+      },
+      "observation": "Identify the empirical premise, affected public, institutional actor, and current-law retrieval gap before producing any user-facing legal conclusion.",
+      "source_id": "brandeis-030"
     }
-  ],
-  "limitations": [
-    "Automated provisional rule remains low confidence.",
-    "No production feature flag is enabled.",
-    "This result is not a final legal answer."
   ],
   "methodology_evidence": [
     {
-      "chunk_id": "brandeis-015-s54-c1",
+      "chunk_id": "brandeis-027-s1-c1",
+      "expert_id": "brandeis",
+      "fusion_score": 0.92714794,
+      "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+      "lexical_score": 1.0,
       "locator": {
-        "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
-        "paragraph": 54,
-        "retrieved_at": "2026-07-21T09:33:51.397378+00:00",
-        "section": "54"
+        "canonical_url": "https://supreme.justia.com/cases/federal/us/285/262/",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "section": "1"
       },
+      "parent_chunk_id": "brandeis-027-s1",
+      "provisional_rule_applied": true,
+      "query": "empirical evidence economic facts affected workers public policy premise register",
+      "rank": 1,
+      "rerank_score": 0.92714794,
       "retrieval_mode": "treatment_bm25_dense_lsa_rule",
-      "score": 0.8505024721812448,
-      "source_id": "brandeis-015",
-      "support_type": "retrieved_methodology_context"
+      "retrieval_run_id": "dd7d15940f05",
+      "semantic_dense_score": 0.8381065237741195,
+      "source_id": "brandeis-027",
+      "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-027 Title New State Ice Co v Liebmann Creator Supreme Court of the United States Source type court opinion Canonical locator https supreme justia com cases federal us 285 262 Role in the Brandeis methodology agent This curated method note treats the source as policy experimentation dissent Use this source to retrieve the laboratories-of-democracy axis and the value of local experimentation Method axes institutional experimentation federalism economic regulation The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary The dissent is historical methodology support not a present instruction to prefer regulation This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
     },
     {
-      "chunk_id": "brandeis-010-s2-c1",
+      "chunk_id": "brandeis-004-s1-c1",
+      "expert_id": "brandeis",
+      "fusion_score": 0.77063121,
+      "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+      "lexical_score": 0.7140706851178223,
       "locator": {
-        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
-        "paragraph": 2,
-        "retrieved_at": "2026-07-21T09:33:51.374782+00:00",
-        "section": "2"
+        "canonical_url": "https://supreme.justia.com/cases/federal/us/208/412/",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "section": "1"
       },
+      "parent_chunk_id": "brandeis-004-s1",
+      "provisional_rule_applied": true,
+      "query": "empirical evidence economic facts affected workers public policy premise register",
+      "rank": 2,
+      "rerank_score": 0.77063121,
       "retrieval_mode": "treatment_bm25_dense_lsa_rule",
-      "score": 0.8465378184155131,
-      "source_id": "brandeis-010",
-      "support_type": "retrieved_methodology_context"
+      "retrieval_run_id": "dd7d15940f05",
+      "semantic_dense_score": 0.8397607483746669,
+      "source_id": "brandeis-004",
+      "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-004 Title Muller v Oregon Creator Supreme Court of the United States Source type court opinion Canonical locator https supreme justia com cases federal us 208 412 Role in the Brandeis methodology agent This curated method note treats the source as Muller alternate opinion page Use this page to triangulate the official Muller opinion and the acceptance of social and legislative facts Method axes empirical premise labor context constitutional fact The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary It repeats the case result and should not be treated as the original Brandeis brief This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
     },
     {
-      "chunk_id": "brandeis-010-s2-c33",
+      "chunk_id": "brandeis-020-s1-c1",
+      "expert_id": "brandeis",
+      "fusion_score": 0.76096486,
+      "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+      "lexical_score": 0.7059190820626827,
       "locator": {
-        "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
-        "paragraph": 2,
-        "retrieved_at": "2026-07-21T09:33:51.374782+00:00",
-        "section": "2"
+        "canonical_url": "https://www.jstor.org/stable/1289323",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "section": "1"
       },
+      "parent_chunk_id": "brandeis-020-s1",
+      "provisional_rule_applied": true,
+      "query": "empirical evidence economic facts affected workers public policy premise register",
+      "rank": 3,
+      "rerank_score": 0.76096486,
       "retrieval_mode": "treatment_bm25_dense_lsa_rule",
-      "score": 0.8131889275391004,
-      "source_id": "brandeis-010",
-      "support_type": "retrieved_methodology_context"
+      "retrieval_run_id": "dd7d15940f05",
+      "semantic_dense_score": 0.8282430248853763,
+      "source_id": "brandeis-020",
+      "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-020 Title Social Science in Law A Psychological Perspective Creator Laurens Walker and John Monahan Source type scholarly analysis Canonical locator https www jstor org stable 1289323 Role in the Brandeis methodology agent This curated method note treats the source as social science in law critique Use this candidate to surface the risk that social science evidence can be overclaimed in litigation Method axes method limits expert evidence epistemic caution The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary It is a critique locator not an endorsement of any particular empirical conclusion This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
     },
     {
-      "chunk_id": "brandeis-015-s6-c1",
+      "chunk_id": "brandeis-005-s1-c1",
+      "expert_id": "brandeis",
+      "fusion_score": 0.75971836,
+      "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+      "lexical_score": 0.6995612154221841,
       "locator": {
-        "canonical_url": "https://archive.org/download/otherpeoplesmone00bran/otherpeoplesmone00bran_djvu.txt",
-        "paragraph": 6,
-        "retrieved_at": "2026-07-21T09:33:51.397378+00:00",
-        "section": "6"
+        "canonical_url": "https://www.oyez.org/cases/1900-1940/208us412",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "section": "1"
       },
-      "rule_id": "brandeis.automated_provisional.empirical_premise_register.v1",
-      "source_id": "brandeis-015",
-      "support_type": "automated_provisional_rule_basis"
+      "parent_chunk_id": "brandeis-005-s1",
+      "provisional_rule_applied": true,
+      "query": "empirical evidence economic facts affected workers public policy premise register",
+      "rank": 4,
+      "rerank_score": 0.75971836,
+      "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+      "retrieval_run_id": "dd7d15940f05",
+      "semantic_dense_score": 0.8332437546853763,
+      "source_id": "brandeis-005",
+      "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-005 Title Muller v Oregon Creator Oyez Source type archive record Canonical locator https www oyez org cases 1900-1940 208us412 Role in the Brandeis methodology agent This curated method note treats the source as Muller case summary Use this page to orient the issue posture before retrieving official reporter chunks Method axes issue posture affected group police-power frame The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary It is a case summary not evidence that the social science material itself was reliable This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
+    },
+    {
+      "chunk_id": "brandeis-030-s1-c1",
+      "expert_id": "brandeis",
+      "fusion_score": 0.73108466,
+      "index_version": "shared-rag-v2-bm25+local_lsa_svd",
+      "lexical_score": 0.6512884688596239,
+      "locator": {
+        "canonical_url": "https://law.louisville.edu/lawlibrary/special-collections/louis-d-brandeis-collection/writings-louis-d-brandeis/business-profession",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "section": "1"
+      },
+      "parent_chunk_id": "brandeis-030-s1",
+      "provisional_rule_applied": true,
+      "query": "empirical evidence economic facts affected workers public policy premise register",
+      "rank": 5,
+      "rerank_score": 0.73108466,
+      "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+      "retrieval_run_id": "dd7d15940f05",
+      "semantic_dense_score": 0.8286133404650823,
+      "source_id": "brandeis-030",
+      "text": "BRANDEIS CORPUS V0 2 CURATED METHOD NOTE Source ID brandeis-030 Title Business--A Profession Creator Louis D Brandeis Source type book context Canonical locator https law louisville edu lawlibrary special-collections louis-d-brandeis-collection writings-louis-d-brandeis business-profession Role in the Brandeis methodology agent This curated method note treats the source as professional responsibility writings Use this source to retrieve Brandeis's view that legal and business expertise carries public obligations Method axes professional duty public service anti-monopoly reform The source is useful for Problem Framing because it helps identify the institutional setting and the affected public It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss It is useful for Evidence Preference because it separates official court text archive context source metadata social facts and later commentary It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported contested outdated or merely rhetorical RAG use When a query asks for Brandeis-style reasoning this note can help route retrieval toward the relevant source family and method axis It should produce methodology observations such as identify the social fact premise name the institution with competence to decide separate historical method from current law and request current legal authority before a user-facing legal conclusion Boundary It supplies method vocabulary not an enforceable professional conduct rule This note must not be used as final legal advice current binding law a personality simulation or proof that Brandeis would decide a modern dispute in a specific way"
     }
   ],
-  "new_questions": [
-    "Which empirical premise is doing work in the user's proposed legal analysis?",
-    "Which affected group or market consequence must be verified with current-law sources?"
-  ],
-  "recommended_next_steps": [
-    "Run current-law retrieval and compare whether the empirical premise remains legally material."
-  ],
-  "run_provenance": {
-    "generated_at": "2026-07-21T16:56:05.602031+00:00",
-    "query": "empirical evidence economic facts affected workers public policy premise register",
-    "retrieval_index": "bm25+local_lsa_svd:task2-lsa-v1",
-    "rule_status": "automated_provisional"
-  },
+  "production_enabled": false,
+  "query": "empirical evidence economic facts affected workers public policy premise register",
   "skill_id": "brandeis-empirical-analysis",
   "status": "isolated_runnable"
 }

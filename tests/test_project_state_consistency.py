@@ -16,11 +16,11 @@ subprocess.run(
 )
 assert state["corpus_downloaded"] is True
 assert state["vector_index_built"] is True
-assert state["current_phase"] == "TASK_2_ISOLATED_EVALUATION_COMPLETE"
+assert state["current_phase"] == "ROUND_1_BRANDEIS_CORPUS_V02_COMPLETE"
 assert not state["production_integration"]
 assert not any(state["feature_flags"].values())
 assert state["experts"]["brandeis"]["skill_status"] == "isolated_runnable"
-assert state["experts"]["brandeis"]["evaluation_status"] == "recorded_real_retrieval_outputs"
+assert state["experts"]["brandeis"]["evaluation_status"] == "recorded_real_retrieval_outputs_v0.2"
 assert state["experts"]["brandeis"]["production_enabled"] is False
 assert state["blockers"] == []
 
@@ -35,10 +35,12 @@ chunks = [
     ).read_text().splitlines()
     if line.strip()
 ]
-assert len(downloads) == 8
-assert len(normalized) == 8
-assert len(chunks) == 373
+assert len(downloads) == 30
+assert len(normalized) == 30
+assert len(chunks) == 395
 assert {row["source_id"] for row in downloads} == {row["source_id"] for row in chunks}
+assert sum(row.get("access_classification") == "full_text_usable" for row in downloads) == 8
+assert sum(row.get("note_only") is True for row in downloads) == 22
 
 dense_manifest = json.loads(
     (ROOT / "data/legal-methodology/indexes/brandeis/dense-vector-build.json").read_text()

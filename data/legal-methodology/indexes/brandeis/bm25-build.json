@@ -1,1 +1,7 @@
-{"version": "shared-rag-v1-bm25-chargram", "chunk_count": 373, "document_count": 8}
+{
+  "build_time": "2026-07-21T18:15:00+00:00",
+  "chunk_count": 395,
+  "document_count": 30,
+  "notes": "BM25 baseline over full-text sources and curated method notes; dense vectors are built separately.",
+  "version": "shared-rag-v2-bm25-baseline"
+}

@@ -1,0 +1,18 @@
+BRANDEIS CORPUS V0.2 CURATED METHOD NOTE
+Source ID: brandeis-026
+Title: The Right to Privacy exhibit note
+Creator: Brandeis University Archives and Special Collections
+Source type: archive_context
+Canonical locator: https://www.brandeis.edu/library/archives/exhibits/ldb-100/career/privacy.shtml
+
+Role in the Brandeis methodology agent:
+This curated method note treats the source as privacy archive exhibit. Use this exhibit note to situate the 1890 privacy article within Brandeis's career.
+
+Method axes:
+archive context; privacy genealogy; source triangulation. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and later commentary. It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported, contested, outdated, or merely rhetorical.
+
+RAG use:
+When a query asks for Brandeis-style reasoning, this note can help route retrieval toward the relevant source family and method axis. It should produce methodology observations such as: identify the social fact premise, name the institution with competence to decide, separate historical method from current law, and request current legal authority before a user-facing legal conclusion.
+
+Boundary:
+It is contextual and should not be treated as an operative legal authority. This note must not be used as final legal advice, current binding law, a personality simulation, or proof that Brandeis would decide a modern dispute in a specific way.

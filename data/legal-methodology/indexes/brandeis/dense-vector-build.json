@@ -1,8 +1,8 @@
 {
-  "build_time": "2026-07-21T16:56:05.326549+00:00",
-  "chunk_count": 373,
-  "embedding_artifact_hash": "c6a5f0b5bfd9fb560a063a6213f0b105d19d7676070b5762d0b8ad3c67d60a58",
-  "input_chunk_manifest_hash": "325acabebf8833996212f6c51ca3e4d39aefdeadbfba84db03f5da5191493f53",
+  "build_time": "2026-07-21T17:16:42.078804+00:00",
+  "chunk_count": 395,
+  "embedding_artifact_hash": "ab15d4567d3b5d3625d332fef2437746aca6b35f9d5aa704b4cb3759c48b1f06",
+  "input_chunk_manifest_hash": "fefe0107cb6d083568cac667a7315a23882b9692ee1733de47aaac98757a897a",
   "is_neural_embedding_model": false,
   "metric": "cosine",
   "model_artifact_source": "local deterministic build; no network download",
@@ -18,6 +18,6 @@
   "provider": "local_lsa_svd",
   "reproducibility_notes": "Rebuild from brandeis.chunks.jsonl with numpy SVD; no production vector DB selected.",
   "vector_dimension": 64,
-  "vocabulary_size": 4792,
+  "vocabulary_size": 4912,
   "whether_model_artifact_is_local_or_downloaded": "local"
 }

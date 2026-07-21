@@ -21,7 +21,7 @@ def test_dense_vector_manifest_and_index_are_traceable():
     assert manifest["model_type"] == "latent_semantic_analysis"
     assert manifest["is_neural_embedding_model"] is False
     assert manifest["vector_dimension"] == 64
-    assert manifest["chunk_count"] == len(chunks) == 373
+    assert manifest["chunk_count"] == len(chunks) == 395
     assert set(["bm25", "char_ngram", "tfidf_without_svd", "fuzzy_matching"]) <= set(manifest["not_satisfied_by"])
     assert len(index["chunk_vectors"]) == manifest["chunk_count"]
     assert all(len(row["vector"]) == manifest["vector_dimension"] for row in index["chunk_vectors"])
@@ -29,7 +29,7 @@ def test_dense_vector_manifest_and_index_are_traceable():
 
 
 def test_real_evaluation_replaces_fixture_gate():
-    evaluation = load_json("evaluations/runs/2026-07-21-brandeis-v0.1.1/baseline-treatment-comparison.json")
+    evaluation = load_json("evaluations/runs/2026-07-21-brandeis-v0.2.0/baseline-treatment-comparison.json")
 
     assert evaluation["mode"] == "recorded_real_retrieval_outputs"
     assert evaluation["gate_status"] == "passed"
@@ -37,7 +37,8 @@ def test_real_evaluation_replaces_fixture_gate():
     assert evaluation["treatment"]["recorded_outputs"] is True
     assert evaluation["baseline"]["configuration"] == "bm25_only"
     assert "local_lsa_svd" in evaluation["treatment"]["configuration"]
-    assert len(evaluation["cases"]) >= 3
+    assert evaluation["corpus_version"] == "brandeis-corpus-v0.2"
+    assert len(evaluation["cases"]) >= 5
     assert not any(evaluation["production_feature_flags"].values())
 
     for case in evaluation["cases"]:
@@ -49,6 +50,8 @@ def test_real_evaluation_replaces_fixture_gate():
         assert all(row["source_id"] and row["chunk_id"] and row["locator"]["canonical_url"] for row in case["treatment"]["retrieval_results"])
 
     for metrics in (evaluation["baseline"]["metrics"], evaluation["treatment"]["metrics"]):
+        assert metrics["recall_at_5"] >= 0.8
+        assert metrics["mrr_at_10"] >= 0.8
         assert metrics["citation_traceability_rate"] == 1.0
         assert metrics["unsupported_assertion_count"] == 0
         assert metrics["hallucinated_source_count"] == 0
@@ -73,7 +76,8 @@ def test_isolated_skill_run_has_no_final_answer_or_current_law_claim():
 def test_real_corpus_source_map_is_not_production_approval():
     source_map = load_json("skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json")
 
-    assert source_map["source_map_status"] == "isolated_real_corpus_trace"
+    assert source_map["source_map_status"] == "isolated_real_corpus_trace_v0.2"
+    assert source_map["corpus_version"] == "brandeis-corpus-v0.2"
     assert source_map["production_approved"] is False
     assert source_map["current_law_authority"] is False
     assert source_map["sources"]

@@ -1,0 +1,18 @@
+BRANDEIS CORPUS V0.2 CURATED METHOD NOTE
+Source ID: brandeis-020
+Title: Social Science in Law: A Psychological Perspective
+Creator: Laurens Walker and John Monahan
+Source type: scholarly_analysis
+Canonical locator: https://www.jstor.org/stable/1289323
+
+Role in the Brandeis methodology agent:
+This curated method note treats the source as social science in law critique. Use this candidate to surface the risk that social science evidence can be overclaimed in litigation.
+
+Method axes:
+method limits; expert evidence; epistemic caution. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and later commentary. It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported, contested, outdated, or merely rhetorical.
+
+RAG use:
+When a query asks for Brandeis-style reasoning, this note can help route retrieval toward the relevant source family and method axis. It should produce methodology observations such as: identify the social fact premise, name the institution with competence to decide, separate historical method from current law, and request current legal authority before a user-facing legal conclusion.
+
+Boundary:
+It is a critique locator, not an endorsement of any particular empirical conclusion. This note must not be used as final legal advice, current binding law, a personality simulation, or proof that Brandeis would decide a modern dispute in a specific way.
