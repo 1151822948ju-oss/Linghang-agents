@@ -36,6 +36,6 @@ work. It may be called only after explicit user/frontend selection, and only to 
 ## Round 10 Corpus
 
 - corpus_version: `lipton-corpus-v0.1-official-governance`
-- semantic_chunks: `677`
+- semantic_chunks: `675`
 - source_map: `skills/legal-methodology/lipton-corporate-governance/source-map.real-corpus.json`
 - boundary: isolated preview only; current-law retrieval remains separate.

@@ -58,13 +58,17 @@ def test_router_registry_blocks_skeleton_agents_until_corpus_ready():
     assert agents["lipton"]["execution_availability"] == "isolated_runnable_not_production"
     assert agents["lipton"]["route_action"] == "execute_isolated_only_after_explicit_selection"
 
-    for expert_id in {"zhang_sizhi", "takano"}:
-        entry = agents[expert_id]
-        assert entry["retrieval_available"] is False
-        assert entry["lifecycle_status"] == "corpus_skeleton"
-        assert entry["frontend_availability"] == "visible_disabled_until_corpus_ready"
-        assert entry["execution_availability"] == "blocked_until_corpus_ready"
-        assert entry["route_action"] == "show_mode_explanation_and_block_execution"
+    assert agents["takano"]["retrieval_available"] is True
+    assert agents["takano"]["frontend_availability"] == "isolated_preview_only"
+    assert agents["takano"]["execution_availability"] == "isolated_runnable_not_production"
+    assert agents["takano"]["route_action"] == "execute_isolated_only_after_explicit_selection"
+
+    entry = agents["zhang_sizhi"]
+    assert entry["retrieval_available"] is False
+    assert entry["lifecycle_status"] == "corpus_skeleton"
+    assert entry["frontend_availability"] == "visible_disabled_until_corpus_ready"
+    assert entry["execution_availability"] == "blocked_until_corpus_ready"
+    assert entry["route_action"] == "show_mode_explanation_and_block_execution"
 
 
 def test_current_agent_cards_do_not_use_trigger_condition_contracts():

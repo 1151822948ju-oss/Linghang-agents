@@ -54,6 +54,7 @@ def main() -> None:
     if state.get("current_phase") not in {
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
+        "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
     }:
         failures.append("Project state must record Round 9 completion or a verified later phase")
     if state.get("production_integration") or any(state.get("feature_flags", {}).values()):
@@ -61,12 +62,19 @@ def main() -> None:
     for expert_id in ("brandeis", "born"):
         if agents[expert_id].get("frontend_availability") != "isolated_preview_only" or agents[expert_id].get("production_enabled"):
             failures.append(f"{expert_id} must remain isolated preview only and production disabled")
-    if state.get("current_phase") == "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE":
+    phase = state.get("current_phase")
+    if phase == "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE":
         remaining_blocked = ("lipton", "takano", "zhang_sizhi")
-    else:
+    elif phase == "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE":
         remaining_blocked = ("takano", "zhang_sizhi")
         if agents["lipton"].get("frontend_availability") != "isolated_preview_only":
             failures.append("Lipton must be isolated preview in verified later Round 10 phase")
+    else:
+        remaining_blocked = ("zhang_sizhi",)
+        if agents["lipton"].get("frontend_availability") != "isolated_preview_only":
+            failures.append("Lipton must be isolated preview in verified later Round 11 phase")
+        if agents["takano"].get("frontend_availability") != "isolated_preview_only":
+            failures.append("Takano must be isolated preview in verified later Round 11 phase")
     for expert_id in remaining_blocked:
         if agents[expert_id].get("frontend_availability") != "visible_disabled_until_corpus_ready":
             failures.append(f"{expert_id} must remain blocked until corpus ready")

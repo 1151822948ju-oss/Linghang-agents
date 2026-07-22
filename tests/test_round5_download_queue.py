@@ -70,20 +70,21 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
+        "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
     }
     assert state["production_integration"] is False
-    for expert_id in {"zhang_sizhi", "takano"}:
-        expert = state["experts"][expert_id]
-        assert expert["production_enabled"] is False
-        assert expert["chunk_status"] == "not_started"
-        assert expert["retrieval_status"] == "not_started"
-        assert expert["rule_status"] == "not_started"
-        assert expert["integration_status"] in {
-            "round4_router_registry_blocked_until_corpus_ready",
-            "round7_router_registry_blocked_until_corpus_ready",
-            "round8_router_registry_blocked_until_corpus_ready",
-            "round9_router_registry_blocked_until_corpus_ready",
-        }
+    expert = state["experts"]["zhang_sizhi"]
+    assert expert["production_enabled"] is False
+    assert expert["chunk_status"] == "not_started"
+    assert expert["retrieval_status"] == "not_started"
+    assert expert["rule_status"] == "not_started"
+    assert expert["integration_status"] in {
+        "round4_router_registry_blocked_until_corpus_ready",
+        "round7_router_registry_blocked_until_corpus_ready",
+        "round8_router_registry_blocked_until_corpus_ready",
+        "round9_router_registry_blocked_until_corpus_ready",
+        "round10_router_registry_blocked_until_corpus_ready",
+    }
 
     marshall = state["experts"]["marshall"]
     assert marshall["production_enabled"] is False
@@ -94,6 +95,7 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
+        "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
     }:
         assert marshall["chunk_status"].startswith("built_v0.1_")
         assert marshall["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"
@@ -104,6 +106,13 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
+        "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
     }:
         assert born["chunk_status"].startswith("built_v0.1_")
         assert born["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"
+    takano = state["experts"]["takano"]
+    assert takano["production_enabled"] is False
+    assert takano["skill_status"] in {"corpus_skeleton", "isolated_runnable"}
+    if state["current_phase"] == "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE":
+        assert takano["chunk_status"].startswith("built_v0.1_")
+        assert takano["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"

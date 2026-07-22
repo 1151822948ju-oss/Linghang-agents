@@ -4,9 +4,9 @@ from pathlib import Path
 ROOT = Path(__file__).parents[1]
 DATA = ROOT / "data/legal-methodology"
 CONTRACT_ID = "isolated_preview_agent_contract_v1"
-ISOLATED = {"brandeis", "marshall", "born", "lipton"}
+ISOLATED = {"brandeis", "marshall", "born", "lipton", "takano"}
 ROUND7_ISOLATED = {"brandeis", "marshall"}
-BLOCKED = {"zhang_sizhi", "takano"}
+BLOCKED = {"zhang_sizhi"}
 INTAKE_AGENTS = {"zhang_sizhi", "takano", "born", "lipton"}
 
 
@@ -177,6 +177,7 @@ def test_round7_current_law_and_production_paths_remain_closed():
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
+        "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
     }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())

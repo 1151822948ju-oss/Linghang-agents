@@ -124,26 +124,26 @@ def test_round8_router_promotes_only_born_and_keeps_remaining_agents_blocked():
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
+        "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
     }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())
 
-    assert {
+    assert {"brandeis", "marshall", "born", "lipton"} <= {
         expert_id
         for expert_id, entry in agents.items()
         if entry["frontend_availability"] == "isolated_preview_only"
-    } == {"brandeis", "marshall", "born", "lipton"}
+    }
     assert agents["born"]["retrieval_available"] is True
     assert agents["born"]["execution_availability"] == "isolated_runnable_not_production"
     assert agents["born"]["route_action"] == "execute_isolated_only_after_explicit_selection"
     assert agents["born"]["production_enabled"] is False
 
-    for expert_id in {"takano", "zhang_sizhi"}:
-        entry = agents[expert_id]
-        assert entry["frontend_availability"] == "visible_disabled_until_corpus_ready"
-        assert entry["execution_availability"] == "blocked_until_corpus_ready"
-        assert entry["retrieval_available"] is False
-        assert entry["route_action"] == "show_mode_explanation_and_block_execution"
-        assert entry["production_enabled"] is False
-        assert state["experts"][expert_id]["chunk_status"] == "not_started"
-        assert state["experts"][expert_id]["retrieval_status"] == "not_started"
+    entry = agents["zhang_sizhi"]
+    assert entry["frontend_availability"] == "visible_disabled_until_corpus_ready"
+    assert entry["execution_availability"] == "blocked_until_corpus_ready"
+    assert entry["retrieval_available"] is False
+    assert entry["route_action"] == "show_mode_explanation_and_block_execution"
+    assert entry["production_enabled"] is False
+    assert state["experts"]["zhang_sizhi"]["chunk_status"] == "not_started"
+    assert state["experts"]["zhang_sizhi"]["retrieval_status"] == "not_started"

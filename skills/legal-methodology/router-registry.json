@@ -70,12 +70,13 @@
     {
       "agent_card": "skills/legal-methodology/takano-criminal-evidence/agent-card.json",
       "agent_id": "methodology.takano",
-      "corpus_version": "takano-corpus-skeleton-v0.1",
+      "corpus_version": "takano-corpus-v0.1-criminal-evidence-trial-technique",
       "display_label": "Takano criminal-evidence and trial-technique methodology agent",
-      "execution_availability": "blocked_until_corpus_ready",
+      "execution_availability": "isolated_runnable_not_production",
       "expert_id": "takano",
-      "frontend_availability": "visible_disabled_until_corpus_ready",
-      "lifecycle_status": "corpus_skeleton",
+      "frontend_availability": "isolated_preview_only",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1",
+      "lifecycle_status": "isolated_runnable",
       "mode_explanation": {
         "best_for": [
           "The answer needs a defense theory, proof map, or reasonable-doubt structure.",
@@ -91,16 +92,16 @@
       },
       "mode_id": "methodology.takano",
       "production_enabled": false,
-      "retrieval_available": false,
+      "retrieval_available": true,
       "round7_intake_manifest": "data/legal-methodology/manifests/takano.sources.round7.jsonl",
       "round7_rights_review": "data/legal-methodology/manifests/takano.rights-review.round7.jsonl",
       "round8_intake_manifest": "data/legal-methodology/manifests/takano.sources.round8.jsonl",
       "round8_rights_review": "data/legal-methodology/manifests/takano.rights-review.round8.jsonl",
-      "route_action": "show_mode_explanation_and_block_execution",
-      "rule_status": "not_started",
+      "route_action": "execute_isolated_only_after_explicit_selection",
+      "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/takano-criminal-evidence/SKILL.md",
-      "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.skeleton.json"
+      "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.real-corpus.json"
     },
     {
       "agent_card": "skills/legal-methodology/marshall-strategic-litigation/agent-card.json",
@@ -245,7 +246,7 @@
       "step": 6
     }
   ],
-  "generated_at": "2026-07-22T23:40:00+00:00",
+  "generated_at": "2026-07-22T23:55:00+00:00",
   "global_forbidden_outputs": [
     "final_answer",
     "legal_conclusion",

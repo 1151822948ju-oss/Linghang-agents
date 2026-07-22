@@ -26,6 +26,7 @@ assert state["current_phase"] in {
     "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
     "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
     "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
+    "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
 }
 assert not state["production_integration"]
 assert not any(state["feature_flags"].values())

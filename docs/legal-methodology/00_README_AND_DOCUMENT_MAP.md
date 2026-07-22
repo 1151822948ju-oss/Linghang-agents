@@ -143,3 +143,7 @@ linghang-methodology-lab/
 - `data/legal-methodology/reports/round10-lipton-corpus-report.md` - Round 10 Lipton corpus report.
 - `data/legal-methodology/reports/round10-six-agent-corpus-status.md` - Six-agent material/chunk/index/router status table.
 - `skills/legal-methodology/lipton-corporate-governance/source-map.real-corpus.json` - Lipton isolated preview source map.
+
+- `data/legal-methodology/reports/round11-takano-corpus-report.md` - Round 11 Takano corpus report.
+- `data/legal-methodology/reports/round11-six-agent-corpus-status.md` - Six-agent material/chunk/index/router status table after Takano promotion.
+- `skills/legal-methodology/takano-criminal-evidence/source-map.real-corpus.json` - Takano isolated preview source map.

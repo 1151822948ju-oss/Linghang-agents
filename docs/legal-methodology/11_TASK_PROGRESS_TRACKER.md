@@ -652,3 +652,11 @@ Boundary: Brandeis, Marshall, and Born are `isolated_preview_only`. Lipton, Taka
 - Source families include SEC/eCFR rules, Penn/Lipton Archive materials, and Delaware official doctrine PDFs.
 - Lipton is `isolated_preview_only`; Takano and Zhang Sizhi remain blocked.
 - Production legal-answer integration remains disabled.
+
+
+## Round 11 Takano Criminal-Evidence Corpus
+
+- Takano upgraded to `takano-corpus-v0.1-criminal-evidence-trial-technique` with `8` registered sources, `6` full-text sources, and `200` semantic chunks.
+- Source families include Japanese official procedure context, Takano lecture/interview materials, public-interest detention context, and secondary method context.
+- Takano is `isolated_preview_only`; Zhang Sizhi remains blocked.
+- Production legal-answer integration remains disabled.

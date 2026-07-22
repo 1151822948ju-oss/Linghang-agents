@@ -1,0 +1,7 @@
+{
+  "build_time": "2026-07-22T23:55:00+00:00",
+  "chunk_count": 436,
+  "document_count": 7,
+  "notes": "BM25 baseline for Takano isolated methodology preview; no production vector DB selected.",
+  "version": "takano-round11-bm25-baseline"
+}

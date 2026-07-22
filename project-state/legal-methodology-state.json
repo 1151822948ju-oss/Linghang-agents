@@ -95,6 +95,12 @@
       "reproducible": true,
       "ruleset_version": "lipton-round10-official-governance-semantic",
       "run_id": "round10-lipton-official-governance-corpus-v0.1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "takano-round11-criminal-evidence-semantic",
+      "run_id": "round11-takano-criminal-evidence-corpus-v0.1"
     }
   ],
   "blockers": [],
@@ -111,7 +117,7 @@
   },
   "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
   "corpus_downloaded": true,
-  "current_phase": "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
+  "current_phase": "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
   "execution_mode": "autonomous_fast_track",
   "experts": {
     "born": {
@@ -182,19 +188,20 @@
       "source_policy_status": "public_domain_court_opinions_downloaded"
     },
     "takano": {
-      "agent_card_status": "skeleton_v0.3_explicit_selection_created",
-      "candidate_status": "not_started",
-      "chunk_status": "not_started",
-      "corpus_status": "official_public_download_attempted_no_rag",
-      "evaluation_status": "not_started",
-      "integration_status": "round8_router_registry_blocked_until_corpus_ready",
+      "agent_card_status": "takano_agent_card_v0.4_isolated_preview_complete",
+      "candidate_status": "automated_provisional",
+      "chunk_status": "built_v0.1_436_semantic_chunks",
+      "corpus_status": "takano_corpus_v0.1_criminal_evidence_built",
+      "evaluation_status": "recorded_real_retrieval_outputs_v0.1",
+      "integration_status": "round11_router_registry_isolated_preview",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1",
       "manifest_status": "round8_source_support_updated_minimum_6",
-      "methodology_schema_status": "not_started",
+      "methodology_schema_status": "v0.3_explicit_selection_contract_reused",
       "production_enabled": false,
-      "retrieval_status": "not_started",
-      "rule_status": "not_started",
-      "skill_status": "corpus_skeleton",
-      "source_policy_status": "round8_rights_review_recorded"
+      "retrieval_status": "bm25_dense_lsa_ready_v0.1",
+      "rule_status": "automated_provisional",
+      "skill_status": "isolated_runnable",
+      "source_policy_status": "official_public_and_user_authorized_noncommercial_corpus"
     },
     "zhang_sizhi": {
       "agent_card_status": "skeleton_v0.3_explicit_selection_created",
@@ -216,11 +223,12 @@
     "LEGAL_METHODOLOGY_BORN_ENABLED": false,
     "LEGAL_METHODOLOGY_BRANDEIS_ENABLED": false,
     "LEGAL_METHODOLOGY_ENABLED": false,
-    "LEGAL_METHODOLOGY_LIPTON_ENABLED": false
+    "LEGAL_METHODOLOGY_LIPTON_ENABLED": false,
+    "LEGAL_METHODOLOGY_TAKANO_ENABLED": false
   },
   "internet_access": true,
   "isolated_preview_agent_contract": "isolated_preview_agent_contract_v1",
-  "last_verified_at": "2026-07-22T23:40:00Z",
+  "last_verified_at": "2026-07-22T23:55:00Z",
   "last_verified_commit": "fede30c55e55436749532eacfff135fa8339444c",
   "non_brandeis_round5_downloaded_full_texts": 5,
   "non_brandeis_round5_registered_sources": 25,

@@ -86,6 +86,7 @@ def test_round9_state_keeps_router_production_disabled():
     assert state["current_phase"] in {
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
+        "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
     }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())
@@ -95,6 +96,7 @@ def test_round9_state_keeps_router_production_disabled():
     assert agents["born"]["production_enabled"] is False
     assert agents["lipton"]["frontend_availability"] == "isolated_preview_only"
     assert agents["lipton"]["production_enabled"] is False
-    for expert_id in {"takano", "zhang_sizhi"}:
-        assert agents[expert_id]["frontend_availability"] == "visible_disabled_until_corpus_ready"
-        assert agents[expert_id]["production_enabled"] is False
+    assert agents["takano"]["frontend_availability"] == "isolated_preview_only"
+    assert agents["takano"]["production_enabled"] is False
+    assert agents["zhang_sizhi"]["frontend_availability"] == "visible_disabled_until_corpus_ready"
+    assert agents["zhang_sizhi"]["production_enabled"] is False
