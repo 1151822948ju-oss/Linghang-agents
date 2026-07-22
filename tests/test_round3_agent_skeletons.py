@@ -112,6 +112,7 @@ def test_round3_state_registers_skeleton_agents_without_production():
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert not any(state["feature_flags"].values())

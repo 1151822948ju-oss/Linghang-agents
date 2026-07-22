@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-07-22T14:50:00.527113+00:00",
+  "policy": "Only approved_for_download rows are fetched. Metadata-only or rights-pending rows are skipped.",
+  "production_integration": false,
+  "round": "round16",
+  "rows": [
+    {
+      "download_authorization": "metadata_only_pending_rights_review",
+      "download_status": "skipped_rights_review_required",
+      "expert_id": "marshall",
+      "rights_status": "public_access_metadata_and_excerpt_only",
+      "source_id": "marshall-round16-lead-001",
+      "url": "https://www.naacpldf.org/about-us/history/thurgood-marshall/"
+    },
+    {
+      "download_authorization": "metadata_only_pending_rights_review",
+      "download_status": "skipped_rights_review_required",
+      "expert_id": "marshall",
+      "rights_status": "official_public_metadata",
+      "source_id": "marshall-round16-lead-002",
+      "url": "https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/brown-v-board-education-re-enactment/justice-thurgood-marshall-profile-brown-v-board-education-re-enactment"
+    },
+    {
+      "download_authorization": "metadata_only_no_full_text_processing",
+      "download_status": "skipped_rights_review_required",
+      "expert_id": "born",
+      "rights_status": "metadata_only",
+      "source_id": "born-round16-lead-001",
+      "url": "https://www.wilmerhale.com/en/people/gary-born"
+    },
+    {
+      "download_authorization": "metadata_only_no_full_text_processing",
+      "download_status": "skipped_rights_review_required",
+      "expert_id": "born",
+      "rights_status": "metadata_only",
+      "source_id": "born-round16-lead-002",
+      "url": "https://www.wilmerhale.com/en/insights/client-alerts/2016-09-15-new-book-published-by-gary-born-international-arbitration-and-forum-selection-agreements-drafting-and-enforcing"
+    },
+    {
+      "download_authorization": "metadata_only_pending_rights_review",
+      "download_status": "skipped_rights_review_required",
+      "expert_id": "lipton",
+      "rights_status": "public_access_metadata_and_excerpt_only",
+      "source_id": "lipton-round16-lead-001",
+      "url": "https://theliptonarchive.org/1980s/"
+    },
+    {
+      "download_authorization": "metadata_only_no_full_text_processing",
+      "download_status": "skipped_rights_review_required",
+      "expert_id": "lipton",
+      "rights_status": "metadata_only_pending_rights_review",
+      "source_id": "lipton-round16-lead-002",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2017088"
+    },
+    {
+      "download_authorization": "metadata_only_pending_rights_review",
+      "download_status": "skipped_rights_review_required",
+      "expert_id": "takano",
+      "rights_status": "public_access_metadata_and_excerpt_only",
+      "source_id": "takano-round16-lead-001",
+      "url": "https://apjjf.org/2011/9/26/david-t-johnson/3554/article"
+    },
+    {
+      "download_authorization": "metadata_only_pending_rights_review",
+      "download_status": "skipped_rights_review_required",
+      "expert_id": "zhang_sizhi",
+      "rights_status": "official_public_metadata_and_excerpt_review",
+      "source_id": "zhang-sizhi-round16-lead-001",
+      "url": "https://www.cecc.gov/publications/commission-analysis/exclusive-interview-with-zhang-sizhi-what-it-means-to-be-a-lawyer"
+    },
+    {
+      "download_authorization": "metadata_only_pending_rights_review",
+      "download_status": "skipped_rights_review_required",
+      "expert_id": "brandeis",
+      "rights_status": "public_domain_candidate_pending_locator_split",
+      "source_id": "brandeis-round16-lead-001",
+      "url": "https://law.louisville.edu/lawlibrary/special-collections/louis-d-brandeis-collection/writings-louis-d-brandeis/brandeis-brief"
+    },
+    {
+      "download_authorization": "metadata_only_pending_rights_review",
+      "download_status": "skipped_rights_review_required",
+      "expert_id": "brandeis",
+      "rights_status": "public_access_metadata_and_excerpt_only",
+      "source_id": "brandeis-round16-lead-002",
+      "url": "https://lawandhistoryreview.org/article/bruce-w-dearstyne-revisiting-the-brandeis-brief/"
+    }
+  ]
+}

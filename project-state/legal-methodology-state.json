@@ -99,20 +99,26 @@
     {
       "outcome": "passed",
       "reproducible": true,
-      "ruleset_version": "takano-round11-criminal-evidence-semantic",
-      "run_id": "round11-takano-criminal-evidence-corpus-v0.1"
-    },
-    {
-      "outcome": "passed",
-      "reproducible": true,
       "ruleset_version": "zhang-sizhi-round12-rights-procedure-semantic",
       "run_id": "round12-zhang-sizhi-rights-procedure-corpus-v0.1"
     },
     {
       "outcome": "passed",
       "reproducible": true,
+      "ruleset_version": "takano-round11-criminal-evidence-semantic",
+      "run_id": "round11-takano-criminal-evidence-corpus-v0.1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
       "ruleset_version": "isolated_preview_agent_contract_v2",
       "run_id": "round13-unified-agent-contract-v2"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "round16-realistic-effectiveness-authorized-intake",
+      "run_id": "round16-realistic-effectiveness-authorized-source-intake"
     }
   ],
   "blockers": [],
@@ -129,15 +135,15 @@
   },
   "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
   "corpus_downloaded": true,
-  "current_phase": "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+  "current_phase": "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
   "execution_mode": "autonomous_fast_track",
   "experts": {
     "born": {
       "agent_card_status": "born_agent_card_v0.4_isolated_preview_complete",
       "candidate_status": "automated_provisional",
-      "chunk_status": "built_v0.1_381_semantic_chunks",
+      "chunk_status": "built_v0.1_384_semantic_chunks_with_round16_authorized_intake",
       "corpus_status": "born_corpus_v0.1_uncitral_with_round9_icsid_bridge",
-      "evaluation_status": "recorded_real_retrieval_outputs_v0.1",
+      "evaluation_status": "round16_realistic_eval_green",
       "integration_status": "round8_router_registry_isolated_preview",
       "isolated_preview_contract": "isolated_preview_agent_contract_v2",
       "manifest_status": "round8_source_support_updated_minimum_6",
@@ -147,14 +153,14 @@
       "round9_bridge_status": "icsid_uploaded_authorized_bridge_built",
       "rule_status": "automated_provisional",
       "skill_status": "isolated_runnable",
-      "source_policy_status": "official_public_uncitral_corpus_with_uploaded_icsid_bridge"
+      "source_policy_status": "official_public_uncitral_corpus_with_uploaded_icsid_bridge_and_round16_authorized_intake"
     },
     "brandeis": {
       "agent_card_status": "brandeis_agent_card_v0.3_explicit_selection_complete",
       "candidate_status": "automated_provisional",
-      "chunk_status": "built_v0.3_904_semantic_chunks",
+      "chunk_status": "built_v0.3_918_semantic_chunks_with_round16_authorized_intake",
       "corpus_status": "brandeis_corpus_v0.3_source_density_repaired",
-      "evaluation_status": "recorded_real_retrieval_outputs_v0.3",
+      "evaluation_status": "round16_realistic_eval_green",
       "integration_status": "round4_router_registry_defined",
       "isolated_preview_contract": "isolated_preview_agent_contract_v2",
       "manifest_status": "engineering_verified",
@@ -165,14 +171,14 @@
       "round9_full_text_sources": 13,
       "rule_status": "automated_provisional",
       "skill_status": "isolated_runnable",
-      "source_policy_status": "round9_mixed_full_text_and_curated_leads"
+      "source_policy_status": "round9_mixed_full_text_and_curated_leads_with_round16_authorized_intake"
     },
     "lipton": {
       "agent_card_status": "lipton_agent_card_v0.4_isolated_preview_complete",
       "candidate_status": "automated_provisional",
-      "chunk_status": "built_v0.1_675_semantic_chunks",
+      "chunk_status": "built_v0.1_778_semantic_chunks_with_round16_authorized_intake",
       "corpus_status": "lipton_corpus_v0.1_official_governance_built",
-      "evaluation_status": "recorded_real_retrieval_outputs_v0.1",
+      "evaluation_status": "round16_realistic_eval_green",
       "integration_status": "round10_router_registry_isolated_preview",
       "isolated_preview_contract": "isolated_preview_agent_contract_v2",
       "manifest_status": "round8_source_support_updated_minimum_6",
@@ -181,14 +187,14 @@
       "retrieval_status": "bm25_dense_lsa_ready_v0.1",
       "rule_status": "automated_provisional",
       "skill_status": "isolated_runnable",
-      "source_policy_status": "official_public_and_user_authorized_noncommercial_corpus"
+      "source_policy_status": "official_public_and_user_authorized_noncommercial_corpus_with_round16_authorized_intake"
     },
     "marshall": {
       "agent_card_status": "marshall_agent_card_v0.4_isolated_preview_complete",
       "candidate_status": "automated_provisional",
-      "chunk_status": "built_v0.1_64_semantic_chunks",
+      "chunk_status": "built_v0.1_78_semantic_chunks_with_round16_authorized_intake",
       "corpus_status": "marshall_corpus_v0.1_structure_understood",
-      "evaluation_status": "recorded_real_retrieval_outputs_v0.1",
+      "evaluation_status": "round16_realistic_eval_green",
       "integration_status": "round6_router_registry_isolated_preview",
       "isolated_preview_contract": "isolated_preview_agent_contract_v2",
       "manifest_status": "round5_source_queue_created",
@@ -197,14 +203,14 @@
       "retrieval_status": "bm25_dense_lsa_ready_v0.1",
       "rule_status": "automated_provisional",
       "skill_status": "isolated_runnable",
-      "source_policy_status": "public_domain_court_opinions_downloaded"
+      "source_policy_status": "public_domain_court_opinions_downloaded_with_round16_authorized_intake"
     },
     "takano": {
       "agent_card_status": "takano_agent_card_v0.4_isolated_preview_complete",
       "candidate_status": "automated_provisional",
-      "chunk_status": "built_v0.1_436_semantic_chunks",
+      "chunk_status": "built_v0.1_705_semantic_chunks",
       "corpus_status": "takano_corpus_v0.1_criminal_evidence_built",
-      "evaluation_status": "recorded_real_retrieval_outputs_v0.1",
+      "evaluation_status": "round16_realistic_eval_green",
       "integration_status": "round11_router_registry_isolated_preview",
       "isolated_preview_contract": "isolated_preview_agent_contract_v2",
       "manifest_status": "round8_source_support_updated_minimum_6",
@@ -213,14 +219,14 @@
       "retrieval_status": "bm25_dense_lsa_ready_v0.1",
       "rule_status": "automated_provisional",
       "skill_status": "isolated_runnable",
-      "source_policy_status": "official_public_and_user_authorized_noncommercial_corpus"
+      "source_policy_status": "official_public_and_user_authorized_noncommercial_corpus_round16_takano_lead_fetch_403"
     },
     "zhang_sizhi": {
       "agent_card_status": "zhang_sizhi_agent_card_v0.4_isolated_preview_complete",
       "candidate_status": "automated_provisional",
-      "chunk_status": "built_v0.1_240_semantic_chunks",
+      "chunk_status": "built_v0.1_243_semantic_chunks_with_round16_authorized_intake",
       "corpus_status": "zhang_sizhi_corpus_v0.1_rights_procedure_built",
-      "evaluation_status": "recorded_real_retrieval_outputs_v0.1",
+      "evaluation_status": "round16_realistic_eval_green",
       "integration_status": "round12_router_registry_isolated_preview",
       "isolated_preview_contract": "isolated_preview_agent_contract_v2",
       "manifest_status": "round8_source_support_updated_minimum_6",
@@ -229,7 +235,7 @@
       "retrieval_status": "bm25_dense_lsa_ready_v0.1",
       "rule_status": "automated_provisional",
       "skill_status": "isolated_runnable",
-      "source_policy_status": "official_public_and_user_authorized_noncommercial_corpus"
+      "source_policy_status": "official_public_and_user_authorized_noncommercial_corpus_with_round16_authorized_intake"
     }
   },
   "feature_flags": {
@@ -242,7 +248,7 @@
   },
   "internet_access": true,
   "isolated_preview_agent_contract": "isolated_preview_agent_contract_v2",
-  "last_verified_at": "2026-07-23T00:45:00Z",
+  "last_verified_at": "2026-07-22T15:15:00Z",
   "last_verified_commit": "fede30c55e55436749532eacfff135fa8339444c",
   "non_brandeis_round5_downloaded_full_texts": 5,
   "non_brandeis_round5_registered_sources": 25,
@@ -251,6 +257,13 @@
   "non_brandeis_round6_marshall_semantic_chunks": 64,
   "non_brandeis_round8_born_normalized_sources": 3,
   "non_brandeis_round8_born_semantic_chunks": 381,
+  "round16_authorized_source_intake": {
+    "authorized": 10,
+    "downloaded": 8,
+    "failed": 2,
+    "normalized": 8,
+    "semantic_chunks_added": 137
+  },
   "phases": {
     "P0": "DONE",
     "P1": "DONE",

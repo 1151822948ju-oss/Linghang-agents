@@ -9,7 +9,13 @@
 | marshall | 5 | 64 | 0 |
 | born | 3 | 381 | 0 |
 | lipton | 13 | 675 | 0 |
-| takano | 7 | 436 | 0 |
+| takano | 7 | 705 | 0 |
 | zhang_sizhi | 6 | 240 | 0 |
+
+## Bridge Artifacts
+
+| Bridge | Sources | Chunks | Missing Fields |
+|---|---:|---:|---:|
+| born_icsid_bridge | 6 | 336 | 0 |
 
 All six agents remain isolated preview only. Production integration remains disabled.

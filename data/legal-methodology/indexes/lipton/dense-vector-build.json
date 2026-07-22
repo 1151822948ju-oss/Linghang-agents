@@ -1,8 +1,9 @@
 {
-  "build_time": "2026-07-22T23:40:00+00:00",
-  "chunk_count": 675,
-  "embedding_artifact_hash": "53071928b12164b60d7d8e7e3057c8980cde0f7d72943b9f7f3e5dfa4efbed9e",
-  "input_chunk_manifest_hash": "35e2ce7b11bc72776b657a708fbc974c7abf548aada49bda72a4aa7b1109a3bd",
+  "build_time": "2026-07-23T03:40:00+00:00",
+  "chunk_count": 778,
+  "embedding_artifact_hash": "184a7e81bcd3a4bd468af27eaddaee9edfc93a6c6171fce56217715c1a07493a",
+  "input_chunk_manifest_hash": "c7620b58bd2a945d1233fe815d997d0fd54528e38ac827018fa79208ae028573",
+  "input_retrieval_document_hash": "d8f4e16912ceb0ec676c6a571ca9d1434305d5cc219707156a045578a84d0db3",
   "is_neural_embedding_model": false,
   "metric": "cosine",
   "model_artifact_source": "local deterministic build; no network download",
@@ -16,8 +17,8 @@
     "fuzzy_matching"
   ],
   "provider": "local_lsa_svd",
-  "reproducibility_notes": "Rebuild from lipton.chunks.jsonl after Round 10; local LSA/SVD only.",
-  "vector_dimension": 56,
-  "vocabulary_size": 6003,
+  "reproducibility_notes": "Round 16 rebuild from data/legal-methodology/chunks/lipton/lipton.chunks.jsonl using CJK-aware metadata/method-layer augmented local LSA/SVD; no production vector DB selected.",
+  "vector_dimension": 48,
+  "vocabulary_size": 6552,
   "whether_model_artifact_is_local_or_downloaded": "local"
 }

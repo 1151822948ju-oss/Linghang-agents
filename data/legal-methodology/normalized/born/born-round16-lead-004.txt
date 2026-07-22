@@ -1,0 +1,232 @@
+Source ID: born-round16-lead-004
+Title: Global Trends in International Arbitration
+Canonical URL: https://www.wilmerhale.com/-/media/files/wilmerhale_shared_content/files/editorial/publication/globaltrends_internationalarbitration.pdf
+Rights status: user_authorized_research_association_full_text_intake
+Authorization basis: User stated on 2026-07-22 that all listed sources have been permissioned through direct contact and that outputs will be shared with the relevant research association websites.
+Method relevance: Adds Born-authored method context on arbitration enforceability, institutional resistance, and cross-border planning.
+
+SPECIAL ADVERTISING SECTION
+OUTSIDE PERSPECTIVES
+
+GLOBAL TRENDS IN INTERNATIONAL ARBITRATION
+By Gary Born and Wendy Miles at Wilmer Cutler Pickering Hale and Dorr LLP
+
+O
+ne of the most significant global trends in evidencing the continuing acceptance of international
+arbitration has been its increasing popularity as arbitration globally. Its reach is impressive: since 1999,
+the preferred means of resolving international several important Middle Eastern states have ratified,
+commercial disputes, and the corresponding including the United Arab Emirates (2006), Qatar
+increase in the support of arbitration by courts in most (2002), Iran (2001) and Oman (1999).
+states. There has continued to be sporadic resistance After the New York Convention, the Model Law is
+to the use of arbitration, particularly by states eager to likely the single most significant instrument in
+shield their actions from international scrutiny, but this establishing the contemporary, supportive international
+stance has become increasingly isolated and difficult to legal framework for international commercial
+defend in recent years. arbitration. Legislation based on the UNCITRAL Model
+Arbitration has been an enduringly popular choice Law has now been enacted by some 50 jurisdictions (as
+for parties, in both state-to-state and commercial of mid-2007). Of those, 10 enacted such legislation
+dispute resolution, since the beginning of recorded since 2000, including Turkey in 2001, Norway in 2004,
+history. The attractions of arbitration have remained Austria, Denmark, Nicaragua and Poland in 2005, and
+largely constant since antiquity: parties choose to Cambodia in 2006. At the same time, leading arbitral
+arbitrate in order to avoid the expense, delays, and institutions have revised their institutional rules
+rigidities of litigation in state courts, as well as the repeatedly over the past decades, in order to make
+peculiar uncertainties of international litigation dispute resolution more efficient and predictable, while
+(including jurisdictional, choice-of-law and enforcement the arbitration community has developed practical
+disputes). Rather, they seek neutral, expert dispute “best practices” in areas such as the taking of evidence
+resolution in a tribunal of their choosing and a single, and disclosure (the IBA’s Rules on the Taking of
+centralized forum. Evidence in International Commercial Arbitration) and
+The current legal framework for international arbitrator conflicts (the IBA’s Guidelines on Conflicts of
+arbitration was initiated by the Geneva Protocol in 1923 Interest in International Arbitration).
+and Geneva Convention in 1927 and culminated in the The continuing development of a global legislative
+signing of the United Nations Convention on the framework that supports and promotes international
+Recognition and Enforcement of Foreign Arbitral arbitration is matched by the steadily increasing case-
+Awards in 1958 (“New York Convention”), the loads at leading arbitral institutions, with the number of
+promulgation of the UNCITRAL Arbitration Rules in reported cases increasing between three and five-fold
+1976, the adoption of the UNCITRAL Model Law in 1985 in the past 25 years. For example, the International
+and the enactment of “modern” arbitration statutes in Chamber of Commerce’s International Court of
+many developed jurisdictions from 1980 to the present Arbitration received 32 new requests for arbitration in
+day. This framework evolved in direct response to the 1956, 210 requests in 1976, 337 in 1992, 452 in 1997,
+needs of the business community and, over time, has 529 in 1999, and 593 in 2006 – a 20-fold increase over
+ensured that the international legal system and leading the past 50 years. Similarly, in 1980 the American
+national legal systems have become firmly pro- Arbitration Association administered 101 international
+arbitration in bias. arbitrations, increasing to 226 in 1991 and
+There are now more than 135 state parties to the approximately 400 by 1997. A total of 1,356 claims in
+New York Convention. The Convention is almost 50 excess of $1 million were filed with the American
+years old, yet it remains the foundation of international Arbitration Association’s international dispute
+arbitration globally. In the first six years of the 21st resolution facility (the International Centre for Dispute
+century, a total of 19 new states ratified the Convention, Resolution) in 2006.
+
+SPECIAL ADVERTISING SECTION
+
+OUTSIDE PERSPECTIVES
+Wendy Miles at Gary Born at
+Wilmer Cutler Pickering Wilmer Cutler Pickering
+Hale and Dorr LLP Hale and Dorr LLP
+in London in London
+
+In order to understand why the international International arbitration further permits parties to
+business community has consistently preferred choose a sole or presiding arbitrator whose nationality
+arbitration, and why the international legal system and is different from that of the parties involved (thus
+leading national legal systems have responded so reducing the risks of partiality or parochial prejudice).
+strongly in support of that preference, it is useful to Indeed, virtually all leading institutional arbitration rules
+reflect upon the enduring advantages of arbitration for or practice require that the sole arbitrator or presiding
+parties. Simply put, arbitration is the preferred means arbitrator may not be of the same nationality as the
+of resolving international commercial disputes because parties. That prohibition is aimed at ensuring that the
+the process provides a neutral, speedy and expert arbitral tribunal is neutral, not favouring either party in
+dispute resolution process, in a single centralized terms of nationality.
+forum, with enforceable dispute resolution agreements In addition, parties agree to submit their disputes to
+and final decisions. These objectives are the arbitration in order to obtain internationally-neutral
+fundamental basis for the arbitral process globally. procedures and rules, based upon the international and
+national legislative framework discussed above.
+NEUTRALITY OF THE FORUM National courts apply local procedural rules, which are
+One of the central objectives of international arbitration often designed for particular judicial frameworks (e.g., a
+agreements is to provide a neutral forum for dispute U.S. jury trial or a civil law system that does not provide
+resolution, detached from either of the parties or their for discovery, witness testimony or cross-examination)
+respective home state governments. This objective of and which therefore are usually unfamiliar to, and ill-
+neutrality is cited by contemporary users of suited for, parties from different legal traditions.
+international arbitration, and by commentators, and is
+reflected in the history of both state-to-state and CENTRALIZED DISPUTE RESOLUTION FORUM
+commercial arbitration. Another attraction of international arbitration is its
+Parties often begin to negotiate dispute resolution ability to avoid the widespread jurisdictional and choice-
+mechanisms with the objective of ensuring that of-law difficulties attending international litigation. One
+disputes are resolved in the most favourable forum, of the central objectives of international arbitration
+from the party’s own individual perspective, rather than agreements is to avoid multiple proceedings.
+the most neutral one. In many cases that means International arbitration offers the promise of a single,
+choosing the local courts in the party’s principal place centralized dispute resolution mechanism in one
+of business. These courts will be convenient and contractual forum. To that end, arbitration agreements
+familiar to the home-town party, and to its regular are generally both drafted and interpreted expansively,
+outside counsel; they will also probably be somewhat to encompass as wide a range of potential disputes
+inconvenient and unfamiliar to the counter-party. This is between two parties as possible.
+especially true where differences in language, culture, Equally, international arbitration agreements (and
+and legal traditions are present. Yet the characteristics awards) are typically given broad effect, including to
+that make one party’s local courts attractive to it will preclude the parallel litigation of the same or similar
+often make them unacceptable to counter-parties. claims in national courts. For the most part, this enables
+Therefore, the almost universal reaction is to seek international arbitration to achieve its objective of
+agreement on a suitable neutral forum, which does not centralizing the parties’ disputes in a single forum,
+favour either party and will afford each party the rather than permitting or rewarding parallel or multiple
+opportunity to fully and fairly present its case. litigation proceedings or re-litigation of disputes in
+Arbitration provides that forum. different proceedings around the world.
+
+SPECIAL ADVERTISING SECTION
+
+ENFORCEABLE AGREEMENTS AND AWARDS institutions (the International Chamber of
+Related to the benefits of a centralized forum are the Commerce, the American Arbitration Association,
+OUTSIDE PERSPECTIVES
+
+advantages of enforceability provided by international the LCIA, and the International Centre for the
+arbitration agreements and awards. The international Settlement of Investment Disputes) have considerable
+and national legal regime governing arbitration experience in making such selections and, in most
+agreements and awards generally enables international cases, make sensible choices, well-suited to the parties’
+arbitration to produce more enforceable and final particular dispute.
+results than court proceedings. Thus, international
+arbitration agreements are more readily enforced and FINALITY OF DECISION
+more broadly interpreted, in most national courts, than Another salient feature of international commercial
+forum selection clauses. This is largely because of the arbitration is the absence, in most cases, of appellate
+New York Convention, to which more than 135 countries review of arbitral awards. Judicial review of awards in
+are party, and national arbitration legislation (often most developed countries is confined to issues of
+based on the UNCITRAL Model Law) which facilitate the procedural fairness, jurisdiction, and public policy. Any
+enforceability of international arbitration agreements. judicial scrutiny of the arbitrators’ substantive decisions
+Like agreements to arbitrate, international arbitral is ordinarily highly deferential.
+awards enjoy the protection of the New York There are both advantages and disadvantages to the
+Convention, as well as favourable national arbitration lack of appellate review mechanisms. Dispensing with
+legislation in many countries. These instruments appellate review obviously reduces both litigation costs
+provide a “pro-enforcement” regime, with only limited and delays (particularly when a case must be retried in
+grounds for denying recognition to an arbitral award. the first instance court, with the possibility of yet
+Particularly in developed trading states, there is further appeals). On the other hand, it also means that a
+substantial, successful experience with the enforcement wildly eccentric, or simply wrong, arbitral decision
+of international arbitral awards. cannot be corrected. On balance, anecdotal evidence
+In contrast, there are only a few regional and empirical research indicate that business users
+arrangements for the mutual enforcement of foreign generally consider the efficiency and finality of arbitral
+judgments (in particular, Council Regulation 44/2001 in procedures favourably, even at the expense of
+Europe), and there is no global counterpart to the New foregoing appellate rights.
+York Convention for foreign judgments. Many major
+trading states, including the United States, are still not COST AND SPEED
+party to any bilateral or multilateral agreement on the It has long been said that arbitration offers a cheaper,
+enforceability of foreign judgments. In this respect, quicker means of dispute resolution than national court
+international litigation is not a reasonable alternative to proceedings. In reality, both international arbitration
+international arbitration. and international litigation can involve significant
+expense and delay.
+COMPETENCE AND EXPERTISE International commercial arbitration is seldom
+Another essential objective of international arbitration cheap, at least in substantial cases. The parties are
+is providing a competent, expertise dispute resolution required (subject to later allocation of arbitration costs
+process. In some states, local courts have little by the tribunal) to pay the fees of the arbitrator(s) and,
+experience with international transactions or disputes; usually, an arbitral institution. The parties will also have
+moreover, judges are arbitrarily assigned to cases, to pay the logistical expenses of renting hearing rooms,
+without regard to expertise or experience. Even where travel to the arbitral situs, lodging, and the like. This
+such experience exists, the need to translate entails expenses that do not exist in national court
+evidentiary materials or legal authorities into the litigation. Nonetheless, the additional expenses of
+language of the forum will often create practical arbitration will usually pale in comparison with the costs
+problems and jeopardize a tribunal’s comprehension of of legal representation if there are parallel or multiple
+the case. In many states, basic standards of judicial proceedings in national courts.
+integrity, independence and/or competence are lacking, Equally, international commercial arbitration is not
+particularly in cases involving local or regional litigants always fast. Disputes often require between 18 and 36
+and a fair, objective proceeding is unlikely. months to reach a final award, with only limited
+In contrast, parties are free to select “their” arbitral possibilities for earlier summary dispositions.
+tribunal in international arbitrations, including the right Nonetheless, international arbitral institutions are
+to select co-arbitrators and a chairman with appropriate responding to parties’ concerns as to speed and
+experience, expertise and availability. Where the parties promote “fast-track” procedures where possible. And in
+are unable to agree directly upon the choice of a sole or many jurisdictions, national court proceedings are
+presiding arbitrator, the choice will typically be made by subject to at least equally significant delays. Arbitration
+an arbitral institution. The leading international arbitral however, typically does not involve appellate review,
+
+SPECIAL ADVERTISING SECTION
+
+Arbitration remains a international arbitration is driven not by lawyers or the
+legislature but by parties. Arbitration remains a popular
+
+OUTSIDE PERSPECTIVES
+choice for parties because it is effective and, in the
+popular choice for parties international context, capable of overcoming many of
+the problems inherent in other dispute resolution
+because it is effective and, alternatives. Provided those involved in international
+arbitration continue to be mindful of the objectives of
+in the international context, the parties, and ensure that international arbitration
+continues to meet their needs, its growth in popularity
+capable of overcoming is set to continue for many years to come. The principal
+remaining resistance to international arbitration
+many of the problems originates in quarters where efficient, objective and
+enforceable dispute resolution is not welcomed, but
+inherent in other dispute feared; that stance may provide short-term resistance,
+but is hardly the basis for long-term threats to the
+resolution alternatives. arbitral process. ■
+
+thereby avoiding the delay inherent in appellate About the authors:
+proceedings and reducing the risk that new trial
+proceedings will be required (in the event of appellate Gary Born is one of the world’s leading authorities in
+reversal of an initial trial court decision). the fields of international arbitration and litigation. He
+has handled disputes under all leading arbitral
+CONFIDENTIALITY OF DISPUTE RESOLUTION PROCEEDINGS regimes, including ICC, LCIA, UNCITRAL, AAA, ICSID,
+A potentially important consideration in designing and Stockholm Arbitration Institute rules. He has
+dispute resolution provisions is the extent to which particular experience in joint venture, technology
+proceedings will be confidential. Broadly speaking, licensing and transfer, M&A, construction, oil and gas,
+international arbitration is substantially more likely than intellectual property and insurance matters. Mr. Born
+national court litigation to produce a private, is the author of International Commercial Arbitration
+confidential dispute resolution process, but there are (2d ed. 1996), the third edition of which is forthcoming
+seldom any guarantees of confidentiality. This imposes in late 2007, and International Arbitration and Forum
+significant obligations on the parties, their counsel and Selection Agreements: Drafting and Enforcing (2d ed.
+the arbitrators – to respect the confidentiality of the 2005) and International Civil Litigation in United
+arbitral process, including even as to announcements as States Courts (4th ed. 2006).
+to the existence of disputes and the parties thereto.
+gary.born@wilmerhale.com
+Arbitral hearings are virtually always closed to the
+press and public, and in practice both submissions and Wendy Miles is a partner in WilmerHale’s international
+awards often remain confidential; in a number of dispute resolution practice, based in the London
+jurisdictions, confidentiality obligations are implied into office. She acts as both counsel and arbitrator and is
+international arbitration agreements as a matter of law, experienced in dealing with all major arbitral
+while some institutional arbitration rules impose such institutions, including the ICC, LCIA and ICDR, as well
+duties expressly. The contrast with open public dockets as ad hoc proceedings. She specialises in oil and gas,
+in court proceedings is significant. Nonetheless, there is joint venture, pharmaceutical and manufacturing
+no clear duty of confidentiality in some jurisdictions disputes.
+and, even where such obligations exist, arbitral awards
+wendy.miles@wilmerhale.com
+are sometimes made public, either in enforcement
+actions or otherwise. It is possible to reduce these risks
+of disclosure by a counter-party, through appropriately-
+drafted confidentiality provisions.
+
+CONCLUSION
+The consistent growth in the number and size of Wilmer Cutler Pickering Hale and Dorr LLP
+international arbitrations is paralleled by the increased 4 Carlton Gardens
+activity in the field by members of the legal community London SW1Y 5AA, UK
+in most leading national jurisdictions, including in the Tel: +44 (0) 207 872 1000
+UK, Europe, the US, the Middle East and Asia. But unlike Fax: +44 (0) 207 839 3537
+many other legal trends, the sustained growth of www.wilmerhale.com

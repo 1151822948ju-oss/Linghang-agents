@@ -1,5 +1,24 @@
 {
   "bridge_only": true,
+  "chunk_schema_v2": {
+    "audited_at": "2026-07-23T00:45:00+00:00",
+    "audited_chunk_count": 336,
+    "bridge_only": true,
+    "required_fields": [
+      "source_id",
+      "chunk_id",
+      "expert_id",
+      "source_family",
+      "rights_status",
+      "structure_axis",
+      "section_title",
+      "locator",
+      "normalized_sha256",
+      "raw_sha256",
+      "current_law_authority"
+    ],
+    "status": "satisfied"
+  },
   "constraints": [
     "ICSID bridge supports institutional comparison and issue spotting only.",
     "Round 8 UNCITRAL corpus remains the isolated preview runtime corpus.",
@@ -8,6 +27,27 @@
   "corpus_version": "born-icsid-bridge-v0.1",
   "current_law_authority": false,
   "expert_id": "born",
+  "isolated_preview_contract_v2": {
+    "bridge_only": true,
+    "contract_id": "isolated_preview_agent_contract_v2",
+    "methodology_result_only": true,
+    "production_path_enabled": false,
+    "required_chunk_fields": [
+      "source_id",
+      "chunk_id",
+      "expert_id",
+      "source_family",
+      "rights_status",
+      "structure_axis",
+      "section_title",
+      "locator",
+      "normalized_sha256",
+      "raw_sha256",
+      "current_law_authority"
+    ],
+    "status": "satisfied_for_bridge_only_artifact",
+    "verified_at": "2026-07-23T00:45:00+00:00"
+  },
   "production_approved": false,
   "source_map_status": "icsid_institutional_bridge_v0.1",
   "sources": [

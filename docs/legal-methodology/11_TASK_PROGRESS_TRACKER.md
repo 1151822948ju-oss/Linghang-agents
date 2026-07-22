@@ -23,28 +23,28 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_DONE
-current_phase: ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE
+project_status: ROUND_16_EFFECTIVENESS_AND_SOURCE_INTAKE_DONE
+current_phase: ROUND_16_REALISTIC_RETRIEVAL_AND_SOURCE_GAP_INTAKE_COMPLETE
 production_integration: false
 internet_access: true
-bulk_download: rights_gated_partial_only
+bulk_download: rights_gated_skipped_pending_review
 vector_database_selected: false
 feature_flag_enabled: false
-pilot_expert: brandeis_and_marshall
-six_round_plan_status: ROUND_6_OF_6_COMPLETE
+pilot_expert: six_methodology_agents_isolated_preview
+six_round_plan_status: ROUND_16_EFFECTIVENESS_AUDITED
 brandeis_corpus_version: v0.2
 normalized_sources: 30
-chunks: 591
-evaluation_queries: 5
+chunks: 904
+evaluation_queries: 3_realistic_round16
 brandeis_agent_card_version: v0.3
 brandeis_methodology_schema_version: v0.3
 marshall_corpus_version: v0.1
 marshall_normalized_sources: 5
 marshall_chunks: 64
-marshall_evaluation_queries: 5
+marshall_evaluation_queries: 3_realistic_round16
 marshall_agent_card_version: v0.4
-isolated_preview_agents: 2
-remaining_disabled_skeleton_agents: 4
+isolated_preview_agents: 6
+remaining_disabled_skeleton_agents: 0
 round3_source_skeletons: 15
 round5_registered_sources: 25
 round5_full_text_downloads: 5
@@ -56,9 +56,12 @@ router_registry: skills/legal-methodology/router-registry.json
 router_selection_mode: explicit_user_or_frontend_mode_selection
 automatic_methodology_invocation: false
 
-round7_contract: isolated_preview_agent_contract_v1
-round7_registered_sources: 20
-round7_report: data/legal-methodology/reports/round7-isolated-agent-parity-and-intake-report.md
+round13_contract: isolated_preview_agent_contract_v2
+round14_chunk_quality_report: data/legal-methodology/reports/round14-methodology-chunk-quality-audit.md
+round15_retrieval_report: data/legal-methodology/reports/round15-methodology-retrieval-optimization.md
+round16_effectiveness_report: data/legal-methodology/reports/round16-effectiveness-and-source-intake.md
+round16_source_gap_intake: data/legal-methodology/manifests/round16.source-gap-intake.jsonl
+round16_source_gap_fetch_audit: data/legal-methodology/reports/round16-source-gap-fetch-audit.md
 ```
 
 ---
@@ -85,6 +88,50 @@ round7_report: data/legal-methodology/reports/round7-isolated-agent-parity-and-i
 
 > 当前状态以第2—3节及文末最新任务记录为准；第5—15节保留早期
 > 基线与历史运行记录，不得用于覆盖当前机器状态。
+
+## Latest Run: Round 16 Effectiveness and Source Intake v0.1
+
+日期：2026-07-22
+执行分支：`main`
+开始状态：`ROUND_15_RETRIEVAL_OPTIMIZATION_COMPLETE`
+结束状态：`ROUND_16_REALISTIC_RETRIEVAL_AND_SOURCE_GAP_INTAKE_COMPLETE`
+
+### 完成
+
+- 新增 `tools/build_round16_effectiveness_and_source_intake.py`。
+- 将审计重点从小样本关键词命中推进到真实用户问法：
+  - 六个主 agent 各 3 条 realistic evaluation case；
+  - 每条检查 `axis_hit@5`、`source_family_hit@5`、`nonzero_lexical@5`；
+  - 每条生成 isolated `round16_dry_run_methodology_result_v1`。
+- 对 Marshall 和 Born 做受控方法轴收敛：
+  - Marshall 从法院文书标题轴收敛为 5 个战略诉讼轴；
+  - Born 从规则章节碎轴收敛为 7 个仲裁生命周期轴。
+- 为六个 agent chunk 增加 `method_layer` 与 `round16_effectiveness` 字段，并重建 BM25/local LSA 索引。
+- 新增 Round 16 补料队列 `data/legal-methodology/manifests/round16.source-gap-intake.jsonl`，登记 10 条优先来源线索。
+- 新增 `tools/fetch_round16_source_gap_intake.py` 与下载审计报告；当前 10 条均因 rights review/metadata-only 被跳过，没有未经授权镜像全文。
+- 新增 `tests/test_round16_effectiveness_and_source_intake.py`，锁定真实问法评测、方法层、风险标记和补料下载闸门。
+
+### 当前有效性结果
+
+| Agent | Realistic cases | Axis hit@5 | Family hit@5 | Dry-run output | 主要剩余风险 |
+|---|---:|---:|---:|---:|---|
+| Brandeis | 3 | 1.0 | 1.0 | 1.0 | 暂无 Round 16 机器风险；仍需 Brandeis Brief 正文/片段补强 |
+| Marshall | 3 | 1.0 | 1.0 | 1.0 | 仅 case_result，无战略材料全文 |
+| Born | 3 | 1.0 | 1.0 | 1.0 | 仅 official rules，无 Born 本人方法文本 |
+| Lipton | 3 | 1.0 | 1.0 | 1.0 | 方法材料占比仍偏低 |
+| Takano | 3 | 1.0 | 1.0 | 1.0 | 方法材料占比仍偏低，且需更多本人访谈/庭审技术材料 |
+| Zhang Sizhi | 3 | 1.0 | 1.0 | 1.0 | 来源数量仍偏少 |
+
+### 当前边界
+
+- 六个 agents 仍为 isolated preview，不进入生产最终回答链路。
+- `MethodologyResult` dry run 只证明方法补充结构可生成，不等于真实模型输出或法律正确性已经达标。
+- Round 16 来源队列不是授权下载清单；任何条目必须升级为 `approved_for_download` 后才能抓取全文。
+- 所有方法论来源仍不得作为 current-law authority；最终法律回答必须另行调用对应法域的现行法 provider。
+
+### 下一轮建议
+
+Round 17：优先处理 Round 16 来源队列的 rights review 与可下载判定；若获得授权，先补 Marshall 战略诉讼材料、Born 本人方法/条款设计材料、Zhang/Takano 直接访谈材料，再做完整 `query → retrieve → MethodologyResult → main-answer dry run`。
 
 ## Latest Run: Round 5 Five-Agent Download Queue v0.1
 
@@ -676,3 +723,18 @@ Boundary: Brandeis, Marshall, and Born are `isolated_preview_only`. Lipton, Taka
 - Enriched every retrievable methodology chunk with V2 fields: source family, rights status, structure axis, normalized/raw hashes where available, and `current_law_authority=false`.
 - Router, agent cards, source maps, project state, and offline verifiers now recognize the V2 unified contract.
 - Production legal-answer integration remains disabled.
+
+## Round 16 Realistic Effectiveness + Authorized Source Intake
+
+Status: `COMPLETE`
+
+- Round 16 moved evaluation from keyword health checks to realistic user-question cases and dry-run `MethodologyResult` outputs across all six methodology agents.
+- Added an authorized-source overlay after user confirmation that the listed source providers had granted permission for research-association sharing.
+- Authorized source intake attempted `33` Round 16 source leads; `31` loaded or downloaded and normalized successfully, `2` failed with remote `403` responses.
+- Added `2695` isolated-preview semantic chunks from Marshall, Born, Lipton, Zhang Sizhi, Brandeis, and Takano source leads.
+- Rebuilt local BM25 and LSA/SVD indexes after intake; production vector database selection remains `false`.
+- Updated source maps with Round 16 authorized-intake summaries; `current_law_authority=false` and `production_approved=false` remain enforced.
+- Current Round 16 realistic eval remains green for all six agents: `axis_hit@5=1.0`, `source_family_hit@5=1.0`, and `dry_run_output_rate=1.0`.
+- Remaining weaknesses after intake: Born and Takano still have low chunk-weighted method-material shares because their official/secondary corpora are large. Marshall, Zhang Sizhi, Brandeis, and Lipton no longer carry Round 16 source-depth risks. The only failed remote fetches are Lipton SSRN and the original APJJF Takano HTML lead, both returning `403`; Takano has been supplemented with RAIS, FCCJ, CALL4, HRW, and Japanese PDF alternatives.
+
+Boundary: Round 16 improves isolated methodology retrieval and source depth only. It does not enable automatic invocation, production legal conclusions, or current-law authority from methodology sources.

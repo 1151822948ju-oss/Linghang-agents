@@ -27,7 +27,8 @@ def test_round10_lipton_builds_true_full_text_corpus_and_excludes_bad_ecfr_cache
     assert all(row["ingested"] is False for row in blocked_ecfr)
     assert all("access-control page" in row["download_error"] for row in blocked_ecfr)
     assert len(chunks) >= 600
-    assert len({row["source_id"] for row in chunks}) == 13
+    round10_chunks = [row for row in chunks if row["source_id"].startswith("lipton-round10-")]
+    assert len({row["source_id"] for row in round10_chunks}) == 13
     assert not {"lipton-round10-001", "lipton-round10-002"} & {row["source_id"] for row in chunks}
     assert source_map["corpus_version"] == "lipton-corpus-v0.1-official-governance"
     assert source_map["source_density"]["full_text_sources"] == 13
@@ -54,7 +55,8 @@ def test_round10_lipton_chunks_are_structure_aware_and_traceable():
     assert "legal_conclusion" not in isolated
     assert "binding_law" not in isolated
     assert all(row["expert_id"] == "lipton" for row in chunks)
-    assert all(row["pipeline_version"] == "lipton-round10-official-governance-semantic" for row in chunks)
+    round10_chunks = [row for row in chunks if row["source_id"].startswith("lipton-round10-")]
+    assert all(row["pipeline_version"] == "lipton-round10-official-governance-semantic" for row in round10_chunks)
     assert all(row["locator"]["canonical_url"] for row in chunks)
     assert all(row["structure_axis"] for row in chunks)
     assert all(row["current_law_authority"] is False for row in chunks)
@@ -74,6 +76,7 @@ def test_round10_six_agent_status_report_and_router_state_are_consistent():
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())

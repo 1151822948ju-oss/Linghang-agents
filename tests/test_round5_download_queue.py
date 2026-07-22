@@ -73,6 +73,7 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
     }
     assert state["production_integration"] is False
     expert = state["experts"]["zhang_sizhi"]
@@ -94,6 +95,7 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
     }:
         assert marshall["chunk_status"].startswith("built_v0.1_")
         assert marshall["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"
@@ -107,6 +109,7 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
     }:
         assert born["chunk_status"].startswith("built_v0.1_")
         assert born["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"

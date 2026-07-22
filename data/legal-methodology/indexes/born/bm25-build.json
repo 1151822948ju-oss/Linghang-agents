@@ -1,7 +1,18 @@
 {
-  "version": "born-round8-bm25-baseline",
-  "chunk_count": 381,
-  "document_count": 3,
-  "build_time": "2026-07-22T21:00:00+00:00",
-  "notes": "BM25 baseline over structure-understood UNCITRAL official arbitration texts."
+  "build_time": "2026-07-23T03:40:00+00:00",
+  "chunk_count": 419,
+  "cjk_aware_lexical_terms": true,
+  "document_count": 10,
+  "indexed_fields": [
+    "text",
+    "title",
+    "section_title",
+    "structure_axis",
+    "source_family",
+    "method_layer",
+    "retrieval_terms"
+  ],
+  "notes": "Round 16 isolated effectiveness retrieval manifest for born; no production integration.",
+  "production_vector_database_selected": false,
+  "version": "round16-realistic-effectiveness-bm25"
 }

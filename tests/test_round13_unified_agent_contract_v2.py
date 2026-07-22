@@ -39,7 +39,10 @@ def test_round13_state_router_and_report_record_unified_contract_v2():
     router = load_json("skills/legal-methodology/router-registry.json")
     report = load_json("data/legal-methodology/reports/round13-unified-agent-contract-v2-report.json")
 
-    assert state["current_phase"] == "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE"
+    assert state["current_phase"] in {
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
+    }
     assert state["isolated_preview_agent_contract"] == CONTRACT_ID
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())
@@ -85,6 +88,25 @@ def test_round13_retrievable_chunks_satisfy_unified_schema_v2():
             assert row["normalized_sha256"]
             assert row["current_law_authority"] is False
             assert row["contract_v2"] == CONTRACT_ID
+
+
+def test_round13_born_icsid_bridge_is_v2_but_bridge_only():
+    report = load_json("data/legal-methodology/reports/round13-unified-agent-contract-v2-report.json")
+    source_map = load_json("skills/legal-methodology/born-cross-border-arbitration/source-map.icsid-bridge.json")
+    chunks = load_jsonl("data/legal-methodology/chunks/born/born-icsid-bridge.chunks.jsonl")
+    bridge = {row["bridge_id"]: row for row in report["bridge_artifacts"]}["born_icsid_bridge"]
+
+    assert bridge["bridge_only"] is True
+    assert bridge["chunk_count"] == len(chunks)
+    assert source_map["bridge_only"] is True
+    assert source_map["isolated_preview_contract_v2"]["contract_id"] == CONTRACT_ID
+    assert source_map["chunk_schema_v2"]["status"] == "satisfied"
+    for row in chunks:
+        assert REQUIRED_CHUNK_FIELDS <= set(row)
+        assert row["expert_id"] == "born"
+        assert row["bridge_only"] is True
+        assert row["contract_v2"] == CONTRACT_ID
+        assert row["current_law_authority"] is False
 
 
 def test_round13_contract_document_preserves_methodology_boundaries():

@@ -153,13 +153,13 @@
   ],
   "retrieval_stack": {
     "bm25_manifest": "data/legal-methodology/indexes/takano/bm25-build.json",
-    "chunk_count": 436,
+    "chunk_count": 705,
     "chunking_strategy": "semantic_section_paragraph_sentence_window",
     "dense_manifest": "data/legal-methodology/indexes/takano/dense-vector-build.json",
     "dense_provider": "local_lsa_svd",
     "fusion_mode": "bm25_plus_local_lsa_svd",
-    "maximum_chunk_tokens": 480,
-    "minimum_chunk_tokens": 4,
+    "maximum_chunk_tokens": 324,
+    "minimum_chunk_tokens": 0,
     "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.real-corpus.json"
   },
   "rule_status": "automated_provisional",
@@ -190,7 +190,7 @@
   },
   "unified_contract_v2": {
     "automatic_invocation_allowed": false,
-    "chunk_count": 436,
+    "chunk_count": 705,
     "contract_id": "isolated_preview_agent_contract_v2",
     "current_law_provider_primary": true,
     "evaluation_metrics_required": [

@@ -45,6 +45,7 @@ RUN_AT = "2026-07-22T23:55:00+00:00"
 CORPUS_VERSION = "takano-corpus-v0.1-criminal-evidence-trial-technique"
 PIPELINE_VERSION = "takano-round11-criminal-evidence-semantic"
 TOKEN = re.compile(r"[A-Za-z0-9][A-Za-z0-9'’-]*")
+CJK = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")
 
 SOURCES = [
     {
@@ -289,24 +290,71 @@ def token_count(text: str) -> int:
     return len(TOKEN.findall(text))
 
 
-def split_oversized_chunk(chunk: dict, max_tokens: int = 480) -> list[dict]:
-    if chunk["token_count"] <= max_tokens:
-        return [chunk]
-    tokens = TOKEN.findall(chunk["text"])
-    if len(tokens) <= max_tokens:
+def cjk_count(text: str) -> int:
+    return len(CJK.findall(text))
+
+
+def oversized(text: str, max_tokens: int, max_chars: int, max_cjk_chars: int) -> bool:
+    return token_count(text) > max_tokens or len(text) > max_chars or cjk_count(text) > max_cjk_chars
+
+
+def split_text_window(text: str, max_tokens: int, max_chars: int, max_cjk_chars: int) -> list[str]:
+    units = [
+        unit.strip()
+        for unit in re.split(r"(?<=[。！？!?；;.!?])\s*|\n\s*\n+", text)
+        if unit.strip()
+    ]
+    if len(units) <= 1:
+        return [text[start : start + max_chars].strip() for start in range(0, len(text), max_chars) if text[start : start + max_chars].strip()]
+    pieces: list[str] = []
+    current: list[str] = []
+    for unit in units:
+        if oversized(unit, max_tokens, max_chars, max_cjk_chars):
+            if current:
+                pieces.append("\n\n".join(current).strip())
+                current = []
+            pieces.extend(
+                unit[start : start + max_chars].strip()
+                for start in range(0, len(unit), max_chars)
+                if unit[start : start + max_chars].strip()
+            )
+            continue
+        candidate = "\n\n".join(current + [unit])
+        if current and oversized(candidate, max_tokens, max_chars, max_cjk_chars):
+            pieces.append("\n\n".join(current).strip())
+            current = [unit]
+        else:
+            current.append(unit)
+    if current:
+        pieces.append("\n\n".join(current).strip())
+    return [piece for piece in pieces if piece]
+
+
+def split_oversized_chunk(
+    chunk: dict,
+    max_tokens: int = 480,
+    max_chars: int = 1800,
+    max_cjk_chars: int = 900,
+) -> list[dict]:
+    if not oversized(chunk["text"], max_tokens, max_chars, max_cjk_chars):
+        chunk["char_count"] = len(chunk["text"])
+        chunk["cjk_char_count"] = cjk_count(chunk["text"])
+        chunk["effective_unit_count"] = max(chunk["token_count"], chunk["cjk_char_count"])
         return [chunk]
     pieces = []
-    step = max_tokens - 40
-    for index, start in enumerate(range(0, len(tokens), step), 1):
-        text = " ".join(tokens[start : start + max_tokens])
+    split_texts = split_text_window(chunk["text"], max_tokens=max_tokens, max_chars=max_chars, max_cjk_chars=max_cjk_chars)
+    for index, text in enumerate(split_texts, 1):
         if not text:
             continue
         piece = dict(chunk)
-        piece["chunk_id"] = f"{chunk['chunk_id']}p{index}"
+        piece["chunk_id"] = f"{chunk['chunk_id']}p{index}" if len(split_texts) > 1 else chunk["chunk_id"]
         piece["text"] = text
         piece["token_count"] = token_count(text)
+        piece["char_count"] = len(text)
+        piece["cjk_char_count"] = cjk_count(text)
+        piece["effective_unit_count"] = max(piece["token_count"], piece["cjk_char_count"])
         piece["content_hash"] = sha256_text(text)
-        piece["chunk_type"] = "semantic_token_window_oversize_repair"
+        piece["chunk_type"] = "semantic_cjk_char_window_oversize_repair"
         piece["locator"] = dict(chunk["locator"])
         piece["locator"]["oversize_repair_piece"] = index
         pieces.append(piece)
@@ -715,7 +763,7 @@ def write_reports(sources: list[dict], downloads: list[dict], chunks: list[dict]
         ("Born", f"{born_sources}+{born_bridge} / 3+6 bridge", count_chunks(DATA / "chunks/born/born.chunks.jsonl"), "BM25 + local LSA/SVD + ICSID bridge", router["born"]["frontend_availability"], "UNCITRAL runtime corpus; ICSID bridge separate."),
         ("Lipton", f"{lipton_sources} / {sum(1 for row in lipton_downloads if row['ingested'])}", count_chunks(DATA / "chunks/lipton/lipton.chunks.jsonl"), "BM25 + local LSA/SVD", router["lipton"]["frontend_availability"], "Round 10 official/public/user-authorized corpus."),
         ("Takano", f"{len(sources)} / {sum(1 for row in downloads if row['ingested'])}", len(chunks), "BM25 + local LSA/SVD", "isolated_preview_only", "Round 11 official/context plus user-authorized criminal-defense methodology corpus."),
-        ("Zhang Sizhi", "6 / 0", 0, "not built", router["zhang_sizhi"]["frontend_availability"], "Still blocked until Round 12 corpus."),
+        ("Zhang Sizhi", "6 / 0", 0, "not built", "visible_disabled_until_corpus_ready", "Still blocked until Round 12 corpus."),
     ]
     for row in rows:
         table.append(f"| {row[0]} | {row[1]} | {row[2]} | {row[3]} | {row[4]} | {row[5]} |")

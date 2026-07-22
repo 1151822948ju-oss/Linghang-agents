@@ -1,7 +1,17 @@
 {
-  "build_time": "2026-07-22T22:30:00+00:00",
+  "build_time": "2026-07-23T02:30:00+00:00",
   "chunk_count": 336,
+  "cjk_aware_lexical_terms": true,
   "document_count": 6,
-  "notes": "BM25 baseline for separate ICSID bridge; Round 8 UNCITRAL corpus remains unchanged.",
-  "version": "born-round9-icsid-bridge-bm25-baseline"
+  "indexed_fields": [
+    "text",
+    "title",
+    "section_title",
+    "structure_axis",
+    "source_family",
+    "retrieval_terms"
+  ],
+  "notes": "Round 15 isolated methodology retrieval manifest for born_icsid_bridge; no production integration.",
+  "production_vector_database_selected": false,
+  "version": "round15-cjk-aware-metadata-augmented-bm25"
 }

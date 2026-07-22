@@ -25,7 +25,8 @@ except ImportError as exc:  # pragma: no cover - exercised only in reduced envs.
 else:
     _NUMPY_IMPORT_ERROR = None
 
-TOKEN = re.compile(r"[A-Za-z0-9][A-Za-z0-9'’-]*")
+TOKEN = re.compile(r"[A-Za-z0-9][A-Za-z0-9'’-]*|[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]+")
+CJK_RUN = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]+")
 
 
 def sha256_text(text: str) -> str:
@@ -47,7 +48,27 @@ def write_compact_json(path: Path, payload: dict | list) -> None:
 
 
 def _tokens(text: str) -> list[str]:
-    return [token.lower() for token in TOKEN.findall(text)]
+    terms: list[str] = []
+    for token in TOKEN.findall(text):
+        if CJK_RUN.fullmatch(token):
+            chars = list(token)
+            terms.extend(chars)
+            terms.extend(token[i : i + 2] for i in range(max(0, len(token) - 1)))
+        else:
+            terms.append(token.lower())
+    return terms
+
+
+def _indexable_text(row: dict) -> str:
+    fields = [
+        row.get("text", ""),
+        row.get("title", ""),
+        row.get("section_title", ""),
+        row.get("structure_axis", ""),
+        row.get("source_family", ""),
+    ]
+    fields.extend(str(term) for term in row.get("retrieval_terms", []) if term)
+    return "\n".join(field for field in fields if field)
 
 
 def validate_chunks(chunks: Iterable[dict]) -> list[str]:
@@ -142,7 +163,7 @@ def build_lsa_index(chunks: list[dict], dimensions: int = 64) -> tuple[DenseVect
     if failures:
         raise ValueError("Chunk integrity failed:\n- " + "\n- ".join(failures))
 
-    token_rows = [_tokens(row["text"]) for row in chunks]
+    token_rows = [_tokens(_indexable_text(row)) for row in chunks]
     document_count = len(token_rows)
     df: Counter[str] = Counter()
     for terms in token_rows:
@@ -207,6 +228,7 @@ def build_lsa_index(chunks: list[dict], dimensions: int = 64) -> tuple[DenseVect
         "chunk_count": len(chunks),
         "vocabulary_size": len(vocabulary),
         "input_chunk_manifest_hash": sha256_text("\n".join(row["content_hash"] for row in chunks)),
+        "input_retrieval_document_hash": sha256_text("\n".join(_indexable_text(row) for row in chunks)),
         "embedding_artifact_hash": sha256_text(json.dumps(vectors, sort_keys=True)),
         "model_artifact_source": "local deterministic build; no network download",
         "whether_model_artifact_is_local_or_downloaded": "local",

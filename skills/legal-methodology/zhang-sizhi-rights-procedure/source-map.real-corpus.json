@@ -45,7 +45,7 @@
   },
   "isolated_preview_contract_v2": {
     "automatic_invocation_allowed": false,
-    "chunk_count": 240,
+    "chunk_count": 434,
     "contract_id": "isolated_preview_agent_contract_v2",
     "current_law_provider_primary": true,
     "evaluation_metrics_required": [
@@ -78,13 +78,42 @@
       "raw_sha256",
       "current_law_authority"
     ],
-    "source_count": 6,
+    "source_count": 9,
     "status": "satisfied",
     "verified_at": "2026-07-23T00:45:00+00:00",
     "verified_for_agent": "zhang_sizhi"
   },
   "production_approved": false,
   "rights_scope": "official_public_or_user_authorized_noncommercial_processing",
+  "round16_authorized_source_intake": {
+    "chunk_count_added": 194,
+    "generated_at": "2026-07-22T16:13:56.046081+00:00",
+    "production_approved": false,
+    "sources": [
+      {
+        "current_law_authority": false,
+        "download_status": "loaded_existing_raw",
+        "normalize_status": "normalized",
+        "role": "authorized methodology context for isolated preview only",
+        "source_id": "zhang-sizhi-round16-lead-001"
+      },
+      {
+        "current_law_authority": false,
+        "download_status": "loaded_existing_raw",
+        "normalize_status": "normalized",
+        "role": "authorized methodology context for isolated preview only",
+        "source_id": "zhang-sizhi-round16-lead-003"
+      },
+      {
+        "current_law_authority": false,
+        "download_status": "loaded_existing_raw",
+        "normalize_status": "normalized",
+        "role": "authorized methodology context for isolated preview only",
+        "source_id": "zhang-sizhi-round16-lead-004"
+      }
+    ],
+    "status": "applied"
+  },
   "source_density": {
     "full_text_sources": 6,
     "registered_sources": 8,

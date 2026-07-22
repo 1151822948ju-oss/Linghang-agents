@@ -1,0 +1,339 @@
+Source ID: born-round16-lead-003
+Title: Korean Commercial Arbitration Board interview with Gary Born
+Canonical URL: https://www.wilmerhale.com/-/media/files/shared_content/editorial/publications/documents/korean-commercial-arbitration-board-interview-gary-born.pdf
+Rights status: user_authorized_research_association_full_text_intake
+Authorization basis: User stated on 2026-07-22 that all listed sources have been permissioned through direct contact and that outputs will be shared with the relevant research association websites.
+Method relevance: Adds direct interview material on advocacy discipline, weak issues, and international arbitration practice.
+
+Interview
+Interviewee : Mr. Gary Born
+Wilmer Cutler Pickering Hale and Dorr LLP
+Interviewer : Korean Commercial Arbitration Board
+
+What major influences in your life led you to arbitration laws are continuously being refined. These
+a career in international arbitration? efforts have contributed to a significant increase in
+the selection of arbitration as the method to resolve
+This might come as a surprise, but I didn’t even disputes arising from international commercial
+consider becoming a lawyer until I was finished with transactions.
+my US undergraduate studies. As a student I was
+interested in history and religion and it was only With respect to the future, Asian states have
+relatively late in my studies that it occurred to me that appeared to be particularly receptive to the concept of
+law would be an interesting, worthwhile possibility. Bilateral and Multilateral Arbitration Treaties (“BATs”
+Even after focusing on law, I was first attracted to the and “MATs”). If Asia is the first region to adopt, it
+idea of transactional work and came to international will position itself as a pioneer on the cutting edge of
+arbitration relatively late via the classroom, when advancement of the international arbitration system.
+teaching law during the 1980s; I taught international
+dispute resolution for a year and fell in love with the
+subject, putting my classroom and scholarly work Korea is one of many Asian countries that
+together with practical experiences. have entered into various investment treaties. Yet,
+there has been a global debate as to whether
+investment treaty arbitration will continue to
+Arbitration is a field that is constantly evolving. flourish. What are your views regarding the
+Do you foresee any radical changes in international future of investment treaty arbitration in Asia?
+arbitration in the near future, in particular,
+the Asia Pacific region? Investment treaties g enera lly provide b oth
+substantive legal standards protecting foreign
+Indeed – arbitration has been, and continues to investments and specialized dispute resolution
+be, widely adopted as a preferred dispute settlement me chanisms, and conse quently contribute to
+mechanism across the globe, including Asia. Over promoting foreign direct investment. With the
+the past years, there has been a notable increase involvement of an Asian state-party in around 40%
+in international commercial transactions in Asia. of BITs, and almost a fifth of all investment disputes,
+As arbitration continues to expand across Asia, Asian states have consistently occupied a central role in
+local institutional rules and national international investment treaty arbitration.
+
+50 • The Korean Commercial Arbitration Board
+
+Despite its advantages, it is true that investment arbitral rules of the Korean Commercial Arbitration
+
+INTERVIEW
+treaty arbitration has come under fire recently, with Board (“KCAB”) in 2011 brought them in line with
+the withdrawal of three Latin American states from international standards. Furthermore, amendments
+ICSID, coupled with wide questioning of the system’s to the Arbitration Act of Korea are currently under
+legitimacy, and a number of potential reforms have discussion. These changes in the local arbitration
+been proposed to remedy this. Nevertheless, investment framework are aimed at promoting South Korea as a
+arbitration continues to flourish. This is particularly seat for international arbitration.
+true in Asia, as reflected in recent developments such as
+the expansion of the ASEAN Investment Agreement, In addition to updates to the existing arbitration
+and China’s adoption of more expansive investment framework, the increased interest in arbitration in
+protection agreements. In my view, there is no reason Korea, along with the increased number of arbitrations
+to believe that investment arbitration will not continue involving South Korean parties, led to the creation of
+to follow its previous trend in the future. the international arbitration center in Seoul. The center
+provides a convenient and modernly equipped venue
+for the conduct of arbitral proceedings, and as such,
+As a civil law country, do you think Korea Korea has augmented its competitiveness as a meeting
+could offer advantages to arbitration practitioners place for parties and tribunals. Together, the pro-
+that are not available in common law jurisdictions arbitration legal framework and the center in Seoul
+in Asia? bring South Korea to the forefront of the international
+arbitration scene.
+I would not necessarily speak of advantages, but
+rather characteristics that may suit the preferences of
+many parties. Since legal rules are generally codified in As SIAC has adopted new governance structures,
+civil law countries, there may be greater transparency what kind of governance structures of arbitration
+and ease of access to local laws. Secondly, proof centers would be greatly attractive for arbitral
+and evidence of foreign law follows the applicable parties or international arbitrators?
+rules for proof and evidence of local law in civil law
+jurisdictions. Arbitration institutions and centers are service-
+providers: they provide administration ser vices
+in exchange for a fee. In institutional arbitrations,
+What do you see in the future of international arbitration centers play a key role in the administration
+arbitration in Seoul along with the establishment of the proceedings: they are in charge of overseeing and
+of the Seoul International Dispute Resolution registering the service of the request for arbitration,
+Center (SIDRC) in May 2013? Specifically, fixing and receiving advances on costs of the
+how can Seoul further develop as an arbitration arbitration, appointment and challenge of arbitrators,
+friendly place? in addition to fixing their compensation.
+
+Over the past few years, efforts have been made to Efficient government structures are essential in
+enhance and modernize Korea’s arbitration system. order for centers and institutions to provide the best
+The significant changes made to the international and most attractive service, increasing the institution’s
+
+Korean Arbitration Review • 51
+
+attractiveness as an economical, competent, responsive other hand, the appellate review of arbitral awards
+and active center. Their attractiveness depends on the goes against the general principles of finality and res
+extent to which the governance structure is adapted judicata. More significantly, it arguably compromises
+to best serve the disputing parties throughout their the objectives of speed and efficiency for which
+arbitration. arbitration is primarily sought.
+
+Notably, the structure must be adapted to the Anecdotal evidence and empirical research indicate
+number of cases brought before the institution: the that international businesses generally prefer efficiency
+higher the numbers, the greater the need for a more and finality over the opportunity for appellate review.
+sophisticated governance structure. To that end, Consequently, their arbitral agreements do not usually
+arbitration service-providers must continually adapt provide that the award may be subject to review.
+their internal management regarding division of Arbitral institutions are service-providers, and to a
+tasks, and this was notably the case of SIAC, where certain extent at least, the services they provide are
+its heightened popularity and consequent increase demand-based. If there is an increase in parties’ trust
+in caseload led to the need to revise its internal and demand for existing institutional appellate review
+structure. Now, a Court of Arbitration oversees the mechanisms, it is likely that arbitral institutions will
+case administration arbitral appointment functions of adapt their rules to provide this service. The question
+SIAC, while the board of directors remains in charge is whether institutional appellate arbitration rules can
+of managing corporate and business development encourage parties to agree on the use of the mechanism
+functions. and increase its general popularity, thereby kick-
+starting a trend where more institutions will adopt
+such rules.
+The AAA is now providing parties with the
+option of agreeing to appeal their arbitration International arbitration practice has shown that
+award through its Optional Appellate there have been some difficulties when parties agree
+Arbitration Rules. Do you perceive this to on appellate review. The first arises where parties agree
+be the next trend in the kind of services to on the concept that the award may be reviewed, but
+be provided by arbitration institutions? are faced with the wide absence of institutional review
+mechanisms to assist and frame the process. In this
+On a preliminary basis, it should be noted that respect, the introduction of optional appellate rules
+parties have always had the possibility to agree that by arbitral institutions may improve and enhance the
+their award would be subject to review, arbitration parties’ experience by providing a more standardized
+being a predominantly consensual dispute resolution practice and a neutral forum. It is therefore conceivable
+process that may be tailored to suit the parties’ that optional appellate rules would encourage parties
+particular procedural needs. On one hand, there to provide for the review of their award. If the few
+is a substantial advantage in parties having the existing institutional mechanisms were to gain parties’
+opportunity to opt for a review mechanism if they see trust, this would in turn lead to more demand, making
+fit: mainly, an anomalous or simply erroneous award it likely that arbitral institutions would increasingly
+may be corrected. This ultimately serves to uphold adopt such provisions to meet the demand.
+the legitimacy of the entire arbitral process. On the
+
+52 • The Korean Commercial Arbitration Board
+
+However, it is not sufficient for institutions to However, to maintain their allure and uphold the
+
+INTERVIEW
+simply adopt a set of optional appellate rules. Firstly, legitimacy of their decisions, institutional appellate
+the rules must clearly define and delimit the scope mechanism must strictly restrict the scope of their
+of review. This is a crucial characteristic that must be review to carefully avoid repeating the mistakes
+kept in mind by arbitral institutions to avoid a repeat previously made by reviewing national courts and the
+of the mixed experiences under ICSID’s annulment ICSID annulment panels.
+procedures, where ad hoc committees have extensively
+interpreted and applied the relevant provisions. This
+interpretation raised questions about the wisdom Recently, you introduced a very interesting
+of such mechanisms. Additionally, the success of topic - the Bilateral Arbitration Treaty - during
+the institutional appellate mechanism would largely your last visit to Seoul. Could you please
+depend on its overall effect on the efficiency and speed explain this to our readers?
+of the arbitral process: the more burdensome the
+mechanism, the less likely for parties to adopt it. The Bilateral Arbitration Treaty (BAT) is inspired
+by the investment arbitration system, where states
+conclude international agreements providing a
+Some arbitration institutions have adopted mechanism for the resolution of disputes arising out of
+an appellate mechanism in their rules. What an investment made by a national of one of the states
+are your views on such developments? Do in the territory of the other state. The basic concept
+you think this will be a rising trend in international is that international commercial arbitration can, in
+arbitration? appropriate circumstances, benefit from the concept
+of consent to arbitration that has been developed in
+The finality of an arbitral award is a cornerstone Bilateral Investment Treaties (BITs).
+of the effectiveness of arbitration as a mechanism to
+resolve disputes. This finality is upheld though the The fundamental concept of a BAT is that two states,
+absence of extensive appellate review of awards. While for example Ethiopia and Canada, conclude a treaty
+this absence has the advantage of reducing costs and providing that all of a particular category of disputes
+potential delays, it remains crucial for the legitimacy between their respective nationals shall be resolved
+of the arbitral process that parties are able to seek the by international arbitration. Like a BIT, a BAT is
+review of untenable awards. an international agreement concluded between two
+states. The corner-stone of the BAT is that it provides
+As an alternative forum for review of the award, for arbitration as a default mechanism to resolve
+an institutional appellate body offers the significant international commercial disputes between nationals of
+advantage of avoiding at once both review by national the contracting states. Since the parties may choose to
+courts, and their inevitable divergent positions. The more opt-out of the default dispute resolution mechanism,
+arbitral institutions that adopt appellate mechanisms, their autonomy to control the arbitral process remains
+the more parties may plan for their legitimate potential intact. Therefore, the default mechanism in BATs
+need to have their award reviewed. The creation of an would only apply where parties have not indicated a
+institutional appellate body allows the parties to choice with respect to resolving potential disputes.
+expressly provide for its exclusive power of review.
+
+Korean Arbitration Review • 53
+
+In that sense, a BAT, like a BIT, does not rest on UNCITRAL and ICC Rules and important judicial
+explicit party consent to arbitration, or on a negotiated decisions in the UK, US, Switzerland, France, India,
+arbitration agreement in a commercial contract, but Singapore and elsewhere; it is important to stay abreast
+rather on a constructed notion of consent, similar of these developments. Second, my own thinking on
+to that in BITs. Indeed, BITs contain an open offer various issues has developed - on issues of recognition
+from the state for investors of a defined nationality to and enforcement of arbitral awards, annulment
+arbitrate their disputes. The consent to arbitration is of awards, choice of law governing international
+perfected when the investor accepts the state’s standing arbitration agreements, arbitrator independence,
+offer to arbitrate. conduct of counsel and other issues.
+
+The adoption and proliferation of BATs would There have been both positive and negative
+bring a number of benefits. Firstly, the BAT effectively developments in international arbitration, all of which
+facilitates parties’ access to arbitration, the preferred are important. On the positive side, decisions like BG
+mechanism for resolution of international commercial Group in the US and Bharat Aluminium in India, and
+disputes due to its neutrality, efficiency, expertise and the revised French arbitration statute, strengthen the
+enforceability. Secondly, the BAT would also show international arbitral process. On the negative side,
+a state’s commitment to international arbitration, decisions like Dallah in the UK have the opposite
+thereby promoting international transactions. effect and are difficult to reconcile with the New York
+Furthermore, the BAT will reinforce the recognition Convention. My second edition attempts to describe
+and enforcement of arbitral awards between the and synthesize all these disparate developments,
+contracting states. Finally, since states are free to as well as to expand coverage of recognition and
+limit the general scope of the BAT’s applicability, as enforcement of awards, annulment of awards, choice
+well as the scope of dispute to which it applies, these of law governing international arbitration agreements,
+limitations would provide welcome answers to any arbitrator independence, and conduct of counsel, all of
+future questions of arbitrability. which are important recurrent issues both in practice
+and in theory of international arbitration.
+
+As we know, the new edition of your magnum
+opus, International Commercial Arbitration in You have participated in many arbitration
+April 2014 has just been published. Could cases as both counsel and arbitrator, could
+you tell us more about this new treatise and you please tell us briefly about the most
+what updates you have made which are especially unforgettable case you have participated in
+valuable for international arbitration practitioners
+and commentators? All my cases are special and unforgettable, but two
+cases are worth mentioning.
+There are two main reasons for the second edition
+of the treatise. First, there have been a number of My first arbitration was Greenpeace v. Republic of
+important legislative, judicial, institutional and other France (also known as the “Rainbow Warrior” case).
+developments since 2009 - including significant The “Rainbow Warrior” was a protest vessel belonging
+leg islative reforms in France, revisions of the to Greenpeace (an environmental advocacy group),
+
+54 • The Korean Commercial Arbitration Board
+
+which had been scheduled to sail to Mururoa Atoll, international law. This case had extremely important
+
+INTERVIEW
+in French Polynesia, to protest French nuclear testing. implications on the issue of state responsibility
+However, that voyage was prevented by the actions of for breach of the doctrine of non-intervention in
+the French Directorate General of External Security international law. Other interesting questions involved
+(“DGSE”) agents, resulting in the vessel’s sinking individual responsibility, use of force and reparations.
+(and the death of one Greenpeace member). Criminal This case strengthened my determination to pursue a
+investigations by New Zealand police resulted in career in international arbitration as I became aware of
+the arrests of two French DGSE agents (and their its practical importance and the impact it can have on
+subsequent criminal convictions). France initially establishing the rule of law in international arena.
+denied responsibility for the attack on the Rainbow
+Warrior and imposed economic sanctions on New Second would be the Abyei Arbitration – a case
+Zealand in retaliation for the DGSE agents’ arrest. where Wilmer Cutler Pickering Hale and Dorr’s
+Subsequently France acknowledged responsibility for International Arbitration Group represented the
+sinking of the Rainbow Warrior and offered to pay Sudan People’s Liberation Movement/Army (SPLM/
+reparations to both France and Greenpeace. However, A) in a dispute over the definition and delimitation
+France, New Zealand and Greenpeace were unable to of the Abyei Area against the Government of Sudan
+reach an agreement on reparations, so they concluded (GoS) and under the auspices of the Permanent Court
+an arbitration agreement, submitting disputes about of Arbitration in the Hague.
+reparations and treatment of the DGSE agents to
+the Secretary General of the United Nations for Since Sudan’s independence in 1954, the country
+resolution. The Secretary General rendered an award was engulfed by almost continuous civil war, generally
+requiring France to formally apologize to New Zealand pitting the largely Muslim, Arabic-speaking north
+and to pay New Zealand $7 million (including for against the primarily Christian and other non-Muslim
+moral damage); he also ordered the transfer of the two south. In 2004, the GoS and the SPLM/A, the
+DGSE agents to “an isolated island outside of Europe principal Sudanese resistance group, negotiated and
+for a period of three years.” signed a Comprehensive Peace Agreement (CPA). The
+CPA was concluded under United Nations auspices
+In parallel, France and Greenpeace concluded and aimed at ending the civil war and permitting a
+a separate arbitration agreement, submitting the referendum in which southern Sudan could decide
+question of France’s financial liability for the sinking to whether or not to form an independent state. A central
+an arbitral tribunal seated in Geneva, Switzerland. The issue addressed by the CPA was the status of a territory
+tribunal decided that France was to pay Greenpeace located in south-central Sudan, called the Abyei
+$5 million in damages, $1.2 million for “aggravated Area, which lay on the border between southern and
+damages,” and expenses, interest and legal fees; this northern Sudan. Among other disputes, the GoS and
+decision was marked as “a great victory for those who SPLM/A disagreed about the territorial boundaries
+support the right of peaceful protest and abhor the use of the Abyei Area. Ultimately, the parties decided to
+of violence.” arbitrate their disagreements.
+
+It goes without saying that the Rainbow Warrior This case was unique in many ways – first, arbitration
+case involved very sensitive questions of public was used as a means of resolving a dispute with its
+
+Korean Arbitration Review • 55
+
+roots in what has been described as the “world’s most and legal aspects of their case, and in this respect, I
+destructive civil conflict.” Given the politically volatile emphasize the deep interplay between the two. It’s
+nature of the dispute, resolution of which was of important to have your own vision of where the case
+historical importance, involvement in this arbitration should go, but it’s also vital to understand how others
+was a great privilege but also a great professional see the case and to respond to that. Even the slightest
+challenge. Additionally, the arbitration was conducted nuance in a case’s factual elements can open a series of
+on expedited schedule, rising the adrenalin levels and new legal questions and make it appropriate to change
+not leaving any space for mistakes. a previously-defined strategy. In such circumstances,
+attorneys always need to be flexible and ready to adapt.
+Another unique feature of the case is that the oral
+hearings were open to the public and web-cast live Another piece of advice would be to always strive
+around the world, bringing a revolutionary approach to to be civilized and polite when dealing with opposing
+transparency in public international law arbitrations. counsel, in stead of being unnecessarily aggressive. One
+thing that one learns very quickly from sitting as an
+arbitrator is that petty squabbles and disagreements
+Is there anything you have not tried but between counsel, which are sometimes understandable
+would like to do in the future? in the heat of the battle, are usually beside the point
+as far as the tribunal is concerned. Focusing on those
+No… clashes takes time and energy away from the important
+issues, and in the eyes of the tribunal, can weaken the
+case of counsels that focus on stirring up trouble on
+What advice do you have for young attorneys issues that are irrelevant or clearly weak.
+in the Asian Region who are interested in the
+field of arbitration?
+If you could travel to anywhere at this very
+The first piece of advice is to develop that interest and moment, where would it be?
+take it to the next level. Arbitration is an interesting
+and exciting field of law, but it is also complex and Home.
+quite different from national litigation.
+
+Inexperienced counsel can sometimes forget that
+one of the most valuable arts of advocacy isn’t speaking
+but listening. A solid understanding of the particulars
+is crucial for anyone who aspires to practice seriously.
+The advocate’s first function is to understand what
+issues concern the arbitrators, which means listening
+both to what the arbitrators say and sometimes to
+what they don’t say. As for attorneys who practice
+arbitration, both young and old, I would encourage
+them to always keep an open mind about the factual
+
+56 • The Korean Commercial Arbitration Board
+
+INTERVIEW
+Gary Born is the chair of the International Arbitration Practice Group at law firm Wilmer Cutler
+Pickering Hale and Dorr LLP and is one of the world’s leading authorities in the fields of
+international arbitration and litigation.
+
+Mr. Born has been involved as counsel in more than 550 arbitrations, under all leading arbitral
+regimes, including several of the largest arbitrations in both ICC and ad hoc history. He has been
+Gary Born ranked for the past 15 years as one of the world’s leading international arbitration practitioners.
+He received the Global Arbitration Re view’s inaugural “Advocate of the Year” award in 2011 and
+was recently voted the “World’s Best International Litigator” He sits as arbitrator, having served
+in some 150 institutional and ad hoc arbitrations.
+
+Mr. Born is a graduate of Haverford College (BA 1978, summa cum laude) and the University of
+Pennsylvania (JD 1981, summa cum laude). He clerked for Judge Henry J. Friendly on the US
+Court of Appeals for the Second Circuit and Justice William H. Rhenquist on the U.S. Supreme Court.
+
+Mr. Born has published a number of leading works on international arbitration, international
+litigation and other forms of dispute resolution. He is the author of International Commercial
+Arbitration (Kluwer 2009), the preeminent treatise in the field and recipient of the American
+Society of International Law’s Certificate of Merit in 2010. He is also the author of International
+Arbitration: Law and Practice (Kluwer2012), International Forum Selection and Arbitration
+Agreements: Drafting and Enforcing (Kluwer 2010), International Arbitration: Cases and Materials
+(Aspen 2011), and International Civil Litigation in United States Courts (Aspen 5th ed. 2011).
+
+Mr. Born is an Honorary Professor of Law at St. Gallen University. He has taught law at Harvard
+Law School, Stanford Law School, St. Gallen University, Georgetown University Law Center,
+National University of Singapore, University of Virginia College of Law, University College London
+and the University of Arizona College of Law.
+
+Korean Arbitration Review • 57

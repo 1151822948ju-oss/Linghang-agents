@@ -66,22 +66,22 @@
       }
     },
     {
-      "chunk_count": 436,
+      "chunk_count": 705,
       "chunk_path": "data/legal-methodology/chunks/takano/takano.chunks.jsonl",
       "expert_id": "takano",
       "failures": [],
       "rights_status_counts": {
-        "official_public": 427,
-        "user_authorized_noncommercial_processing": 9
+        "official_public": 651,
+        "user_authorized_noncommercial_processing": 54
       },
       "source_count": 7,
       "source_family_counts": {
-        "case_context_public_interest": 3,
-        "official_procedure_context": 302,
-        "official_trial_context": 125,
-        "primary_method_interview": 2,
-        "primary_method_lecture": 3,
-        "secondary_method_context": 1
+        "case_context_public_interest": 12,
+        "official_procedure_context": 462,
+        "official_trial_context": 189,
+        "primary_method_interview": 6,
+        "primary_method_lecture": 34,
+        "secondary_method_context": 2
       }
     },
     {
@@ -101,6 +101,28 @@
         "official_procedure_context": 130,
         "primary_defense_record": 40,
         "secondary_method_memorial": 17
+      }
+    }
+  ],
+  "bridge_artifacts": [
+    {
+      "bridge_id": "born_icsid_bridge",
+      "bridge_only": true,
+      "chunk_count": 336,
+      "chunk_path": "data/legal-methodology/chunks/born/born-icsid-bridge.chunks.jsonl",
+      "expert_id": "born",
+      "failures": [],
+      "rights_status_counts": {
+        "user_authorized_noncommercial_processing": 336
+      },
+      "source_count": 6,
+      "source_family_counts": {
+        "institutional_arbitration_rules_pdf": 142,
+        "institutional_conciliation_rules_pdf": 49,
+        "institutional_convention_pdf": 56,
+        "institutional_regulations_pdf": 42,
+        "institutional_rules_pdf": 15,
+        "travaux_context_pdf": 32
       }
     }
   ],

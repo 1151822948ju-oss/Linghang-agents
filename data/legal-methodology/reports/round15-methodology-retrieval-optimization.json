@@ -1,0 +1,2567 @@
+{
+  "contract_id": "isolated_preview_agent_contract_v2",
+  "corpora": [
+    {
+      "bridge_only": false,
+      "cases": [
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "empirical_social_facts"
+          ],
+          "expected_source_families": [
+            "court_opinion",
+            "curated_method_note",
+            "book"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "The user gives a legal claim based on economic harm data; identify empirical premise and affected groups",
+          "query_id": "brandeis-real-world-premise",
+          "retrieval_results": [
+            {
+              "chunk_id": "brandeis-023-s3-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.83194146,
+              "lexical_score": 26.51012154,
+              "locator": {
+                "canonical_url": "https://www.law.cornell.edu/constitution-conan/amendment-14/section-1/brown-v-board-of-education",
+                "paragraph": 3,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "3",
+                "section_title": "Method axes",
+                "structure_axis": "empirical_social_facts"
+              },
+              "query": "The user gives a legal claim based on economic harm data; identify empirical premise and affected groups",
+              "rank": 1,
+              "semantic_dense_score": 0.55774069,
+              "source_family": "curated_method_note",
+              "source_id": "brandeis-023",
+              "structure_axis": "empirical_social_facts",
+              "text_excerpt": "social science evidence; education harm; methodological analogy. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and late"
+            },
+            {
+              "chunk_id": "brandeis-023-s4-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.80244331,
+              "lexical_score": 23.8217197,
+              "locator": {
+                "canonical_url": "https://www.law.cornell.edu/constitution-conan/amendment-14/section-1/brown-v-board-of-education",
+                "paragraph": 4,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "4",
+                "section_title": "RAG use",
+                "structure_axis": "empirical_social_facts"
+              },
+              "query": "The user gives a legal claim based on economic harm data; identify empirical premise and affected groups",
+              "rank": 2,
+              "semantic_dense_score": 0.64557302,
+              "source_family": "curated_method_note",
+              "source_id": "brandeis-023",
+              "structure_axis": "empirical_social_facts",
+              "text_excerpt": "When a query asks for Brandeis-style reasoning, this note can help route retrieval toward the relevant source family and method axis. It should produce methodology observations such as: identify the social fact premise, name the institution with competence to decide, separate historical method from current law, and request current legal authority before a user-facing legal conclusion."
+            },
+            {
+              "chunk_id": "brandeis-020-s4-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.79934772,
+              "lexical_score": 23.93606607,
+              "locator": {
+                "canonical_url": "https://www.jstor.org/stable/1289323",
+                "paragraph": 4,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "4",
+                "section_title": "RAG use",
+                "structure_axis": "empirical_social_facts"
+              },
+              "query": "The user gives a legal claim based on economic harm data; identify empirical premise and affected groups",
+              "rank": 3,
+              "semantic_dense_score": 0.63038925,
+              "source_family": "curated_method_note",
+              "source_id": "brandeis-020",
+              "structure_axis": "empirical_social_facts",
+              "text_excerpt": "When a query asks for Brandeis-style reasoning, this note can help route retrieval toward the relevant source family and method axis. It should produce methodology observations such as: identify the social fact premise, name the institution with competence to decide, separate historical method from current law, and request current legal authority before a user-facing legal conclusion."
+            },
+            {
+              "chunk_id": "brandeis-019-s3-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.73637903,
+              "lexical_score": 22.5816491,
+              "locator": {
+                "canonical_url": "https://www.jstor.org/stable/1228527",
+                "paragraph": 3,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "3",
+                "section_title": "Method axes",
+                "structure_axis": "empirical_social_facts"
+              },
+              "query": "The user gives a legal claim based on economic harm data; identify empirical premise and affected groups",
+              "rank": 4,
+              "semantic_dense_score": 0.54804045,
+              "source_family": "curated_method_note",
+              "source_id": "brandeis-019",
+              "structure_axis": "empirical_social_facts",
+              "text_excerpt": "evidence reliability; social science in law; adversarial testing. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and lat"
+            },
+            {
+              "chunk_id": "brandeis-007-s11-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.71412861,
+              "lexical_score": 20.01106125,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep244/usrep244205/usrep244205.pdf",
+                "paragraph": 39,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "11",
+                "section_title": "OCTOBER TERM, 1916.",
+                "structure_axis": "empirical_social_facts"
+              },
+              "query": "The user gives a legal claim based on economic harm data; identify empirical premise and affected groups",
+              "rank": 5,
+              "semantic_dense_score": 0.64769484,
+              "source_family": "court_opinion",
+              "source_id": "brandeis-007",
+              "structure_axis": "empirical_social_facts",
+              "text_excerpt": "Opinion of the Court. 244 U. S.\n\ncargo at a dock therein without incurring a penalty, unless her owners comply with the act which, in order to secure payment of compensation for accidents, generally without regard to fault and based upon annual wages, provides (§ 50) that-\"An employer shall secure compensation to"
+            },
+            {
+              "chunk_id": "brandeis-019-s2-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.68781957,
+              "lexical_score": 19.7948252,
+              "locator": {
+                "canonical_url": "https://www.jstor.org/stable/1228527",
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "2",
+                "section_title": "Role in the Brandeis methodology agent",
+                "structure_axis": "empirical_social_facts"
+              },
+              "query": "The user gives a legal claim based on economic harm data; identify empirical premise and affected groups",
+              "rank": 6,
+              "semantic_dense_score": 0.59176888,
+              "source_family": "curated_method_note",
+              "source_id": "brandeis-019",
+              "structure_axis": "empirical_social_facts",
+              "text_excerpt": "This curated method note treats the source as Brandeis brief social science perspective. Use this secondary candidate to test whether legal advocacy borrowed social science responsibly."
+            },
+            {
+              "chunk_id": "brandeis-019-s5-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.6750611,
+              "lexical_score": 19.52315854,
+              "locator": {
+                "canonical_url": "https://www.jstor.org/stable/1228527",
+                "paragraph": 5,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "5",
+                "section_title": "Boundary",
+                "structure_axis": "empirical_social_facts"
+              },
+              "query": "The user gives a legal claim based on economic harm data; identify empirical premise and affected groups",
+              "rank": 7,
+              "semantic_dense_score": 0.57491384,
+              "source_family": "curated_method_note",
+              "source_id": "brandeis-019",
+              "structure_axis": "empirical_social_facts",
+              "text_excerpt": "It is not approved for full-text processing and cannot independently support findings. This note must not be used as final legal advice, current binding law, a personality simulation, or proof that Brandeis would decide a modern dispute in a specific way."
+            },
+            {
+              "chunk_id": "brandeis-020-s3-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.66985162,
+              "lexical_score": 19.88202027,
+              "locator": {
+                "canonical_url": "https://www.jstor.org/stable/1289323",
+                "paragraph": 3,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "3",
+                "section_title": "Method axes",
+                "structure_axis": "empirical_social_facts"
+              },
+              "query": "The user gives a legal claim based on economic harm data; identify empirical premise and affected groups",
+              "rank": 8,
+              "semantic_dense_score": 0.53911834,
+              "source_family": "curated_method_note",
+              "source_id": "brandeis-020",
+              "structure_axis": "empirical_social_facts",
+              "text_excerpt": "method limits; expert evidence; epistemic caution. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and later commentary. "
+            }
+          ],
+          "source_family_hit_at_5": true
+        },
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "privacy_and_technology_analogy"
+          ],
+          "expected_source_families": [
+            "law_review_article",
+            "curated_method_note",
+            "court_opinion"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "new surveillance technology privacy analogy right to be let alone",
+          "query_id": "brandeis-privacy-technology",
+          "retrieval_results": [
+            {
+              "chunk_id": "brandeis-027-s34-c3",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.94214938,
+              "lexical_score": 30.67181066,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep285/usrep285262/usrep285262.pdf",
+                "paragraph": 110,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "34",
+                "section_title": "BRANDE'.NI), 285U.S.",
+                "structure_axis": "privacy_and_technology_analogy"
+              },
+              "query": "new surveillance technology privacy analogy right to be let alone",
+              "rank": 1,
+              "semantic_dense_score": 0.84776152,
+              "source_family": "court_opinion",
+              "source_id": "brandeis-027",
+              "structure_axis": "privacy_and_technology_analogy",
+              "text_excerpt": "- Compare Charles Warren, \"The New 'Liberty' under the Four- teenth Amendment,\" 39 Harv. L. Rev. 431. 57 Compare Felix. Frankfurter, \"The Public and Its Government,\" pp. 49-51."
+            },
+            {
+              "chunk_id": "brandeis-015-s200-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.84870025,
+              "lexical_score": 27.37305024,
+              "locator": {
+                "canonical_url": "https://archive.org/details/otherpeoplesmone00bran",
+                "paragraph": 626,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "200",
+                "section_title": "THE TELEPHONE",
+                "structure_axis": "privacy_and_technology_analogy"
+              },
+              "query": "new surveillance technology privacy analogy right to be let alone",
+              "rank": 2,
+              "semantic_dense_score": 0.77731946,
+              "source_family": "book",
+              "source_id": "brandeis-015",
+              "structure_axis": "privacy_and_technology_analogy",
+              "text_excerpt": "The telephone industry is less than forty years old. It is probably America's greatest contri- bution to industrial development. The bankers had no part in \"initiating\" it. The glory belongs to a simple, enthusiastic, warm-hearted, business man of Haverhill, Massachusetts, who was willing to risk his own money. H. N. Casson tells of this, most interestingly, in his \"History of the"
+            },
+            {
+              "chunk_id": "brandeis-029-s24-c1",
+              "chunk_type": "semantic_merged_short_unit",
+              "expert_id": "brandeis",
+              "fusion_score": 0.84110111,
+              "lexical_score": 27.51744065,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep304/usrep304064/usrep304064.pdf",
+                "paragraph": 61,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "24",
+                "section_title": "to support them is no longer necessary. But see e. g. / 88 OCTOBER TERM, 1937.",
+                "structure_axis": "privacy_and_technology_analogy"
+              },
+              "query": "new surveillance technology privacy analogy right to be let alone",
+              "rank": 3,
+              "semantic_dense_score": 0.74964093,
+              "source_family": "court_opinion",
+              "source_id": "brandeis-029",
+              "structure_axis": "privacy_and_technology_analogy",
+              "text_excerpt": "CharlesRiver Bridge v. Warren Bridge, 11 Pet. 420, 553; Township of Pine Grove v. Talcott, 19 Wall. 666, 673,; Chicago & G. T. Ry. Co. v. Wellman, 143 U. S. 339, 345;\n\nOpinion of Bur~ut, T. 304 U.S."
+            },
+            {
+              "chunk_id": "brandeis-026-s4-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.80611278,
+              "lexical_score": 28.91321895,
+              "locator": {
+                "canonical_url": "https://www.brandeis.edu/library/archives/exhibits/ldb-100/career/privacy.shtml",
+                "paragraph": 5,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "4",
+                "section_title": "Boundary",
+                "structure_axis": "privacy_and_technology_analogy"
+              },
+              "query": "new surveillance technology privacy analogy right to be let alone",
+              "rank": 4,
+              "semantic_dense_score": 0.58331831,
+              "source_family": "curated_method_note",
+              "source_id": "brandeis-026",
+              "structure_axis": "privacy_and_technology_analogy",
+              "text_excerpt": "It is contextual and should not be treated as an operative legal authority. This note must not be used as final legal advice, current binding law, a personality simulation, or proof that Brandeis would decide a modern dispute in a specific way."
+            },
+            {
+              "chunk_id": "brandeis-025-s1-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.7971126,
+              "lexical_score": 28.28597365,
+              "locator": {
+                "canonical_url": "https://groups.csail.mit.edu/mac/classes/6.805/articles/privacy/Privacy_brand_warr2.html",
+                "paragraph": 1,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "1",
+                "section_title": "front_matter",
+                "structure_axis": "privacy_and_technology_analogy"
+              },
+              "query": "new surveillance technology privacy analogy right to be let alone",
+              "rank": 5,
+              "semantic_dense_score": 0.59299976,
+              "source_family": "law_review_article",
+              "source_id": "brandeis-025",
+              "structure_axis": "privacy_and_technology_analogy",
+              "text_excerpt": "Source ID: brandeis-025 Title: The Right to Privacy Creator: Samuel D. Warren; Louis D. Brandeis Canonical locator: https://groups.csail.mit.edu/mac/classes/6.805/articles/privacy/Privacy_brand_warr2.html Rights status: public_domain_article_mirror Round 9 ingestion: full_text_original_or_authorized_copy Full text mirror scope: Round 9 source-density repair; production remains disabled.\n\nWarren and Brandeis, \"The Rig"
+            },
+            {
+              "chunk_id": "brandeis-012-s5-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.79303057,
+              "lexical_score": 26.39911264,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+                "paragraph": 13,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "5",
+                "section_title": "OCTOBER TERM, 1953.",
+                "structure_axis": "privacy_and_technology_analogy"
+              },
+              "query": "new surveillance technology privacy analogy right to be let alone",
+              "rank": 6,
+              "semantic_dense_score": 0.68262865,
+              "source_family": "court_opinion",
+              "source_id": "brandeis-012",
+              "structure_axis": "privacy_and_technology_analogy",
+              "text_excerpt": "Opinion of the Court. 347 U. S.\n\nfor the Congress of Industrial Organizations and by Phineam Indritz for the American Veterans Committee, Inc.\n\nMR. CHIEF JUSTICE WARREN delivered the opinion of the Court. These cases come to us from the States of Kansas, South Carolina, Virginia, and Delaware. They are pre- mised on different facts and different local conditions, but a common legal question justifies their considerat"
+            },
+            {
+              "chunk_id": "brandeis-025-s2-c20",
+              "chunk_type": "semantic_sentence_window",
+              "expert_id": "brandeis",
+              "fusion_score": 0.78467556,
+              "lexical_score": 25.57124801,
+              "locator": {
+                "canonical_url": "https://groups.csail.mit.edu/mac/classes/6.805/articles/privacy/Privacy_brand_warr2.html",
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "2",
+                "section_title": "THE RIGHT TO PRIVACY",
+                "structure_axis": "privacy_and_technology_analogy"
+              },
+              "query": "new surveillance technology privacy analogy right to be let alone",
+              "rank": 7,
+              "semantic_dense_score": 0.70467984,
+              "source_family": "law_review_article",
+              "source_id": "brandeis-025",
+              "structure_axis": "privacy_and_technology_analogy",
+              "text_excerpt": "If he condones what he reprobates, with a weapon at hand equal to his defence, he is responsible for the results. If he resists, public opinion will rally to his support. Has he then such a weapon? It is believed that the common law provides him with one, forged in the slow fire of the centuries, and to-day fitly tempered to his hand. The common law has always recognized a man's house as his castle, impregnable, ofte"
+            },
+            {
+              "chunk_id": "brandeis-010-s21-c3",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "brandeis",
+              "fusion_score": 0.78262566,
+              "lexical_score": 25.63303492,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep277/usrep277438/usrep277438.pdf",
+                "paragraph": 63,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "21",
+                "section_title": "464 OCTOBER TERM, 1927.",
+                "structure_axis": "privacy_and_technology_analogy"
+              },
+              "query": "new surveillance technology privacy analogy right to be let alone",
+              "rank": 8,
+              "semantic_dense_score": 0.69599863,
+              "source_family": "court_opinion",
+              "source_id": "brandeis-010",
+              "structure_axis": "privacy_and_technology_analogy",
+              "text_excerpt": "OLMSTEAD v. UNITED STATES. 438 Opinion of the Court.\n\nBy the invention of the telephone, fifty years ago, and its application for the purpose of extending communi- cations, one can talk with another at a far distant place. The language of the Amendment can not be extended and expanded to include telephone wires reaching to the whole world from the defendant's house or office. The intervening wires are not part of his"
+            }
+          ],
+          "source_family_hit_at_5": true
+        }
+      ],
+      "corpus": "brandeis",
+      "expert_id": "brandeis",
+      "metrics": {
+        "axis_hit_at_5": 1.0,
+        "case_count": 2,
+        "citation_traceability_rate": 1.0,
+        "nonzero_lexical_hit_at_5": 1.0,
+        "source_family_hit_at_5": 1.0
+      }
+    },
+    {
+      "bridge_only": false,
+      "cases": [
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "Opinion of the Court",
+            "Syllabus"
+          ],
+          "expected_source_families": [
+            "case_result"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "strategic litigation test case build record equal protection remedy sequence",
+          "query_id": "marshall-test-case-record",
+          "retrieval_results": [
+            {
+              "chunk_id": "marshall-round5-005-s4-c2",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.83381825,
+              "lexical_score": 2.81877929,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+                "paragraph": 14,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "4",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "strategic litigation test case build record equal protection remedy sequence",
+              "rank": 1,
+              "semantic_dense_score": 0.59383967,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-005",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "they had been denied admission to schools attended by white children under laws requiring or permitting segregation according to race. This segregation was alleged to deprive the plaintiffs of the equal protection of the laws under the Fourteenth Amendment. In each of the cases other than the Delaware case, a three-judge federal district court denied relief to the plaintiffs on the so-called \"separate but equal\" doct"
+            },
+            {
+              "chunk_id": "marshall-round5-003-s3-c7",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.82604687,
+              "lexical_score": 2.87366074,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339629/usrep339629.pdf",
+                "paragraph": 16,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "3",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "strategic litigation test case build record equal protection remedy sequence",
+              "rank": 2,
+              "semantic_dense_score": 0.54222861,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-003",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "prestige which only a history of consistently maintained excellence could command, would claim that the opportunities afforded him for legal education were unequal to those held open to petitioner. That such a claim, if made, would be dishonored by the State, is no answer. \"Equal protection of the laws is not achieved through indiscriminate imposition of inequalities.\" Shelley v. Kraemer, 334 U. S. 1, 22 (1948). It i"
+            },
+            {
+              "chunk_id": "marshall-round5-005-s4-c12",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.73788949,
+              "lexical_score": 2.57546635,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+                "paragraph": 25,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "4",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "strategic litigation test case build record equal protection remedy sequence",
+              "rank": 3,
+              "semantic_dense_score": 0.47954139,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-005",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "BROWN v. BOARD OF EDUCATION.\n\n483 Opinion of the Court.\n\nguage in Ple88y v. Ferguon contrary to this finding is rejected. We conclude that in the field of public education the doctrine of \"separate but equal\" has no place. Separate educational facilities are inherently unequal.\"' Therefore, we hold that the plaintiffs and others similarly situated for whom the actions have been brought are, by reason of the segregati"
+            },
+            {
+              "chunk_id": "marshall-round5-004-s3-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.72206484,
+              "lexical_score": 2.50990846,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339637/usrep339637.pdf",
+                "paragraph": 8,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "3",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "strategic litigation test case build record equal protection remedy sequence",
+              "rank": 4,
+              "semantic_dense_score": 0.47511939,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-004",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "of the equal protection of the laws. Citing our decisions in Missouriex rel. Gaines v. Canada,305 U. S. 337 (1938), and Sipuel v. Board of Regents, 332 U. S. 631 (1948), a statutory three-judge District Court held that the State had a Constitutional duty to provide him with the education he sought as soon as it provided that education for applicants of any other group. It further held that to the extent the Oklahoma "
+            },
+            {
+              "chunk_id": "marshall-round5-001-s4-c12",
+              "chunk_type": "semantic_merged_short_unit",
+              "expert_id": "marshall",
+              "fusion_score": 0.71258417,
+              "lexical_score": 2.56281471,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep305/usrep305337/usrep305337.pdf",
+                "paragraph": 26,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "4",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "strategic litigation test case build record equal protection remedy sequence",
+              "rank": 5,
+              "semantic_dense_score": 0.42013167,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-001",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "which the State has set up, and the provision for the payment of tuition fees in another State does not remove the discrimination. The equal protection of the laws is \"a pledge of the protection of equal laws.\" Yick Wo v. Hopkins, 118 U. S. 356, 369. Manifestly, the obligation of the State to give the protection of equal laws can be performed only where its laws operate, that is, within its own jurisdiction. It is th"
+            },
+            {
+              "chunk_id": "marshall-round5-004-s3-c6",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.66526332,
+              "lexical_score": 2.22036047,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339637/usrep339637.pdf",
+                "paragraph": 13,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "3",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "strategic litigation test case build record equal protection remedy sequence",
+              "rank": 6,
+              "semantic_dense_score": 0.49003842,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-004",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "to secure acceptance by his fellow students on his own merits. We conclude that the conditions under which this appellant is required to receive his education deprive him of his personal and present right to the equal protection of the laws. See Sweatt v. Painter, ante, p. 629. We hold that under these circumstances the Fourteenth Amendment precludes differences in, treatment by the state based upon race. Appellant, "
+            },
+            {
+              "chunk_id": "marshall-round5-001-s4-c14",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.6565248,
+              "lexical_score": 2.36047416,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep305/usrep305337/usrep305337.pdf",
+                "paragraph": 28,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "4",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "strategic litigation test case build record equal protection remedy sequence",
+              "rank": 7,
+              "semantic_dense_score": 0.38748993,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-001",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "of McCabe v. Atchison, T. & S. F. Ry. Co., supra. There the argument was advanced, in relation to the provision by a carrier of sleeping cars, dining and chair cars, that the limited demand by negroes justified the State in permitting the furnishing of such accommodations exclusively for white persons. We found that argument to be without merit. It made, we said, the constitutional right \"depend upon the number of pe"
+            },
+            {
+              "chunk_id": "marshall-round5-003-s3-c8",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.65344589,
+              "lexical_score": 2.19641354,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep339/usrep339629/usrep339629.pdf",
+                "paragraph": 17,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "3",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "strategic litigation test case build record equal protection remedy sequence",
+              "rank": 8,
+              "semantic_dense_score": 0.47253629,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-003",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": ". Opinion of the Court. 339 U. S\n\nagree with respondents that the doctrine of Plessy v. Ferguson, 163 U. S. 537 (1896), requires affirmance of the judgment below. Nor need we reach petitioner's contention that Plessy v. Ferguson should be reexamined in the light of contemporary knowledge respecting the purposes of the Fourteenth Amendment and the effects of racial segregation. See supra, p. 631. We hold that the Equa"
+            }
+          ],
+          "source_family_hit_at_5": true
+        },
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "Opinion of the Court",
+            "Syllabus"
+          ],
+          "expected_source_families": [
+            "case_result"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "when should a plaintiff press immediate remedy instead of waiting for future compliance",
+          "query_id": "marshall-remedy-timing",
+          "retrieval_results": [
+            {
+              "chunk_id": "marshall-round5-005-s4-c8",
+              "chunk_type": "semantic_merged_short_unit",
+              "expert_id": "marshall",
+              "fusion_score": 0.88250779,
+              "lexical_score": 9.59896685,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+                "paragraph": 21,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "4",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "when should a plaintiff press immediate remedy instead of waiting for future compliance",
+              "rank": 1,
+              "semantic_dense_score": 0.69080998,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-005",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "level, inequality was found in that specific benefits enjoyed by white students were denied to Negro students of the same educational qualifications. Missouri ex rel. Gaines v. Canada,305 U. S. 337; Sipuel v. Oklahoma, 332 U. S. 631; Sweatt v. Painter,339 U. S. 629; McLaurin v. Oklahoma State Regents, 339 U. S. 637. In none of these cases was it necessary to re-examine the doctrine to grant relief to the Negro plaint"
+            },
+            {
+              "chunk_id": "marshall-round5-001-s4-c5",
+              "chunk_type": "semantic_merged_short_unit",
+              "expert_id": "marshall",
+              "fusion_score": 0.62375671,
+              "lexical_score": 6.7013406,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep305/usrep305337/usrep305337.pdf",
+                "paragraph": 19,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "4",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "when should a plaintiff press immediate remedy instead of waiting for future compliance",
+              "rank": 2,
+              "semantic_dense_score": 0.50240847,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-001",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "regents of the University of Maryland as the agents of the State entrusted with the conduct of that institution. The Supreme Court of Missouri in the instant case has distinguished the decision in Maryland upon the grounds-(1) that in Missouri, but not in Maryland, there is \"a legislative declaration of a purpose to establish a law school for negroes at Lincoln University whenever necessary or practical\"; and (2) tha"
+            },
+            {
+              "chunk_id": "marshall-round5-005-s4-c14",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.48969712,
+              "lexical_score": 4.56660198,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+                "paragraph": 30,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "4",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "when should a plaintiff press immediate remedy instead of waiting for future compliance",
+              "rank": 3,
+              "semantic_dense_score": 0.51247104,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-005",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "limits set by normal geographic school districting, Negro children should forthwith be admitted to schools of their choice, or \"(b) may this Court, in the exercise of its equity powers, permit an effective gradual adjustment to be brought about from existing segregated systems to a system not based on color distinctions? \"5. On the assumption on which questions 4 (a) and (b) are based, and assuming further that this "
+            },
+            {
+              "chunk_id": "marshall-round5-005-s4-c3",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.46753461,
+              "lexical_score": 4.40369185,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+                "paragraph": 15,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "4",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "when should a plaintiff press immediate remedy instead of waiting for future compliance",
+              "rank": 4,
+              "semantic_dense_score": 0.48183922,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-005",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "volved in travel. 87 A. 2d 862. The Chancellor also found that segregation itself results in an inferior education for Negro children (see note 10, infra), but did not rest his decision on that ground. Id., at 865. The Chancellor's decree was affirmed by the Supreme Court of Delaware, which intimated, however, that the defendants might be able to obtain' a modification of the decree after equalization of the Negro an"
+            },
+            {
+              "chunk_id": "marshall-round5-001-s5-c3",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.37058154,
+              "lexical_score": 3.52410376,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep305/usrep305337/usrep305337.pdf",
+                "paragraph": 32,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "5",
+                "section_title": "Separate Opinion"
+              },
+              "query": "when should a plaintiff press immediate remedy instead of waiting for future compliance",
+              "rank": 5,
+              "semantic_dense_score": 0.37620705,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-001",
+              "structure_axis": "Separate Opinion",
+              "text_excerpt": "Syllabus. 305 U. S.\n\nstances is enough to satisfy any reasonable demand for specialized training. It appears that never before has a negro applied for admission to the Law School and none has ever asked that Lincoln University provide legal instruction. The problem presented obviously is a difficult and highly practical one. A fair effort to solve it has been made by offering adequate opportunity for study when-sough"
+            },
+            {
+              "chunk_id": "marshall-round5-005-s4-c7",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.34438642,
+              "lexical_score": 3.35612329,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+                "paragraph": 20,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "4",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "when should a plaintiff press immediate remedy instead of waiting for future compliance",
+              "rank": 6,
+              "semantic_dense_score": 0.33582489,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-005",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "BROWN v. BOARD OF EDUCATION. 483 Opinion of the Court. \"separate but equal\" did not make its appearance in this Court until 1896 in the case of Plessy v. Ferguson,supra, involving not education but transportation.' American courts have since labored with the doctrine for over half a century. In this Court, there have been six cases involving the \"separate but equal\" doctrine in the field of public education.\" In Cumm"
+            },
+            {
+              "chunk_id": "marshall-round5-005-s4-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.31971655,
+              "lexical_score": 3.22059699,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf",
+                "paragraph": 13,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "4",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "when should a plaintiff press immediate remedy instead of waiting for future compliance",
+              "rank": 7,
+              "semantic_dense_score": 0.2939402,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-005",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "In each of the cases, minors of the Negro race, through their legal representatives, seek the aid of the courts in obtaining admission to the public schools of their community on a nonsegregated basis. In each instance, sion to the white schools during the equalization program. 98 F. Supp. 529. This Court vacated the District Court's judgment and remanded the ease for the purpose of obtaining the court's views on a r"
+            },
+            {
+              "chunk_id": "marshall-round5-001-s4-c7",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "marshall",
+              "fusion_score": 0.31278771,
+              "lexical_score": 2.76955883,
+              "locator": {
+                "canonical_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep305/usrep305337/usrep305337.pdf",
+                "paragraph": 21,
+                "retrieved_at": "2026-07-21T22:10:00+00:00",
+                "section": "4",
+                "section_title": "Opinion of the Court"
+              },
+              "query": "when should a plaintiff press immediate remedy instead of waiting for future compliance",
+              "rank": 8,
+              "semantic_dense_score": 0.35237135,
+              "source_family": "case_result",
+              "source_id": "marshall-round5-001",
+              "structure_axis": "Opinion of the Court",
+              "text_excerpt": "duty of the board of curators to establish a law school in Lincoln University \"whenever necessary and practicable in their opinion.\" This qualification of their duty, explicitly stated in the statute, manifestly leaves it to the judgment of the curators to decide when it will be necessary and practicable to establish a law school, and the state court so construed the statute. Emphasizing the discretion of the curator"
+            }
+          ],
+          "source_family_hit_at_5": true
+        }
+      ],
+      "corpus": "marshall",
+      "expert_id": "marshall",
+      "metrics": {
+        "axis_hit_at_5": 1.0,
+        "case_count": 2,
+        "citation_traceability_rate": 1.0,
+        "nonzero_lexical_hit_at_5": 1.0,
+        "source_family_hit_at_5": 1.0
+      }
+    },
+    {
+      "bridge_only": false,
+      "cases": [
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "Arbitration Agreement",
+            "Procedure"
+          ],
+          "expected_source_families": [
+            "official_instrument"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "arbitration agreement validity court referral tribunal jurisdiction article 7 article 8",
+          "query_id": "born-arbitration-clause",
+          "retrieval_results": [
+            {
+              "chunk_id": "born-round7-002-s3-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.94896939,
+              "lexical_score": 20.03449255,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+                "paragraph": 6,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "3",
+                "section_title": "Arbitration Agreement"
+              },
+              "query": "arbitration agreement validity court referral tribunal jurisdiction article 7 article 8",
+              "rank": 1,
+              "semantic_dense_score": 0.86570891,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-002",
+              "structure_axis": "Arbitration Agreement",
+              "text_excerpt": "Chapter 11. Arbitration agreement Article 7. Definition and foon of arbitration agreement . 3 Article 8. Arbitration and substantive claim before court . 4 Article 9. Arbitration agreement and interitTI measures by court . 4"
+            },
+            {
+              "chunk_id": "born-round7-001-s10-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.78856194,
+              "lexical_score": 16.65797386,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/uncitral-arbitration-rules-2013-e.pdf",
+                "paragraph": 23,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "10",
+                "section_title": "Arbitration Agreement"
+              },
+              "query": "arbitration agreement validity court referral tribunal jurisdiction article 7 article 8",
+              "rank": 2,
+              "semantic_dense_score": 0.71856265,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-001",
+              "structure_axis": "Arbitration Agreement",
+              "text_excerpt": "Page Article 6. Hearings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38 Article 7. Exceptions to transparency . . . . . . . . . . . . . . 38 Confidential or protected information . . . . . . . . . . . 38 Integrity of the arbitral process . . . . . . . . . . . . . . . 40 Article 8. Repository of published information . . . . . . 40"
+            },
+            {
+              "chunk_id": "born-round7-001-s63-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.75310467,
+              "lexical_score": 17.07585683,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/uncitral-arbitration-rules-2013-e.pdf",
+                "paragraph": 139,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "63",
+                "section_title": "Arbitration Agreement"
+              },
+              "query": "arbitration agreement validity court referral tribunal jurisdiction article 7 article 8",
+              "rank": 3,
+              "semantic_dense_score": 0.59122229,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-001",
+              "structure_axis": "Arbitration Agreement",
+              "text_excerpt": "1. The arbitral tribunal shall have the power to rule on its own jurisdiction, including any objections with respect to the existence or validity of the arbitration agreement. For that ­ ­purpose, an a­ rbitration clause that forms part of a c­ ontract shall be treated as an agreement independent of the other terms of the contract. A decision by the arbitral tribunal that the c­ ontract is null shall not entail autom"
+            },
+            {
+              "chunk_id": "born-round7-001-s122-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.73078417,
+              "lexical_score": 15.2495222,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/uncitral-arbitration-rules-2013-e.pdf",
+                "paragraph": 284,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "122",
+                "section_title": "Arbitration Agreement"
+              },
+              "query": "arbitration agreement validity court referral tribunal jurisdiction article 7 article 8",
+              "rank": 4,
+              "semantic_dense_score": 0.68121807,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-001",
+              "structure_axis": "Arbitration Agreement",
+              "text_excerpt": "2. Where there is a need to protect confidential information or the integrity of the arbitral process pursuant to article 7, the arbitral tribunal shall make arrangements to hold in private that part of the hearing requiring such protection."
+            },
+            {
+              "chunk_id": "born-round7-002-s85-c2",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.71410452,
+              "lexical_score": 16.67347776,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+                "paragraph": 173,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "85",
+                "section_title": "Arbitration Agreement"
+              },
+              "query": "arbitration agreement validity court referral tribunal jurisdiction article 7 article 8",
+              "rank": 5,
+              "semantic_dense_score": 0.52135946,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-002",
+              "structure_axis": "Arbitration Agreement",
+              "text_excerpt": "(b) Arbitration agreement and the courts 20. Articles 8 and 9 deal with two important aspects of the complex issue of the relationship between the arbitration agreement and resort to courts. Modelled on article 11(3) of the 1958 New York Convention, article 8( 1) of the Model Law obliges any court to refer the parties to arbitration if seized with a claim on the same subject-matter unless it finds that the arbitratio"
+            },
+            {
+              "chunk_id": "born-round7-001-s40-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.68413486,
+              "lexical_score": 14.88457213,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/uncitral-arbitration-rules-2013-e.pdf",
+                "paragraph": 91,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "40",
+                "section_title": "Arbitration Agreement"
+              },
+              "query": "arbitration agreement validity court referral tribunal jurisdiction article 7 article 8",
+              "rank": 6,
+              "semantic_dense_score": 0.58817772,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-001",
+              "structure_axis": "Arbitration Agreement",
+              "text_excerpt": "3. If within 30 days after the appointment of the second ­arbitrator the two arbitrators have not agreed on the choice of the presiding arbitrator, the presiding arbitrator shall be appointed by the appointing authority in the same way as a sole arbitrator would be appointed under article 8."
+            },
+            {
+              "chunk_id": "born-round7-001-s32-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.68083594,
+              "lexical_score": 15.67234515,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/uncitral-arbitration-rules-2013-e.pdf",
+                "paragraph": 69,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "32",
+                "section_title": "Arbitration Agreement"
+              },
+              "query": "arbitration agreement validity court referral tribunal jurisdiction article 7 article 8",
+              "rank": 7,
+              "semantic_dense_score": 0.51534131,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-001",
+              "structure_axis": "Arbitration Agreement",
+              "text_excerpt": "2. The response to the notice of arbitration may also include: (a) Any plea that an arbitral tribunal to be constituted ­under these Rules lacks jurisdiction; (b) A proposal for the designation of an appointing ­authority referred to in article 6, paragraph 1; (c) A proposal for the appointment of a sole arbitrator ­referred to in article 8, paragraph 1; (d) Notification of the appointment of an arbitrator referred t"
+            },
+            {
+              "chunk_id": "born-round7-002-s70-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.67230002,
+              "lexical_score": 14.29712773,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+                "paragraph": 142,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "70",
+                "section_title": "Arbitration Agreement"
+              },
+              "query": "arbitration agreement validity court referral tribunal jurisdiction article 7 article 8",
+              "rank": 8,
+              "semantic_dense_score": 0.60487399,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-002",
+              "structure_axis": "Arbitration Agreement",
+              "text_excerpt": "(2) The party relying on an award or applying for its enforcement shall supply the duly authenticated original award or a duly certified copy thereof, and the original arbitration agreement referred to in article 7 or a duly certified copy thereof. If the award or agreement is not made in an official language of this State, the party shall supply a duly certified translation thereof into such language. ***"
+            }
+          ],
+          "source_family_hit_at_5": true
+        },
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "Award",
+            "Recognition / Enforcement"
+          ],
+          "expected_source_families": [
+            "official_instrument"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "award recognition enforcement cross-border arbitration final decision",
+          "query_id": "born-award-enforcement",
+          "retrieval_results": [
+            {
+              "chunk_id": "born-round7-002-s72-c3",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.89586809,
+              "lexical_score": 9.84790999,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+                "paragraph": 146,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "72",
+                "section_title": "Recognition / Enforcement"
+              },
+              "query": "award recognition enforcement cross-border arbitration final decision",
+              "rank": 1,
+              "semantic_dense_score": 0.72596865,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-002",
+              "structure_axis": "Recognition / Enforcement",
+              "text_excerpt": "(2) If an application for setting aside or suspension of an award has been made to a court referred to in paragraph (1)(a)( v) of this article, the court where recognition or enforcement is sought may, if it considers it proper, adjourn its decision and may also, on the application of the party claiming recognition or enforcement of the award, order the other party to provide appropriate security."
+            },
+            {
+              "chunk_id": "born-round7-002-s102-c2",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.81273473,
+              "lexical_score": 8.81555068,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+                "paragraph": 201,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "102",
+                "section_title": "Recognition / Enforcement"
+              },
+              "query": "award recognition enforcement cross-border arbitration final decision",
+              "rank": 2,
+              "semantic_dense_score": 0.67823555,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-002",
+              "structure_axis": "Recognition / Enforcement",
+              "text_excerpt": "43. Such a parallelism of the grounds for setting aside with those provided in article V of the 1958 New York Convention for refusal of recognition and enforcement was already adopted in the European Convention on International Commercial Arbitration (Geneva, 1961). Under its article IX, the decision of a foreign court setting aside an award for a reason other than the ones listed in article V of the 1958 New York Co"
+            },
+            {
+              "chunk_id": "born-round7-002-s89-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.77541196,
+              "lexical_score": 9.01220287,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+                "paragraph": 179,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "89",
+                "section_title": "Recognition / Enforcement"
+              },
+              "query": "award recognition enforcement cross-border arbitration final decision",
+              "rank": 3,
+              "semantic_dense_score": 0.54743688,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-002",
+              "structure_axis": "Recognition / Enforcement",
+              "text_excerpt": "25. The arbitral tribunal's competence to rule on its own jurisdiction, i.e. on the very foundation of its mandate and power, is, of course, subject to court control. Where the arbitral tribunal rules as a preliminary question that it has jurisdiction, article 16(3) provides for instant court control in order to avoid unnecessary waste of money and time. However, three procedural safeguards are added to reduce the ri"
+            },
+            {
+              "chunk_id": "born-round7-001-s99-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.76771976,
+              "lexical_score": 9.65912191,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/uncitral-arbitration-rules-2013-e.pdf",
+                "paragraph": 221,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "99",
+                "section_title": "Tribunal Constitution"
+              },
+              "query": "award recognition enforcement cross-border arbitration final decision",
+              "rank": 4,
+              "semantic_dense_score": 0.42001419,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-001",
+              "structure_axis": "Tribunal Constitution",
+              "text_excerpt": "2. The arbitral tribunal shall in the final award or, if it deems appropriate, in any other award, determine any amount that a party may have to pay to another party as a result of the decision on allocation of costs."
+            },
+            {
+              "chunk_id": "born-round7-002-s8-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.75453366,
+              "lexical_score": 7.52869498,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+                "paragraph": 12,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "8",
+                "section_title": "Recognition / Enforcement"
+              },
+              "query": "award recognition enforcement cross-border arbitration final decision",
+              "rank": 5,
+              "semantic_dense_score": 0.73827812,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-002",
+              "structure_axis": "Recognition / Enforcement",
+              "text_excerpt": "Chapter VII. Recourse against award Article 34. AppJ ication for setting aside as exclusive recourse against arbitral award. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12\n\nChapter VIII. Recognition and enforcement of awards Article 35. Recognition and enforcement. . . . . . . . . . . . . . . . . . . . . . . . . 13 Article 36. Grounds for refusing recognition or enforcement . . . . . . ."
+            },
+            {
+              "chunk_id": "born-round7-002-s65-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.72879512,
+              "lexical_score": 7.13375582,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+                "paragraph": 133,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "65",
+                "section_title": "Recognition / Enforcement"
+              },
+              "query": "award recognition enforcement cross-border arbitration final decision",
+              "rank": 6,
+              "semantic_dense_score": 0.73597774,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-002",
+              "structure_axis": "Recognition / Enforcement",
+              "text_excerpt": "Article 34. Application for setting aside as exclusive recourse against arbitral award\n\n(1) Recourse to a court against an arbitral award may be made only by an application for setting aside in accordance with paragraphs (2) and (3) of this article."
+            },
+            {
+              "chunk_id": "born-round7-003-s48-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.70463165,
+              "lexical_score": 6.69081625,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/arb-notes-2016-e.pdf",
+                "paragraph": 104,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "48",
+                "section_title": "Recognition / Enforcement"
+              },
+              "query": "award recognition enforcement cross-border arbitration final decision",
+              "rank": 7,
+              "semantic_dense_score": 0.74577485,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-003",
+              "structure_axis": "Recognition / Enforcement",
+              "text_excerpt": "(c) Whether the State where the arbitration takes place and hence where the arbitral award will be made is a Party to the ­Convention on the Recognition and Enforcement of Foreign Arbitral Awards (New York, 1958) (the “New York Convention”) and/or to any other ­multilateral or bilateral treaty on enforcement of arbitral awards."
+            },
+            {
+              "chunk_id": "born-round7-002-s69-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.7035801,
+              "lexical_score": 7.30666514,
+              "locator": {
+                "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+                "paragraph": 139,
+                "retrieved_at": "2026-07-22T21:00:00+00:00",
+                "section": "69",
+                "section_title": "CHAPTER VIII. RECOGNITION AND ENFORCEMENT OF AWARDS / Award"
+              },
+              "query": "award recognition enforcement cross-border arbitration final decision",
+              "rank": 8,
+              "semantic_dense_score": 0.64097521,
+              "source_family": "official_instrument",
+              "source_id": "born-round7-002",
+              "structure_axis": "CHAPTER VIII. RECOGNITION AND ENFORCEMENT OF AWARDS / Award",
+              "text_excerpt": "Article 35. Recognition and enforcement\n\n(1) An arbitral award, irrespective of the country in which it was made, shall be recognized as binding and, upon application in writing to the competent court, shall be enforced subject to the provisions of this article and of article 36."
+            }
+          ],
+          "source_family_hit_at_5": true
+        }
+      ],
+      "corpus": "born",
+      "expert_id": "born",
+      "metrics": {
+        "axis_hit_at_5": 1.0,
+        "case_count": 2,
+        "citation_traceability_rate": 1.0,
+        "nonzero_lexical_hit_at_5": 1.0,
+        "source_family_hit_at_5": 1.0
+      }
+    },
+    {
+      "bridge_only": true,
+      "cases": [
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "icsid_convention_jurisdiction_enforcement",
+            "icsid_arbitration_procedure_and_award",
+            "icsid_drafting_history"
+          ],
+          "expected_source_families": [
+            "institutional_convention_pdf",
+            "institutional_arbitration_rules_pdf",
+            "travaux_context_pdf"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "ICSID award annulment enforcement arbitration convention bridge source",
+          "query_id": "born-icsid-annulment-bridge",
+          "retrieval_results": [
+            {
+              "chunk_id": "born-round9-icsid-004-s1-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.961029,
+              "lexical_score": 13.67664254,
+              "locator": {
+                "canonical_url": "uploaded://Arbitration_Rules.pdf",
+                "paragraph": 1,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "1",
+                "section_title": "front_matter",
+                "structure_axis": "icsid_arbitration_procedure_and_award"
+              },
+              "query": "ICSID award annulment enforcement arbitration convention bridge source",
+              "rank": 1,
+              "semantic_dense_score": 0.89744475,
+              "source_family": "institutional_arbitration_rules_pdf",
+              "source_id": "born-round9-icsid-004",
+              "structure_axis": "icsid_arbitration_procedure_and_award",
+              "text_excerpt": "Source ID: born-round9-icsid-004 Title: ICSID Arbitration Rules Creator: ICSID Canonical locator: uploaded://Arbitration_Rules.pdf Rights status: user_authorized_noncommercial_processing Round 9 ingestion: user_uploaded_authorized_pdf_bridge Bridge scope: ICSID institutional bridge for Born methodology; Round 8 UNCITRAL corpus remains unchanged.\n\nICSID"
+            },
+            {
+              "chunk_id": "born-round9-icsid-001-s1-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.9441493,
+              "lexical_score": 13.53728535,
+              "locator": {
+                "canonical_url": "uploaded://ICSID_Convention_EN.pdf",
+                "paragraph": 1,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "1",
+                "section_title": "front_matter",
+                "structure_axis": "icsid_convention_jurisdiction_enforcement"
+              },
+              "query": "ICSID award annulment enforcement arbitration convention bridge source",
+              "rank": 2,
+              "semantic_dense_score": 0.86964934,
+              "source_family": "institutional_convention_pdf",
+              "source_id": "born-round9-icsid-001",
+              "structure_axis": "icsid_convention_jurisdiction_enforcement",
+              "text_excerpt": "Source ID: born-round9-icsid-001 Title: ICSID Convention Creator: ICSID Canonical locator: uploaded://ICSID_Convention_EN.pdf Rights status: user_authorized_noncommercial_processing Round 9 ingestion: user_uploaded_authorized_pdf_bridge Bridge scope: ICSID institutional bridge for Born methodology; Round 8 UNCITRAL corpus remains unchanged."
+            },
+            {
+              "chunk_id": "born-round9-icsid-006-s1-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.84415056,
+              "lexical_score": 12.36733431,
+              "locator": {
+                "canonical_url": "uploaded://Report_Executive_Directors.pdf",
+                "paragraph": 1,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "1",
+                "section_title": "front_matter",
+                "structure_axis": "icsid_drafting_history"
+              },
+              "query": "ICSID award annulment enforcement arbitration convention bridge source",
+              "rank": 3,
+              "semantic_dense_score": 0.7460661,
+              "source_family": "travaux_context_pdf",
+              "source_id": "born-round9-icsid-006",
+              "structure_axis": "icsid_drafting_history",
+              "text_excerpt": "Source ID: born-round9-icsid-006 Title: Report of the Executive Directors on the ICSID Convention Creator: ICSID Canonical locator: uploaded://Report_Executive_Directors.pdf Rights status: user_authorized_noncommercial_processing Round 9 ingestion: user_uploaded_authorized_pdf_bridge Bridge scope: ICSID institutional bridge for Born methodology; Round 8 UNCITRAL corpus remains unchanged."
+            },
+            {
+              "chunk_id": "born-round9-icsid-005-s1-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.8412241,
+              "lexical_score": 11.88161154,
+              "locator": {
+                "canonical_url": "uploaded://Conciliation_Rules.pdf",
+                "paragraph": 1,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "1",
+                "section_title": "front_matter",
+                "structure_axis": "icsid_conciliation_procedure"
+              },
+              "query": "ICSID award annulment enforcement arbitration convention bridge source",
+              "rank": 4,
+              "semantic_dense_score": 0.79631005,
+              "source_family": "institutional_conciliation_rules_pdf",
+              "source_id": "born-round9-icsid-005",
+              "structure_axis": "icsid_conciliation_procedure",
+              "text_excerpt": "Source ID: born-round9-icsid-005 Title: ICSID Conciliation Rules Creator: ICSID Canonical locator: uploaded://Conciliation_Rules.pdf Rights status: user_authorized_noncommercial_processing Round 9 ingestion: user_uploaded_authorized_pdf_bridge Bridge scope: ICSID institutional bridge for Born methodology; Round 8 UNCITRAL corpus remains unchanged.\n\nICSID"
+            },
+            {
+              "chunk_id": "born-round9-icsid-003-s1-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.8219329,
+              "lexical_score": 11.76754843,
+              "locator": {
+                "canonical_url": "uploaded://Institution_Rules.pdf",
+                "paragraph": 1,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "1",
+                "section_title": "front_matter",
+                "structure_axis": "icsid_institutional_case_administration"
+              },
+              "query": "ICSID award annulment enforcement arbitration convention bridge source",
+              "rank": 5,
+              "semantic_dense_score": 0.75915108,
+              "source_family": "institutional_rules_pdf",
+              "source_id": "born-round9-icsid-003",
+              "structure_axis": "icsid_institutional_case_administration",
+              "text_excerpt": "Source ID: born-round9-icsid-003 Title: ICSID Institution Rules Creator: ICSID Canonical locator: uploaded://Institution_Rules.pdf Rights status: user_authorized_noncommercial_processing Round 9 ingestion: user_uploaded_authorized_pdf_bridge Bridge scope: ICSID institutional bridge for Born methodology; Round 8 UNCITRAL corpus remains unchanged.\n\nICSID"
+            },
+            {
+              "chunk_id": "born-round9-icsid-002-s1-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.81048049,
+              "lexical_score": 11.57383214,
+              "locator": {
+                "canonical_url": "uploaded://Administrative_and_Financial Regulations.pdf",
+                "paragraph": 1,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "1",
+                "section_title": "front_matter",
+                "structure_axis": "icsid_administrative_financial_context"
+              },
+              "query": "ICSID award annulment enforcement arbitration convention bridge source",
+              "rank": 6,
+              "semantic_dense_score": 0.75212287,
+              "source_family": "institutional_regulations_pdf",
+              "source_id": "born-round9-icsid-002",
+              "structure_axis": "icsid_administrative_financial_context",
+              "text_excerpt": "Source ID: born-round9-icsid-002 Title: ICSID Administrative and Financial Regulations Creator: ICSID Canonical locator: uploaded://Administrative_and_Financial Regulations.pdf Rights status: user_authorized_noncommercial_processing Round 9 ingestion: user_uploaded_authorized_pdf_bridge Bridge scope: ICSID institutional bridge for Born methodology; Round 8 UNCITRAL corpus remains unchanged.\n\nICSID"
+            },
+            {
+              "chunk_id": "born-round9-icsid-001-s34-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.28072828,
+              "lexical_score": 2.92778395,
+              "locator": {
+                "canonical_url": "uploaded://ICSID_Convention_EN.pdf",
+                "paragraph": 100,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "34",
+                "section_title": "ICSID CONVENTION",
+                "structure_axis": "icsid_convention_jurisdiction_enforcement"
+              },
+              "query": "ICSID award annulment enforcement arbitration convention bridge source",
+              "rank": 7,
+              "semantic_dense_score": 0.38948354,
+              "source_family": "institutional_convention_pdf",
+              "source_id": "born-round9-icsid-001",
+              "structure_axis": "icsid_convention_jurisdiction_enforcement",
+              "text_excerpt": "the applicant requests a stay of enforcement of the award in his application, enforcement shall be stayed provisionally until the Tribunal rules on such request.\n\nArticle 52 (1) Either party may request annulment of the award by an application in writing addressed to the Secretary-General on one"
+            },
+            {
+              "chunk_id": "born-round9-icsid-001-s38-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "born",
+              "fusion_score": 0.2791243,
+              "lexical_score": 2.60214354,
+              "locator": {
+                "canonical_url": "uploaded://ICSID_Convention_EN.pdf",
+                "paragraph": 107,
+                "retrieved_at": "2026-07-22T22:30:00+00:00",
+                "section": "38",
+                "section_title": "ICSID CONVENTION, REGULATIONS AND RULES 21",
+                "structure_axis": "icsid_convention_jurisdiction_enforcement"
+              },
+              "query": "ICSID award annulment enforcement arbitration convention bridge source",
+              "rank": 8,
+              "semantic_dense_score": 0.42411037,
+              "source_family": "institutional_convention_pdf",
+              "source_id": "born-round9-icsid-001",
+              "structure_axis": "icsid_convention_jurisdiction_enforcement",
+              "text_excerpt": "(3) Execution of the award shall be governed by the laws concerning the execution of judgments in force in the State in whose territories such execution is sought."
+            }
+          ],
+          "source_family_hit_at_5": true
+        }
+      ],
+      "corpus": "born_icsid_bridge",
+      "expert_id": "born",
+      "metrics": {
+        "axis_hit_at_5": 1.0,
+        "case_count": 1,
+        "citation_traceability_rate": 1.0,
+        "nonzero_lexical_hit_at_5": 1.0,
+        "source_family_hit_at_5": 1.0
+      }
+    },
+    {
+      "bridge_only": false,
+      "cases": [
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "board authority",
+            "defensive measure",
+            "takeover threat"
+          ],
+          "expected_source_families": [
+            "official_delaware_doctrine",
+            "lipton_archive_primary_method"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "poison pill board authority negotiation leverage hostile tender offer",
+          "query_id": "lipton-poison-pill",
+          "retrieval_results": [
+            {
+              "chunk_id": "lipton-round10-011-s7-c2",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "lipton",
+              "fusion_score": 0.77827175,
+              "lexical_score": 11.45736946,
+              "locator": {
+                "canonical_url": "https://courts.delaware.gov/opinions/download.aspx?ID=150850",
+                "paragraph": 78,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "7",
+                "section_title": "CONCLUSION........................................................................................... 151"
+              },
+              "query": "poison pill board authority negotiation leverage hostile tender offer",
+              "rank": 1,
+              "semantic_dense_score": 0.55499398,
+              "source_family": "official_delaware_doctrine",
+              "source_id": "lipton-round10-011",
+              "structure_axis": "board authority",
+              "text_excerpt": "between directors and stockholders. That is, “when, if ever, will a board’s\n\nduty to ‘the corporation and its shareholders’ require [the board] to abandon\n\nconcerns for ‘long term’ values (and other constituencies) and enter a current\n\nshare value maximizing mode?”1 More to the point, in the context of a\n\nhostile tender offer, who gets to decide when and if the corporation is for\n\nsale?\n\nSince the Shareholder Rights "
+            },
+            {
+              "chunk_id": "lipton-round10-011-s44-c5",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "lipton",
+              "fusion_score": 0.74748219,
+              "lexical_score": 10.56162662,
+              "locator": {
+                "canonical_url": "https://courts.delaware.gov/opinions/download.aspx?ID=150850",
+                "paragraph": 1357,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "44",
+                "section_title": "independent and acting in good faith.308 To wit"
+              },
+              "query": "poison pill board authority negotiation leverage hostile tender offer",
+              "rank": 2,
+              "semantic_dense_score": 0.59069932,
+              "source_family": "official_delaware_doctrine",
+              "source_id": "lipton-round10-011",
+              "structure_axis": "takeover threat",
+              "text_excerpt": "the face of a hostile tender offer is reviewed under “intermediate scrutiny”\n\nand must be “reasonable in relation to the threat posed” by such offer.316\n\nIn Moran v. Household International, Inc., written shortly after the\n\nUnocal decision in 1985, the Delaware Supreme Court first upheld the\n\nlegality of the poison pill as a valid takeover defense.317 Specifically, in\n\nMoran, the Household board of directors “react[e"
+            },
+            {
+              "chunk_id": "lipton-round10-011-s44-c4",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "lipton",
+              "fusion_score": 0.74525546,
+              "lexical_score": 10.75237412,
+              "locator": {
+                "canonical_url": "https://courts.delaware.gov/opinions/download.aspx?ID=150850",
+                "paragraph": 1345,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "44",
+                "section_title": "independent and acting in good faith.308 To wit"
+              },
+              "query": "poison pill board authority negotiation leverage hostile tender offer",
+              "rank": 3,
+              "semantic_dense_score": 0.55998185,
+              "source_family": "official_delaware_doctrine",
+              "source_id": "lipton-round10-011",
+              "structure_axis": "board authority",
+              "text_excerpt": "310 See Versata Enters., Inc. v. Selectica, Inc., 5 A.3d 586, 599 (Del. 2010) (“Delaware courts have approved the adoption of a Shareholder Rights Plan as an antitakeover device, and have applied the Unocal test to analyze a board’s response to an actual or potential hostile takeover threat.”). 311 TW Servs., Inc. v. SWT Acquisition Corp., 1989 WL 20290, at *9 (Del. Ch. Mar. 2, 1989). 312 Id. Here, Air Products’ tend"
+            },
+            {
+              "chunk_id": "lipton-round10-011-s60-c2",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "lipton",
+              "fusion_score": 0.71578972,
+              "lexical_score": 10.53451648,
+              "locator": {
+                "canonical_url": "https://courts.delaware.gov/opinions/download.aspx?ID=150850",
+                "paragraph": 2472,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "60",
+                "section_title": "Vice Chancellor Strine recently suggested that"
+              },
+              "query": "poison pill board authority negotiation leverage hostile tender offer",
+              "rank": 4,
+              "semantic_dense_score": 0.51083099,
+              "source_family": "official_delaware_doctrine",
+              "source_id": "lipton-round10-011",
+              "structure_axis": "board authority",
+              "text_excerpt": "513 Hollinger Int’l, Inc. v. Black, 844 A.2d 1022, 1083 (Del. Ch. 2004). 514 Closing Argument Tr. 88 (Nachbar).\n\n152\n\nDirectors of a corporation still owe fiduciary duties to all\n\nstockholders—this undoubtedly includes short-term as well as long-term\n\nholders. At the same time, a board cannot be forced into Revlon mode any\n\ntime a hostile bidder makes a tender offer that is at a premium to market\n\nvalue. The mechanis"
+            },
+            {
+              "chunk_id": "lipton-round10-011-s46-c3",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "lipton",
+              "fusion_score": 0.70932246,
+              "lexical_score": 9.91259378,
+              "locator": {
+                "canonical_url": "https://courts.delaware.gov/opinions/download.aspx?ID=150850",
+                "paragraph": 1454,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "46",
+                "section_title": "had the potential to be abused or misunderstood, the professors explained"
+              },
+              "query": "poison pill board authority negotiation leverage hostile tender offer",
+              "rank": 5,
+              "semantic_dense_score": 0.57485896,
+              "source_family": "official_delaware_doctrine",
+              "source_id": "lipton-round10-011",
+              "structure_axis": "takeover threat",
+              "text_excerpt": "331 Id. at 797-98. 332 The Chancellor cited a draft of the Gilson & Kraakman article, used its two other categories, and clearly chose not to deem an all shares, all cash offer coercive in any respect. Id. at 796 n.8 (citing Ronald Gilson & Reinier Kraakman, Delaware’s Intermediate Standard for Defensive Tactics: Is There Substance to the Proportionality Review?, John M. Olin Program in Law & Economics, Stanford Law "
+            },
+            {
+              "chunk_id": "lipton-round10-008-s3-c7",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "lipton",
+              "fusion_score": 0.70660351,
+              "lexical_score": 10.36073124,
+              "locator": {
+                "canonical_url": "https://theliptonarchive.org/wp-content/uploads/270-Share-Purchase-Rights-Plans-Poison-Pills-dated-November-21-1985.pdf",
+                "paragraph": 25,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "3",
+                "section_title": "THE STREET JUURNAL"
+              },
+              "query": "poison pill board authority negotiation leverage hostile tender offer",
+              "rank": 6,
+              "semantic_dense_score": 0.5093039,
+              "source_family": "lipton_archive_primary_method",
+              "source_id": "lipton-round10-008",
+              "structure_axis": "shareholder treatment",
+              "text_excerpt": "bach, John Moran a director John Moran, director and and ma-ma- bach asking shareholders ered asking ered shareholders approve a to approve to and keep collecting and keep collecting incorporation incorporation rev- rev shareholder of jor shareholder . jor Household Interna- of Household Interna fair price fair amendment (a poison price amendment poison pill pill enue The enue. The state lawmakers might state lawmake"
+            },
+            {
+              "chunk_id": "lipton-round10-011-s50-c7",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "lipton",
+              "fusion_score": 0.69689961,
+              "lexical_score": 9.65063624,
+              "locator": {
+                "canonical_url": "https://courts.delaware.gov/opinions/download.aspx?ID=150850",
+                "paragraph": 1730,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "50",
+                "section_title": "III. ANALYSIS"
+              },
+              "query": "poison pill board authority negotiation leverage hostile tender offer",
+              "rank": 7,
+              "semantic_dense_score": 0.57630475,
+              "source_family": "official_delaware_doctrine",
+              "source_id": "lipton-round10-011",
+              "structure_axis": "takeover threat",
+              "text_excerpt": "discuss Air Products’ offer in terms of any “danger” that it posed to the\n\ncorporate enterprise.383 In the October trial, Airgas had likewise failed to\n\nidentify threats other than that Air Products’ offer undervalues Airgas.384 In\n\nfact, there has been no specific board discussion since the October trial over\n\nwhether to keep the poison pill in place (other than Clancey’s “protect the\n\npill” line).385\n\nAirgas’s boar"
+            },
+            {
+              "chunk_id": "lipton-round10-011-s7-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "lipton",
+              "fusion_score": 0.69493969,
+              "lexical_score": 10.30106186,
+              "locator": {
+                "canonical_url": "https://courts.delaware.gov/opinions/download.aspx?ID=150850",
+                "paragraph": 56,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "7",
+                "section_title": "CONCLUSION........................................................................................... 151"
+              },
+              "query": "poison pill board authority negotiation leverage hostile tender offer",
+              "rank": 8,
+              "semantic_dense_score": 0.48638559,
+              "source_family": "official_delaware_doctrine",
+              "source_id": "lipton-round10-011",
+              "structure_axis": "board authority",
+              "text_excerpt": "This case poses the following fundamental question: Can a board of\n\ndirectors, acting in good faith and with a reasonable factual basis for its\n\ndecision, when faced with a structurally non-coercive, all-cash, fully\n\nfinanced tender offer directed to the stockholders of the corporation, keep a\n\npoison pill in place so as to prevent the stockholders from making their own\n\ndecision about whether they want to tender the"
+            }
+          ],
+          "source_family_hit_at_5": true
+        },
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "sale-of-control posture",
+            "board record and process",
+            "shareholder treatment"
+          ],
+          "expected_source_families": [
+            "official_delaware_doctrine",
+            "public_case_archive"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "sale of control Revlon board process shareholder treatment",
+          "query_id": "lipton-revlon-sale",
+          "retrieval_results": [
+            {
+              "chunk_id": "lipton-round10-015-s3-c6",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "lipton",
+              "fusion_score": 0.74394592,
+              "lexical_score": 9.15863024,
+              "locator": {
+                "canonical_url": "https://www.law.upenn.edu/live/files/9423-paramount-communications-v-qvc-network-637-a2d",
+                "paragraph": 67,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "3",
+                "section_title": "Because of the intended sale of control, the we held in Macmillan"
+              },
+              "query": "sale of control Revlon board process shareholder treatment",
+              "rank": 1,
+              "semantic_dense_score": 0.55926079,
+              "source_family": "public_case_archive",
+              "source_id": "lipton-round10-015",
+              "structure_axis": "sale-of-control posture",
+              "text_excerpt": "be determined with the assistance of experts using generally process and result in this sale of control situation, the business accepted methods of valuation. See In re RJR Nabisco, Inc. judgment rule did not become operative. Shareholders Litig., 1989 Del. Ch. LEXIS 9, Del. Ch., C.A. No. 16 10389, Allen, C. (Jan. 31, 1989), reprinted at 14 Del. J. Corp. L. Before this test is invoked, \"the plaintiff must show, and t"
+            },
+            {
+              "chunk_id": "lipton-round10-015-s4-c4",
+              "chunk_type": "semantic_sentence_window",
+              "expert_id": "lipton",
+              "fusion_score": 0.71282815,
+              "lexical_score": 8.64353926,
+              "locator": {
+                "canonical_url": "https://www.law.upenn.edu/live/files/9423-paramount-communications-v-qvc-network-637-a2d",
+                "paragraph": 75,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "4",
+                "section_title": "that an inevitable dissolution or \"break-up\" is and after the merger"
+              },
+              "query": "sale of control Revlon board process shareholder treatment",
+              "rank": 2,
+              "semantic_dense_score": 0.55602457,
+              "source_family": "public_case_archive",
+              "source_id": "lipton-round10-015",
+              "structure_axis": "sale-of-control posture",
+              "text_excerpt": "distribution of new stock. holding of Time-Warner. Contrary to their argument, our decision in Time-Warner Paramount Communications Inc. v. Time Inc., expressly states that the two general scenarios Del. Ch., No. 10866, Allen, C. (July 17, 1989), discussed in the above- reprinted at 15 Del. J. Corp. L. 700, 739 quoted [**44] paragraph are not the only (emphasis added). Moreover, the transaction instances where \"Revlo"
+            },
+            {
+              "chunk_id": "lipton-round10-015-s4-c5",
+              "chunk_type": "semantic_sentence_window",
+              "expert_id": "lipton",
+              "fusion_score": 0.70972555,
+              "lexical_score": 8.43681461,
+              "locator": {
+                "canonical_url": "https://www.law.upenn.edu/live/files/9423-paramount-communications-v-qvc-network-637-a2d",
+                "paragraph": 75,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "4",
+                "section_title": "that an inevitable dissolution or \"break-up\" is and after the merger"
+              },
+              "query": "sale of control Revlon board process shareholder treatment",
+              "rank": 3,
+              "semantic_dense_score": 0.57942599,
+              "source_family": "public_case_archive",
+              "source_id": "lipton-round10-015",
+              "structure_axis": "sale-of-control posture",
+              "text_excerpt": "It is the significance may implicate Revlon duties. The first, and of each of these events that justifies: [**45] (a) clearer one, is when a corporation initiates focusing on the directors' obligation to seek the an active bidding process seeking to sell best value reasonably available to the itself or to effect a business reorganization stockholders; and (b) requiring a close scrutiny involving a clear breakup of th"
+            },
+            {
+              "chunk_id": "lipton-round10-015-s4-c1",
+              "chunk_type": "semantic_sentence_window",
+              "expert_id": "lipton",
+              "fusion_score": 0.70088008,
+              "lexical_score": 8.44497322,
+              "locator": {
+                "canonical_url": "https://www.law.upenn.edu/live/files/9423-paramount-communications-v-qvc-network-637-a2d",
+                "paragraph": 73,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "4",
+                "section_title": "that an inevitable dissolution or \"break-up\" is and after the merger"
+              },
+              "query": "sale of control Revlon board process shareholder treatment",
+              "rank": 4,
+              "semantic_dense_score": 0.55490265,
+              "source_family": "public_case_archive",
+              "source_id": "lipton-round10-015",
+              "structure_axis": "sale-of-control posture",
+              "text_excerpt": "necessary. HN19[ ] If the appropriate inquiry is The decisions of this Court following Revlon whether a change in control is reinforced the applicability of enhanced scrutiny contemplated, the answer must be sought and the directors' obligation to seek the best in the specific circumstances surrounding value reasonably available for the stockholders the transaction. Surely under some where there is a pending sale of "
+            },
+            {
+              "chunk_id": "lipton-round10-015-s3-c8",
+              "chunk_type": "semantic_sentence_window",
+              "expert_id": "lipton",
+              "fusion_score": 0.68133712,
+              "lexical_score": 8.02681388,
+              "locator": {
+                "canonical_url": "https://www.law.upenn.edu/live/files/9423-paramount-communications-v-qvc-network-637-a2d",
+                "paragraph": 70,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "3",
+                "section_title": "Because of the intended sale of control, the we held in Macmillan"
+              },
+              "query": "sale of control Revlon board process shareholder treatment",
+              "rank": 5,
+              "semantic_dense_score": 0.56732531,
+              "source_family": "public_case_archive",
+              "source_id": "lipton-round10-015",
+              "structure_axis": "sale-of-control posture",
+              "text_excerpt": "Revlon and Time-Warner pursue a transaction that is calculated to Distinguished produce the best value reasonably available to The Paramount defendants and Viacom assert the stockholders. In fact, we stated in Revlon that the fiduciary obligations and the enhanced that \"when bidders make relatively similar judicial scrutiny discussed above are not offers, or dissolution of the company becomes implicated in this [**38"
+            },
+            {
+              "chunk_id": "lipton-round10-013-s10-c2",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "lipton",
+              "fusion_score": 0.65935749,
+              "lexical_score": 8.14434164,
+              "locator": {
+                "canonical_url": "https://courts.delaware.gov/opinions/download.aspx?ID=202790",
+                "paragraph": 249,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "10",
+                "section_title": "Appellants’ argued as follows"
+              },
+              "query": "sale of control Revlon board process shareholder treatment",
+              "rank": 6,
+              "semantic_dense_score": 0.49153807,
+              "source_family": "official_delaware_doctrine",
+              "source_id": "lipton-round10-013",
+              "structure_axis": "sale-of-control posture",
+              "text_excerpt": "negotiations and the shareholder vote, the controlled merger then acquires\n\nthe shareholder-protective characteristics of third-party, arm’s-length\n\nmergers, which are reviewed under the business judgment standard.\n\nSecond, the dual procedural protection merger structure optimally\n\nprotects the minority stockholders in controller buyouts. As the Court of"
+            },
+            {
+              "chunk_id": "lipton-round10-014-s8-c1",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "lipton",
+              "fusion_score": 0.64831208,
+              "lexical_score": 8.0700443,
+              "locator": {
+                "canonical_url": "https://courts.delaware.gov/opinions/%28ymaqvrn5bplq3n45izvbwx55%29/download.aspx?ID=62560",
+                "paragraph": 879,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "8",
+                "section_title": "important decision in Paramount Communications, Inc. v. QVC Network, Inc."
+              },
+              "query": "sale of control Revlon board process shareholder treatment",
+              "rank": 7,
+              "semantic_dense_score": 0.47381617,
+              "source_family": "official_delaware_doctrine",
+              "source_id": "lipton-round10-014",
+              "structure_axis": "sale-of-control posture",
+              "text_excerpt": "In the sale of control context, the directors must focus on one primary objective — to secure the transaction offering the best value reasonably available for the stockholders — and they must exercise their fiduciary duties to further that end.33 30 Paramount Communications Inc v. Time, Inc., 1989 WL 79880, at *25 (Del. Ch. July 14, 1989) (“Revlon was not a radical departure from existing law (i.e., it has “always” b"
+            },
+            {
+              "chunk_id": "lipton-round10-014-s13-c4",
+              "chunk_type": "semantic_paragraph_group",
+              "expert_id": "lipton",
+              "fusion_score": 0.64056195,
+              "lexical_score": 8.18652175,
+              "locator": {
+                "canonical_url": "https://courts.delaware.gov/opinions/%28ymaqvrn5bplq3n45izvbwx55%29/download.aspx?ID=62560",
+                "paragraph": 1401,
+                "retrieved_at": "2026-07-22T23:40:00+00:00",
+                "section": "13",
+                "section_title": "Boston chart is along the following lines"
+              },
+              "query": "sale of control Revlon board process shareholder treatment",
+              "rank": 8,
+              "semantic_dense_score": 0.43563537,
+              "source_family": "official_delaware_doctrine",
+              "source_id": "lipton-round10-014",
+              "structure_axis": "sale-of-control posture",
+              "text_excerpt": "assumption that the board should have considered an improbable scenario in which the\n\nsale of Global Toys would be followed by an immediate auction of Babies “R” Us, at a\n\ntime when Babies “R” Us was not yet capable of operating independently. The\n\nimprobability of that scenario is deepened by another business reality. The sales process\n\nfor Global Toys had revealed that financial buyers thought there was a value to "
+            }
+          ],
+          "source_family_hit_at_5": true
+        }
+      ],
+      "corpus": "lipton",
+      "expert_id": "lipton",
+      "metrics": {
+        "axis_hit_at_5": 1.0,
+        "case_count": 2,
+        "citation_traceability_rate": 1.0,
+        "nonzero_lexical_hit_at_5": 1.0,
+        "source_family_hit_at_5": 1.0
+      }
+    },
+    {
+      "bridge_only": false,
+      "cases": [
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "witness credibility"
+          ],
+          "expected_source_families": [
+            "official_procedure_context",
+            "official_trial_context",
+            "primary_method_lecture",
+            "primary_method_interview"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "証人 反対尋問 testimony credibility cross examination",
+          "query_id": "takano-witness-cross",
+          "retrieval_results": [
+            {
+              "chunk_id": "takano-round11-001-s1-c3p1",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.94754279,
+              "lexical_score": 31.08834246,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4369/en",
+                "oversize_repair_piece": 1,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "1",
+                "section_title": "front_matter"
+              },
+              "query": "証人 反対尋問 testimony credibility cross examination",
+              "rank": 1,
+              "semantic_dense_score": 0.86195472,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-001",
+              "structure_axis": "witness credibility",
+              "text_excerpt": "106 of 1958） Last Version： Act No."
+            },
+            {
+              "chunk_id": "takano-round11-001-s1-c4p3",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.94508605,
+              "lexical_score": 31.00077237,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4369/en",
+                "oversize_repair_piece": 3,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "1",
+                "section_title": "front_matter"
+              },
+              "query": "証人 反対尋問 testimony credibility cross examination",
+              "rank": 2,
+              "semantic_dense_score": 0.86008545,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-001",
+              "structure_axis": "witness credibility",
+              "text_excerpt": "148 on April 20, 1959) Supplementary Provisions (Act No."
+            },
+            {
+              "chunk_id": "takano-round11-002-s5-c30p4",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.90175471,
+              "lexical_score": 30.029499,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 4,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "5",
+                "section_title": "The following matters must be stated in the trial record"
+              },
+              "query": "証人 反対尋問 testimony credibility cross examination",
+              "rank": 3,
+              "semantic_dense_score": 0.79703001,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "witness credibility",
+              "text_excerpt": "Chapter XIII Interpretation and Translation (Provisions Applied Mutatis Mutandis) Article 136 The provisions of the preceding Chapter apply mutatis mutandis to interpretation and translation."
+            },
+            {
+              "chunk_id": "takano-round11-002-s5-c47p13",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.89760603,
+              "lexical_score": 29.58705378,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 13,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "5",
+                "section_title": "The following matters must be stated in the trial record"
+              },
+              "query": "証人 反対尋問 testimony credibility cross examination",
+              "rank": 4,
+              "semantic_dense_score": 0.80933284,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "witness credibility",
+              "text_excerpt": "(2) If the court session has not been held for a long time after a trial has begun, and the court finds it necessary, the trial procedure may be renewed.\n\n(Procedure for Renewal) Article 213-2"
+            },
+            {
+              "chunk_id": "takano-round11-002-s5-c15p5",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.88599371,
+              "lexical_score": 30.029499,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 5,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "5",
+                "section_title": "The following matters must be stated in the trial record"
+              },
+              "query": "証人 反対尋問 testimony credibility cross examination",
+              "rank": 5,
+              "semantic_dense_score": 0.7555537,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "witness credibility",
+              "text_excerpt": "(Signature and Seal on a Written Judgment) Article 55 The judge who has issued a judicial decision must sign and seal the written judgment."
+            },
+            {
+              "chunk_id": "takano-round11-002-s6-c21p2",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.8653521,
+              "lexical_score": 29.04321346,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 2,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "6",
+                "section_title": "In renewing a trial procedure, the following rules are to be observed"
+              },
+              "query": "証人 反対尋問 testimony credibility cross examination",
+              "rank": 6,
+              "semantic_dense_score": 0.75299591,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "witness credibility",
+              "text_excerpt": "(Notice of Arrival of the Case Record) Article 237 When giving the notice set forth in the preceding Article, the court of second instance must simultaneously notify the public prosecutor or the accused who is not the appellant to the effect that the case record has arrived."
+            },
+            {
+              "chunk_id": "takano-round11-002-s5-c5p3",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.86006881,
+              "lexical_score": 28.96721761,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 3,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "5",
+                "section_title": "The following matters must be stated in the trial record"
+              },
+              "query": "証人 反対尋問 testimony credibility cross examination",
+              "rank": 7,
+              "semantic_dense_score": 0.74308095,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "witness credibility",
+              "text_excerpt": "(4) In the case referred to in the preceding paragraph, if the public prosecutor, the accused, or the defense counsel files an objection as to the accuracy of the outline of a statement, the date on which the objection is filed and an outline thereof must be entered into the record."
+            },
+            {
+              "chunk_id": "takano-round11-002-s6-c25p5",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.84984437,
+              "lexical_score": 29.31250419,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 5,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "6",
+                "section_title": "In renewing a trial procedure, the following rules are to be observed"
+              },
+              "query": "証人 反対尋問 testimony credibility cross examination",
+              "rank": 8,
+              "semantic_dense_score": 0.69805319,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "witness credibility",
+              "text_excerpt": "(Provisions Applied Mutatis Mutandis) Article 276 The provisions of Article 256, Article 271, and Article 272 apply mutatis mutandis to cases where a motion for appeal against a ruling set forth in Article 433 of the Code has been filed."
+            }
+          ],
+          "source_family_hit_at_5": true
+        },
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "detention and counsel access"
+          ],
+          "expected_source_families": [
+            "official_procedure_context",
+            "primary_method_interview"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "勾留 接见 counsel access detention defense preparation",
+          "query_id": "takano-detention-counsel",
+          "retrieval_results": [
+            {
+              "chunk_id": "takano-round11-002-s1-c10p5",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.93368742,
+              "lexical_score": 22.7195319,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 5,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "1",
+                "section_title": "front_matter"
+              },
+              "query": "勾留 接见 counsel access detention defense preparation",
+              "rank": 1,
+              "semantic_dense_score": 0.82549322,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "detention and counsel access",
+              "text_excerpt": "(3) When the court has limited the number of defense counsel for the accused and the number of defense counsel exceeds the limit, the court must immediately notify each defense counsel and the person who has appointed the defense counsel to that effect."
+            },
+            {
+              "chunk_id": "takano-round11-002-s1-c3p1",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.90559315,
+              "lexical_score": 21.55532305,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 1,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "1",
+                "section_title": "front_matter"
+              },
+              "query": "勾留 接见 counsel access detention defense preparation",
+              "rank": 2,
+              "semantic_dense_score": 0.83516734,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "detention and counsel access",
+              "text_excerpt": "32 of 1948） Last Version： Rules of the Supreme Court No."
+            },
+            {
+              "chunk_id": "takano-round11-002-s1-c4p21",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.90536308,
+              "lexical_score": 21.4736411,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 21,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "1",
+                "section_title": "front_matter"
+              },
+              "query": "勾留 接见 counsel access detention defense preparation",
+              "rank": 3,
+              "semantic_dense_score": 0.84042779,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "detention and counsel access",
+              "text_excerpt": "(2) Procedural rights must be exercised in good faith, and must not be abused."
+            },
+            {
+              "chunk_id": "takano-round11-002-s5-c21p5",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.90245468,
+              "lexical_score": 22.17607272,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 5,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "5",
+                "section_title": "The following matters must be stated in the trial record"
+              },
+              "query": "勾留 接见 counsel access detention defense preparation",
+              "rank": 4,
+              "semantic_dense_score": 0.78232974,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "detention and counsel access",
+              "text_excerpt": "(2) When the public prosecutor transfers the accused to another penal institution, the public prosecutor must immediately notify the court and the defense counsel of the fact and the name of the penal institution."
+            },
+            {
+              "chunk_id": "takano-round11-002-s5-c36p11",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.88377832,
+              "lexical_score": 22.17607272,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 11,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "5",
+                "section_title": "The following matters must be stated in the trial record"
+              },
+              "query": "勾留 接见 counsel access detention defense preparation",
+              "rank": 5,
+              "semantic_dense_score": 0.73318141,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "detention and counsel access",
+              "text_excerpt": "(2) At the same time as instituting a prosecution, a public prosecutor must submit to the court the written appointment of defense counsel that was submitted to the public prosecutor or judicial police personnel."
+            },
+            {
+              "chunk_id": "takano-round11-002-s1-c9p2",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.84627283,
+              "lexical_score": 21.00237862,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 2,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "1",
+                "section_title": "front_matter"
+              },
+              "query": "勾留 接见 counsel access detention defense preparation",
+              "rank": 6,
+              "semantic_dense_score": 0.71877035,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "detention and counsel access",
+              "text_excerpt": "the same applies hereinafter) is to be given to the warden of the penal institutions, the detention services manager (meaning a detention services manager as defined in Article 16, paragraph (1) of the Act on Penal Detention Facilities and the Treatment of Inmates and Detainees (Act No."
+            },
+            {
+              "chunk_id": "takano-round11-002-s5-c19p4",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.83960978,
+              "lexical_score": 20.74257129,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 4,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "5",
+                "section_title": "The following matters must be stated in the trial record"
+              },
+              "query": "勾留 接见 counsel access detention defense preparation",
+              "rank": 7,
+              "semantic_dense_score": 0.71989378,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "detention and counsel access",
+              "text_excerpt": "(Personal Service) Article 65 When the court clerk has delivered a document to be served to the intended recipient of the service, the document is deemed to have been served on the intended recipient."
+            },
+            {
+              "chunk_id": "takano-round11-002-s1-c3p10",
+              "chunk_type": "semantic_cjk_char_window_oversize_repair",
+              "expert_id": "takano",
+              "fusion_score": 0.78349769,
+              "lexical_score": 21.70199789,
+              "locator": {
+                "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3893/en",
+                "oversize_repair_piece": 10,
+                "paragraph": 2,
+                "retrieved_at": "2026-07-22T23:55:00+00:00",
+                "section": "1",
+                "section_title": "front_matter"
+              },
+              "query": "勾留 接见 counsel access detention defense preparation",
+              "rank": 8,
+              "semantic_dense_score": 0.50333021,
+              "source_family": "official_procedure_context",
+              "source_id": "takano-round11-002",
+              "structure_axis": "detention and counsel access",
+              "text_excerpt": "(Method of Withdrawing a Request) Article 171 (Sending of Documents) Article 172 (Notice of a Request) Article 173 (Interrogation of a Suspect) Article 174 (Ruling for Trial) Article 175 (Actions after a Ruling for Trial) ▶ Chapter III Trial ▶ Section 1 Trial Preparation and Trial Procedure Article 176 (Service of a Transcript of the Charging Instrument) Article 177 (Notice Concerning Appointment of Defense Counsel) "
+            }
+          ],
+          "source_family_hit_at_5": true
+        }
+      ],
+      "corpus": "takano",
+      "expert_id": "takano",
+      "metrics": {
+        "axis_hit_at_5": 1.0,
+        "case_count": 2,
+        "citation_traceability_rate": 1.0,
+        "nonzero_lexical_hit_at_5": 1.0,
+        "source_family_hit_at_5": 1.0
+      }
+    },
+    {
+      "bridge_only": false,
+      "cases": [
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "defense rights",
+            "procedural objection",
+            "factual restoration"
+          ],
+          "expected_source_families": [
+            "official_procedure_context",
+            "official_lawyer_rights_context",
+            "primary_defense_record"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "辩护权 会见 阅卷 证据 材料 程序异议",
+          "query_id": "zhang-defense-rights-cn",
+          "retrieval_results": [
+            {
+              "chunk_id": "zhang-sizhi-round12-002-s1-c11",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.86983332,
+              "lexical_score": 17.17922936,
+              "locator": {
+                "canonical_url": "https://www.spp.gov.cn/flfg/201509/t20150921_104854.shtml",
+                "paragraph": 37,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "record preservation"
+              },
+              "query": "辩护权 会见 阅卷 证据 材料 程序异议",
+              "rank": 1,
+              "semantic_dense_score": 0.65745609,
+              "source_family": "official_lawyer_rights_context",
+              "source_id": "zhang-sizhi-round12-002",
+              "structure_axis": "record preservation",
+              "text_excerpt": "第十四条 辩护律师自人民检察院对案件审查起诉之日起，可以查阅、摘抄、复制本案的案卷材料，人民检察院检察委员会的讨论记录、人民法院合议庭、审判委员会的讨论记录以及其他依法不能公开的材料除外。人民检察院、人民法院应当为辩护律师查阅、摘抄、复制案卷材料提供便利，有条件的地方可以推行电子化阅卷，允许刻录、下载材料。侦查机关应当在案件移送审查起诉后三日以内，人民检察院应当在提起公诉后三日以内，将案件移送情况告知辩护律师。案件提起公诉后，人民检察院对案卷所附证据材料有调整或者补充的，应当及时告知辩护律师。辩护律师对调整或者补充的证据材料，有权查阅、摘抄、复制。辩护律师办理申诉、抗诉案件，在人民检察院、人民法院经审查决定立案后，可以持律师执业证书、律师事务所证明和委托书或者法律援助公函到案卷档案管理部门、持有案卷档案的办案部门查阅、摘抄、复制已经审理终结案件的案卷材料。"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-002-s1-c12",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.83265839,
+              "lexical_score": 16.59943292,
+              "locator": {
+                "canonical_url": "https://www.spp.gov.cn/flfg/201509/t20150921_104854.shtml",
+                "paragraph": 38,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "defense rights"
+              },
+              "query": "辩护权 会见 阅卷 证据 材料 程序异议",
+              "rank": 2,
+              "semantic_dense_score": 0.61469288,
+              "source_family": "official_lawyer_rights_context",
+              "source_id": "zhang-sizhi-round12-002",
+              "structure_axis": "defense rights",
+              "text_excerpt": "辩护律师提出阅卷要求的，人民检察院、人民法院应当当时安排辩护律师阅卷，无法当时安排的，应当向辩护律师说明并安排其在三个工作日以内阅卷，不得限制辩护律师阅卷的次数和时间。有条件的地方可以设立阅卷预约平台。 人民检察院、人民法院应当为辩护律师阅卷提供场所和便利，配备必要的设备。因复制材料发生费用的，只收取工本费用。律师办理法律援助案件复制材料发生的费用，应当予以免收或者减收。辩护律师可以采用复印、拍照、扫描、电子数据拷贝等方式复制案卷材料，可以根据需要带律师助理协助阅卷。办案机关应当核实律师助理的身份。 辩护律师查阅、摘抄、复制的案卷材料属于国家秘密的，应当经过人民检察院、人民法院同意并遵守国家保密规定。律师不得违反规定，披露、散布案件重要信息和案卷材料，或者将其用于本案辩护、代理以外的其他用途。"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-002-s1-c14",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.80823668,
+              "lexical_score": 16.37435501,
+              "locator": {
+                "canonical_url": "https://www.spp.gov.cn/flfg/201509/t20150921_104854.shtml",
+                "paragraph": 40,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "defense rights"
+              },
+              "query": "辩护权 会见 阅卷 证据 材料 程序异议",
+              "rank": 3,
+              "semantic_dense_score": 0.57180177,
+              "source_family": "official_lawyer_rights_context",
+              "source_id": "zhang-sizhi-round12-002",
+              "structure_axis": "defense rights",
+              "text_excerpt": "第十六条 在刑事诉讼审查起诉、审理期间，辩护律师书面申请调取公安机关、人民检察院在侦查、审查起诉期间收集但未提交的证明犯罪嫌疑人、被告人无罪或者罪轻的证据材料的，人民检察院、人民法院应当依法及时审查。经审查，认为辩护律师申请调取的证据材料已收集并且与案件事实有联系的，应当及时调取。相关证据材料提交后，人民检察院、人民法院应当及时通知辩护律师查阅、摘抄、复制。经审查决定不予调取的，应当书面说明理由。\n\n第十七条 辩护律师申请向被害人或者其近亲属、被害人提供的证人收集与本案有关的材料的，人民检察院、人民法院应当在七日以内作出是否许可的决定，并通知辩护律师。辩护律师书面提出有关申请时，办案机关不许可的，应当书面说明理由;辩护律师口头提出申请的，办案机关可以口头答复。"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-003-s1-c12",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.80387726,
+              "lexical_score": 16.22189001,
+              "locator": {
+                "canonical_url": "https://www.weijingsheng.org/doc/cn/attorney%20zhang%27s%20essay.html",
+                "paragraph": 160,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "defense rights"
+              },
+              "query": "辩护权 会见 阅卷 证据 材料 程序异议",
+              "rank": 4,
+              "semantic_dense_score": 0.57480982,
+              "source_family": "primary_defense_record",
+              "source_id": "zhang-sizhi-round12-003",
+              "structure_axis": "defense rights",
+              "text_excerpt": "题方面的重要证据了，舍此实无高招！\n\n室内虽有暖气，无奈窗隙太大，北风钻入，不胜其寒。我和衣斜倚床\n\n上，拥被翻卷。检视那千页卷宗，思考著虽有指控却分明不能成立的罪名\n\n，心潮起伏。作为律师，我不能不去考虑；怎样才能担当起本案中的辩护\n\n角色，怎样去维护被告人的理应竭力维护的权利！\n\n次（十二）日阅卷至十七时。限於时间，已没有可能摘抄那些至关重\n\n要的材料，於是请求复印，终以支付高价获准。交件时，会更建议核对一\n\n下，避免失误。我一心只想著时光的宝贵，未虑及其他，加之过于相信法\n\n院同志亲自复印，不会有错，未予核对。当夜阅读时发现，我们真正需要\n\n研究的那些颇为重要的书证，竟然都漏未复印。至於总的复印页数相符，\n\n是用重复复印其他材料的办法补足的缘故。时已深夜，无从弥补：在律师\n\n生涯中又长了一智。\n\n不能看完全卷就要出庭为被告人辩护，姑且不论「风险」，试问：你"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-002-s1-c13",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.76393347,
+              "lexical_score": 14.68266007,
+              "locator": {
+                "canonical_url": "https://www.spp.gov.cn/flfg/201509/t20150921_104854.shtml",
+                "paragraph": 39,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "defense rights"
+              },
+              "query": "辩护权 会见 阅卷 证据 材料 程序异议",
+              "rank": 5,
+              "semantic_dense_score": 0.61588129,
+              "source_family": "official_lawyer_rights_context",
+              "source_id": "zhang-sizhi-round12-002",
+              "structure_axis": "defense rights",
+              "text_excerpt": "第十五条 辩护律师提交与案件有关材料的，办案机关应当在工作时间和办公场所予以接待，当面了解辩护律师提交材料的目的、材料的来源和主要内容等有关情况并记录在案，与相关材料一并附卷，并出具回执。辩护律师应当提交原件，提交原件确有困难的，经办案机关准许，也可以提交复印件，经与原件核对无误后由辩护律师签名确认。辩护律师通过服务平台网上提交相关材料的，办案机关应当在网上出具回执。辩护律师应当及时向办案机关提供原件核对，并签名确认。"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-001-s1-c17",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.72310097,
+              "lexical_score": 14.69468083,
+              "locator": {
+                "canonical_url": "https://www.spp.gov.cn/zdgz/201810/t20181027_396818.shtml",
+                "paragraph": 149,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "defense rights"
+              },
+              "query": "辩护权 会见 阅卷 证据 材料 程序异议",
+              "rank": 6,
+              "semantic_dense_score": 0.50728567,
+              "source_family": "official_procedure_context",
+              "source_id": "zhang-sizhi-round12-001",
+              "structure_axis": "defense rights",
+              "text_excerpt": "第四十三条 辩护律师经证人或者其他有关单位和个人同意，可以向他们收集与本案有关的材料，也可以申请人民检察院、人民法院收集、调取证据，或者申请人民法院通知证人出庭作证。 辩护律师经人民检察院或者人民法院许可，并且经被害人或者其近亲属、被害人提供的证人同意，可以向他们收集与本案有关的材料。\n\n第四十四条 辩护人或者其他任何人，不得帮助犯罪嫌疑人、被告人隐匿、毁灭、伪造证据或者串供，不得威胁、引诱证人作伪证以及进行其他干扰司法机关诉讼活动的行为。 违反前款规定的，应当依法追究法律责任，辩护人涉嫌犯罪的，应当由办理辩护人所承办案件的侦查机关以外的侦查机关办理。辩护人是律师的，应当及时通知其所在的律师事务所或者所属的律师协会。\n\n第四十五条"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-002-s1-c16",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.71582334,
+              "lexical_score": 15.23016128,
+              "locator": {
+                "canonical_url": "https://www.spp.gov.cn/flfg/201509/t20150921_104854.shtml",
+                "paragraph": 45,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "defense rights"
+              },
+              "query": "辩护权 会见 阅卷 证据 材料 程序异议",
+              "rank": 7,
+              "semantic_dense_score": 0.43727735,
+              "source_family": "official_lawyer_rights_context",
+              "source_id": "zhang-sizhi-round12-002",
+              "structure_axis": "defense rights",
+              "text_excerpt": "第二十一条 侦查机关在案件侦查终结前，人民检察院、人民法院在审查批准、决定逮捕期间，最高人民法院在复核死刑案件期间，辩护律师提出要求的，办案机关应当听取辩护律师的意见。人民检察院审查起诉、第二审人民法院决定不开庭审理的，应当充分听取辩护律师的意见。 辩护律师要求当面反映意见或者提交证据材料的，办案机关应当依法办理，并制作笔录附卷。辩护律师提出的书面意见和证据材料，应当附卷。\n\n第二十二条 辩护律师书面申请变更或者解除强制措施的，办案机关应当在三日以内作出处理决定。辩护律师的申请符合法律规定的，办案机关应当及时变更或者解除强制措施;经审查认为不应当变更或者解除强制措施的，应当告知辩护律师，并书面说明理由。"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-001-s1-c16",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.71071628,
+              "lexical_score": 13.31669902,
+              "locator": {
+                "canonical_url": "https://www.spp.gov.cn/zdgz/201810/t20181027_396818.shtml",
+                "paragraph": 146,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "record preservation"
+              },
+              "query": "辩护权 会见 阅卷 证据 材料 程序异议",
+              "rank": 8,
+              "semantic_dense_score": 0.60556675,
+              "source_family": "official_procedure_context",
+              "source_id": "zhang-sizhi-round12-001",
+              "structure_axis": "record preservation",
+              "text_excerpt": "第四十条 辩护律师自人民检察院对案件审查起诉之日起，可以查阅、摘抄、复制本案的案卷材料。其他辩护人经人民法院、人民检察院许可，也可以查阅、摘抄、复制上述材料。\n\n第四十一条 辩护人认为在侦查、审查起诉期间公安机关、人民检察院收集的证明犯罪嫌疑人、被告人无罪或者罪轻的证据材料未提交的，有权申请人民检察院、人民法院调取。\n\n第四十二条 辩护人收集的有关犯罪嫌疑人不在犯罪现场、未达到刑事责任年龄、属于依法不负刑事责任的精神病人的证据，应当及时告知公安机关、人民检察院。"
+            }
+          ],
+          "source_family_hit_at_5": true
+        },
+        {
+          "axis_hit_at_5": true,
+          "expected_axes": [
+            "state-power constraint",
+            "legal/political boundary",
+            "professional ethics"
+          ],
+          "expected_source_families": [
+            "primary_defense_record",
+            "authorized_interview_excerpt_archive",
+            "secondary_method_memorial"
+          ],
+          "nonzero_lexical_hit_at_5": true,
+          "query": "国家权力 政治定性 法律责任 辩护 职业伦理",
+          "query_id": "zhang-state-power-cn",
+          "retrieval_results": [
+            {
+              "chunk_id": "zhang-sizhi-round12-004-s1-c20",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.78976799,
+              "lexical_score": 22.62944554,
+              "locator": {
+                "canonical_url": "https://www.chinesepen.org/blog/archives/121766",
+                "paragraph": 25,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "legal/political boundary"
+              },
+              "query": "国家权力 政治定性 法律责任 辩护 职业伦理",
+              "rank": 1,
+              "semantic_dense_score": 0.68300041,
+              "source_family": "authorized_interview_excerpt_archive",
+              "source_id": "zhang-sizhi-round12-004",
+              "structure_axis": "legal/political boundary",
+              "text_excerpt": "法治周末记者 汲东野 | 责编：代秀辉 王硕\n\n法治周末报 2018-08-08"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-004-s1-c18",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.78925771,
+              "lexical_score": 26.46080694,
+              "locator": {
+                "canonical_url": "https://www.chinesepen.org/blog/archives/121766",
+                "paragraph": 21,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "legal/political boundary"
+              },
+              "query": "国家权力 政治定性 法律责任 辩护 职业伦理",
+              "rank": 2,
+              "semantic_dense_score": 0.44541502,
+              "source_family": "authorized_interview_excerpt_archive",
+              "source_id": "zhang-sizhi-round12-004",
+              "structure_axis": "legal/political boundary",
+              "text_excerpt": "曾占据重要地位的国资律师事务所退出历史舞台。 律师是我国法治建设的重要力量，律师制度是我国民主政治制度的重要组成部分。律师法自诞生以来，先后于2001年、2007年、2012进行修改。2001年6月，九届全国人大第22次会议审议通过新的法官法和检察官法，规定国家对初任法官、初任检察官实行统一的考试制度。我国的国家统一司法考试制度正式建立。 为了和已经建立的国家统一司法考试制度“接轨”，当年12月29日，第九届全国人民代表大会常务委员会第25次会议通过《全国人民代表大会常务委员会关于修改〈中华人民共和国律师法〉的决定》，对律师法第一次修正。该法第六条被修改为：“取得律师资格应当经过国家统一的司法考试。具有高等院校法律专业本科以上学历，或者高等院校其他专业本科以上学历具有法律专业知识的人员，经国家司法考试合格的，取得资格。”"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-001-s1-c130",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.74869228,
+              "lexical_score": 20.55408293,
+              "locator": {
+                "canonical_url": "https://www.spp.gov.cn/zdgz/201810/t20181027_396818.shtml",
+                "paragraph": 822,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "legal/political boundary"
+              },
+              "query": "国家权力 政治定性 法律责任 辩护 职业伦理",
+              "rank": 3,
+              "semantic_dense_score": 0.70287375,
+              "source_family": "official_procedure_context",
+              "source_id": "zhang-sizhi-round12-001",
+              "structure_axis": "legal/political boundary",
+              "text_excerpt": "Copyrights©最高人民检察院 All Rights Reserved."
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-004-s1-c14",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.7158128,
+              "lexical_score": 20.43375019,
+              "locator": {
+                "canonical_url": "https://www.chinesepen.org/blog/archives/121766",
+                "paragraph": 16,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "legal/political boundary"
+              },
+              "query": "国家权力 政治定性 法律责任 辩护 职业伦理",
+              "rank": 4,
+              "semantic_dense_score": 0.62376853,
+              "source_family": "authorized_interview_excerpt_archive",
+              "source_id": "zhang-sizhi-round12-004",
+              "structure_axis": "legal/political boundary",
+              "text_excerpt": "因为合伙制出现以后律师的积极性增强了，增强了内在发展的动力。”刘桂明说。\n\n律师制度大发展 那时候，深圳在邓小平南巡讲话之后，进入了改革开放的关键时刻。同时又面临着1997年香港即将回归，深圳在法律服务上需要和香港接轨。"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-002-s1-c1",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.71440503,
+              "lexical_score": 22.34271722,
+              "locator": {
+                "canonical_url": "https://www.spp.gov.cn/flfg/201509/t20150921_104854.shtml",
+                "paragraph": 1,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "legal/political boundary"
+              },
+              "query": "国家权力 政治定性 法律责任 辩护 职业伦理",
+              "rank": 5,
+              "semantic_dense_score": 0.50235656,
+              "source_family": "official_lawyer_rights_context",
+              "source_id": "zhang-sizhi-round12-002",
+              "structure_axis": "legal/political boundary",
+              "text_excerpt": "Source ID: zhang-sizhi-round12-002 Title: Provisions on Safeguarding Lawyers' Practice Rights Canonical locator: https://www.spp.gov.cn/flfg/201509/t20150921_104854.shtml\n\nRights status: official_public Source family: official_lawyer_rights_context Method relevance: lawyer meeting, filing, evidence access, questioning, debate, remedy, and professional-rights context Round 12 ingestion: full_text_original_or_user_auth"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-003-s1-c40",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.70791539,
+              "lexical_score": 19.57965774,
+              "locator": {
+                "canonical_url": "https://www.weijingsheng.org/doc/cn/attorney%20zhang%27s%20essay.html",
+                "paragraph": 552,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "legal/political boundary"
+              },
+              "query": "国家权力 政治定性 法律责任 辩护 职业伦理",
+              "rank": 6,
+              "semantic_dense_score": 0.65564941,
+              "source_family": "primary_defense_record",
+              "source_id": "zhang-sizhi-round12-003",
+              "structure_axis": "legal/political boundary",
+              "text_excerpt": "无疑也应当努力达到这个境界。因此，我想，对于已经结束的事情，有些\n\n终将有再说它们的时候：是为「断篇」。 一九九六年八月一日\n\n/\n\nChinese News\n\n/\n\nDOC\n\n/\n\nHome\n\n/\n\nLabor\n\n/\n\nLaw\n\n/\n\nOCDC\n\n/\n\nWei Jingsheng\n\n/\n\nWJSF\n\n/\n\nThis site is produced and maintained by the Wei Jingsheng Foundation Internet Program. Links to other Internet sites should not be construed as an endorsement of the views contained therein.\n\n本网站由\n\nWei\n\nJingsheng Foundation Internet Program\n\n制作和管理。与其它网站的链接不应被视为对其内容"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-006-s1-c1",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.6678922,
+              "lexical_score": 19.90663453,
+              "locator": {
+                "canonical_url": "https://m.mp.oeeee.com/a/BAAFRD000020220722705699.html",
+                "paragraph": 1,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "legal/political boundary"
+              },
+              "query": "国家权力 政治定性 法律责任 辩护 职业伦理",
+              "rank": 7,
+              "semantic_dense_score": 0.53016375,
+              "source_family": "secondary_method_memorial",
+              "source_id": "zhang-sizhi-round12-006",
+              "structure_axis": "legal/political boundary",
+              "text_excerpt": "Source ID: zhang-sizhi-round12-006 Title: Why remember Zhang Sizhi, first-generation Chinese lawyer Canonical locator: https://m.mp.oeeee.com/a/BAAFRD000020220722705699.html Rights status: user_authorized_noncommercial_processing\n\nSource family: secondary_method_memorial Method relevance: defense duty in unpopular cases, lawful-space strategy, persistence after defeat, and legal/political boundary Round 12 ingestion:"
+            },
+            {
+              "chunk_id": "zhang-sizhi-round12-001-s1-c4",
+              "chunk_type": "semantic_cjk_paragraph_window",
+              "expert_id": "zhang_sizhi",
+              "fusion_score": 0.66025114,
+              "lexical_score": 20.63801267,
+              "locator": {
+                "canonical_url": "https://www.spp.gov.cn/zdgz/201810/t20181027_396818.shtml",
+                "paragraph": 68,
+                "retrieved_at": "2026-07-23T00:25:00+00:00",
+                "section": "1",
+                "section_title": "state-power constraint"
+              },
+              "query": "国家权力 政治定性 法律责任 辩护 职业伦理",
+              "rank": 8,
+              "semantic_dense_score": 0.46495877,
+              "source_family": "official_procedure_context",
+              "source_id": "zhang-sizhi-round12-001",
+              "structure_axis": "state-power constraint",
+              "text_excerpt": "第二条 中华人民共和国刑事诉讼法的任务，是保证准确、及时地查明犯罪事实，正确应用法律，惩罚犯罪分子，保障无罪的人不受刑事追究，教育公民自觉遵守法律，积极同犯罪行为作斗争，维护社会主义法制，尊重和保障人权，保护公民的人身权利、财产权利、民主权利和其他权利，保障社会主义建设事业的顺利进行。\n\n第三条 对刑事案件的侦查、拘留、执行逮捕、预审，由公安机关负责。检察、批准逮捕、检察机关直接受理的案件的侦查、提起公诉，由人民检察院负责。审判由人民法院负责。除法律特别规定的以外，其他任何机关、团体和个人都无权行使这些权力。\n\n人民法院、人民检察院和公安机关进行刑事诉讼，必须严格遵守本法和其他法律的有关规定。\n\n第四条\n\n国家安全机关依照法律规定，办理危害国家安全的刑事案件，行使与公安机关相同的职权。"
+            }
+          ],
+          "source_family_hit_at_5": true
+        }
+      ],
+      "corpus": "zhang_sizhi",
+      "expert_id": "zhang_sizhi",
+      "metrics": {
+        "axis_hit_at_5": 1.0,
+        "case_count": 2,
+        "citation_traceability_rate": 1.0,
+        "nonzero_lexical_hit_at_5": 1.0,
+        "source_family_hit_at_5": 1.0
+      }
+    }
+  ],
+  "generated_at": "2026-07-23T02:30:00+00:00",
+  "production_integration": false,
+  "retrieval_model": {
+    "bm25": "cjk_aware_metadata_augmented",
+    "dense": "local_lsa_svd_cjk_aware_metadata_augmented",
+    "indexed_fields": [
+      "text",
+      "title",
+      "section_title",
+      "structure_axis",
+      "source_family",
+      "retrieval_terms"
+    ]
+  },
+  "round": "round15"
+}

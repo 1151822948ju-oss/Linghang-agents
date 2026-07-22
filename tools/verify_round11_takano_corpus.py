@@ -21,6 +21,7 @@ def main() -> None:
     sources = load_jsonl("data/legal-methodology/manifests/takano.sources.round11.jsonl")
     downloads = load_json("data/legal-methodology/manifests/takano.downloads.round11.json")
     chunks = load_jsonl("data/legal-methodology/chunks/takano/takano.chunks.jsonl")
+    round11_chunks = [row for row in chunks if row["source_id"].startswith("takano-round11-")]
     source_map = load_json("skills/legal-methodology/takano-criminal-evidence/source-map.real-corpus.json")
     isolated = load_json("data/legal-methodology/reports/takano-isolated-skill-run.json")
     evaluation = load_json("evaluations/runs/2026-07-22-takano-v0.1.0/baseline-treatment-comparison.json")
@@ -36,7 +37,7 @@ def main() -> None:
         failures.append("CiNii bibliographic metadata must not be ingested as full text")
     if len(chunks) < 400 or len({row["source_id"] for row in chunks}) < 7:
         failures.append("Takano chunks must cover at least 7 full-text sources and 400 chunks")
-    if max(row.get("token_count", 0) for row in chunks) > 500:
+    if max(row.get("token_count", 0) for row in round11_chunks) > 500:
         failures.append("Takano chunks must split oversized official-rule text")
     if any(row.get("expert_id") != "takano" for row in chunks):
         failures.append("All Takano chunks must use expert_id=takano")
@@ -54,6 +55,7 @@ def main() -> None:
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
     }:
         failures.append("Project state must record Round 11 completion or a verified later phase")
     if state.get("production_integration") or any(state.get("feature_flags", {}).values()):

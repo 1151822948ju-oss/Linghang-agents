@@ -68,6 +68,18 @@ AGENTS = {
     },
 }
 
+BRIDGE_ARTIFACTS = {
+    "born_icsid_bridge": {
+        "expert_id": "born",
+        "chunks": DATA / "chunks/born/born-icsid-bridge.chunks.jsonl",
+        "normalized_dir": DATA / "normalized/born_icsid_bridge",
+        "raw_dir": DATA / "raw/born",
+        "source_manifest": DATA / "manifests/born.sources.round9-icsid-bridge.jsonl",
+        "source_map": ROOT / "skills/legal-methodology/born-cross-border-arbitration/source-map.icsid-bridge.json",
+        "bridge_only": True,
+    }
+}
+
 REQUIRED_CHUNK_FIELDS = [
     "source_id",
     "chunk_id",
@@ -200,6 +212,68 @@ def enrich_chunks(expert_id: str, config: dict) -> dict:
     write_jsonl(config["chunks"], enriched)
     return {
         "expert_id": expert_id,
+        "chunk_path": str(config["chunks"].relative_to(ROOT)),
+        "chunk_count": len(enriched),
+        "source_count": len({row["source_id"] for row in enriched}),
+        "source_family_counts": dict(family_counter),
+        "rights_status_counts": dict(rights_counter),
+        "failures": failures,
+    }
+
+
+def enrich_bridge_chunks(bridge_id: str, config: dict) -> dict:
+    sources = source_rows(config["source_manifest"])
+    chunks = read_jsonl(config["chunks"])
+    enriched = []
+    failures = []
+    family_counter: Counter[str] = Counter()
+    rights_counter: Counter[str] = Counter()
+    for chunk in chunks:
+        source = sources.get(chunk["source_id"], {})
+        norm = normalized_path(config, chunk["source_id"])
+        raw = raw_path(config, chunk["source_id"], source, None)
+        source_family = infer_source_family(source, chunk)
+        row = dict(chunk)
+        row["source_family"] = source_family
+        row["rights_status"] = row.get("rights_status") or source.get("rights_status") or "rights_status_missing"
+        row["structure_axis"] = row.get("structure_axis") or row.get("section_title") or source_family
+        row["current_law_authority"] = False
+        row["normalized_sha256"] = source.get("normalized_sha256") or sha256_file(norm)
+        row["raw_sha256"] = source.get("raw_sha256") or sha256_file(raw)
+        row["bridge_only"] = True
+        row["contract_v2"] = CONTRACT_ID
+        row["contract_v2_verified_at"] = RUN_AT
+        if not row["normalized_sha256"]:
+            failures.append(f"{bridge_id}:{row['chunk_id']} missing normalized_sha256")
+        for field in REQUIRED_CHUNK_FIELDS:
+            if field not in row:
+                failures.append(f"{bridge_id}:{row['chunk_id']} missing {field}")
+        family_counter[row["source_family"]] += 1
+        rights_counter[row["rights_status"]] += 1
+        enriched.append(row)
+    write_jsonl(config["chunks"], enriched)
+    source_map = read_json(config["source_map"])
+    source_map["isolated_preview_contract_v2"] = {
+        "contract_id": CONTRACT_ID,
+        "status": "satisfied_for_bridge_only_artifact",
+        "verified_at": RUN_AT,
+        "bridge_only": True,
+        "production_path_enabled": False,
+        "methodology_result_only": True,
+        "required_chunk_fields": REQUIRED_CHUNK_FIELDS,
+    }
+    source_map["chunk_schema_v2"] = {
+        "required_fields": REQUIRED_CHUNK_FIELDS,
+        "status": "satisfied",
+        "audited_chunk_count": len(enriched),
+        "audited_at": RUN_AT,
+        "bridge_only": True,
+    }
+    write_json(config["source_map"], source_map)
+    return {
+        "bridge_id": bridge_id,
+        "expert_id": config["expert_id"],
+        "bridge_only": True,
         "chunk_path": str(config["chunks"].relative_to(ROOT)),
         "chunk_count": len(enriched),
         "source_count": len({row["source_id"] for row in enriched}),
@@ -364,7 +438,7 @@ def update_state_and_docs(audits: list[dict]) -> None:
         doc_map.write_text(doc_text + addition, encoding="utf-8")
 
 
-def write_reports(audits: list[dict]) -> None:
+def write_reports(audits: list[dict], bridge_audits: list[dict]) -> None:
     report = {
         "round": "round13",
         "contract_id": CONTRACT_ID,
@@ -373,7 +447,8 @@ def write_reports(audits: list[dict]) -> None:
         "required_chunk_fields": REQUIRED_CHUNK_FIELDS,
         "agent_count": len(audits),
         "agents": audits,
-        "gate_status": "passed" if not any(audit["failures"] for audit in audits) else "failed",
+        "bridge_artifacts": bridge_audits,
+        "gate_status": "passed" if not any(audit["failures"] for audit in audits + bridge_audits) else "failed",
     }
     write_json(DATA / "reports/round13-unified-agent-contract-v2-report.json", report)
     lines = [
@@ -389,6 +464,15 @@ def write_reports(audits: list[dict]) -> None:
         lines.append(f"| {audit['expert_id']} | {audit['source_count']} | {audit['chunk_count']} | {len(audit['failures'])} |")
     lines += [
         "",
+        "## Bridge Artifacts",
+        "",
+        "| Bridge | Sources | Chunks | Missing Fields |",
+        "|---|---:|---:|---:|",
+    ]
+    for audit in bridge_audits:
+        lines.append(f"| {audit['bridge_id']} | {audit['source_count']} | {audit['chunk_count']} | {len(audit['failures'])} |")
+    lines += [
+        "",
         "All six agents remain isolated preview only. Production integration remains disabled.",
     ]
     (DATA / "reports/round13-unified-agent-contract-v2-report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -396,11 +480,12 @@ def write_reports(audits: list[dict]) -> None:
 
 def main() -> None:
     audits = [enrich_chunks(expert_id, config) for expert_id, config in AGENTS.items()]
+    bridge_audits = [enrich_bridge_chunks(bridge_id, config) for bridge_id, config in BRIDGE_ARTIFACTS.items()]
     write_contract_doc()
     update_agent_artifacts(audits)
-    write_reports(audits)
+    write_reports(audits, bridge_audits)
     update_state_and_docs(audits)
-    failed = [failure for audit in audits for failure in audit["failures"]]
+    failed = [failure for audit in audits + bridge_audits for failure in audit["failures"]]
     if failed:
         raise SystemExit("Round 13 contract build failed:\n- " + "\n- ".join(failed[:20]))
     print(json.dumps({"round": "round13", "contract_id": CONTRACT_ID, "agent_count": len(audits), "production_enabled": False}, sort_keys=True))

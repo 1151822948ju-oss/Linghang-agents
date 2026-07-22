@@ -70,7 +70,11 @@ def test_round8_born_structure_understanding_covers_required_arbitration_axes():
 
 
 def test_round8_born_chunks_are_semantic_traceable_and_axis_labeled():
-    chunks = load_jsonl(DATA / "chunks/born/born.chunks.jsonl")
+    chunks = [
+        row
+        for row in load_jsonl(DATA / "chunks/born/born.chunks.jsonl")
+        if row["source_id"].startswith("born-round7-")
+    ]
     source_map = load_json(ROOT / "skills/legal-methodology/born-cross-border-arbitration/source-map.real-corpus.json")
 
     assert 300 <= len(chunks) <= 450
@@ -127,6 +131,7 @@ def test_round8_router_promotes_only_born_and_keeps_remaining_agents_blocked():
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())

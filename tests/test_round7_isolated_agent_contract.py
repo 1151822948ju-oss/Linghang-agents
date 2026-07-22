@@ -161,8 +161,13 @@ def test_round7_normalized_text_precedes_chunks_and_chunks_trace_to_source_map()
             for source in structure["sources"]
         )
         source_ids = {source["source_id"] for source in source_map["sources"]}
+        authorized_ids = {
+            source["source_id"]
+            for source in source_map.get("round16_authorized_source_intake", {}).get("sources", [])
+            if source.get("download_status") in {"downloaded", "loaded_existing_raw"}
+        }
         assert {chunk["source_id"] for chunk in chunks}.issuperset(source_ids)
-        assert all(chunk["source_id"] in source_ids for chunk in chunks)
+        assert all(chunk["source_id"] in source_ids | authorized_ids for chunk in chunks)
         assert all(chunk["chunk_id"] for chunk in chunks)
         assert all(chunk["locator"]["canonical_url"] for chunk in chunks)
         assert all(chunk.get("rights_status") for chunk in chunks)
@@ -180,6 +185,7 @@ def test_round7_current_law_and_production_paths_remain_closed():
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())

@@ -29,6 +29,7 @@ assert state["current_phase"] in {
     "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
 }
 assert not state["production_integration"]
 assert not any(state["feature_flags"].values())
@@ -45,6 +46,7 @@ assert state["experts"]["brandeis"]["methodology_schema_status"] in {
 assert state["experts"]["brandeis"]["evaluation_status"] in {
     "recorded_real_retrieval_outputs_v0.2",
     "recorded_real_retrieval_outputs_v0.3",
+    "round16_realistic_eval_green",
 }
 assert state["experts"]["brandeis"]["production_enabled"] is False
 assert state["blockers"] == []
@@ -60,10 +62,25 @@ chunks = [
     ).read_text().splitlines()
     if line.strip()
 ]
+authorized_sources = []
+authorized_manifest = ROOT / "data/legal-methodology/manifests/round16.authorized-source-intake.jsonl"
+if authorized_manifest.exists():
+    authorized_sources = [
+        json.loads(line)
+        for line in authorized_manifest.read_text(encoding="utf-8").splitlines()
+        if line.strip()
+    ]
+authorized_brandeis_ids = {
+    row["source_id"]
+    for row in authorized_sources
+    if row["expert_id"] == "brandeis" and row["download_authorization"] == "approved_for_download"
+}
+
 assert len(downloads) == 30
-assert len(normalized) == 30
+assert len(normalized) >= 30
 assert len(chunks) >= 500
-assert {row["source_id"] for row in downloads} == {row["source_id"] for row in chunks}
+assert {row["source_id"] for row in downloads}.issubset({row["source_id"] for row in chunks})
+assert {row["source_id"] for row in chunks}.issubset({row["source_id"] for row in downloads} | authorized_brandeis_ids)
 assert all(row["section_type"] == "semantic_section" for row in chunks)
 assert all(row.get("section_title") for row in chunks)
 assert all(row.get("chunk_type") for row in chunks)

@@ -1,7 +1,18 @@
 {
-  "build_time": "2026-07-23T00:25:00+00:00",
-  "chunk_count": 240,
-  "document_count": 6,
-  "notes": "BM25 baseline for Zhang Sizhi isolated methodology preview; no production vector DB selected.",
-  "version": "zhang-sizhi-round12-bm25-baseline"
+  "build_time": "2026-07-23T03:40:00+00:00",
+  "chunk_count": 434,
+  "cjk_aware_lexical_terms": true,
+  "document_count": 9,
+  "indexed_fields": [
+    "text",
+    "title",
+    "section_title",
+    "structure_axis",
+    "source_family",
+    "method_layer",
+    "retrieval_terms"
+  ],
+  "notes": "Round 16 isolated effectiveness retrieval manifest for zhang_sizhi; no production integration.",
+  "production_vector_database_selected": false,
+  "version": "round16-realistic-effectiveness-bm25"
 }

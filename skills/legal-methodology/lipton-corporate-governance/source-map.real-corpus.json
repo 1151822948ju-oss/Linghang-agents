@@ -45,7 +45,7 @@
   },
   "isolated_preview_contract_v2": {
     "automatic_invocation_allowed": false,
-    "chunk_count": 675,
+    "chunk_count": 778,
     "contract_id": "isolated_preview_agent_contract_v2",
     "current_law_provider_primary": true,
     "evaluation_metrics_required": [
@@ -78,13 +78,35 @@
       "raw_sha256",
       "current_law_authority"
     ],
-    "source_count": 13,
+    "source_count": 14,
     "status": "satisfied",
     "verified_at": "2026-07-23T00:45:00+00:00",
     "verified_for_agent": "lipton"
   },
   "production_approved": false,
   "rights_scope": "official_public_or_user_authorized_noncommercial_processing",
+  "round16_authorized_source_intake": {
+    "chunk_count_added": 103,
+    "generated_at": "2026-07-22T16:13:56.046081+00:00",
+    "production_approved": false,
+    "sources": [
+      {
+        "current_law_authority": false,
+        "download_status": "loaded_existing_raw",
+        "normalize_status": "normalized",
+        "role": "authorized methodology context for isolated preview only",
+        "source_id": "lipton-round16-lead-001"
+      },
+      {
+        "current_law_authority": false,
+        "download_status": "failed_network_or_payload",
+        "normalize_status": null,
+        "role": "authorized methodology context for isolated preview only",
+        "source_id": "lipton-round16-lead-002"
+      }
+    ],
+    "status": "applied"
+  },
   "source_density": {
     "full_text_sources": 13,
     "registered_sources": 15,

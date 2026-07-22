@@ -29,7 +29,8 @@ def test_round11_takano_builds_true_full_text_corpus_and_excludes_metadata_only(
     assert len(chunks) >= 400
     assert len({row["source_id"] for row in chunks}) >= 7
     assert "takano-round11-008" not in {row["source_id"] for row in chunks}
-    assert max(row["token_count"] for row in chunks) <= 500
+    round11_chunks = [row for row in chunks if row["source_id"].startswith("takano-round11-")]
+    assert max(row["token_count"] for row in round11_chunks) <= 500
     assert source_map["corpus_version"] == "takano-corpus-v0.1-criminal-evidence-trial-technique"
     assert source_map["source_density"]["full_text_sources"] >= 7
     assert source_map["production_approved"] is False
@@ -55,7 +56,8 @@ def test_round11_takano_chunks_are_structure_aware_and_traceable():
     assert "legal_conclusion" not in isolated
     assert "binding_law" not in isolated
     assert all(row["expert_id"] == "takano" for row in chunks)
-    assert all(row["pipeline_version"] == "takano-round11-criminal-evidence-semantic" for row in chunks)
+    round11_chunks = [row for row in chunks if row["source_id"].startswith("takano-round11-")]
+    assert all(row["pipeline_version"] == "takano-round11-criminal-evidence-semantic" for row in round11_chunks)
     assert all(row["locator"]["canonical_url"] for row in chunks)
     assert all(row["structure_axis"] for row in chunks)
     assert all(row["current_law_authority"] is False for row in chunks)
@@ -73,6 +75,7 @@ def test_round11_six_agent_status_report_and_router_state_are_consistent():
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())

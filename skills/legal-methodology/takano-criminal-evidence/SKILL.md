@@ -36,6 +36,6 @@ work. It may be called only after explicit user/frontend selection, and only to 
 ## Round 11 Corpus
 
 - corpus_version: `takano-corpus-v0.1-criminal-evidence-trial-technique`
-- semantic_chunks: `436`
+- semantic_chunks: `705`
 - source_map: `skills/legal-methodology/takano-criminal-evidence/source-map.real-corpus.json`
 - boundary: isolated preview only; current-law retrieval remains separate.

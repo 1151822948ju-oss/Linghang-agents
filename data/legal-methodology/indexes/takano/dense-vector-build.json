@@ -1,8 +1,9 @@
 {
-  "build_time": "2026-07-22T23:55:00+00:00",
-  "chunk_count": 436,
-  "embedding_artifact_hash": "40a502493acfba84fc156a7ed569e3a504b11c9f305eb0141580b2f40a44fdc1",
-  "input_chunk_manifest_hash": "44941efbec7e861ef885c61506c9c33bc18b041871f200870b046f2cf77f314a",
+  "build_time": "2026-07-23T03:40:00+00:00",
+  "chunk_count": 2307,
+  "embedding_artifact_hash": "dbdde13552d2c237ac94a2905dbd21bee3dd0a1420b09c7efc818badd9c0c1d7",
+  "input_chunk_manifest_hash": "f80c2cde66d95ba20cea9884eb7af0e75c5e1eb9f57a02eeaf762b76734d8602",
+  "input_retrieval_document_hash": "5092841dbf7ac0fea57fb3a2fa5407233ef83b93edecf9e15f730bb0f47725df",
   "is_neural_embedding_model": false,
   "metric": "cosine",
   "model_artifact_source": "local deterministic build; no network download",
@@ -16,8 +17,8 @@
     "fuzzy_matching"
   ],
   "provider": "local_lsa_svd",
-  "reproducibility_notes": "Rebuild from takano.chunks.jsonl after Round 11; local LSA/SVD only.",
+  "reproducibility_notes": "Round 16 rebuild from data/legal-methodology/chunks/takano/takano.chunks.jsonl using CJK-aware metadata/method-layer augmented local LSA/SVD; no production vector DB selected.",
   "vector_dimension": 48,
-  "vocabulary_size": 2742,
+  "vocabulary_size": 18393,
   "whether_model_artifact_is_local_or_downloaded": "local"
 }

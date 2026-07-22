@@ -4,7 +4,8 @@ import hashlib, html.parser, math, re
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from datetime import datetime, timezone
-TOKEN=re.compile(r"[A-Za-z0-9][A-Za-z0-9'’-]*")
+TOKEN=re.compile(r"[A-Za-z0-9][A-Za-z0-9'’-]*|[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]+")
+CJK_RUN=re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]+")
 @dataclass(frozen=True)
 class Document:
  source_id:str; expert_id:str; canonical_url:str; title:str; document_type:str; text:str; retrieved_at:str
@@ -29,7 +30,22 @@ def parse_text(source_id,expert_id,url,text,title='',document_type='text'):
  while lines and lines[-1]=='': lines.pop()
  return Document(source_id,expert_id,url,title,document_type,'\n'.join(lines),datetime.now(timezone.utc).isoformat())
 def _hash(text):return hashlib.sha256(text.encode()).hexdigest()
-def _token_count(text): return len(TOKEN.findall(text))
+def _lexical_terms(text):
+ terms=[]
+ for token in TOKEN.findall(text):
+  lower=token.lower()
+  if CJK_RUN.fullmatch(token):
+   chars=list(token)
+   terms.extend(chars)
+   terms.extend(token[i:i+2] for i in range(max(0,len(token)-1)))
+  else:
+   terms.append(lower)
+ return terms
+def _token_count(text): return len(_lexical_terms(text))
+def _indexable_text(chunk):
+ fields=[chunk.get('text',''),chunk.get('title',''),chunk.get('section_title',''),chunk.get('structure_axis',''),chunk.get('source_family','')]
+ fields.extend(str(term) for term in chunk.get('retrieval_terms',[]) if term)
+ return '\n'.join(field for field in fields if field)
 def _paragraphs(text): return [p.strip() for p in re.split(r'\n\s*\n+',text) if p.strip()]
 def _paragraphs_from_lines(lines,start=1):
  paragraphs=[]; current=[]; number=start
@@ -164,10 +180,10 @@ class HybridIndex:
  def __init__(self,chunks):
   self.chunks=chunks;self.df=Counter();self.tf=[];self.length=[]
   for c in chunks:
-   t=Counter(w.lower() for w in TOKEN.findall(c['text']));self.tf.append(t);self.length.append(sum(t.values()));self.df.update(t)
+   t=Counter(_lexical_terms(_indexable_text(c)));self.tf.append(t);self.length.append(sum(t.values()));self.df.update(t.keys())
   self.avg=sum(self.length)/max(1,len(self.length));self.version='shared-rag-v1-bm25-chargram'
  def search(self,query,expert_id=None,k=5):
-  q=Counter(w.lower() for w in TOKEN.findall(query));n=len(self.chunks); ranked=[]
+  q=Counter(_lexical_terms(query));n=len(self.chunks); ranked=[]
   for i,c in enumerate(self.chunks):
    if expert_id and c['expert_id']!=expert_id:continue
    bm=sum(math.log((n-self.df[t]+.5)/(self.df[t]+.5)+1)*(self.tf[i][t]*2.2)/(self.tf[i][t]+1.2*(.25+.75*self.length[i]/self.avg))*v for t,v in q.items())

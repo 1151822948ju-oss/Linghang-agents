@@ -53,6 +53,7 @@ def main() -> None:
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
     }:
         failures.append("Project state must record Round 10 completion or a verified later phase")
     if state.get("production_integration") or any(state.get("feature_flags", {}).values()):

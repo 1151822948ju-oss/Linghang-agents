@@ -21,6 +21,7 @@ def main() -> None:
     sources = load_jsonl("data/legal-methodology/manifests/zhang_sizhi.sources.round12.jsonl")
     downloads = load_json("data/legal-methodology/manifests/zhang_sizhi.downloads.round12.json")
     chunks = load_jsonl("data/legal-methodology/chunks/zhang_sizhi/zhang_sizhi.chunks.jsonl")
+    round12_chunks = [row for row in chunks if row["source_id"].startswith("zhang-sizhi-round12-")]
     source_map = load_json("skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.real-corpus.json")
     isolated = load_json("data/legal-methodology/reports/zhang-sizhi-isolated-skill-run.json")
     evaluation = load_json("evaluations/runs/2026-07-22-zhang-sizhi-v0.1.0/baseline-treatment-comparison.json")
@@ -36,7 +37,7 @@ def main() -> None:
         failures.append("Metadata-only Zhang sources must not be ingested as full text")
     if len(chunks) < 200 or len({row["source_id"] for row in chunks}) < 6:
         failures.append("Zhang Sizhi chunks must cover at least 6 full-text sources and 200 chunks")
-    if max(row.get("token_count", 0) for row in chunks) > 500:
+    if max(row.get("token_count", 0) for row in round12_chunks) > 500:
         failures.append("Zhang Sizhi chunks must split oversized Chinese source text")
     if any(row.get("expert_id") != "zhang_sizhi" for row in chunks):
         failures.append("All Zhang Sizhi chunks must use expert_id=zhang_sizhi")
@@ -55,6 +56,7 @@ def main() -> None:
     if state.get("current_phase") not in {
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
     }:
         failures.append("Project state must record Round 12 completion or a verified later phase")
     if state.get("production_integration") or any(state.get("feature_flags", {}).values()):

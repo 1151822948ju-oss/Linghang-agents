@@ -1,7 +1,18 @@
 {
-  "build_time": "2026-07-22T22:30:00+00:00",
-  "chunk_count": 904,
-  "document_count": 30,
-  "notes": "BM25 baseline after Round 9 Brandeis source-density repair.",
-  "version": "brandeis-round9-bm25-baseline"
+  "build_time": "2026-07-23T03:40:00+00:00",
+  "chunk_count": 918,
+  "cjk_aware_lexical_terms": true,
+  "document_count": 32,
+  "indexed_fields": [
+    "text",
+    "title",
+    "section_title",
+    "structure_axis",
+    "source_family",
+    "method_layer",
+    "retrieval_terms"
+  ],
+  "notes": "Round 16 isolated effectiveness retrieval manifest for brandeis; no production integration.",
+  "production_vector_database_selected": false,
+  "version": "round16-realistic-effectiveness-bm25"
 }

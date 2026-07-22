@@ -1,8 +1,9 @@
 {
-  "build_time": "2026-07-21T18:37:11.529782+00:00",
-  "chunk_count": 64,
-  "embedding_artifact_hash": "ec20ba4991bf79ec547b0463463e23758dd2ac600b5b1f3a3429bdef9d91c759",
-  "input_chunk_manifest_hash": "7a1e34f93fd4419a1112848d669d94c7331688b89bd71427f061f3db0cf4af18",
+  "build_time": "2026-07-23T03:40:00+00:00",
+  "chunk_count": 808,
+  "embedding_artifact_hash": "79efbe3fb3a54680d44e0f910668167c67f8b5dbe2e83c3e898dd1ce0e69a05c",
+  "input_chunk_manifest_hash": "9dcf6bd00de6b9ed2ed91a68b0fe4e4ea6eef4c28240eb63de319d05501d78be",
+  "input_retrieval_document_hash": "3d900840d9091e27f169306f782ac42b9847f097679cc1f7fcac8a8e621eb0b8",
   "is_neural_embedding_model": false,
   "metric": "cosine",
   "model_artifact_source": "local deterministic build; no network download",
@@ -16,8 +17,8 @@
     "fuzzy_matching"
   ],
   "provider": "local_lsa_svd",
-  "reproducibility_notes": "Rebuild from brandeis.chunks.jsonl with numpy SVD; no production vector DB selected.",
+  "reproducibility_notes": "Round 16 rebuild from data/legal-methodology/chunks/marshall/marshall.chunks.jsonl using CJK-aware metadata/method-layer augmented local LSA/SVD; no production vector DB selected.",
   "vector_dimension": 48,
-  "vocabulary_size": 1124,
+  "vocabulary_size": 5165,
   "whether_model_artifact_is_local_or_downloaded": "local"
 }

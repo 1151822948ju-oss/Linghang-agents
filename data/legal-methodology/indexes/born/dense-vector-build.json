@@ -1,23 +1,24 @@
 {
-  "provider": "local_lsa_svd",
-  "model_name": "local-lsa-tfidf-svd",
-  "model_version": "task2-lsa-v1",
-  "model_type": "latent_semantic_analysis",
+  "build_time": "2026-07-23T03:40:00+00:00",
+  "chunk_count": 419,
+  "embedding_artifact_hash": "ebef1ee1e549b1c1c1529c6bd3b53cb7245070beda6aa28e3ddfb9354af3f139",
+  "input_chunk_manifest_hash": "07ace9394b104028d6d8f844eabd33bebe0c080b1e140022c40ea11970d20068",
+  "input_retrieval_document_hash": "8fcad9f1ac813ae879c902d93f64be33c99af130b16fa4c6b1284b7b725eac8b",
   "is_neural_embedding_model": false,
+  "metric": "cosine",
+  "model_artifact_source": "local deterministic build; no network download",
+  "model_name": "local-lsa-tfidf-svd",
+  "model_type": "latent_semantic_analysis",
+  "model_version": "task2-lsa-v1",
   "not_satisfied_by": [
     "bm25",
     "char_ngram",
     "tfidf_without_svd",
     "fuzzy_matching"
   ],
+  "provider": "local_lsa_svd",
+  "reproducibility_notes": "Round 16 rebuild from data/legal-methodology/chunks/born/born.chunks.jsonl using CJK-aware metadata/method-layer augmented local LSA/SVD; no production vector DB selected.",
   "vector_dimension": 48,
-  "metric": "cosine",
-  "chunk_count": 381,
-  "vocabulary_size": 1690,
-  "input_chunk_manifest_hash": "3cea3f1bd657087bce3ae697e4674048400778ddd385a4747cee6a114b0f76c5",
-  "embedding_artifact_hash": "822177e84116447928b4e6007b5e68a91521e9d40611165dce6f3ada42367c62",
-  "model_artifact_source": "local deterministic build; no network download",
-  "whether_model_artifact_is_local_or_downloaded": "local",
-  "build_time": "2026-07-22T21:00:00+00:00",
-  "reproducibility_notes": "Rebuild from brandeis.chunks.jsonl with numpy SVD; no production vector DB selected."
+  "vocabulary_size": 2208,
+  "whether_model_artifact_is_local_or_downloaded": "local"
 }

@@ -9,7 +9,7 @@
 |---|---:|
 | Registered sources | 8 |
 | Full-text ingested sources | 7 |
-| Semantic chunks | 436 |
+| Semantic chunks | 705 |
 | Evaluation cases | 5 |
 
 ## Source Families
@@ -28,12 +28,12 @@
 
 | Axis | Chunks |
 |---|---:|
-| case theory | 18 |
-| closing argument | 6 |
-| detention and counsel access | 91 |
-| proof proposition | 24 |
-| trial sequence | 198 |
-| witness credibility | 99 |
+| case theory | 25 |
+| closing argument | 51 |
+| detention and counsel access | 140 |
+| proof proposition | 39 |
+| trial sequence | 303 |
+| witness credibility | 147 |
 
 ## Boundary
 

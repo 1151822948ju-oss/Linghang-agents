@@ -1,8 +1,9 @@
 {
-  "build_time": "2026-07-23T00:25:00+00:00",
-  "chunk_count": 240,
-  "embedding_artifact_hash": "6012467b91676b0d3b72c2be4b626c6545f9d42fdb38b82cf0aad52b5878a090",
-  "input_chunk_manifest_hash": "e681e52306cb245365d35c19bd6fc8f57ab307f2c8f15a2106221d3479a0a1e0",
+  "build_time": "2026-07-23T03:40:00+00:00",
+  "chunk_count": 434,
+  "embedding_artifact_hash": "3ffbec38c06ab718b36e093ec4e022d95a4ca294efc4e3a53e620076317aa97a",
+  "input_chunk_manifest_hash": "ef2c59144c1ad6fe4856328728d66b347caeb5956e20f2568672f8fc54c569a3",
+  "input_retrieval_document_hash": "7039f49c84df1f19843c0171a454cbc79836054f3967020004800fee54e4c686",
   "is_neural_embedding_model": false,
   "metric": "cosine",
   "model_artifact_source": "local deterministic build; no network download",
@@ -16,8 +17,8 @@
     "fuzzy_matching"
   ],
   "provider": "local_lsa_svd",
-  "reproducibility_notes": "Rebuild from zhang_sizhi.chunks.jsonl after Round 12; local LSA/SVD only.",
+  "reproducibility_notes": "Round 16 rebuild from data/legal-methodology/chunks/zhang_sizhi/zhang_sizhi.chunks.jsonl using CJK-aware metadata/method-layer augmented local LSA/SVD; no production vector DB selected.",
   "vector_dimension": 48,
-  "vocabulary_size": 120,
+  "vocabulary_size": 11237,
   "whether_model_artifact_is_local_or_downloaded": "local"
 }

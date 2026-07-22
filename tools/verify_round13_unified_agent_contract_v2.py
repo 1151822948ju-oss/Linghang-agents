@@ -15,6 +15,12 @@ AGENTS = {
     "takano": ("takano-criminal-evidence", "data/legal-methodology/chunks/takano/takano.chunks.jsonl"),
     "zhang_sizhi": ("zhang-sizhi-rights-procedure", "data/legal-methodology/chunks/zhang_sizhi/zhang_sizhi.chunks.jsonl"),
 }
+BRIDGE_ARTIFACTS = {
+    "born_icsid_bridge": (
+        "skills/legal-methodology/born-cross-border-arbitration/source-map.icsid-bridge.json",
+        "data/legal-methodology/chunks/born/born-icsid-bridge.chunks.jsonl",
+    )
+}
 REQUIRED_CHUNK_FIELDS = [
     "source_id",
     "chunk_id",
@@ -45,8 +51,11 @@ def main() -> None:
     report = load_json("data/legal-methodology/reports/round13-unified-agent-contract-v2-report.json")
     agents = {row["expert_id"]: row for row in router["agents"]}
 
-    if state.get("current_phase") != "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE":
-        failures.append("Project state must record Round 13 completion")
+    if state.get("current_phase") not in {
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
+    }:
+        failures.append("Project state must record Round 13 completion or a verified later phase")
     if state.get("isolated_preview_agent_contract") != CONTRACT_ID:
         failures.append("Project state must name the V2 contract")
     if state.get("production_integration") or any(state.get("feature_flags", {}).values()):
@@ -90,6 +99,28 @@ def main() -> None:
             for forbidden in ("final_answer", "legal_conclusion", "binding_law"):
                 if forbidden in isolated:
                     failures.append(f"{expert_id} isolated run contains forbidden field {forbidden}")
+
+    bridge_report = {row.get("bridge_id"): row for row in report.get("bridge_artifacts", [])}
+    for bridge_id, (source_map_path, chunk_path) in BRIDGE_ARTIFACTS.items():
+        source_map = load_json(source_map_path)
+        chunks = load_jsonl(chunk_path)
+        bridge = bridge_report.get(bridge_id)
+        if not bridge or not bridge.get("bridge_only"):
+            failures.append(f"{bridge_id} must be reported as bridge-only")
+        if source_map.get("isolated_preview_contract_v2", {}).get("contract_id") != CONTRACT_ID:
+            failures.append(f"{bridge_id} source map missing V2 contract")
+        if source_map.get("chunk_schema_v2", {}).get("status") != "satisfied":
+            failures.append(f"{bridge_id} source map chunk schema V2 must be satisfied")
+        for row in chunks:
+            missing = [field for field in REQUIRED_CHUNK_FIELDS if field not in row]
+            if missing:
+                failures.append(f"{bridge_id}:{row.get('chunk_id')} missing {missing}")
+            if row.get("contract_v2") != CONTRACT_ID:
+                failures.append(f"{bridge_id}:{row.get('chunk_id')} missing contract_v2")
+            if row.get("bridge_only") is not True:
+                failures.append(f"{bridge_id}:{row.get('chunk_id')} must remain bridge_only")
+            if row.get("current_law_authority") is not False:
+                failures.append(f"{bridge_id}:{row.get('chunk_id')} current_law_authority must be false")
 
     if failures:
         raise SystemExit("Round 13 V2 verification failed:\n- " + "\n- ".join(failures[:60]))

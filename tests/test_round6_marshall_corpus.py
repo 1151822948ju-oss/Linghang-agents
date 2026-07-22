@@ -33,7 +33,11 @@ def test_round6_marshall_normalized_text_is_structure_understood_before_chunking
 
 
 def test_round6_marshall_chunks_are_semantic_and_traceable():
-    chunks = load_jsonl(DATA / "chunks/marshall/marshall.chunks.jsonl")
+    chunks = [
+        row
+        for row in load_jsonl(DATA / "chunks/marshall/marshall.chunks.jsonl")
+        if row["source_id"].startswith("marshall-round5-")
+    ]
 
     assert 60 <= len(chunks) <= 70
     assert {row["source_id"] for row in chunks} == {
@@ -87,6 +91,7 @@ def test_round6_marshall_router_and_state_are_isolated_preview_only():
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
         "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
         "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+        "ROUND_16_REALISTIC_EFFECTIVENESS_AUTHORIZED_INTAKE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert state["experts"]["marshall"]["skill_status"] == "isolated_runnable"

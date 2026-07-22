@@ -1,8 +1,9 @@
 {
-  "build_time": "2026-07-22T22:30:00+00:00",
-  "chunk_count": 904,
-  "embedding_artifact_hash": "0a833f6a95024ed54f69f5597ae3ab4cc7d2f623bee12c1614dd315c14cfb9ca",
-  "input_chunk_manifest_hash": "d4e9eecfa99e6bfeff4c438488f91086cdace5f52e20650aa9722344a0fe691f",
+  "build_time": "2026-07-23T03:40:00+00:00",
+  "chunk_count": 918,
+  "embedding_artifact_hash": "a94522fe3d7a87bfcf5bd30016f286db87439657dcb064aaea44ae109436bfec",
+  "input_chunk_manifest_hash": "57753987f8f6716eacf43a64e1929262f4b9fc38a7f3c00985645b2cb2c5c05f",
+  "input_retrieval_document_hash": "79d961b403f2fdf777326aac2adc7132c4ad09f187ba01f44c90a2f86d4ae906",
   "is_neural_embedding_model": false,
   "metric": "cosine",
   "model_artifact_source": "local deterministic build; no network download",
@@ -16,8 +17,8 @@
     "fuzzy_matching"
   ],
   "provider": "local_lsa_svd",
-  "reproducibility_notes": "Rebuild from brandeis.chunks.jsonl after Round 9 source-density repair; no production vector DB selected.",
+  "reproducibility_notes": "Round 16 rebuild from data/legal-methodology/chunks/brandeis/brandeis.chunks.jsonl using CJK-aware metadata/method-layer augmented local LSA/SVD; no production vector DB selected.",
   "vector_dimension": 64,
-  "vocabulary_size": 7352,
+  "vocabulary_size": 7566,
   "whether_model_artifact_is_local_or_downloaded": "local"
 }
