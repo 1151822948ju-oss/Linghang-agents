@@ -1,0 +1,1867 @@
+Source ID: lipton-round10-015
+Title: Paramount Communications Inc. v. QVC Network Inc.
+Canonical locator: https://www.law.upenn.edu/live/files/9423-paramount-communications-v-qvc-network-637-a2d
+Rights status: user_authorized_noncommercial_processing
+Source family: public_case_archive
+Method relevance: change-of-control duties, Revlon trigger, and board process bridge
+Round 10 ingestion: full_text_original_or_user_authorized_noncommercial_copy
+Production scope: isolated methodology preview only; current-law authority=false.
+
+     Caution
+As of: December 12, 2017 3:26 PM Z
+
+
+                        Paramount Communications v. Qvc Network
+                                     Supreme Court of Delaware
+                      December 9, 1993, Submitted ; February 4, 1994, Decided
+           Nos. 427, 1993 and 428, 1993 (Consolidated) C.A. No. 13117 (Consolidated)
+
+
+Reporter
+637 A.2d 34 *; 1994 Del. LEXIS 57 **; Fed. Sec. L. Rep. (CCH) P98,063
+                                                    shareholders, misconduct, measures,
+PARAMOUNT COMMUNICATIONS INC.,
+                                                    implicated, defensive, bidders, invalid,
+VIACOM INC., MARTIN S. DAVIS, GRACE J.
+                                                    decisions
+FIPPINGER, IRVING R. FISCHER,
+BENJAMIN L. HOOKS, FRANZ J. LUTOLF,
+                                                    Case Summary
+JAMES A. PATTISON, IRWIN SCHLOSS,
+SAMUEL J. SILBERMAN, LAWRENCE M.
+SMALL, and GEORGE WEISSMAN,                         Procedural Posture
+Defendants Below, Appellants, v. QVC                Defendants, a target corporation, an acquirer
+NETWORK INC., Plaintiff Below, Appellee. IN         corporation, and the target's board, appealed
+RE PARAMOUNT COMMUNICATIONS INC.                    the issuance of a preliminary injunction by the
+SHAREHOLDERS' LITIGATION                            Court of Chancery in and for New Castle
+                                                    County (Delaware), in consolidated actions by
+Subsequent History: [**1] Released for              plaintiffs, stockholders of the target and an
+Publication March 11, 1994. Mandate                 offeror, to enjoin a proposed sale of control
+December 9, 1993.                                   transaction between defendants.
+Prior History: Court Below: Court of Chancery       Overview
+of the State of Delaware in and for New Castle      Defendant       corporations     entered      into
+County. C.A. No. 13208. Decided by Order:           negotiations for the acquirer to purchase
+December 9, 1993.                                   controlling stock in the target. Plaintiff offeror
+                                                    then made an unsolicited tender offer that
+Original Opinion of December           9,   1993,
+                                                    eventually exceeded the acquirer's final offer by
+Reported at: 1993 Del. LEXIS 440.
+                                                    over $ 1 billion. Due to a "no-shop" defensive
+Disposition: AFFIRMED.                              provision    in    the    agreement      between
+                                                    defendants, however, the target's board
+Core Terms                                          declined to enter into negotiations with the
+                                                    offeror. The offeror sought and received a
+deposition, vice, stock, tender offer,              preliminary injunction to prevent use of the "no-
+circumstances, merger, stock option, merger         shop" and other defensive provisions, including
+agreement, reasonably available, negotiate,         a termination fee and a stock option agreement
+bid, hac, fiduciary duty, enhanced, No-Shop,        greatly favoring the acquirer. The injunction was
+proceedings, break-up, Rights, shares,              affirmed. First, the court applied enhanced
+provisions, questions, termination fee,             scrutiny to the sale of control transaction,
+                                                                                       Page 2 of 33
+                              Paramount Communications v. Qvc Network
+
+rejecting defendants' contention that a "break-       Business & Corporate
+up" of the corporation to be sold was required        Law > ... > Management Duties &
+before such scrutiny applied. Second, the             Liabilities > Fiduciary Duties > Business
+target's directors breached their fiduciary duty      Judgment Rule
+by failing to adequately consider which tender
+offer was best for the stockholder; the defensive     Business & Corporate Law > ... > Directors
+provisions could not alter this duty.                 & Officers > Management Duties &
+                                                      Liabilities > General Overview
+Outcome
+Issuance of injunction affirmed and case              Business & Corporate
+remanded; enhanced judicial scrutiny of sale of       Law > ... > Management Duties &
+control transaction between defendants                Liabilities > Defenses > General Overview
+applied, regardless of whether corporation to be
+                                                      Business & Corporate Law > ... > Directors
+sold would be "broken up," and target's
+                                                      & Officers > Scope of Authority > General
+directors'   fiduciary   duty    to   maximize
+                                                      Overview
+shareholder value in sale could not be altered
+by defensive provisions in sale agreement.            Business & Corporate Law > ... > Directors
+                                                      & Officers > Terms in Office > General
+LexisNexis® Headnotes
+                                                      Overview
+
+                                                      Business & Corporate Law > ... > Meetings
+                                                      & Voting > Annual Meetings > Director
+                                                      Elections & Removals
+   Civil Procedure > Appeals > Standards of
+   Review > De Novo Review                          HN2[ ]   Fiduciary       Duties,     Business
+                                                    Judgment Rule
+    Civil
+    Procedure > Remedies > Injunctions > Preli The management of the business and affairs of
+    minary & Temporary Injunctions                a Delaware corporation is entrusted to its
+                                                  directors, who are the duly elected and
+    Civil Procedure > ... > Standards of          authorized representatives of the stockholders.
+    Review > Substantial Evidence > General       Del. Code Ann. tit. 8, § 141(a). Under normal
+    Overview                                      circumstances, neither the courts nor the
+                                                  stockholders should interfere with the
+HN1[ ] Standards of Review, De Novo managerial decisions of the directors. The
+Review                                            business judgment rule embodies the
+                                                  deference to which such decisions are entitled.
+An appellate court's standard and scope of
+review as to facts on appeal from a preliminary
+injunction is whether, after independently            Business & Corporate Law > ... > Directors
+reviewing the entire record, it can conclude that     & Officers > Management Duties &
+the findings of the trial court are sufficiently      Liabilities > General Overview
+supported by the record and are the product of
+an orderly and logical deductive process.             Mergers & Acquisitions
+                                                      Law > Mergers > Duties & Liabilities of
+                                                      Directors & Officers
+                                                                                          Page 3 of 33
+                              Paramount Communications v. Qvc Network
+
+HN3[ ] Directors & Officers, Management             Incorporation & Bylaws
+Duties & Liabilities
+                                                    Under the statutory framework of the Delaware
+There are rare situations which mandate that a      General Corporation Law, many of the most
+court take a more direct and active role in         fundamental corporate changes can be
+overseeing the decisions made and actions           implemented only if they are approved by a
+taken by corporate directors. In these              majority vote of the stockholders. Such actions
+situations, a court subjects the directors'         include elections of directors, amendments to
+conduct to enhanced scrutiny to ensure that it is   the certificate of incorporation, mergers,
+reasonable. Two such circumstances where            consolidations, sales of all or substantially all of
+enhanced scrutiny will apply are: (1) the           the assets of the corporation, and dissolution.
+approval of a transaction resulting in a sale of    Del. Code Ann. tit. 8, §§ 211, 242, 251-258,
+control, and (2) the adoption of defensive          263, 271, 275. Because of the overriding
+measures in response to a threat to corporate       importance of voting rights, Delaware courts
+control.                                            have consistently acted to protect stockholders
+                                                    from unwarranted interference with such rights.
+
+   Business & Corporate
+   Law > Corporations > Articles of                    Business & Corporate
+   Incorporation & Bylaws > General                    Law > ... > Management Duties &
+   Overview                                            Liabilities > Causes of Action > General
+                                                       Overview
+   Governments > State & Territorial
+   Governments > Elections                             Governments > Fiduciaries
+
+   Mergers & Acquisitions                              Mergers & Acquisitions Law > Takeovers &
+   Law > Mergers > Duties & Liabilities of             Tender Offers > General Overview
+   Shareholders
+                                                       Business & Corporate Law > ... > Directors
+   Business & Corporate                                & Officers > Management Duties &
+   Law > Corporations > Corporate                      Liabilities > General Overview
+   Governance > General Overview
+                                                       Mergers & Acquisitions
+   Business & Corporate                                Law > Mergers > Duties & Liabilities of
+   Law > ... > Shareholders > Meetings &               Directors & Officers
+   Voting > General Overview
+                                                    HN5[ ] Management Duties & Liabilities,
+   Civil Rights Law > Protection of                 Causes of Action
+   Rights > Voting Rights > Vote Dilution
+                                                    The consequences of a sale of control impose
+   Mergers & Acquisitions Law > Takeovers &         special obligations on the directors of a
+   Tender Offers                                    corporation. In particular, they have the
+                                                    obligation of acting reasonably to seek the
+   Mergers & Acquisitions Law > Takeovers &         transaction offering the best value reasonably
+   Tender Offers > General Overview                 available to the stockholders. The courts will
+                                                    apply enhanced scrutiny to ensure that the
+HN4[ ]       Corporations,       Articles     of    directors have acted reasonably.
+                                                                                      Page 4 of 33
+                              Paramount Communications v. Qvc Network
+
+                                                      Business & Corporate Law > ... > Directors
+                                                      & Officers > Management Duties &
+   Business & Corporate                               Liabilities > General Overview
+   Law > ... > Management Duties &
+   Liabilities > Fiduciary Duties > Duty of           Mergers & Acquisitions Law > Takeovers &
+   Loyalty                                            Tender Offers > General Overview
+
+   Governments > Fiduciaries                      HN7[ ] Governments, Fiduciaries
+
+   Business & Corporate Law > ... > Directors     In the sale of control context, the directors must
+   & Officers > Management Duties &               focus on one primary objective--to secure the
+   Liabilities > General Overview                 transaction offering the best value reasonably
+                                                  available for the stockholders--and they must
+   Business & Corporate                           exercise their fiduciary duties to further that
+   Law > ... > Management Duties &                end.
+   Liabilities > Causes of Action > General
+   Overview
+                                                      Business & Corporate Law > ... > Directors
+   Business & Corporate
+                                                      & Officers > Management Duties &
+   Law > ... > Management Duties &
+                                                      Liabilities > General Overview
+   Liabilities > Fiduciary Duties > General
+   Overview                                           Mergers & Acquisitions
+                                                      Law > Mergers > Duties & Liabilities of
+   Mergers & Acquisitions
+                                                      Directors & Officers
+   Law > Mergers > Duties & Liabilities of
+   Directors & Officers                               Mergers & Acquisitions Law > Takeovers &
+                                                      Tender Offers > General Overview
+   Mergers & Acquisitions Law > Takeovers &
+   Tender Offers > General Overview               HN8[ ] Directors & Officers, Management
+                                                  Duties & Liabilities
+HN6[ ] Fiduciary Duties, Duty of Loyalty
+                                                  In pursuing the objective of securing the
+The board of directors has the ultimate
+                                                  transaction offering the best value reasonably
+responsibility for managing the business and
+                                                  available for the stockholders in the sale of
+affairs of a corporation. In discharging this
+                                                  control context, the directors must be especially
+function, the directors owe fiduciary duties of
+                                                  diligent. The board must be adequately
+care and loyalty to the corporation and its
+                                                  informed in negotiating a sale of control: The
+shareholders. This unremitting obligation
+                                                  need for adequate information is central to the
+extends equally to board conduct in a sale of
+                                                  enlightened evaluation of a transaction that a
+corporate control.
+                                                  board must make. This requirement is
+                                                  consistent with the general principle that
+                                                  directors have a duty to inform themselves,
+   Governments > Fiduciaries
+                                                  prior to making a business decision, of all
+   Mergers & Acquisitions                         material information reasonably available to
+   Law > Mergers > Duties & Liabilities of        them. Moreover, the role of outside,
+   Directors & Officers                           independent directors becomes particularly
+                                                  important because of the magnitude of a sale of
+                                                                                            Page 5 of 33
+                                Paramount Communications v. Qvc Network
+
+control transaction and the possibility, in certain   Subscriptions, Consideration
+cases, that management may not necessarily
+be impartial.                                         In determining which sale of control alternative
+                                                      provides the best value for the stockholders, a
+                                                      board of directors is not limited to considering
+   Business & Corporate Law > ... > Directors         only the amount of cash involved, and is not
+   & Officers > Management Duties &                   required to ignore totally its view of the future
+   Liabilities > General Overview                     value of a strategic alliance. Instead, the entire
+                                                      situation should be analyzed, and the
+   Mergers & Acquisitions                             consideration being offered should be
+   Law > Mergers > Duties & Liabilities of            evaluated in a disciplined manner. Where stock
+   Directors & Officers                               or other non-cash consideration is involved, the
+                                                      board should try to quantify its value, if feasible,
+   Mergers & Acquisitions Law > Takeovers &           to achieve an objective comparison of the
+   Tender Offers > General Overview                   alternatives. In addition, the board may assess
+                                                      a variety of practical considerations relating to
+HN9[ ] Directors & Officers, Management               each alternative including: an offer's fairness
+Duties & Liabilities                                  and feasibility; the proposed or actual financing
+                                                      for the offer, and the consequences of that
+Barkan teaches some of the methods by which
+                                                      financing; questions of illegality; the risk of non-
+a board can fulfill its obligation to seek the best
+                                                      consummation; the bidder's identity, prior
+value reasonably available to the stockholders.
+                                                      background and other business venture
+These methods are designed to determine the
+                                                      experiences; and the bidder's business plans
+existence and viability of possible alternatives.
+                                                      for the corporation and their effects on
+They include          conducting an        auction,
+                                                      stockholder interests.
+canvassing the market, etc. Delaware law
+recognizes that there is "no single blueprint"
+that directors must follow.
+                                                         Business & Corporate Law > ... > Directors
+                                                         & Officers > Management Duties &
+                                                         Liabilities > General Overview
+   Business & Corporate
+   Law > ... > Corporate Finance > Initial               Mergers & Acquisitions
+   Capitalization & Stock                                Law > Mergers > Duties & Liabilities of
+   Subscriptions > Consideration                         Directors & Officers
+   Mergers & Acquisitions Law > Takeovers &              Mergers & Acquisitions Law > Takeovers &
+   Tender Offers > General Overview                      Tender Offers > General Overview
+   Business & Corporate Law > ... > Directors         HN11[ ] Directors & Officers, Management
+   & Officers > Management Duties &                   Duties & Liabilities
+   Liabilities > General Overview
+                                                      When assessing the value of non-cash
+   Mergers & Acquisitions                             consideration in a sale of control transaction, a
+   Law > Mergers > Duties & Liabilities of            board should focus on its value as of the date it
+   Directors & Officers                               will be received by the stockholders. Normally,
+                                                      such value will be determined with the
+HN10[ ]     Initial   Capitalization & Stock
+                                                      assistance of experts using generally accepted
+                                                                                      Page 6 of 33
+                              Paramount Communications v. Qvc Network
+
+methods of valuation.                             HN13[ ] Directors & Officers, Management
+                                                  Duties & Liabilities
+
+   Governments > State & Territorial              The Macmillan decision articulates a specific
+   Governments > Elections                        two-part test for analyzing board action where
+                                                  competing bidders are not treated equally: In
+   Mergers & Acquisitions                         the face of disparate treatment, the trial court
+   Law > Mergers > Duties & Liabilities of        must first examine whether the directors
+   Directors & Officers                           properly perceived that shareholder interests
+                                                  were enhanced. In any event the board's action
+   Business & Corporate Law > ... > Directors     must be reasonable in relation to the advantage
+   & Officers > Management Duties &               sought to be achieved, or conversely, to the
+   Liabilities > General Overview                 threat which a particular bid allegedly poses to
+                                                  stockholder interests.Before this test is invoked,
+   Mergers & Acquisitions Law > Takeovers &       the plaintiff must show, and the trial court must
+   Tender Offers > General Overview               find, that the directors of the target company
+                                                  treated one or more of the respective bidders
+HN12[ ] State & Territorial Governments,
+                                                  on unequal terms.
+Elections
+
+Board action in a sale or change of control
+transaction is subject to enhanced scrutiny.         Business & Corporate Law > ... > Directors
+Such scrutiny is mandated by: (a) the                & Officers > Management Duties &
+threatened       diminution   of   the   current     Liabilities > General Overview
+stockholders' voting power; (b) the fact that an
+                                                     Mergers & Acquisitions
+asset belonging to public stockholders - a
+                                                     Law > Mergers > Duties & Liabilities of
+control premium - is being sold and may never
+                                                     Directors & Officers
+be available again: and (c) the traditional
+concern of Delaware courts for actions which         Mergers & Acquisitions Law > Takeovers &
+impair      or    impede    stockholder   voting     Tender Offers > General Overview
+rights.When Revlon duties devolve upon
+directors, the court will continue to exact an HN14[ ] Directors & Officers, Management
+enhanced judicial scrutiny at the threshold, as Duties & Liabilities
+in Unocal, before the normal presumptions of
+the business judgment rule will apply.           The key features of an enhanced scrutiny test
+                                                 are: (a) a judicial determination regarding the
+                                                 adequacy of the decisionmaking process
+    Business & Corporate Law > ... > Directors employed by the corporate directors, including
+    & Officers > Management Duties &             the information on which the directors based
+    Liabilities > General Overview               their decision; and (b) a judicial examination of
+                                                 the reasonableness of the directors' action in
+    Mergers & Acquisitions                       light of the circumstances then existing. The
+    Law > Mergers > Duties & Liabilities of      directors have the burden of proving that they
+    Directors & Officers                         were adequately informed and acted
+                                                 reasonably.
+    Mergers & Acquisitions Law > Takeovers &
+    Tender Offers > General Overview
+                                                                                          Page 7 of 33
+                               Paramount Communications v. Qvc Network
+
+   Business & Corporate Law > ... > Directors        decision, will not examine its reasonableness,
+   & Officers > Management Duties &                  and will not substitute its views for those of the
+   Liabilities > General Overview                    board if the latter's decision can be attributed to
+                                                     any rational business purpose.
+   Mergers & Acquisitions
+   Law > Mergers > Duties & Liabilities of
+   Directors & Officers                                 Business & Corporate Law > ... > Directors
+                                                        & Officers > Management Duties &
+   Mergers & Acquisitions Law > Takeovers &
+                                                        Liabilities > General Overview
+   Tender Offers > General Overview
+                                                        Mergers & Acquisitions
+HN15[ ] Directors & Officers, Management
+                                                        Law > Mergers > Duties & Liabilities of
+Duties & Liabilities
+                                                        Directors & Officers
+Although an enhanced scrutiny test involves a
+                                                        Mergers & Acquisitions Law > Takeovers &
+review of the reasonableness of the substantive
+                                                        Tender Offers > General Overview
+merits of a board's actions, a court should not
+ignore the complexity of the directors' task in a    HN17[ ] Directors & Officers, Management
+sale of control. Accordingly, a court applying       Duties & Liabilities
+enhanced judicial scrutiny should be deciding
+whether the directors made a reasonable              When a board ends an intense bidding contest
+decision, not a perfect decision. If a board         on an insubstantial basis, that action cannot
+selected one of several reasonable alternatives,     withstand the enhanced scrutiny which Unocal
+a court should not second-guess that choice          requires of director conduct.
+even though it might have decided otherwise or
+subsequent events may have cast doubt on the
+board's determination. Thus, courts will not            Business & Corporate Law > ... > Directors
+substitute their business judgment for that of the      & Officers > Management Duties &
+directors, but will determine if the directors'         Liabilities > General Overview
+decision was, on balance, within a range of
+reasonableness.                                         Mergers & Acquisitions
+                                                        Law > Mergers > Duties & Liabilities of
+                                                        Directors & Officers
+   Business & Corporate Law > ... > Directors
+   & Officers > Management Duties &                     Mergers & Acquisitions Law > Takeovers &
+   Liabilities > General Overview                       Tender Offers > General Overview
+
+HN16[ ] Directors & Officers, Management             HN18[ ] Directors & Officers, Management
+Duties & Liabilities                                 Duties & Liabilities
+
+In cases where the traditional business              It is not required that a corporate "break-up"
+judgment rule is applicable and the board of         must be present and inevitable in a sale of
+directors acted with due care, in good faith, and    control transaction before directors are subject
+in the honest belief that they are acting in the     to enhanced judicial scrutiny and are required
+best interests of the stockholders, the Court        to pursue a transaction that is calculated to
+gives great deference to the substance of the        produce the best value reasonably available to
+directors' decision and will not invalidate the      the stockholders.When bidders make relatively
+                                                                                        Page 8 of 33
+                              Paramount Communications v. Qvc Network
+
+similar offers, or dissolution of the company          Mergers & Acquisitions
+becomes inevitable, the directors cannot fulfill       Law > Mergers > Duties & Liabilities of
+their enhanced Unocal duties by playing                Directors & Officers
+favorites with the contending factions.Revlon
+thus does not hold that an inevitable dissolution      Business & Corporate Law > ... > Directors
+or "break-up" is necessary.                            & Officers > Management Duties &
+                                                       Liabilities > General Overview
+
+                                                       Mergers & Acquisitions Law > Takeovers &
+   Business & Corporate Law > ... > Directors
+                                                       Tender Offers
+   & Officers > Management Duties &
+   Liabilities > General Overview                   HN20[ ] Management Duties & Liabilities,
+                                                    Causes of Action
+   Mergers & Acquisitions
+   Law > Mergers > Duties & Liabilities of          There are few events that have a more
+   Directors & Officers                             significant impact on the stockholders than a
+                                                    sale of control or a corporate break-up. Each
+   Mergers & Acquisitions Law > General
+                                                    event represents a fundamental change in the
+   Overview
+                                                    nature of the corporate enterprise from a
+   Mergers & Acquisitions Law > General             practical standpoint. It is the significance of
+   Business Considerations > General                each of these events that justifies: (a) focusing
+   Overview                                         on the directors' obligation to seek the best
+                                                    value reasonably available to the stockholders;
+   Mergers & Acquisitions                           and (b) requiring a close scrutiny of board
+   Law > Mergers > General Overview                 action which could be contrary to the
+                                                    stockholders' interests.Accordingly, when a
+HN19[ ] Directors & Officers, Management            corporation undertakes a transaction which will
+Duties & Liabilities                                cause: (a) a change in corporate control; or (b)
+                                                    a break-up of the corporate entity, the directors'
+If the appropriate inquiry is whether a change in   obligation is to seek the best value reasonably
+control is contemplated, the answer must be         available to the stockholders.
+sought in the specific circumstances
+surrounding the transaction. Surely under some
+circumstances a stock for stock merger could           Contracts Law > Contract
+reflect a transfer of corporate control. That          Interpretation > Fiduciary Responsibilities
+would, for example, plainly be the case here if
+Warner were a private company. But where the           Governments > Fiduciaries
+shares of both constituent corporations are
+widely held, corporate control can be expected         Mergers & Acquisitions
+to remain unaffected by a stock for stock              Law > Mergers > Duties & Liabilities of
+merger.                                                Shareholders
+
+                                                       Business & Corporate Law > ... > Directors
+   Business & Corporate                                & Officers > Management Duties &
+   Law > ... > Management Duties &                     Liabilities > General Overview
+   Liabilities > Causes of Action > General
+                                                    HN21[ ] Contract Interpretation, Fiduciary
+   Overview
+                                                                                         Page 9 of 33
+                              Paramount Communications v. Qvc Network
+
+Responsibilities                                       Liabilities > General Overview
+
+Contractual devices, like no-shop provisions,          Contracts Law > Contract Conditions &
+whether or not they are presumptively valid in         Provisions > General Overview
+the abstract, may not validly define or limit the
+directors' fiduciary duties under Delaware law         Mergers & Acquisitions
+or prevent the directors from carrying out their       Law > Mergers > Duties & Liabilities of
+fiduciary duties under Delaware law. To the            Directors & Officers
+extent such provisions are inconsistent with
+                                                    HN23[ ] Contract Interpretation, Fiduciary
+those     duties,    they   are   invalid    and
+                                                    Responsibilities
+unenforceable.
+                                                    To the extent that a contract, or a provision
+                                                    thereof, purports to require a board to act or not
+   Governments > Fiduciaries                        act in such a fashion as to limit the exercise of
+                                                    fiduciary duties, it is invalid and unenforceable.
+   Mergers & Acquisitions
+   Law > Mergers > Duties & Liabilities of          Counsel: Charles F. Richards, Jr., Thomas A.
+   Directors & Officers                             Beck, and Anne C. Foster, Esquires, of
+                                                    RICHARDS, LAYTON & FINGER, Wilmington,
+   Business & Corporate Law > ... > Directors
+                                                    Delaware; Barry R. Ostrager (Argued), Michael
+   & Officers > Management Duties &
+                                                    J. Chepiga, Robert F. Cusumano, Mary Kay
+   Liabilities > General Overview
+                                                    Vyskocil, and Peter C. Thomas, Esquires, of
+   Mergers & Acquisitions Law > Takeovers &         SIMPSON THACHER & BARTLETT, New
+   Tender Offers > General Overview                 York, New York; Attorneys for Appellants
+                                                    Paramount Communications Inc., and the
+HN22[ ] Governments, Fiduciaries                    Individual Defendants.
+                                                    A. Gilchrist Sparks, III, and William M. Lafferty,
+Where a corporate board has no reasonable
+                                                    Esquires of MORRIS, NICHOLS, ARSHT &
+basis upon which to judge the adequacy of a
+                                                    TUNNELL, Wilmington, Delaware; Stuart J.
+contemplated sale of control transaction, a no-
+                                                    Baskin (Argued), Jeremy G. Epstein, Alan S.
+shop restriction gives rise to the inference that
+                                                    Goudiss, and Seth J. Lapidow, Esquires, of
+the board seeks to forestall competing bids. The
+                                                    SHEARMAN & STERLING, New York, New
+no-shop provision, like the lock-up option, while
+                                                    York; Attorneys for Appellant Viacom Inc.
+not per se illegal, is impermissible under the
+Unocal standards when a board's primary duty        Bruce M. Stargatt, David C. McBride, Josy W.
+becomes that of an auctioneer responsible for       Ingersoll, William D. Johnston, Bruce L.
+selling the company to the highest bidder.          Silverstein, and James P. Hughes, Jr.,
+                                                    Esquires of YOUNG, CONAWAY, STARGATT
+                                                    & TAYLOR, Wilmington, Delaware; Herbert
+   Contracts Law > Contract                         M. [**2] Wachtell (Argued), Michael W.
+   Interpretation > Fiduciary Responsibilities      Schwartz, Theodore N. Mirvis, Paul K. Rowe,
+                                                    and George T. Conway, III, Esquires, of
+   Governments > Fiduciaries                        WACHTELL, LIPTON, ROSEN & KATZ, New
+                                                    York, New York; Attorneys for Appellee QVC
+   Business & Corporate Law > ... > Directors       Network Inc.
+   & Officers > Management Duties &
+                                                                                                           Page 10 of 33
+                                     Paramount Communications v. Qvc Network
+
+Irving Morris, Karen L. Morris, and Abraham                   conduct of the Paramount Board under Unocal
+Rappaport, Esquires, of MORRIS & MORRIS,                      Corp. v. Mesa Petroleum Co., Del. Supr. 493
+Wilmington, Delaware; Pamela S. Tikellis,                     A.2d 946 (1985), and Revlon, Inc. v.
+Carolyn D. Mack, and Cynthia A. Calder,                       MacAndrews & Forbes Holdings, Inc., Del.
+Esquires, of CHIMICLES, BURT &                                Supr., 506 A.2d 173 (1986). We further hold
+JACOBSEN, Wilmington, Delaware; Joseph A.                     that the conduct of the Paramount Board was
+Rosenthal and Norman M. Monhait, Esquires                     not reasonable as to process or result.
+of ROSENTHAL, MONHAIT, GROSS &
+GODDESS, P.A., Wilmington, Delaware;                          QVC and certain stockholders of Paramount
+Daniel W. Krasner and Jeffrey G. Smith,                       commenced         separate     actions    (later
+Esquires, of WOLF, HALDENSTEIN, ADLER,                        consolidated) in the Court of Chancery seeking
+FREEMAN & HERZ, New York, New York;                           preliminary and permanent injunctive relief
+Arthur N. Abbey (Argued) and Mark C. Gardy,                   against Paramount, certain members of the
+Esquires, of ABBEY & ELLIS, New York, New                     Paramount Board, and Viacom. This action
+York; Attorneys for the Shareholder Appellees.                arises out of a proposed acquisition of
+                                                              Paramount by Viacom through a tender offer
+Judges: Before VEASEY, Chief Justice,                         followed by a second-step merger (the
+MOORE and HOLLAND, Justices.                                  "Paramount-Viacom transaction"), and a
+                                                              competing unsolicited tender offer by QVC. The
+Opinion by: VEASEY                                            Court of Chancery granted a preliminary
+                                                              injunction. QVC Network, Inc. [**4]           v.
+Opinion                                                       Paramount Communications Inc., Del. Ch., 635
+                                                              A.2d 1245, Jacobs, V.C. (1993) (the "Court of
+                                                              Chancery Opinion"). We affirmed by order
+    [*36] VEASEY, Chief Justice                               dated December 9, 1993.              Paramount
+                                                              Communications Inc. v. QVC Network Inc.,
+In this appeal we review an order of the Court
+                                                              1993 Del. LEXIS 440, Del. Supr., Nos. 427 and
+of Chancery dated November 24, 1993 (the
+                                                              428, 1993, Veasey, C.J. (Dec. 9, 1993) (the
+"November 24 Order"), preliminarily enjoining
+                                                              "December 9 Order"). 1
+certain defensive measures designed to
+facilitate a so-called strategic alliance between              The Court of Chancery found that the
+Viacom Inc. ("Viacom") and Paramount                          Paramount directors violated their fiduciary
+Communications [**3]         Inc. ("Paramount")               duties [**5] by favoring the Paramount-Viacom
+approved by the board of directors of                         transaction over the more valuable unsolicited
+Paramount (the "Paramount Board" or the                       offer of QVC. The Court of Chancery
+"Paramount directors") and to thwart an                       preliminarily enjoined Paramount and the
+unsolicited, more valuable, tender offer by QVC               individual   defendants      (the  "Paramount
+Network Inc. ("QVC"). In affirming, we hold that              defendants") from amending or modifying
+the sale of control in this case, which is at the             Paramount's stockholder rights agreement (the
+heart of the proposed strategic alliance,                     "Rights Agreement"), including the redemption
+implicates enhanced judicial scrutiny of the
+
+1                                                             feasible, because of the exigencies of time, for this Court to
+   We accepted this expedited interlocutory appeal on
+                                                              complete an opinion setting forth more comprehensively the
+November 29, 1993. After briefing and oral argument in this
+                                                              rationale of the Court's decision. Unless otherwise ordered by
+Court held on December 9, 1993, we issued our December 9
+                                                              the Court such an opinion will follow in due course." December
+Order affirming the November 24 Order of the Court of
+                                                              9 Order 1993 Del. LEXIS 440, *2. This is the opinion referred to
+Chancery. In our December 9 Order, we stated, "It is not
+                                                              therein.
+                                                                                                                  Page 11 of 33
+                                        Paramount Communications v. Qvc Network
+
+of the Rights, or taking other action to facilitate                 director's deposition was taken by a lawyer
+the consummation of the pending tender offer                        representing QVC. 2
+by Viacom or any proposed second-step
+merger, including the Merger Agreement
+between Paramount and Viacom dated                                  [**7] I. FACTS
+September 12, 1993 (the "Original Merger
+                                                                    The Court of Chancery Opinion contains a
+Agreement"), as amended on October 24, 1993
+                                                                    detailed recitation of its factual findings in this
+(the "Amended Merger Agreement"). Viacom
+                                                                    matter. Court of Chancery Opinion, 635 A.2d at
+and the Paramount defendants were enjoined
+                                                                    1246-1258. Only a brief summary of the facts is
+from taking any action [*37] to exercise any
+                                                                    necessary for purposes of this opinion. The
+provision of the Stock Option Agreement
+                                                                    following summary is drawn from the findings of
+between Paramount and Viacom dated
+                                                                    fact set forth in the Court of Chancery Opinion
+September 12, 1993 (the "Stock Option
+                                                                    and our independent review of the record. 3
+Agreement"), as amended on October 24,
+1993. The Court of Chancery did not grant                            Paramount is a Delaware corporation with its
+preliminary injunctive relief as to the termination                 principal offices in New York City.
+fee provided for the benefit of Viacom in Section                   Approximately      118    million  shares     of
+8.05 of the Original Merger Agreement and the                       Paramount's common stock are outstanding
+Amended Merger Agreement (the "Termination                          and traded on the New York Stock
+Fee").                                                              Exchange. [**8] The majority of Paramount's
+                                                                    stock is publicly held by numerous unaffiliated
+Under the circumstances of this case, the
+                                                                    investors. Paramount owns and operates a
+pending sale [**6] of control implicated in the
+                                                                    diverse group of entertainment businesses,
+Paramount-Viacom transaction required the
+                                                                    including motion picture and television studios,
+Paramount Board to act on an informed basis to
+                                                                    book publishers, professional sports teams and
+secure the best value reasonably available to
+                                                                    amusement parks.
+the stockholders. Since we agree with the Court
+of Chancery that the Paramount directors                            There are 15 persons serving on the Paramount
+violated their fiduciary duties, we have                            Board. Four directors are officer-employees of
+AFFIRMED the entry of the order of the Vice                         Paramount: Martin S. Davis ("Davis"),
+Chancellor granting the preliminary injunction                      Paramount's Chairman and Chief Executive
+and have REMANDED these proceedings to                              Officer since 1983; Donald Oresman
+the Court of Chancery for proceedings                               ("Oresman"), Executive Vice-President, Chief
+consistent herewith.                                                Administrative Officer, and General Counsel;
+                                                                    Stanley R. Jaffe, President and Chief Operating
+We also have attached an Addendum to this
+                                                                    Officer; and Ronald L. Nelson, Executive Vice
+opinion  addressing     serious   deposition
+                                                                    President and Chief Financial Officer.
+misconduct by counsel who appeared on behalf
+                                                                    Paramount's 11 outside directors are
+of a Paramount director at the time that
+
+2 It is important to put the Addendum in perspective. This Court
+                                                                    3 HN1[    ] This Court's standard and scope of review as to facts
+notes and has noted its appreciation of the outstanding judicial
+                                                                    on appeal from a preliminary injunction is whether, after
+workmanship of the Vice Chancellor and the professionalism of
+                                                                    independently reviewing the entire record, we can conclude that
+counsel in this matter in handling this expedited litigation with
+                                                                    the findings of the Court of Chancery are sufficiently supported
+the expertise and skill which characterize Delaware
+                                                                    by the record and are the product of an orderly and logical
+proceedings of this nature. The misconduct noted in the
+                                                                    deductive process. Ivanhoe Partners v. Newmont Mining Corp.,
+Addendum is an aberration which is not to be tolerated in any
+                                                                    Del. Supr., 535 A.2d 1334, 1342-41 (1987).
+Delaware proceeding.
+                                                                                                              Page 12 of 33
+                                       Paramount Communications v. Qvc Network
+
+distinguished and experienced business                            Corporation, Advance Publications, Inc., and
+persons who are present or former senior                          Cox Enterprises Inc. Barry Diller ("Diller"), the
+executives of public corporations or financial                    Chairman and Chief Executive Officer of QVC,
+institutions. 4                                                   is also a substantial stockholder. QVC sells a
+                                                                  variety of merchandise through a televised
+ [**9] [*38] Viacom is a Delaware corporation                     shopping channel. QVC has several equity co-
+with its headquarters in Massachusetts. Viacom                    investors in its proposed combination
+is controlled by Sumner M. Redstone                               with [**10] Paramount including BellSouth
+("Redstone"), its Chairman and Chief Executive                    Corporation and Comcast Corporation.
+Officer, who owns indirectly approximately 85.2
+percent of Viacom's voting Class A stock and                      Beginning in the late 1980s, Paramount
+approximately 69.2 percent of Viacom's                            investigated the possibility of acquiring or
+nonvoting Class B stock through National                          merging with other companies in the
+Amusements, Inc. ("NAI"), an entity 91.7                          entertainment, media, or communications
+percent owned by Redstone. Viacom has a                           industry.     Paramount      considered    such
+wide range of entertainment operations,                           transactions to be desirable, and perhaps
+including a number of well-known cable                            necessary, in order to keep pace with
+television channels such as MTV, Nickelodeon,                     competitors in the rapidly evolving field of
+Showtime, and The Movie Channel. Viacom's                         entertainment and communications. Consistent
+equity co-investors in the Paramount-Viacom                       with its goal of strategic expansion, Paramount
+transaction include NYNEX Corporation and                         made a tender offer for Time Inc. in 1989, but
+Blockbuster Entertainment Corporation.                            was ultimately unsuccessful. See Paramount
+                                                                  Communications, Inc. v. Time Inc., Del. Supr.,
+QVC is a Delaware corporation with its                            571 A.2d 1140 (1990) ("Time-Warner").
+headquarters in West Chester, Pennsylvania.
+QVC has several large stockholders, including                     Although Paramount had considered a possible
+Liberty   Media     Corporation,    Comcast                       combination of Paramount and Viacom as early
+
+
+4                                                                 Jim Pattison Group, and director of the Toronto-Dominion Bank,
+  Grace J. Fippinger, a former Vice President, Secretary and
+                                                                  Canadian Pacific Ltd., and Toyota's Canadian subsidiary
+Treasurer of NYNEX Corporation, and director of Pfizer, Inc.,
+Connecticut Mutual Life Insurance Company, and The Bear           Lester Pollack, General Partner of Lazard Freres & Co., Chief
+Stearns Companies, Inc.                                           Executive Officer of Center Partners, and Senior Managing
+                                                                  Director of Corporate Partners, investment affiliates of Lazard
+Irving R. Fischer, Chairman and Chief Executive Officer of HRH
+                                                                  Freres, director of Loews Corp., CNA Financial Corp.,
+Construction Corporation, Vice Chairman of the New York City
+                                                                  Sunamerica Corp., Kaufman & Broad Home Corp., Parlex
+Chapter of the National Multiple Sclerosis Society, a member of
+                                                                  Corp., Transco Energy Company, Polaroid Corp., Continental
+the New York City Holocaust Memorial Commission, and an
+                                                                  Cablevision, Inc., and Tidewater Inc., and Trustee of New York
+Adjunct Professor of Urban Planning at Columbia University
+                                                                  University
+Benjamin L. Hooks, Senior Vice President of the Chapman
+                                                                  Irwin Schloss, Senior Advisor, Marcus Schloss & Company, Inc.
+Company and director of Maxima Corporation
+                                                                  Samuel J. Silberman, Retired Chairman of Consolidated Cigar
+J. Hugh Liedtke, Chairman of Pennzoil Company
+                                                                  Corporation
+Franz J. Lutolf, former General Manager and a member of the
+                                                                  Lawrence M. Small, President and Chief Operating Officer of
+Executive Board of Swiss Bank Corporation, and director of
+                                                                  the Federal National Mortgage Association, director of Fannie
+Grapha Holding AG, Hergiswil (Switzerland), Banco Santander
+                                                                  Mae and the Chubb Corporation, and trustee of Morehouse
+(Suisse) S.A., Geneva, Diawa Securities Bank (Switzerland),
+                                                                  College and New York University Medical Center
+Zurich, Cheak Coast Helarb European Acquisitions S.A.,
+Luxembourg Internationale Nederlanden Bank (Switzerland),         George Weissman, retired Chairman and Consultant of Philip
+Zurich                                                            Morris Companies, Inc., director of Avnet, Incorporated, and
+                                                                  Chairman of Lincoln Center for the Performing Arts, Inc.
+James A. Pattison, Chairman and Chief Executive Officer of the
+                                                                                       Page 13 of 33
+                               Paramount Communications v. Qvc Network
+
+as 1990, recent efforts to explore such a            transaction.
+transaction began at a dinner meeting between
+Redstone and Davis on April 20, 1993. Robert     On September 12, 1993, the Paramount Board
+Greenhill ("Greenhill"), Chairman of Smith       met again and unanimously approved the
+Barney Shearson Inc. ("Smith Barney"),           Original    Merger     Agreement      whereby
+attended and helped facilitate this meeting.     Paramount would merge with and into Viacom.
+After several more meetings between Redstone     The terms of the merger provided that each
+and Davis, serious negotiations began taking     share of Paramount common stock would be
+place in early July.                             converted into 0.10 shares of Viacom Class A
+                                                 voting stock, 0.90 shares of Viacom Class B
+It was tentatively agreed that Davis would be nonvoting stock, and $ 9.10 in cash. In addition,
+the chief executive officer [**11] and Redstone the Paramount Board agreed to amend its
+would be the controlling stockholder of the "poison pill" Rights Agreement to exempt the
+combined company, but the parties could not proposed merger with Viacom. The Original
+reach agreement on the merger price and the Merger Agreement also contained several
+terms of a stock option to be granted to Viacom. provisions designed to make it more difficult for
+With respect to price, Viacom offered a package a potential competing bid to succeed. We focus,
+of cash and stock (primarily Viacom Class B as did the Court of Chancery, on three of these
+nonvoting stock) with a market value of defensive provisions: a "no-shop" provision (the
+approximately $ 61 per share, but Paramount "No-Shop Provision"), the Termination Fee, and
+wanted at least $ 70 per share.                  the Stock Option Agreement.
+
+Shortly after negotiations broke down in July        First, under the No-Shop Provision, the
+1993, two notable events occurred. First, Davis      Paramount Board agreed that Paramount
+apparently learned of QVC's potential interest in    would not solicit, encourage, discuss,
+Paramount, and told Diller over lunch on July        negotiate, [**13] or endorse any competing
+21, 1993, that Paramount was not for sale.           transaction unless: (a) a third party "makes an
+Second, the market value of Viacom's Class B         unsolicited written, bona fide proposal, which is
+nonvoting stock increased from $ 46.875 on           not subject to any material contingencies
+July 6 to $ 57.25 on August 20. QVC claims           relating to financing"; and (b) the Paramount
+(and Viacom disputes) that this price increase       Board determines that discussions or
+was caused by open market purchases of such          negotiations with the third party are necessary
+stock by Redstone or entities controlled by him.     for the Paramount Board to comply with its
+                                                     fiduciary duties.
+ [*39] On August 20, 1993, discussions
+between Paramount and Viacom resumed                 Second, under the Termination Fee provision,
+when Greenhill arranged another meeting              Viacom would receive a $ 100 million
+between Davis and Redstone. After a short            termination fee if: (a) Paramount terminated the
+hiatus, the parties negotiated in earnest in early   Original Merger Agreement because of a
+September, and performed due diligence with          competing transaction; (b) Paramount's
+the      assistance     of      their   financial    stockholders did not approve the merger; or (c)
+advisors, [**12] Lazard Freres & Co.                 the Paramount Board recommended a
+("Lazard") for Paramount and Smith Barney for        competing transaction.
+Viacom. On September 9, 1993, the Paramount
+Board was informed about the status of the           The third and most significant deterrent device
+negotiations and was provided information by         was the Stock Option Agreement, which
+Lazard, including an analysis of the proposed        granted to Viacom an option to purchase
+                                                                                                      Page 14 of 33
+                                     Paramount Communications v. Qvc Network
+
+approximately 19.9 percent (23,699,000                         in cash. QVC also expressed its eagerness to
+shares) of Paramount's outstanding common                      meet with Paramount to negotiate the details of
+stock at $ 69.14 per share if any of the triggering            a transaction. When the Paramount Board met
+events for the Termination Fee occurred. In                    on September 27, it was advised by Davis that
+addition to the customary terms that are                       the Original Merger         [*40]    Agreement
+normally associated with a stock option, the                   prohibited Paramount from having discussions
+Stock Option Agreement contained two                           with QVC (or anyone else) unless certain
+provisions that were both unusual and highly                   conditions were satisfied. In particular, QVC
+beneficial to Viacom: (a) Viacom was permitted                 had to supply evidence that its proposal was not
+to pay for [**14] the shares with a senior                     subject to financing contingencies. The
+subordinated note of questionable marketability                Paramount Board was also provided
+instead of cash, thereby avoiding the need to                  information from Lazard describing QVC and its
+raise the $ 1.6 billion purchase price (the "Note              proposal.
+Feature"); and (b) Viacom could elect to require
+Paramount to pay Viacom in cash a sum equal                    On October 5, 1993, QVC provided Paramount
+to the difference between the purchase price                   with evidence of QVC's financing. The
+and the market price of Paramount's stock (the                 Paramount Board then held another meeting on
+"Put Feature"). Because the Stock Option                       October 11, and decided to authorize
+Agreement was not "capped" to limit its                        management to meet with QVC. Davis also
+maximum dollar value, it had the potential to                  informed the Paramount Board that Booz-Allen
+reach (and in this case did reach) unreasonable                & Hamilton ("Booz-Allen"), a management
+levels.                                                        consulting firm, had been retained to assess,
+                                                               inter alia, the incremental earnings potential
+After the execution of the Original Merger                     from a Paramount-Viacom merger and a
+Agreement and the Stock Option Agreement on                    Paramount-QVC          merger.     Discussions
+September 12, 1993, Paramount and Viacom                       proceeded slowly, however, due to a delay in
+announced their proposed merger. In a number                   Paramount                 signing            a
+of public statements, the parties indicated that               confidentiality [**16] agreement. In response
+the pending transaction was a virtual certainty.               to Paramount's request for information, QVC
+Redstone described it as a "marriage" that                     provided two binders of documents to
+would "never be torn asunder" and stated that                  Paramount on October 20.
+only a "nuclear attack" could break the deal.
+Redstone also called Diller and John Malone of  On October 21, 1993, QVC filed this action and
+Tele-Communications Inc., a major stockholder   publicly announced an $ 80 cash tender offer
+of QVC, to dissuade them from making a          for 51 percent of Paramount's outstanding
+competing bid.                                  shares (the "QVC tender offer"). Each
+                                                remaining share of Paramount common stock
+Despite these attempts to discourage a would be converted into 1.42857 shares of QVC
+competing bid, Diller sent a letter to Davis on common stock in a second-step merger. The
+September 20, 1993, proposing [**15] a tender offer was conditioned on, among other
+merger in which QVC would acquire Paramount things, the invalidation of the Stock Option
+for approximately $ 80 per share, consisting of Agreement, which was worth over $ 200 million
+0.893 shares of QVC common stock and $ 30 by that point. 5 QVC contends that it had to
+
+                                                               $ 90 QVC bid. See Court of Chancery Opinion, 635 A.2d at
+5 By November 15, 1993, the value of the Stock Option          1271.
+Agreement had increased to nearly $ 500 million based on the
+                                                                                                    Page 15 of 33
+                                    Paramount Communications v. Qvc Network
+
+commence a tender offer because of the slow                  Board determined that such an amendment
+pace of the merger discussions and the need to               would be inconsistent with its fiduciary duties
+begin seeking clearance under federal antitrust              because another offer constituted a "better
+laws.                                                        alternative." 6 Finally, the Paramount Board was
+                                                             given the power to terminate the Amended
+ Confronted by QVC's hostile bid, which on its               Merger Agreement if it withdrew its
+face offered [**17] over $ 10 per share more                 recommendation of the Viacom transaction or
+than the consideration provided by the Original              recommended a competing transaction.
+Merger Agreement, Viacom realized that it
+would need to raise its bid in order to remain                Although         the      Amended       Merger
+competitive. Within hours after QVC's tender                 Agreement [**19] offered more consideration
+offer was announced, Viacom entered into                     to the Paramount stockholders and somewhat
+discussions with Paramount concerning a                      more flexibility to the Paramount Board than did
+revised transaction. These discussions led to                the Original Merger Agreement, the defensive
+serious      negotiations     concerning      a              measures designed to make a competing bid
+comprehensive amendment to the original                      more difficult were not removed or
+Paramount-Viacom transaction. In effect, the                 modified. [*41] In particular, there is no
+opportunity for a "new deal" with Viacom was at              evidence in the record that Paramount sought
+hand for the Paramount Board. With the QVC                   to use its newly-acquired leverage to eliminate
+hostile bid offering greater value to the                    or modify the No-Shop Provision, the
+Paramount stockholders, the Paramount Board                  Termination Fee, or the Stock Option
+had considerable leverage with Viacom.                       Agreement when the subject of amending the
+                                                             Original Merger Agreement was on the table.
+At a special meeting on October 24, 1993, the
+Paramount Board approved the Amended                         Viacom's tender offer commenced on October
+Merger Agreement and an amendment to the                     25, 1993, and QVC's tender offer was formally
+Stock Option Agreement. The Amended Merger                   launched on October 27, 1993. Diller sent a
+Agreement was, however, essentially the same                 letter to the Paramount Board on October 28
+as the Original Merger Agreement, except that                requesting an opportunity to negotiate with
+it included a few new provisions. One provision              Paramount, and Oresman responded the
+related to an $ 80 per share cash tender offer               following day by agreeing to meet. The meeting,
+by Viacom for 51 percent of Paramount's stock,               held on November 1, was not very fruitful,
+and another changed the merger consideration                 however, after QVC's proposed guidelines for a
+so that each share of Paramount would be                     "fair bidding process" were rejected by
+converted into 0.20408 shares of Viacom                      Paramount on the ground that "auction
+Class [**18] A voting stock, 1.08317 shares of               procedures" were inappropriate and contrary to
+Viacom Class B nonvoting stock, and 0.20408                  Paramount's contractual obligations to Viacom.
+shares of a new series of Viacom convertible
+preferred stock. The Amended Merger                          On November 6, 1993, Viacom unilaterally
+Agreement also added a provision giving                      raised its tender offer price to $ 85 per
+Paramount the right not to amend its Rights                  share [**20] in cash and offered a comparable
+Agreement to exempt Viacom if the Paramount                  increase in the value of the securities being
+                                                             proposed in the second-step merger. At a
+
+6                                                            Rights Agreement to be amended. As a result, the proper
+ Under the Amended Merger Agreement and the Paramount
+                                                             officers of the company were authorized to implement the
+Board's resolutions approving it, no further action of the
+                                                             amendment unless they were instructed otherwise by the
+Paramount Board would be required in order for Paramount's
+                                                             Paramount Board.
+                                                                                                           Page 16 of 33
+                                     Paramount Communications v. Qvc Network
+
+telephonic meeting held later that day, the securities at the time when the stockholders
+Paramount Board agreed to recommend would receive them. 8
+Viacom's     higher    bid   to    Paramount's
+stockholders.                                      [**22] The preliminary injunction hearing in
+                                                  this case took place on November 16, 1993. On
+QVC responded to Viacom's higher bid on November 19, Diller wrote to the Paramount
+November 12 by increasing its tender offer to $ Board to inform it that QVC had obtained
+90 per share and by increasing the securities for financing commitments for its tender offer and
+its second-step merger by a similar amount. In that there was no antitrust obstacle to the offer.
+response to QVC's latest offer, the Paramount On November 24, 1993, the Court of Chancery
+Board scheduled a meeting for November 15, issued its decision granting a preliminary
+1993. Prior to the meeting, Oresman sent the injunction in favor of QVC and the plaintiff
+members of the Paramount Board a document stockholders. This appeal followed.
+summarizing the "conditions and uncertainties"
+of QVC's offer. One director testified that this
+document gave him a very negative impression II. APPLICABLE PRINCIPLES OF
+of the QVC bid.                                   ESTABLISHED DELAWARE LAW
+
+At its meeting on November 15, 1993, the                       The General Corporation Law of the State of
+Paramount Board determined that the new                        Delaware (the "General Corporation Law") and
+QVC offer was not in the best interests of the                 the decisions of this Court have repeatedly
+stockholders. The purported basis for this                     recognized the fundamental principle that HN2[
+conclusion was that QVC's bid was excessively                    ] the management of the business and affairs
+conditional. The Paramount Board did not                       of a Delaware corporation is entrusted to its
+communicate with QVC regarding the status of                   directors, who are the duly elected and
+the conditions because it believed that the No-                authorized          representatives            of
+Shop Provision prevented such communication                    the [*42] stockholders. 8 Del. C. § 141(a);
+in     the  absence     of    firm   financing.                Aronson v. Lewis, Del. Supr., 473 A.2d 805,
+Several [**21]   Paramount directors also                      811-12 (1984); Pogostin v. Rice, Del. Supr., 480
+testified that they believed the Viacom                        A.2d 619, 624 (1984). Under normal
+transaction would be more advantageous to                      circumstances, neither the courts nor the
+Paramount's future business prospects than a                   stockholders should interfere with the
+QVC transaction. 7 Although a number of                        managerial decisions of the directors. The
+materials were distributed to the Paramount                    business judgment rule embodies the
+Board describing the Viacom and QVC                            deference to which [**23] such decisions are
+transactions, the only quantitative analysis of                entitled. Aronson, 473 A.2d at 812.
+the consideration to be received by the
+stockholders under each proposal was based                     Nevertheless, HN3[ ] there are rare situations
+on then-current market prices of the securities                which mandate that a court take a more direct
+involved, not on the anticipated value of such                 and active role in overseeing the decisions
+
+
+7                                                              report as a "joke."
+   This belief may have been based on a report prepared by
+                                                               8
+Booz-Allen and distributed to the Paramount Board at its          The market prices of Viacom's and QVC's stock were poor
+October 24 meeting. The report, which relied on public         measures of their actual values because such prices constantly
+information regarding QVC, concluded that the synergies of a   fluctuated depending upon which company was perceived to be
+Paramount-Viacom merger were significantly superior to those   the more likely to acquire Paramount.
+of a Paramount-QVC merger. QVC has labelled the Booz-Allen
+                                                                                                                        Page 17 of 33
+                                            Paramount Communications v. Qvc Network
+
+made and actions taken by directors. In these                            many of the most fundamental corporate
+situations, a court subjects the directors'                              changes can be implemented only if they are
+conduct to enhanced scrutiny to ensure that it is                        approved by a majority vote of the stockholders.
+reasonable. 9 The decisions of this Court have                           Such actions include elections of directors,
+clearly established the circumstances where                              amendments to the certificate of incorporation,
+such enhanced scrutiny will be applied. E.g.,                            mergers, consolidations, sales of all or
+Unocal, 493 A.2d 946; Moran v. Household Int'l,                          substantially all of the assets of the corporation,
+Inc., Del. Supr., 500 A.2d 1346 (1985); Revlon,                          and dissolution. 8 Del. C. §§ 211, 242, 251-258,
+506 A.2d 173; Mills Acquisition Co. v.                                   263, 271, 275. Because of the overriding
+Macmillan, Inc., Del. Supr., 559 A.2d 1261                               importance of voting rights, this Court and the
+(1989); Gilbert v. El Paso Co., Del. Supr., 575                          Court [**25] of Chancery have consistently
+A.2d 1131 (1990). The case at bar implicates                             acted to protect stockholders from unwarranted
+two such circumstances: (1) the approval of a                            interference with such rights. 11
+transaction resulting in a sale of control, and (2)
+the adoption of defensive measures in              [**26] In the absence of devices protecting the
+response to a threat to corporate control.        minority stockholders, 12 stockholder votes are
+                                                  likely to become mere formalities where there is
+ [**24]                                           a majority stockholder. For example, minority
+                                                  stockholders can be deprived of a continuing
+     A. The Significance of a Sale or Change
+     10 of Control                                equity interest in their corporation by means of
+                                                  a cash-out merger. Weinberger, [*43] 457
+ When a majority of a corporation's voting A.2d at 703. Absent effective protective
+shares are acquired by a single person or entity, provisions, minority stockholders must rely for
+or by a cohesive group acting together, there is protection solely on the fiduciary duties owed to
+a significant diminution in the voting power of them by the directors and the majority
+those      who     thereby   become     minority stockholder, since the minority stockholders
+stockholders. HN4[ ] Under the statutory have lost the power to influence corporate
+framework of the General Corporation Law, direction through the ballot. The acquisition of
+
+                                                                         for the election of successor directors has been effectively
+9 Where actual self-interest is present and affects a majority of        frustrated"); Centaur Partners, IV v. Nat'l Intergroup, Del. Supr.,
+the directors approving a transaction, a court will apply even           582 A.2d 923 (1990) (holding that supermajority voting
+more exacting scrutiny to determine whether the transaction is           provisions must be clear and unambiguous because they have
+entirely fair to the stockholders. E.g., Weinberger v. UOP, Inc.,        the effect of disenfranchising the majority); Stroud v. Grace, Del.
+Del. Supr., 457 A.2d 701, 710-11 (1983); Nixon v. Blackwell,             Supr., 606 A.2d 75, 84 (1992) (directors' duty of disclosure is
+Del. Supr., 626 A.2d 1366, 1376 (1993).                                  premised on the importance of stockholders being fully
+10                                                                       informed when voting on a specific matter); Blasius Indus., Inc.
+   For purposes of our December 9 Order and this Opinion, we
+                                                                         v. Atlas Corp., Del. Ch., 564 A.2d 651, 659 n. 2 (1988)
+have used the terms "sale of control" and "change of control"
+                                                                         ("Delaware courts have long exercised a most sensitive and
+interchangeably without intending any doctrinal distinction.
+                                                                         protective regard for the free and effective exercise of voting
+11                                                                       rights.").
+   See Schnell v. Chris-Craft Indus., Inc., Del. Supr., 285 A.2d
+437, 439 (1971) (holding that actions taken by management to             12  Examples of such protective provisions are supermajority
+manipulate corporate machinery "for the purpose of obstructing
+                                                                         voting provisions, majority of the minority requirements, etc.
+the legitimate efforts of dissident stockholders in the exercise of
+                                                                         Although we express no opinion on what effect the inclusion of
+their rights to undertake a proxy contest against management"
+                                                                         any such stockholder protective devices would have had in this
+were "contrary to established principles of corporate
+                                                                         case, we note that this Court has upheld, under different
+democracy" and therefore invalid); Giuricich v. Emtrol Corp.,
+                                                                         circumstances, the reasonableness of a standstill agreement
+Del. Supr., 449 A.2d 232, 239 (1982) (holding that "careful
+                                                                         which limited a 49.9 percent stockholder to 40 percent board
+judicial scrutiny will be given a situation in which the right to vote
+                                                                         representation. Ivanhoe, 535 A.2d at 1343.
+                                                                                                                     Page 18 of 33
+                                          Paramount Communications v. Qvc Network
+
+majority status and the consequent privilege of                        Paramount stockholders will have no leverage
+exerting the powers of majority ownership come                         in the future to demand another control
+at a price. That price is usually a control                            premium. As a result, the Paramount
+premium which recognizes not only the value of                         stockholders are entitled to receive, and should
+a control block of shares, but also compensates                        receive, a control premium and/or protective
+the minority stockholders for their resulting loss                     devices of significant value. There being no
+of voting power.                                                       such protective provisions in the Viacom-
+                                                                       Paramount      transaction,     the Paramount
+ [**27] In the case before us, the public                              directors had an obligation to take the maximum
+stockholders (in the aggregate) currently own a                        advantage of the current opportunity to realize
+majority of Paramount's voting stock. Control of                       for the stockholders the best value reasonably
+the corporation is not vested in a single person,                      available.
+entity, or group, but vested in the fluid
+aggregation of unaffiliated stockholders. In the                            B. The Obligations of Directors in a Sale
+event the Paramount-Viacom transaction is                                   or Change of Control Transaction
+consummated, the public stockholders will
+receive cash and a minority equity voting                              HN5[ ] The consequences of a sale of control
+position in the surviving corporation. Following                       impose special obligations on the directors of a
+such consummation, there will be a controlling                         corporation. 13 In particular, they have the
+stockholder who will have the voting power to:                         obligation of acting reasonably to seek the
+(a) elect directors; (b) cause a break-up of the                       transaction offering the best value reasonably
+corporation: (c) merge it with another company;                        available to the stockholders. The courts will
+(d) cash-out the public stockholders: (e) amend                        apply enhanced scrutiny to ensure that the
+the certificate of incorporation; (f) sell all or                      directors have acted reasonably. The
+substantially all of the corporate assets; or (g)                      obligations of the directors and the enhanced
+otherwise alter materially the nature of the                           scrutiny of the courts are well-established by
+corporation and the public stockholders'                               the decisions of this Court. The directors'
+interests. Irrespective of the present Paramount                       fiduciary     duties      in   a     sale     of
+Board's vision of a long-term strategic alliance                       control [**29]     context are those which
+with Viacom, the proposed sale of control would                        generally attach. In short, "the directors must
+provide the new controlling stockholder with the                       act in accordance with their fundamental duties
+power to alter that vision.                                            of care and loyalty." Barkan v. Amsted Indus.,
+                                                                       Inc., Del. Supr., 567 A.2d 1279, 1286 (1989). As
+Because of the intended sale of control, the                           we held in Macmillan:
+Paramount-Viacom transaction has economic
+consequences       of [**28]   considerable                                 HN6[ ] It is basic to our law that the board
+significance to the Paramount stockholders.                                 of directors has the ultimate responsibility
+Once control has shifted, the current                                       for managing the business and affairs of a
+                                                                            corporation. In discharging this function, the
+
+                                                                       at 1152; Bershad v. Curtiss-Wright Corp., Del. Supr., 535 A.2d
+13  We express no opinion on any scenario except the actual            840, 845 (1987); Macmillan, 559 A.2d at 1285 n. 35. The
+facts before the Court, and our precise holding herein.                decision of a board to resist such an acquisition, like all
+Unsolicited tender offers in other contexts may be governed by         decisions of a properly-functioning board, must be informed,
+different precedent. For example, where a potential sale of            Unocal, 493 A.2d at 954-55, and the circumstances of each
+control by a corporation is not the consequence of a board's           particular case will determine the steps that a board must take
+action, this Court has recognized the prerogative of a board of        to inform itself, and what other action, if any, is required as a
+directors to resist a third party's unsolicited acquisition proposal   matter of fiduciary duty.
+or offer. See Pogostin, 480 A.2d at 627; Time-Warner, 571 A.2d
+                                                                                                     Page 19 of 33
+                                 Paramount Communications v. Qvc Network
+
+     directors owe fiduciary duties of care and        This requirement is consistent with the general
+     loyalty to the corporation and its                principle that "directors have a duty to inform
+     shareholders. This unremitting obligation         themselves, prior to making a business
+     extends equally to board conduct in a             decision, of all material information reasonably
+     sale of corporate control.                        available to them." Aronson, 473 A.2d at 812.
+                                                       See also Cede & Co. v. Technicolor, Inc., Del.
+ [*44] 559 A.2d at 1280 (emphasis supplied) Supr., 634 A.2d 345, 367 (1993); Smith v. Van
+(citations omitted).                                   Gorkom, Del. Supr., 488 A.2d 858, 872 (1985).
+                                                       Moreover, the role of outside, independent
+ [**30] HN7[ ] In the sale of control context, directors becomes particularly important
+the directors must focus on one primary because of the magnitude of a sale of control
+objective--to secure the transaction offering the transaction and the possibility, in certain cases,
+best value reasonably available for the that management may not necessarily be
+stockholders--and they must exercise their
+                                                       impartial. See Macmillan, 559 A.2d at 1285
+fiduciary duties to further that end. The (requiring "the intense scrutiny and participation
+decisions of this Court have consistently of the independent directors").
+emphasized this goal. Revlon, 506 A.2d at 182
+("The duty of the board . . . [is] the maximization HN9[ ] Barkan teaches some of the methods
+of the company's value at a sale for the by which a board can fulfill its obligation to seek
+stockholders' benefit."); Macmillan, 559 A.2d at the best value reasonably available to the
+1288 ("In a sale of corporate control the stockholders. [**32] 567 A.2d at 1286-87.
+responsibility of the directors is to get the These methods are designed to determine the
+highest value reasonably attainable for the existence and viability of possible alternatives.
+shareholders."); Barkan, 567 A.2d at 1286 They include                     conducting an        auction,
+("The board must act in a neutral manner to canvassing the market, etc. Delaware law
+encourage the highest possible price for recognizes that there is "no single blueprint"
+shareholders."). See also Wilmington Trust Co. that directors must follow. 567 A.2d at 1286-
+v. Coulter, Del. Supr., 41 Del. Ch. 548, 200 A.2d 1287; Citron 569 A.2d at 68; Macmillan, 559
+441, 448 (1964) (in the context of the duty of a A.2d at 1287.
+trustee, "when all is equal . . . it is plain that the
+Trustee is bound to obtain the best price HN10[ ] In determining which alternative
+obtainable").                                          provides the best value for the stockholders, a
+                                                       board of directors is not limited to considering
+HN8[ ] In pursuing this objective, the directors only the amount of cash involved, and is not
+must be especially diligent. See Citron v. required to ignore totally its view of the future
+Fairchild Camera and Instrument Corp., Del. value of a strategic alliance. See Macmillan,
+Supr., 569 A.2d 53, 66 (1989) (discussing "a 559 A.2d at 1282 n. 29. Instead, the directors
+board's [**31] active and direct role in the sale should analyze the entire situation and evaluate
+process"). In particular, this Court has stressed in a disciplined manner the consideration being
+the importance of the board being adequately offered. Where stock or other non-cash
+informed in negotiating a sale of control: "The consideration is involved, the board should try
+need for adequate information is central to the to quantify its value, if feasible, to achieve an
+enlightened evaluation of a transaction that a objective comparison of the alternatives. 14 In
+board must make." Barkan, 567 A.2d at 1287.
+
+                                                      consideration, a board should focus on its value as of the date
+14                                                    it will be received by the stockholders. Normally, such value will
+     HN11[   ] When assessing the value of non-cash
+                                                                                                                    Page 20 of 33
+                                         Paramount Communications v. Qvc Network
+
+addition, the board may assess a variety of                          supra note 11). In Macmillan, this Court held:
+practical considerations relating to each
+alternative including:                                                    When Revlon duties devolve upon
+                                                                          directors, this Court will continue to exact an
+      [an offer's] fairness and feasibility; the                          enhanced judicial scrutiny at the threshold,
+      proposed or actual financing for the offer,                         as in Unocal, before the normal
+      and     the      consequences      of     that                      presumptions of the business judgment rule
+      financing; [**33] questions of illegality; . . .                    will apply. 15
+      the risk of non-consummation; . . . the
+      bidder's identity, prior background and other 559 A.2d at 1288. HN13[ ] The Macmillan
+      business venture experiences; and the decision articulates a specific two-part test for
+      bidder's business plans for the corporation analyzing board action where             competing
+                                                       bidders are not treated equally: 16
+      and their effects on stockholder interests.
+
+ Macmillan, 559 A.2d at 1282 n. 29. These                                 In the face of disparate treatment, the trial
+considerations are important because the                                  court must first examine whether the
+selection of one alternative may permanently                              directors    properly     perceived     that
+foreclose other opportunities. While the                                  shareholder interests were enhanced. In
+assessment of these factors may be                                        any event the board's action must be
+complex,      [*45]   the board's goal is                                 reasonable         in       relation       to
+straightforward: Having informed themselves of                            the [**35]   advantage sought to be
+all material information reasonably available,                            achieved, or conversely, to the threat which
+the directors must decide which alternative is                            a particular bid allegedly poses to
+most likely to offer the best value reasonably                            stockholder interests.
+available to the stockholders.
+                                                                     Id. See also Roberts v. General Instrument
+ [**34]                                                              Corp., 1990 Del. Ch. LEXIS 138, Del. Ch., C.A.
+                                                                     No. 11639, Allen, C. (Aug. 13, 1990), reprinted
+      C. Enhanced Judicial Scrutiny of a Sale                        at 16 Del. J. Corp. L. 1540, 1554 ("This
+      or Change of Control Transaction                               enhanced test requires a judicial judgment of
+                                                                     reasonableness in the circumstances.").
+HN12[ ] Board action in the circumstances
+presented here is subject to enhanced scrutiny.                       HN14[ ] The key features of an enhanced
+Such scrutiny is mandated by: (a) the                                scrutiny test are: (a) a judicial determination
+threatened    diminution     of   the    current                     regarding the adequacy of the decisionmaking
+stockholders' voting power; (b) the fact that an                     process employed by the directors, including
+asset belonging to public stockholders (a                            the information on which the directors based
+control premium) is being sold and may never                         their        decision;     and       (b)       a
+be available again: and (c) the traditional                          judicial [**36]      examination     of      the
+concern of Delaware courts for actions which                         reasonableness of the directors' action in light
+impair or impede stockholder voting rights (see                      of the circumstances then existing. The
+
+be determined with the assistance of experts using generally         process and result in this sale of control situation, the business
+accepted methods of valuation. See In re RJR Nabisco, Inc.           judgment rule did not become operative.
+Shareholders Litig., 1989 Del. Ch. LEXIS 9, Del. Ch., C.A. No.
+                                                                     16
+10389, Allen, C. (Jan. 31, 1989), reprinted at 14 Del. J. Corp. L.       Before this test is invoked, "the plaintiff must show, and the
+1132, 1161.                                                          trial court must find, that the directors of the target company
+15                                                                   treated one or more of the respective bidders on unequal
+     Because the Paramount Board acted unreasonably as to
+                                                                     terms." Macmillan, 559 A.2d at 1288.
+                                                                                                                    Page 21 of 33
+                                        Paramount Communications v. Qvc Network
+
+directors have the burden of proving that they                      be reversed. This argument is based on their
+were adequately informed and acted                                  erroneous interpretation of our decisions in
+reasonably.                                                         Revlon and Time-Warner.
+
+HN15[ ] Although an enhanced scrutiny test                          In Revlon, we reviewed the actions of the board
+involves a review of the reasonableness of the                      of directors of Revlon, Inc. ("Revlon"), which
+substantive merits of a board's actions, 17 a                       had rebuffed the overtures of Pantry Pride, Inc.
+court should not ignore the complexity of the                       and had instead entered into an agreement with
+directors' task in a sale of control. There are                     Forstmann Little & Co. ("Forstmann") providing
+many business and financial considerations                          for the acquisition of 100 percent of Revlon's
+implicated in investigating and selecting the                       outstanding stock by Forstmann and the
+best value reasonably available. The board of                       subsequent break-up of Revlon. Based on the
+directors is the corporate decisionmaking body                      facts and circumstances present in Revlon, we
+best equipped to make these judgments.                              held that "the directors' role changed from
+Accordingly, a court applying enhanced judicial                     defenders of the corporate bastion to
+scrutiny should be deciding whether the                             auctioneers charged with getting the best price
+directors made a reasonable decision, not a                         for the stockholders at a sale of the company."
+perfect decision. If a board selected one of                        506 A.2d at 182. We further held that HN17[ ]
+several reasonable alternatives, a court should                     "when a board ends an intense bidding contest
+not second-guess that choice even though it                         on an insubstantial basis, . . . [that] action
+might have decided otherwise or subsequent                          cannot withstand the enhanced scrutiny which
+events may have cast doubt on the board's                           Unocal requires of director conduct." 506 A.2d
+determination. Thus, courts will not substitute                     at 184.
+their business judgment for that of the directors,
+                                                 It is true that one of the circumstances bearing
+but will determine if the directors' decision was,
+on      balance,     within     a     range      on these holdings was the fact that "the break-
+                                                of
+reasonableness. [**37] [*46] See Unocal,         up of the company . . . had [**39] become a
+493 A.2d at 955-56; Macmillan, 559 A.2d at       reality which even the directors embraced." 506
+1288; Nixon, 626 A.2d at 1378.                   A.2d at 182. HN18[ ] It does not follow,
+                                                 however, that a "break-up" must be present and
+                                                 "inevitable" before directors are subject to
+                                                 enhanced judicial scrutiny and are required to
+    D.     Revlon           and    Time-Warner
+                                                 pursue a transaction that is calculated to
+    Distinguished
+                                                 produce the best value reasonably available to
+The Paramount defendants and Viacom assert the stockholders. In fact, we stated in Revlon
+that the fiduciary obligations and the enhanced that "when bidders make relatively similar
+judicial scrutiny discussed above are not offers, or dissolution of the company becomes
+implicated in this [**38] case in the absence of inevitable, the directors cannot fulfill their
+a "break-up" of the corporation, and that the enhanced Unocal duties by playing favorites
+order granting the preliminary injunction should with the contending factions." 506 A.2d at 184
+
+
+                                                                    substance of the directors' decision and will not invalidate the
+17                                                                  decision, will not examine its reasonableness, and "will not
+   It is to be remembered that, HN16[ ] in cases where the
+traditional business judgment rule is applicable and the board      substitute our views for those of the board if the latter's decision
+acted with due care, in good faith, and in the honest belief that   can be 'attributed to any rational business purpose.'" Unocal,
+they are acting in the best interests of the stockholders (which    493 A.2d at 949 (quoting Sinclair Oil Corp. v. Levien, Del. Supr.,
+is not this case), the Court gives great deference to the           280 A.2d 717, 720 (1971)). See Aronson, 473 A.2d at 812.
+                                                                                        Page 22 of 33
+                               Paramount Communications v. Qvc Network
+
+(emphasis added). Revlon thus does not hold          unaffiliated stockholders [**41]   both before
+that an inevitable dissolution or "break-up" is      and after the merger:
+necessary.
+                                                        HN19[ ] If the appropriate inquiry is
+The decisions of this Court following Revlon            whether a change in control is
+reinforced the applicability of enhanced scrutiny       contemplated, the answer must be sought
+and the directors' obligation to seek the best          in the specific circumstances surrounding
+value reasonably available for the stockholders         the transaction. Surely under some
+where there is a pending sale of control,               circumstances a stock for stock merger
+regardless of whether or not there is to be a           could reflect a transfer of corporate control.
+break-up of the corporation. In Macmillan, this         That would, for example, plainly be the case
+Court held:                                             here if Warner were a private company. But
+                                                        where, as [*47] here, the shares of both
+    We stated in Revlon, and again here, that in        constituent corporations are widely held,
+    a sale of corporate control the                     corporate control can be expected to remain
+    responsibility of the directors is to get the       unaffected by a stock for stock merger. This
+    highest [**40] value reasonably attainable          in my judgment was the situation with
+    for the shareholders.                               respect to the original merger agreement.
+559 A.2d at 1288 (emphasis added). In Barkan,           When the specifics of that situation are
+we observed further:                                    reviewed, it is seen that, aside from legal
+                                                        technicalities and aside from arrangements
+    We believe that the general principles              thought to enhance the prospect for the
+    announced in Revlon, in Unocal Corp. v.             ultimate succession of [Nicholas J.
+    Mesa Petroleum Co., Del. Supr., 493 A.2d            Nicholas, Jr., president of Time], neither
+    946 (1985), and in Moran v. Household               corporation could be said to be acquiring
+    International, Inc., Del. Supr., 500 A.2d           the other. Control of both remained in a
+    1346 (1985) govern this case and every              large, fluid, changeable and changing
+    case in which a fundamental change of               market.
+    corporate      control    occurs   or   is
+    contemplated.                                       The existence of a control block of stock in
+                                                        the hands of a single shareholder or a group
+567 A.2d at 1286 (emphasis added).                      with loyalty to each other does have real
+                                                        consequences          to     the     financial
+Although Macmillan and Barkan are clear in              value [**42] of "minority" stock. The law
+holding that a change of control imposes on             offers some protection to such shares
+directors the obligation to obtain the best value       through the imposition of a fiduciary duty
+reasonably available to the stockholders, the           upon controlling shareholders. But here,
+Paramount defendants have interpreted our               effectuation of the merger would not
+decision in Time-Warner as requiring a                  have subjected Time shareholders to the
+corporate break-up in order for that obligation to      risks and consequences of holders of
+apply. The facts in Time-Warner, however,               minority shares. This is a reflection of
+were quite different from the facts of this case,       the fact that no control passed to anyone
+and refute Paramount's position here. In Time-          in the transaction contemplated. The
+Warner, the Chancellor held that there was no           shareholders of Time would have "suffered"
+change of control in the original stock-for-stock       dilution, of course, but they would suffer the
+merger between Time and Warner because                  same type of dilution upon the public
+Time would be owned by a fluid aggregation of
+                                                                                      Page 23 of 33
+                                Paramount Communications v. Qvc Network
+
+   distribution of new stock.                       holding of Time-Warner. Contrary to their
+                                                    argument, our decision in Time-Warner
+Paramount Communications Inc. v. Time Inc.,         expressly states that the two general scenarios
+Del. Ch., No. 10866, Allen, C. (July 17, 1989),     discussed           in        the         above-
+reprinted at 15 Del. J. Corp. L. 700, 739           quoted [**44] paragraph are not the only
+(emphasis added). Moreover, the transaction         instances where "Revlon duties" may be
+actually consummated in Time-Warner was not         implicated. The Paramount defendants'
+a merger, as originally planned, but a sale of      argument totally ignores the phrase "without
+Warner's stock to Time.                             excluding other possibilities." Moreover, the
+In our affirmance of the Court of Chancery's        instant case is clearly within the first general
+well-reasoned decision, this Court held that        scenario set forth in Time-Warner. The
+"The Chancellor's findings of fact are supported    Paramount Board, albeit unintentionally, had
+by the record and his conclusion is correct as      "initiated an active bidding process seeking to
+a matter of law." 571 A.2d at 1150 (emphasis        sell itself" by agreeing to sell control of the
+added).       Nevertheless,     the     Paramount   corporation to Viacom in circumstances where
+defendants here have argued that a break-up is      another potential acquiror (QVC) was equally
+a requirement and have focused [**43] on the        interested in being a bidder.
+following language in our Time-Warner The Paramount defendants' position that both
+decision:                                           a change of control and a break-up are
+     However, we premise our rejection of required must be rejected. Such a holding
+     plaintiffs' Revlon claim on different grounds, would unduly restrict the application of Revlon,
+     namely, the absence of any substantial is inconsistent with this Court's decisions in
+     evidence to conclude that Time's board, in Barkan and Macmillan, and has no basis in
+     negotiating with Warner, made the policy. HN20[ ] There are few events that have
+     dissolution or break-up of the corporate a more significant impact on the stockholders
+     entity inevitable, as was the case in Revlon. than a sale of control or a corporate break-up.
+                                                    Each            event        represents         a
+     Under Delaware law there are, generally fundamental [*48] (and perhaps irrevocable)
+     speaking and without excluding other change in the nature of the corporate enterprise
+     possibilities, two circumstances which from a practical standpoint. It is the significance
+     may implicate Revlon duties. The first, and of each of these events that justifies: [**45] (a)
+     clearer one, is when a corporation initiates focusing on the directors' obligation to seek the
+     an active bidding process seeking to sell best value reasonably available to the
+     itself or to effect a business reorganization stockholders; and (b) requiring a close scrutiny
+     involving a clear breakup of the company. of board action which could be contrary to the
+     However, Revlon duties may also be stockholders' interests.
+     triggered where, in response to a bidder's
+     offer, a target abandons its long-term Accordingly, when a corporation undertakes a
+     strategy and seeks an alternative transaction which will cause: (a) a change in
+     transaction involving the breakup of the corporate control; or (b) a break-up of the
+     company.                                       corporate entity, the directors' obligation is to
+                                                    seek the best value reasonably available to the
+ Id. at 1150 (emphasis added) (citation and stockholders. This obligation arises because
+footnote omitted).                                  the effect of the Viacom-Paramount transaction,
+                                                    if consummated, is to shift control of Paramount
+The Paramount defendants have misread the
+                                                                                                              Page 24 of 33
+                                       Paramount Communications v. Qvc Network
+
+from the public stockholders to a controlling                    circumstances, including: the change of control
+stockholder, Viacom. Neither Time-Warner nor                     premium, the Stock Option Agreement, the
+any other decision of this Court holds that a                    Termination Fee, the coercive nature of both
+"break-up" of the company is essential to give                   the Viacom and QVC tender offers, 18 the No-
+rise to this obligation where there is a sale of                 Shop Provision, and the proposed disparate
+control.                                                         use of the Rights Agreement as to the Viacom
+                                                                 and QVC tender offers, respectively.
+
+III. BREACH OF FIDUCIARY DUTIES BY                  [**47]     These      obligations     necessarily
+PARAMOUNT BOARD                                    implicated various issues, including the
+                                                   questions of whether or not those provisions
+We now turn to duties of the Paramount Board and other aspects of the Paramount-Viacom
+under the facts of this case and our conclusions transaction (separately and in the aggregate):
+as to the breaches of those duties which (a) adversely affected the value provided to the
+warrant injunctive relief.                         Paramount stockholders; (b) inhibited or
+                                                   encouraged alternative bids; (c) were
+                                                   enforceable contractual obligations in light of
+A. The Specific Obligations of the                 the directors' fiduciary duties; and (d) in the end
+Paramount Board                                    would advance or retard the Paramount
+Under the facts of this case, the Paramount directors' obligation to secure for the
+directors had the obligation: [**46] (a) to be Paramount stockholders the best value
+diligent and vigilant in examining critically the reasonably available under the circumstances.
+Paramount-Viacom transaction and the QVC
+                                                   The Paramount defendants contend that they
+tender offers; (b) to act in good faith; (c) to
+                                                   were precluded by certain contractual
+obtain, and act with due care on, all material
+                                                   provisions including the No-Shop Provision,
+information reasonably available, including
+                                                   from negotiating with QVC or seeking
+information necessary to compare the two
+                                                   alternatives. HN21[ ] Such provisions, whether
+offers to determine which of these transactions,
+                                                   or not they are presumptively valid in the
+or an alternative course of action, would provide
+                                                   abstract, may not validly define or limit the
+the best value reasonably available to the
+                                                   directors' fiduciary duties under Delaware law
+stockholders; and (d) to negotiate actively and
+                                                   or prevent the Paramount directors from
+in good faith with both Viacom and QVC to that
+                                                   carrying out their fiduciary duties under
+end.
+                                                   Delaware law. To the extent such provisions are
+Having decided to sell control of the inconsistent with those duties, they are invalid
+corporation, the Paramount directors were and unenforceable. See Revlon, 506 A.2d at
+required to evaluate critically whether or not all 184-85.
+material aspects of the Paramount-Viacom
+                                                   Since the Paramount directors [**48] had
+transaction (separately and in the aggregate)
+                                                   already decided to sell control, they had an
+were reasonable and in the best interests of the
+                                                   obligation [*49] to continue their search for the
+Paramount stockholders in light of current
+                                                   best value reasonably available to the
+
+                                                                 two-tiered, front-end loaded, and coercive. Such coercive offers
+18 Both the Viacom and the QVC tender offers were for 51         are inherently problematic and should be expected to receive
+percent cash and a "back-end" of various securities, the value   particularly careful analysis by a target board. See Unocal, 493
+of each of which depended on the fluctuating value of Viacom     A.2d at 956.
+and QVC stock at any given time. Thus, both tender offers were
+                                                                                                                     Page 25 of 33
+                                          Paramount Communications v. Qvc Network
+
+stockholders. This continuing obligation                              measures (the Stock Option Agreement, the
+included the responsibility, at the October 24                        Termination Fee, and the No-Shop Provision)
+board meeting and thereafter, to evaluate                             insisted upon by Viacom as part of that
+critically both the QVC tender offers and the                         economic transaction. Those defensive
+Paramount-Viacom transaction to determine if:                         measures, coupled with the sale of control and
+(a) the QVC tender offer was, or would continue                       subsequent disparate treatment of competing
+to be, conditional; (b) the QVC tender offer                          bidders, implicated the judicial scrutiny of
+could be improved; (c) the Viacom tender offer                        Unocal, Revlon, Macmillan, and their progeny.
+or other aspects of the Paramount-Viacom                              We conclude that the Paramount directors'
+transaction could be improved; (d) each of the                        process was not reasonable, and the result
+respective offers would be reasonably likely to                       achieved for the stockholders was not
+come       to   closure,    and   under     what                      reasonable under the circumstances.
+circumstances; (e) other material information
+was reasonably available for consideration by   When entering into the Original Merger
+the Paramount directors; (f) there were viable  Agreement, and thereafter, the Paramount
+and realistic alternative courses of action; andBoard clearly gave insufficient attention to the
+(g) the timing constraints could be managed so  potential consequences of the defensive
+the directors could consider these matters      measures demanded by Viacom. The Stock
+carefully and deliberately.                     Option Agreement had a number of unusual
+                                                and potentially "draconian" 19 provisions,
+                                                including the Note Feature and the Put Feature.
+B. The Breaches of Fiduciary Duty by the        Furthermore, the Termination Fee, whether or
+Paramount Board                                 not unreasonable by itself, clearly made
+                                                Paramount less [**50] attractive to other
+The Paramount directors made the decision on bidders, when coupled with the Stock Option
+September 12, 1993, that, in their judgment, a Agreement. Finally, the No-Shop Provision
+strategic merger with Viacom on the economic inhibited the Paramount Board's ability to
+terms of the Original [**49] Merger Agreement negotiate with other potential bidders,
+was in the best interests of Paramount and its particularly QVC which had already expressed
+stockholders. Those terms provided a modest an interest in Paramount. 20
+change of control premium to the stockholders.
+The directors also decided at that time that it [**51] Throughout the applicable time period,
+was appropriate to agree to certain defensive and especially from the first QVC merger
+
+                                                                      to prevent Paramount from actively "shopping" the company, it
+19  The Vice Chancellor so characterized the Stock Option             could not prevent the Paramount directors from carrying out
+Agreement. Court of Chancery Opinion, 635 A.2d at 1272. We            their fiduciary duties in considering unsolicited bids or in
+express no opinion whether a stock option agreement of                negotiating for the best value reasonably available to the
+essentially this magnitude, but with a reasonable "cap" and           stockholders. Macmillan, 559 A.2d at 1287. As we said in
+without the Note and Put Features, would be valid or invalid          Barkan: HN22[ ] "Where a board has no reasonable basis
+under other circumstances. See Hecco Ventures v. Sea-Land             upon which to judge the adequacy of a contemplated
+Corp., 1986 Del. Ch. LEXIS 421, Del. Ch., C.A. No. 8486,              transaction, a no-shop restriction gives rise to the inference that
+Jacobs, V.C. (May 19, 1986) (21.7 percent stock option); In re        the board seeks to forestall competing bids." 567 A.2d at 1288.
+Vitalink Communications Corp. Shareholders Litig., Del. Ch.,          See also Revlon, 506 A.2d at 184 (holding that "the no-shop
+C.A. No. 12085, Chandler, V.C. (May 16, 1990) (19.9 percent           provision, like the lock-up option, while not per se illegal, is
+stock option).                                                        impermissible under the Unocal standards when a board's
+                                                                      primary duty becomes that of an auctioneer responsible for
+20 We express no opinion whether certain aspects of the No-           selling the company to the highest bidder").
+Shop Provision here could be valid in another context. Whether
+or not it could validly have operated here at an early stage solely
+                                                                                                                Page 26 of 33
+                                       Paramount Communications v. Qvc Network
+
+proposal on September 20 through the                             values. This significant disparity of value cannot
+Paramount Board meeting on November 15,                          be justified on the basis of the directors' vision
+QVC's interest in Paramount provided the                         of future strategy, primarily because the change
+opportunity for the Paramount Board to seek                      of control would supplant the authority of the
+significantly higher value for the Paramount                     current Paramount Board to continue to hold
+stockholders than that being offered by Viacom.                  and implement their strategic vision in any
+QVC persistently demonstrated its intention to                   meaningful way. Moreover, their uninformed
+meet and exceed the Viacom offers,                               process had deprived their strategic vision of
+and [*50] frequently expressed its willingness                   much of its credibility. See Van Gorkom, 488
+to negotiate possible further increases.                         A.2d at 872; Cede v. Technicolor, 634 A.2d at
+                                                                 367; Hanson Trust PLC v. ML SCM Acquisition
+The Paramount directors had the opportunity in                   Inc., 2d Cir., 781 F.2d 264, 274 (1986).
+the October 23-24 time frame, when the
+Original Merger Agreement was renegotiated,                      When the Paramount directors met on
+to take appropriate action to modify the                         November 15 to consider QVC's increased
+improper defensive measures as well as to                        tender offer, they remained prisoners of their
+improve the economic terms of the Paramount-                     own misconceptions and missed opportunities
+Viacom transaction. Under the circumstances                      to eliminate the [**53] restrictions they had
+existing at that time, it should have been clear                 imposed on themselves. Yet, it was not "too
+to the Paramount Board that the Stock Option                     late" to reconsider negotiating with QVC. The
+Agreement, coupled with the Termination Fee                      circumstances existing on November 15 made
+and the No-Shop Clause, were impeding the                        it clear that the defensive measures, taken as a
+realization of the best value reasonably                         whole, were problematic: (a) the No-Shop
+available to the Paramount stockholders.                         Provision could not define or limit their fiduciary
+Nevertheless, the Paramount Board made no                        duties; (b) the Stock Option Agreement had
+effort to eliminate or modify these                              become "draconian"; and (c) the Termination
+counterproductive devices, and instead                           Fee, in context with all the circumstances, was
+continued [**52] to cling to its vision of a                     similarly deterring the realization of possibly
+strategic alliance with Viacom. Moreover, based                  higher bids. Nevertheless, the Paramount
+on advice from the Paramount management,                         directors remained paralyzed by their
+the Paramount directors considered the QVC                       uninformed belief that the QVC offer was
+offer to be "conditional" and asserted that they                 "illusory." This final opportunity to negotiate on
+were precluded by the No-Shop Provision from                     the stockholders' behalf and to fulfill their
+seeking more information from, or negotiating                    obligation to seek the best value reasonably
+with, QVC.                                                       available was thereby squandered. 21
+
+By November 12, 1993, the value of the revised
+QVC offer on its face exceeded that of the                       [**54] IV. VIACOM'S CLAIM OF VESTED
+Viacom offer by over $ 1 billion at then current                 CONTRACT RIGHTS
+
+21 The Paramount defendants argue that the Court of Chancery     further meeting had been scheduled or even contemplated prior
+                                                                 to the closing of the Viacom tender offer. This failure to schedule
+erred by assuming that the Rights Agreement was "pulled" at
+                                                                 and hold a meeting shortly before the closing date in order to
+the November 15 meeting of the Paramount Board. The
+                                                                 make a final decision, based on all of the information and
+problem with this argument is that, under the Amended Merger
+                                                                 circumstances then existing, whether to exempt Viacom from
+Agreement and the resolutions of the Paramount Board related
+                                                                 the Rights Agreement was inconsistent with the Paramount
+thereto, Viacom would be exempted from the Rights Agreement
+                                                                 Board's responsibilities and does not provide a basis to
+in the absence of further action of the Paramount Board and no
+                                                                 challenge the Court of Chancery's decision.
+                                                                                                    Page 27 of 33
+                                   Paramount Communications v. Qvc Network
+
+Viacom argues that it had certain "vested"                 that Agreement.
+contract rights with respect to the No-Shop
+Provision and the Stock Option Agreement. 22               Viacom, a sophisticated party with experienced
+In effect, Viacom's argument is that the                   legal and financial advisors, knew of (and in fact
+Paramount directors could enter into an                    demanded) the unreasonable [**56] features
+agreement in violation of their fiduciary duties           of the Stock Option Agreement. It cannot be
+and then render Paramount, and ultimately its              now heard to argue that it obtained vested
+stockholders, liable for failing to carry out an           contract rights by negotiating and obtaining
+agreement in violation of those duties. Viacom's           contractual provisions from a board acting in
+protestations about vested rights are without              violation of its fiduciary duties. As the Nebraska
+merit. This Court has found that those defensive           Supreme Court said in rejecting a similar
+measures were improperly designed to deter                 argument in ConAgra, Inc. v. Cargill, Inc., Neb.
+potential bidders, and that [*51] such                     Supr., 222 Neb. 136, 382 N.W.2d 576, 587-88
+measures do not meet the reasonableness test               (1986), "To so hold, it would seem, would be to
+to which they must be subjected. They are                  get the shareholders coming and going."
+consequently invalid and unenforceable under               Likewise, we reject Viacom's arguments and
+the facts of this case.                                    hold that its fate must rise or fall, and in this
+                                                           instance fall, with the determination that the
+ [**55] The No-Shop Provision could not validly            actions of the Paramount Board were invalid.
+define or limit the fiduciary duties of the
+Paramount directors. HN23[ ] To the extent
+that a contract, or a provision thereof, purports          V. CONCLUSION
+to require a board to act or not act in such a
+                                                The realization of the best value reasonably
+fashion as to limit the exercise of fiduciary
+                                                available to the stockholders became the
+duties, it is invalid and unenforceable. Cf.
+                                                Paramount directors' primary obligation under
+Wilmington Trust v. Coulter, 200 A.2d at 452-
+                                                these facts in light of the change of control. That
+54. Despite the arguments of Paramount and
+                                                obligation was not satisfied, and the Paramount
+Viacom to the contrary, the Paramount directors
+                                                Board's process was deficient. The directors'
+could not contract away their fiduciary
+                                                initial hope and expectation for a strategic
+obligations. Since the No-Shop Provision was
+                                                alliance with Viacom was allowed to dominate
+invalid, Viacom never had any vested contract
+                                                their decisionmaking process to the point where
+rights in the provision.
+                                                the arsenal of defensive measures established
+As discussed previously, the Stock Option at the outset was perpetuated (not modified or
+Agreement contained several "draconian" eliminated) when [**57] the situation was
+aspects, including the Note Feature and the Put dramatically altered. QVC's unsolicited bid
+Feature. While we have held that lock-up presented the opportunity for significantly
+options are not per se illegal, see Revlon, 506 greater value for the stockholders and
+A.2d at 183, no options with similar features enhanced negotiating leverage for the
+have ever been upheld by this Court. Under the directors.     Rather      than   seizing     those
+circumstances of this case, the Stock Option opportunities, the Paramount directors chose to
+Agreement clearly is invalid. Accordingly, wall themselves off from material information
+Viacom never had any vested contract rights in which was reasonably available and to hide
+
+
+22                                                         provision or if appellees had cross-appealed from the Vice
+   Presumably this argument would have included the
+                                                           Chancellor's refusal to invalidate that provision.
+Termination Fee had the Vice Chancellor invalidated that
+                                                                                                                   Page 28 of 33
+                                        Paramount Communications v. Qvc Network
+
+behind the defensive measures as a                 volumes, totalling some 7251 pages. It
+rationalization for refusing to negotiate with     includes     [*52]     substantial    deposition
+QVC or seeking other alternatives. Their view of   testimony which forms part of the factual record
+the strategic alliance likewise became an empty    before the Court of Chancery and before this
+rationalization as the opportunities for higher    Court. The members of this Court have read
+value for the stockholders continued to develop.   and considered the appendix, including the
+                                                   deposition testimony, in reaching its decision,
+It is the nature of the judicial process that we preparing the Order of December 9, 1993, and
+decide only the case before us--a case which, this opinion. Likewise, the Vice Chancellor's
+on its facts, is clearly controlled by established opinion revealed that he was thoroughly familiar
+Delaware law. Here, the proposed change of with the entire record, including the deposition
+control and the implications thereof were crystal testimony. As noted, 637 A.2d 34, 37, note 2,
+clear. In other cases they may be less clear. the Court has commended the parties for their
+The holding of this case on its facts, coupled professionalism in conducting expedited
+with the holdings of the principal cases discovery, assembling and organizing the
+discussed herein where the issue of sale of record, and preparing and presenting very
+control is implicated, should provide a workable helpful briefs, a joint appendix, and oral
+precedent against which to measure future argument.
+cases.
+                                                   The Court is constrained, however, to add this
+For the reasons set forth herein, the November Addendum. Although this Addendum has no
+24, [**58] 1993, Order of the Court of bearing on the outcome of the case, it relates to
+Chancery has been AFFIRMED, and this matter a serious [**59] issue of professionalism
+has been REMANDED for proceedings involving deposition practice in proceedings in
+consistent herewith, as set forth in the Delaware trial courts. 23
+December 9, 1993, Order of this Court.
+                                                    [**60] The issue of discovery abuse, including
+                                                   lack of civility and professional misconduct
+ADDENDUM                                           during depositions, is a matter of considerable
+                                                   concern to Delaware courts and courts around
+The record in this case is extensive. The the nation. 24 One particular instance of
+appendix filed in this Court comprises 15
+
+                                                                    extends to all lawyers, litigants, witnesses, and others.
+23  We raise this matter sua sponte as part of our exclusive
+                                                                    24
+supervisory responsibility to regulate and enforce appropriate          Justice Sandra Day O'Connor recently highlighted the
+conduct of lawyers appearing in Delaware proceedings. See in        national concern about the deterioration in civility in a speech
+re Infotechnology, Inc. Shareholder Litig., Del. Supr., 582 A.2d    delivered on December 14, 1993, to an American Bar
+215 (1990); In re Nenno, Del. Supr., 472 A.2d 815, 819 (1983);      Association group on "Civil Justice Improvements."
+In re Green, Del. Supr., 464 A.2d 881, 885 (1983); Delaware              I believe that the justice system cannot function effectively
+Optometric Corp. v. Sherwood, Del. Supr., 36 Del. Ch. 223, 128           when the professionals charged with administering it
+A.2d 812 (1957); Darling Apartment Co. v. Springer, Del. Supr.,          cannot even be polite to one another. Stress and
+25 Del. Ch. 420, 22 A.2d 397 (1941). Normally our supervision            frustration drive down productivity and make the process
+relates to the conduct of members of the Delaware Bar and                more time-consuming and expensive. Many of the best
+those admitted pro hac vice. Our responsibility for supervision          people get driven away from the field. The profession and
+is not confined to lawyers who are members of the Delaware               the system itself lose esteem in the public's eyes.
+Bar and those admitted pro hac vice, however. See In re
+Metviner, Del. Supr., Misc. No. 256, Christie, C.J. (July 7, 1989        ....
+and Aug. 22, 1989) (ORDERS). Our concern, and our duty to                . . . In my view, incivility disserves the client because it
+insist on appropriate conduct in any Delaware proceeding,                wastes time and energy--time that is billed to the client at
+including out-of-state depositions taken in Delaware litigation,
+                                                                                                                      Page 29 of 33
+                                          Paramount Communications v. Qvc Network
+
+misconduct during a deposition in this case                            Paramount defendants. It does not appear that
+demonstrates such an astonishing lack of                               any member of the Delaware bar was present
+professionalism and civility that it is worthy of                      at the deposition representing any of the
+special note here as a lesson for the future--a                        defendants or the stockholder plaintiffs.
+lesson of conduct not to be tolerated or
+repeated.                                        [**62] Mr. Jamail did not otherwise appear in
+                                                this Delaware proceeding representing any
+ [**61] On November 10, 1993, an expedited party, and he was not admitted pro hac vice.
+deposition of Paramount, through one of its 26 [**63] [*53] Under the rules of the Court of
+directors, J. Hugh Liedtke, 25 was taken in the Chancery and this Court, 27 [**64] lawyers who
+state of Texas. The deposition was taken by are admitted pro hac vice to represent a party
+Delaware counsel for QVC. Mr. Liedtke was in Delaware proceedings are subject to
+individually represented at this deposition by Delaware Disciplinary Rules, 28 and are
+Joseph D. Jamail, Esquire, of the Texas Bar. required to review the Delaware State Bar
+Peter C. Thomas, Esquire, of the New York Bar Association Statement of Principles of Lawyer
+appeared and defended on behalf of the Conduct (the "Statement of Principles"). 29
+
+     hundreds of dollars an hour, and energy that is better spent           attend all proceedings before the Court, Clerk of the Court,
+     working on the case than working over the opponent.                    or other officers of the Court, unless excused by the Court.
+                                                                            Attendance of Delaware Counsel at depositions shall not
+The Honorable Sandra Day O'Connor, "Civil Justice System
+                                                                            be required unless ordered by the Court.
+Improvements," ABA at 5 (Dec. 14, 1993) (footnotes omitted).
+25  The docket entries in the Court of Chancery show a                 See also Hoechst Celanese Corp. v. National Union Fire Ins.
+November 2, 1993, "Notice of Deposition of Paramount Board"            Co., Del. Super., 623 A.2d 1099, 1114 (1991). (Super. Ct. Civ.
+(Dkt 65). Presumably, this included Mr. Liedtke, a director of         R. 90.1, which corresponds to Ch. Ct. R. 170, "merely excuses
+Paramount. Under Ch. Ct. R. 32(a)(2), a deposition is                  attendance of local counsel at depositions, but does not excuse
+admissible against a party if the deposition is of an officer,         non-Delaware counsel from compliance with the pro hac vice
+director, or managing agent. From the docket entries, it appears       requirement. . . . A deposition conducted pursuant to Court rules
+that depositions of third party witnesses (persons who were not        is a proceeding."). We believe that these shortcomings in the
+directors or officers) were taken pursuant to the issuance of          enforcement of proper lawyer conduct can and should be
+commissions.                                                           remedied consistent with the nature of expedited proceedings.
+                                                                       28
+26                                                                        It appears that at least Rule 3.5(c) of the Delaware Lawyer's
+   It does not appear from the docket entries that Mr. Thomas
+                                                                       Rules of Professional Conduct is implicated here. It provides:
+was admitted pro hac vice in the Court of Chancery. In fact, no
+                                                                       "A lawyer shall not . . . (c) engage in conduct intended to disrupt
+member of his firm appears from the docket entries to have
+                                                                       a tribunal or engage in undignified or discourteous conduct
+been so admitted until Barry R. Ostrager, Esquire, who
+                                                                       which is degrading to a tribunal."
+presented the oral argument on behalf of the Paramount
+                                                                       29
+defendants, was admitted on the day of the argument before                 The following are a few pertinent excerpts from the
+the Vice Chancellor, November 16, 1993.                                Statement of Principles:
+
+27 Ch. Ct. R. 170; Supr. Ct. R. 71. There was no Delaware                   The Delaware State Bar Association, for the Guidance of
+lawyer and no lawyer admitted pro hac vice present at the                   Delaware lawyers, and those lawyers from other
+deposition representing any party, except that Mr. Johnston, a              jurisdictions who may be associated with them,
+Delaware lawyer, took the deposition on behalf of QVC. The                  adopted the following Statement of Principles of Lawyer
+Court is aware that the general practice has not been to view as            Conduct on [November 15, 1991]. . . . The purpose of
+a requirement that a Delaware lawyer or a lawyer already                    adopting these Principles is to promote and foster the
+admitted pro hac vice must be present at all depositions.                   ideals of professional courtesy, conduct and
+Although it is not as explicit as perhaps it should be, we believe          cooperation. . . . A lawyer should develop and maintain
+that Ch. Ct. R. 170(d), fairly read, requires such presence:                the qualities of integrity, compassion, learning, civility,
+                                                                            diligence and public service that mark the most admired
+     (d) Delaware counsel for any party shall appear in the
+                                                                            members of our profession. . . . [A] lawyer . . . should treat
+     action in which the motion for admission pro hac vice is
+                                                                            all persons, including adverse lawyers and parties, fairly
+     filed and shall sign or receive service of all notices, orders,
+                                                                            and equitably. . . . Professional civility is conduct that
+     pleadings or other papers filed in the action, and shall
+                                                                            shows respect not only for the courts and colleagues,
+                                                                                                               Page 30 of 33
+                                       Paramount Communications v. Qvc Network
+
+During the Liedtke deposition, Mr. Jamail                              MR. JOHNSTON: We will go on to the next
+abused the privilege of representing a witness                         question.
+in a Delaware proceeding, in that he: (a)                              MR. JAMAIL: Do it now.
+improperly directed the witness not to answer                          MR. JOHNSTON: We will go on to the next
+certain questions; (b) was extraordinarily rude,                       question. We're not trying to excite anyone.
+uncivil, and vulgar; and (c) obstructed the ability
+of the questioner to elicit testimony to assist the                    MR. JAMAIL: Come on. Quit talking. Ask
+Court in this matter.                                                  the     question.     Nobody         wants   to
+                                                                       socialize [**66] with you.
+ [**65] To illustrate, a few excerpts from the                         MR. JOHNSTON: I'm not trying to socialize.
+latter stages of the Liedtke deposition follow:                        We'll go on to another question. We're
+     A. [Mr. Liedtke] I vaguely recall [Mr.                            continuing the deposition.
+     Oresman's letter]. . . . I think I did read it,                   MR. JAMAIL: Well, go on and shut up.
+     probably.                                                         MR. JOHNSTON: Are you finished?
+     ....                                                              MR. JAMAIL: Yeah, you --
+     Q. (By Mr. Johnston [Delaware counsel for                         MR. JOHNSTON: Are you finished?
+     QVC]) Okay. Do you have any idea why Mr.                          MR. JAMAIL: I may be and you may be.
+     Oresman was calling that material to your                         Now, you want to sit here and talk to me,
+     attention?                                                        fine. This deposition is going to be over with.
+     MR. JAMAIL: Don't answer that.                                    You don't know what you're doing.
+     How would he know what was going on in                            Obviously someone wrote out a long outline
+     Mr. Oresman's mind?                                               of stuff for you to ask. You have no concept
+     Don't answer it.                                                  of what you're doing.
+     Go on to your next question.                                      Now, I've tolerated you for three hours. If
+     MR. JOHNSTON: No, Joe --                                          you've got another question, get on with it.
+     MR. JAMAIL: He's not going to answer that.                        This is going to stop one hour from now,
+     Certify it. I'm going to shut it down if you                      period. Go.
+     don't go to your next question.                                   MR. JOHNSTON: Are you finished?
+                                                                       MR. THOMAS: Come on, Mr. Johnston,
+     [*54] MR. JOHNSTON: No. Joe, Joe --                               move it.
+    MR. JAMAIL: Don't "Joe" me, asshole. You                           MR. JOHNSTON: I don't need this kind of
+    can ask some questions, but get off of that.                       abuse.
+    I'm tired of you. You could gag a maggot off                       MR. THOMAS: Then just ask the next
+    a meat wagon. Now, we've helped you                                question.
+    every way we can.                                                  Q. (By Mr. Johnston) All right. To try to move
+    MR. JOHNSTON: Let's just take it easy.                             forward, Mr. Liedtke, . . . I'll show you what's
+    MR. JAMAIL: No, we're not going to take it                         been marked as Liedtke 14 and it is a
+    easy. Get done with this.                                          covering letter dated October 29 from
+
+    but also for all people encountered in practice. . . .             Before moving the admission of a lawyer from another
+    Respect for the court requires . . . emotional self-control;       jurisdiction, a Delaware lawyer should make such
+    [and] the absence of scorn and superiority in words of             investigation as is required to form an informed conviction
+    demeanor. . . . A lawyer should use pre-trial procedures,          that the lawyer to be admitted is ethical and competent,
+    including discovery, solely to develop a case for settlement       and should furnish the candidate for admission with a copy
+    or trial. No pre-trial procedure should be used to harass          of this Statement.
+    an opponent or delay a case. . . . Questions and
+                                                                   (Emphasis supplied.)
+    objections at deposition should be restricted to
+    conduct appropriate in the presence of a judge. . . .
+                                                                                                                        Page 31 of 33
+                                            Paramount Communications v. Qvc Network
+
+       Steven Cohen of Wachtell, Lipton, Rosen &                         Indeed, it is a mark of professionalism, not
+       Katz including QVC's Amendment Number                             weakness, for a lawyer zealously and firmly to
+       1 to its Schedule 14D-1, and my question --                       protect [**68] and pursue a client's legitimate
+       A. No.                                                            interests by a professional, courteous, and civil
+       Q. -- to you, sir, is whether you've seen                         attitude toward all persons involved in the
+       that?                                                             litigation process. A lawyer who engages in the
+                                                                         type of behavior exemplified by Mr. Jamail on
+    A. No. Look, [**67] I don't know what your                           the record of the Liedtke deposition is not
+    intent in asking all these questions is, but,                        properly representing his client, and the client's
+    my God, I am not going to play boy lawyer.                           cause is not advanced by a lawyer who
+    Q. Mr. Liedtke --                                                    engages in unprofessional conduct of this
+    A. Okay. Go ahead and ask your question.                             nature. It happens that in this case there was no
+    Q. -- I'm trying to move forward in this                             application to the Court, and the parties and the
+    deposition that we are entitled to take. I'm                         witness do not [*55] appear to have been
+    trying to streamline it.                                             prejudiced by this misconduct. 31
+    MR. JAMAIL: Come on with your next
+    question. Don't even talk with this witness.                          [**69] Nevertheless, the Court finds this
+    MR. JOHNSTON: I'm trying to move                                     unprofessional behavior to be outrageous and
+    forward with it.                                                     unacceptable. If a Delaware lawyer had
+    MR. JAMAIL: You understand me? Don't                                 engaged in the kind of misconduct committed
+    talk to this witness except by question. Did                         by Mr. Jamail on this record, that lawyer would
+    you hear me?                                                         have been subject to censure or more serious
+    MR. JOHNSTON: I heard you fine.                                      sanctions. 32 While the specter of disciplinary
+    MR. JAMAIL: You fee makers think you can                             proceedings should not be used by the parties
+    come here and sit in somebody's office, get                          as a litigation tactic, 33 conduct such as that
+    your meter running, get your full day's fee                          involved here goes to the heart of the trial court
+    by asking stupid questions. Let's go with it.                        proceedings themselves. As such, it cries out
+(JA 6002-06). 30                                                         for relief under the trial court's rules, including
+                                                                         Ch. Ct. R. 37. Under some circumstances, the
+ Staunch advocacy on behalf of a client is
+                                                                         use of the trial court's inherent summary
+proper and fully consistent with the finest
+                                                                         contempt powers may be appropriate. See In re
+effectuation of skill and professionalism.
+
+30                                                                       that discovery abuse sometimes is the fault of the questioner,
+     Joint Appendix of the parties on appeal.
+                                                                         not the lawyer defending the deposition. These admonitions
+31 We recognize the practicalities of litigation practice in our trial   should be read as applying to both sides.
+courts, particularly in expedited proceedings such as this
+                                                                         32
+preliminary injunction motion, where simultaneous depositions               See In re Ramunno, Del. Supr., 625 A.2d 248, 250 (1993)
+are often taken in far-flung locations, and counsel have only a          (Delaware lawyer held to have violated Rule 3.5 of the Rules of
+few hours to question each witness. Understandably, counsel              Professional Conduct, and therefore subject to public reprimand
+may be reluctant to take the time to stop a deposition and call          and warning for use of profanity similar to that involved here and
+the trial judge for relief. Trial courts are extremely busy and          "insulting conduct toward opposing counsel [found] . . .
+overburdened. Avoidance of this kind of misconduct is                    unacceptable by any standard").
+essential. If such misconduct should occur, the aggrieved party
+                                                                         33
+should recess the deposition and engage in a dialogue with the              See Infotechnology, 582 A.2d at 220 ("In Delaware there is
+offending lawyer to obviate the need to call the trial judge. If all     the fundamental constitutional principle that [the Supreme]
+else fails and it is necessary to call the trial judge, sanctions        Court, alone, has the sole and exclusive responsibility over all
+may be appropriate against the offending lawyer or party, or             matters affecting governance of the Bar. . . . The Rules are to
+against the complaining lawyer or party if the request for court         be enforced by a disciplinary agency, and are not to be
+relief is unjustified. See Ch. Ct. R. 37. It should also be noted        subverted as procedural weapons.").
+                                                                                                                          Page 32 of 33
+                                          Paramount Communications v. Qvc Network
+
+Butler, Del. Supr., 609 A.2d 1080, 1082 (1992). hac vice. A Delaware lawyer who moves the
+                                                    admission pro hac vice of an out-of-state lawyer
+ [**70] Although busy and overburdened, is not relieved of responsibility, is required to
+Delaware trial courts are "but a phone call appear at all court proceedings (except
+away" and would be responsive to the plight of depositions when a lawyer admitted pro hac
+a party and its counsel bearing the brunt of such vice is present), shall certify that the lawyer
+misconduct. 34 It is not appropriate for this Court appearing [*56] pro hac vice is reputable and
+to prescribe in the abstract any particular competent, and that the Delaware lawyer is in a
+remedy or to provide an exclusive list of position to recommend the out-of-state lawyer.
+remedies under such circumstances. We 35 Thus, one of the principal purposes of the pro
+assume that the trial courts of this State would hac vice rules is to assure that, if a Delaware
+consider protective orders and the sanctions lawyer is not to be present at a deposition, the
+permitted by the discovery rules. Sanctions lawyer admitted pro hac vice will be there. As
+could include exclusion of obstreperous such, he is an officer of the Delaware Court,
+counsel from attending the deposition (whether subject to control of the Court to ensure the
+or not he or she has been admitted pro hac integrity of the proceeding.
+vice), ordering the deposition recessed and
+reconvened promptly in Delaware, or the [**72]                 Counsel attending the Liedtke
+appointment of a master to preside at the deposition on behalf of the Paramount
+deposition. Costs and counsel fees should defendants had an obligation to ensure the
+follow.                                             integrity of that proceeding. The record of the
+                                                    deposition as a whole (JA 5916-6054)
+ [**71] As noted, this was a deposition of demonstrates that, not only Mr. Jamail, but also
+Paramount through one of its directors. Mr. Mr. Thomas (representing the Paramount
+Liedtke was a Paramount witness in every defendants), continually interrupted the
+respect. He was not there either as an individual questioning, engaged in colloquies and
+defendant or as a third party witness. Pursuant objections which sometimes suggested
+to Ch. Ct. R. 170(d), the Paramount defendants answers to questions, 36 [**73] and constantly
+should have been represented at the deposition pressed the questioner for time throughout the
+by a Delaware lawyer or a lawyer admitted pro deposition. 37 As to Mr. Jamail's tactics quoted
+
+
+
+                                                                       35
+34 See Hall v. Clifton Precision, E.D. Pa., 150 F.R.D. 525 (1993)           See, e.g., Ch. Ct. R. 170(b), (d), and (h).
+(ruling on "coaching," conferences between deposed witnesses
+                                                                       36 Rule 30(d)(1) of the revised Federal Rules of Civil Procedure,
+and their lawyers, and obstructive tactics):
+                                                                       which became effective on December 1, 1993, requires
+     Depositions are the factual battleground where the vast           objections during depositions to be "stated concisely and in a
+     majority of litigation actually takes place. . . . Thus, it is    non-argumentative and non-suggestive manner." See Hall, 150
+     particularly important that this discovery device not be          F.R.D. at 530. See also Rose Hall, Ltd. v. Chase Manhattan
+     abused. Counsel should never forget that even though the          Overseas Banking Corp. D. Del., C.A. No. 79-182, Steel, J.
+     deposition may be taking place far from a real courtroom,         (Dec. 12, 1980); Cascella v. GDV, Inc., 1981 Del. Ch. LEXIS
+     with no black-robed overseer peering down upon them, as           455, Del. Ch., C.A. No. 5899, Brown, V.C. (Jan. 15, 1981); In re
+     long as the deposition is conducted under the caption of          Asbestos Litig., Del. Super., 492 A.2d 256 (1985); Deutschman
+     this court and proceeding under the authority of the rules        v. Beneficial Corp., Del. Del., C.A. No. 86-595 MMS, Schwartz,
+     of this court, counsel are operating as officers of this court.   J. (Feb. 20, 1990). The Delaware trial courts and this Court are
+     They should comport themselves accordingly; should they           evaluating the desirability of adopting certain of the new Federal
+     be tempted to stray, they should remember that this judge         Rules, or modifications thereof, and other possible rule
+     is but a phone call away.                                         changes.
+
+                                                                       37
+150 F.R.D. at 531.                                                          While we do not necessarily endorse everything set forth in
+                                                                                                               Page 33 of 33
+                                        Paramount Communications v. Qvc Network
+
+above, Mr. Thomas passively let matters                            appearance by Mr. Jamail in a Delaware
+proceed as they did, and at times even added                       proceeding. As to (b), this Court and the trial
+his own voice to support the behavior of Mr.                       courts of this State will undertake to strengthen
+Jamail. A Delaware lawyer or a lawyer admitted                     the existing mechanisms for dealing with the
+pro hac vice would have been expected to put                       type of misconduct referred [*57] to in this
+an end to the misconduct in the Liedtke                            Addendum and the practices relating to
+deposition.                                                        admissions pro hac vice.
+
+ This kind of misconduct is not to be tolerated in
+any Delaware court proceeding, including                                End of Document
+
+depositions taken in other states in which
+witnesses appear represented by their own
+counsel other than counsel for a party in the
+proceeding. Yet, there is no clear mechanism
+for this Court to deal with this matter in terms of
+sanctions or disciplinary remedies at this time in
+the context of this [**74] case. Nevertheless,
+consideration will be given to the following
+issues for the future: (a) whether or not it is
+appropriate and fair to take into account the
+behavior of Mr. Jamail in this case in the event
+application is made by him in the future to
+appear pro hac vice in any Delaware
+proceeding; 38 and (b) what rules or standards
+should be adopted to deal effectively with
+misconduct by out-of-state lawyers in
+depositions in proceedings pending in
+Delaware courts.
+
+As [**75] to (a), this Court will welcome a
+voluntary appearance by Mr. Jamail if a request
+is received from him by the Clerk of this Court
+within thirty days of the date of this Opinion and
+Addendum. The purpose of such voluntary
+appearance will be to explain the questioned
+conduct and to show cause why such conduct
+should not be considered as a bar to any future
+
+the Hall case, we share Judge Gawthrop's view not only of the
+                                                                   38
+impropriety of coaching witnesses on and off the record of the        The Court does not condone the conduct of Mr. Thomas in
+deposition (see supra note 34), but also the impropriety of        this deposition. Although the Court does not view his conduct
+objections and colloquy which "tend to disrupt the question-and-   with the gravity and revulsion with which it views Mr. Jamail's
+answer rhythm of a deposition and obstruct the witness's           conduct, in the future the Court expects that counsel in Mr.
+testimony." See 150 F.R.D. at 530. To be sure, there are also      Thomas's position will have been admitted pro hac vice before
+occasions when the questioner is abusive or otherwise acts         participating in a deposition. As an officer of the Delaware
+improperly and should be sanctioned. See supra note 31.            Court, counsel admitted pro hac vice are now clearly on notice
+Although the questioning in the Liedtke deposition could have      that they are expected to put an end to conduct such as that
+proceeded more crisply, this was not a case where it was the       perpetrated by Mr. Jamail on this record.
+questioner who abused the process.

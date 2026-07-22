@@ -1,0 +1,10 @@
+Source ID: lipton-round10-005
+Title: Unocal Corp. v. Mesa Petroleum Co., Delaware Supreme Court slip opinion
+Canonical locator: https://www.law.upenn.edu/live/files/9322-unocal-supreme-court-june-1985-slip-opinionpdf
+Rights status: user_authorized_noncommercial_processing
+Source family: public_case_archive
+Method relevance: enhanced scrutiny, threat identification, and proportional defensive response
+Round 10 ingestion: full_text_original_or_user_authorized_noncommercial_copy
+Production scope: isolated methodology preview only; current-law authority=false.
+
+

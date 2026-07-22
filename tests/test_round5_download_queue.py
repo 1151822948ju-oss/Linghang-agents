@@ -69,9 +69,10 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
+        "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
     }
     assert state["production_integration"] is False
-    for expert_id in {"zhang_sizhi", "takano", "lipton"}:
+    for expert_id in {"zhang_sizhi", "takano"}:
         expert = state["experts"][expert_id]
         assert expert["production_enabled"] is False
         assert expert["chunk_status"] == "not_started"
@@ -92,6 +93,7 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
+        "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
     }:
         assert marshall["chunk_status"].startswith("built_v0.1_")
         assert marshall["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"
@@ -101,6 +103,7 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
     if state["current_phase"] in {
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
+        "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
     }:
         assert born["chunk_status"].startswith("built_v0.1_")
         assert born["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"

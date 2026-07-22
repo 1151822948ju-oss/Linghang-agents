@@ -1,6 +1,13 @@
 {
   "agent_id": "methodology.lipton",
-  "corpus_version": "lipton-corpus-skeleton-v0.1",
+  "artifact_contract": {
+    "chunks": "data/legal-methodology/chunks/lipton/lipton.chunks.jsonl",
+    "evaluation_result": "evaluations/runs/2026-07-22-lipton-v0.1.0/baseline-treatment-comparison.json",
+    "isolated_skill_run": "data/legal-methodology/reports/lipton-isolated-skill-run.json",
+    "round10_report": "data/legal-methodology/reports/round10-lipton-corpus-report.md",
+    "source_map": "skills/legal-methodology/lipton-corporate-governance/source-map.real-corpus.json"
+  },
+  "corpus_version": "lipton-corpus-v0.1-official-governance",
   "display_name": "Martin Lipton corporate-governance and transaction-strategy methodology agent",
   "evaluation_gates": [
     "source_family_completeness",
@@ -12,13 +19,12 @@
   ],
   "expert_id": "lipton",
   "frontend_mode": {
-    "availability": "visible_disabled_until_corpus_ready",
+    "availability": "isolated_preview_only",
     "best_for": [
       "The user asks about board power, takeover defense, activist pressure, or corporate transaction strategy.",
       "The analysis needs to map fiduciary-duty risk against deal timing, voting, financing, and negotiation leverage.",
       "The answer needs both board-centered and shareholder-centered counterarguments."
     ],
-    "disabled_reason": "Round 3 created only source skeletons. This mode needs rights review, source ingestion, semantic chunking, indexing, and isolated evaluation before execution.",
     "display_label": "Martin Lipton corporate-governance and transaction-strategy methodology agent",
     "mode_id": "methodology.lipton",
     "not_for": [
@@ -28,7 +34,25 @@
     ],
     "user_facing_summary": "Analyze board control, fiduciary duties, takeover defense, poison pills, activism, long-term value, and transaction leverage."
   },
-  "lifecycle_status": "corpus_skeleton",
+  "isolated_preview_contract": {
+    "automatic_invocation_allowed": false,
+    "cannot_provide_current_legal_conclusion": true,
+    "citation_traceability_required": true,
+    "contract_document": "docs/legal-methodology/12_ISOLATED_PREVIEW_AGENT_CONTRACT.md",
+    "contract_id": "isolated_preview_agent_contract_v1",
+    "current_law_provider_primary": true,
+    "explicit_selection_only": true,
+    "methodology_result_only": true,
+    "normalized_source_required_before_chunking": true,
+    "production_path_enabled": false,
+    "router_blocks_production_use": true,
+    "source_rights_status_required": true,
+    "status": "satisfied",
+    "structure_understanding_required_before_chunking": true,
+    "verified_at": "2026-07-22T23:40:00+00:00",
+    "verified_for_agent": "lipton"
+  },
+  "lifecycle_status": "isolated_runnable",
   "linghang_chain_position": {
     "may_modify": [
       "methodology_observations",
@@ -120,19 +144,21 @@
     "base_legal_analysis"
   ],
   "retrieval_stack": {
-    "bm25_manifest": null,
-    "chunk_count": 0,
-    "chunking_strategy": "semantic_section_paragraph_sentence_window_planned",
-    "dense_manifest": null,
-    "dense_provider": null,
-    "fusion_mode": null,
-    "source_map": "skills/legal-methodology/lipton-corporate-governance/source-map.skeleton.json"
+    "bm25_manifest": "data/legal-methodology/indexes/lipton/bm25-build.json",
+    "chunk_count": 675,
+    "chunking_strategy": "semantic_section_paragraph_sentence_window",
+    "dense_manifest": "data/legal-methodology/indexes/lipton/dense-vector-build.json",
+    "dense_provider": "local_lsa_svd",
+    "fusion_mode": "bm25_plus_local_lsa_svd",
+    "maximum_chunk_tokens": 412,
+    "minimum_chunk_tokens": 25,
+    "source_map": "skills/legal-methodology/lipton-corporate-governance/source-map.real-corpus.json"
   },
-  "rule_status": "not_started",
+  "rule_status": "automated_provisional",
   "schema_version": "agent-card.v0.3",
   "selection_policy": {
     "automatic_invocation_allowed": false,
-    "execution_availability": "blocked_until_corpus_ready",
+    "execution_availability": "isolated_runnable_not_production",
     "pre_execution_checks": [
       {
         "description": "Proceed only when the user or frontend explicitly selects this methodology mode.",
@@ -140,24 +166,19 @@
         "status": "required"
       },
       {
-        "description": "Block execution because Round 3 only creates source skeletons and no executable corpus.",
-        "id": "no-source-corpus",
-        "status": "insufficient_sources"
+        "description": "Round 10 built normalized text, chunks, source map, index, and isolated evaluation.",
+        "id": "source-corpus-ready",
+        "status": "satisfied"
       },
       {
-        "description": "Defer methodology comparison when current-law retrieval is needed first.",
+        "description": "Defer legal conclusions until current Delaware/SEC law retrieval runs separately.",
         "id": "current-law-needed-first",
-        "status": "partial"
-      },
-      {
-        "description": "Block when the requested source would require non-public or restricted materials.",
-        "id": "private-or-restricted-material",
-        "status": "not_applicable"
+        "status": "required"
       }
     ],
     "router_may_suggest_mode": true,
     "router_must_respect_user_selection": true,
     "selection_mode": "explicit_user_or_frontend_mode_selection"
   },
-  "version": "0.3.0-skeleton"
+  "version": "0.4.0-isolated-preview"
 }

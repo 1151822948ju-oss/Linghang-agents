@@ -120,6 +120,7 @@ def test_round2_state_tracks_schema_completion_without_production_enablement():
         "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
+        "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert not any(state["feature_flags"].values())

@@ -1,0 +1,1559 @@
+Source ID: lipton-round10-010
+Title: Harvard Law Review Note - Poison Pills, Lipton client memo
+Canonical locator: https://theliptonarchive.org/wp-content/uploads/WLRK.15658.84.pdf
+Rights status: user_authorized_noncommercial_processing
+Source family: lipton_archive_primary_method
+Method relevance: academic critique response and defensive-measure theory
+Round 10 ingestion: full_text_original_or_user_authorized_noncommercial_copy
+Production scope: isolated methodology preview only; current-law authority=false.
+
+CHTELL LIPTON ROSEN           KATZ                          September           1984
+
+
+
+
+   To    Our Clients
+
+
+
+
+                                      Poison     Pills
+
+
+
+
+                   The    attached     Harvard   Law   Review   Note    concludes
+
+   that    our    Convertible        Preferred   Stock   Dividend      Plan and
+
+   our Warrant         Dividend      Plan provide      legitimate protection
+
+   against       partial and twotiered           tender offers         and   should
+
+   therefore be          deemed   legitimate under       both   state    fiduciary
+
+   law    and    the   Delaware      corporation    statute
+
+
+
+                                                                 Lipton
+
+
+
+
+   Attachment
+
+
+
+
+                                                                                       84-00 72
+         PROTECTING                             SHAREHOLDERS AGAINST PARTIAL
+                                           AND TWO-TIERED TAKEOVERS
+                                           THE POISON PILL PREFERRED
+
+        In the                field           of contested                        takeover                    bids            the              state            of           the     art          is      in
+
+constant                  flux                New               strategies                                appear                with                 almost dazzling                                fre
+quency.1    The newest defensive    weapon against hostile tender offers
+is poison  pill preferred stock2   which is issued as   pro rata dividend
+to all holders of    target companys    common stock.3      The preferred
+stock typically carries special  redemption    and conversion   privileges
+The preferred holders are entitled to redeem their shares for cash if
+
+
+
+
+                FLEISCHER                     TENDER             OFFERS            DEFENSES                  RESPONSES                    AND         PLANNING                  at   vii     rev ed
+1981
+         The       poison-pill                preferred          was       originated              by Lenox              Inc         in    its       battle        with       Brown-Forman
+Distillers   Corp                  See      Wall          St        June         r6 1983             at           col           Issuance               of     the       preferred           has     since
+
+been     announced                  by      Bell               Howell         Co        see        Wail       St              July        z8         1983          at           col              Enstar
+
+Corp see                wall        St              Aug      z6 1983 at ia col                                      Superior              Oil        Co       see        Wall        St            Nov
+25                 at            col              and      Warner Communications                                  Inc         see    Wall            St             Jan         13     1984         at
+
+cot           Of        these       five      corporations               Bell            Howell              Enstar         and       wer                   actually          issued         variants
+
+of such         preferred               stock            Although          there        is    currently             no   definitive              ruling            on     the      legitimacy             of
+
+the     preferred             stock           dividend                  temporary                 restraining            order        was             denied            in    Brown-Forman
+         Corp
+Distillers        Lenox Inc No 83-2 116 D.N.J June                                                                       ao     1983            and           preliminary                  injunction
+
+was denied in National Educ Corp    Bell  Howell                                                                    Co No 7278 Del Ch Aug                                                  25     2983
+because         the       parties           challenging              the        dividend            were       unable           to    demonstrate                       the     probability               of
+
+success       on      the merits
+
+       Currently              legislation            is    pending         before           Congress           that      would            require          shareholder approval                           of
+
+
+any     issuance          of       new      securities           during            tender offer                when       such        securities              would           constitute            more
+than               of    the       aggregate              voting        power          of     the    company             after        issuance                 See           H.R       5693         Sth
+
+Cong          ad        Sess        2984                 Because        the      poison-pill              preferred            typically               represents               about        half        the
+
+issuers       capital              see     infra         note         and        votes         in the        same        proportion                   passage            of     this       legislation
+
+would       prevent              issuance           of    the    preferred            once           tender         offer      has        officially           begun
+         Bell            Howell            Co issued              one share            of    preferred            for    every        20 shares               of    common                  See     Wall
+
+St          July         18        1983        at          col             Because            every          dividend          must         be        pro     rate        without           even         the
+
+slightest       degree             of    discrimination                 see      Telvest            Inc             Olson           No         5798          slip       op      at    1415         Del
+Ch Mar                    1979             Bell           Howell        issued          fractional            shares      of        the    preferred                see       National            Educ
+Corp             Bell              Howell            Co No 7278                       slip op at                  Del Ch Aug                                  983             Each          preferred
+
+share     was         convertible                 into      20    shares         of     common               see      Certificate               of     Designations                   Preferences
+
+and     Rights           of $ia          Convertible               Preferred            Stock        of      Bell         Howell                Co                 filed        July        20     1983
+hereinafter              cited      as     Certificate              reprinted            in       Finkelstein            Antitaheover                     Protection               Against          Two-
+
+Tier     and       Partial              Tender           Offers      The         Validity            of Fair            Price        Mandatory                      Bid         and        Flip-Over
+Provisions              under           Delaware               Law      ii       SEc         R.EG L.J               291        323         1984               and        carried                slightly
+
+higher      dividend               than        the       common            in    order        to    discourage            conversion                    see     id                   reprinted            in
+
+Finkelstein              supra           at    315          After       issuance             each       common            share           sold        at    approximately                    half        the
+
+old    common price                      and      each         preferred         share        sold      at    about       20    times           the       new common                   price            See
+
+NYSEComposite                           Transactions                Wall        St                Aug        29     2983        at        32     col            old          common              sold     at
+
+$52     per     share NYSEComposite                                     Transactions                  Wall         St           Aug             30        2983          at    48     col            new
+common           sold         at    $24.75           per share             new        preferred           at      $485          It    can        therefore               be     estimated            that
+
+Bell          Howells              preferred              represented            half       its    capital
+
+
+
+1964
+5984                                                               POISON-PILL                                  PREFERRED                                                                                1965
+
+
+an         outside               entity              acquires control4                                          of      the         company5                         and          the         redemp
+tion         price           is        the      highest                     price               per share paid for the                                               targets                shares             in
+
+the         year            the
+                    acquiring entity gained                                                                                control.6                    In      addition                      the         pre
+ferred        shareholders are entitled to convert                                                                                        their shares                          into         common
+stock             of        the          target        company7 and into the common                                                                                         or        convertible
+
+preferred                   stock             of     any controlling entity into which the                                                                             target               company
+is     merged.8
+        Part  this Note describes
+                of                   the effect of poison-pill preferred
+stock  and concludes that it protects the targets shareholders   against
+partial9 and two-tiered   tender offers but does not discourage     take-
+over           bidders willing to acquire                                                            at least                       sixty-five                  percent                    interest in
+
+the          target                 Part II                 considers                            the            capacity                   of                companys                       board            of
+
+directors                   to         issue          the          preferred                          stock                 under               state           fiduciary                    law and
+argues               that              such           issuance                         will           constitute                                breach               of         the         directors
+
+fiduciary                   duty              to      the             shareholders only in extreme cases     Part III
+examines                    the        preferred                      stocks validity under the Delaware corporation
+statute              and           concludes                          that             it       should                 pass statutory                               muster                       Part IV
+
+analyzes                    the          application                              of         section                   14e             of         the          Williams                      Act             to
+
+
+
+
+           Although              ownership             of       51%          of    the       voting             stock        is
+                                                                                                                                   necessary            to    provide           absolute           certainty
+
+of    control               substantially              smaller                percentage                   usually           confers        effective           control               See     Essex        Uni
+versal        Corp                  Yates            305        F.2d          572            579      2d         Cir         1962         observing                 that          28.3%            owner       is
+
+
+almost            certain         to    have         share        control              as          practical               matter               Bell            Howell           Co defined                40%
+ownership             as    control           for    purposes                of    the       special           redemption                 and     conversion               privileges              See     Wall
+
+St            July        i8      1983         at          col
+
+           See                                             note                           reprinted               in       Finkelstein                at 320
+                    Certificate               supra                                                                                    supra note
+            See     id                 reprinted            in     Finkelstein                       supra        note             322
+                                                                                                                                     at  The redemption    price is the
+
+
+greater        of    either        the    hightst               price        paid        for the           targets            common stock multiplied   by the number
+of    common               shares        into        which         one            preferred               share        is    convertible               or     the     highest           price       paid     for
+
+the      targets          preferred           stock             See         id         Thus          the       redemption                 price        should        usually          be     the    same       as
+
+the      tender       offer       price
+       See supra                 note
+
+           See      Certificate            sufrra          note                    so        reprinted                in    Finkeistein                sufrra       note              at    328      Once
+controlling               shareholder announces                                     merger            plan             redemption               rights        attached            to       the     preferred
+
+                             and                                                   the       conversion                                See        Id                                   in    Finkelstein
+are    suspended                        are     supplanted                   by                                        rights                                      reprinted
+
+supra        note           at    320         The      preferred                  is    convertible               into        the    acquirers               stock     at         ratio       that       values
+
+the      preferred          at     the    tender           offer        price                See      id          so         reprinted            in    Finkelstein               supra           note         at
+
+328          The          conversion             privilege              has            little        value        if        the     acquirer            is          nonpublic               corporation
+Preferred            stockholders               would             be        unlikely            to    exchange                their       liquid        shares        for       stock       that     lacks
+
+
+public         market              Therefore                approval                   by       8o%        of     the        Bell            Howell             preferred             shareholders             is
+
+
+required            for    any merger                 with              nonpublic                  corporation                     See     id           so      reprinted              in    Finkelstein
+
+supra        note           at    32829               Approval                    by    8o%          of    the        preferred           holders        is    also        required          to    alter    any
+of    the     rights        attached            to    the        preferred                class            See        Id              reprinted               in    Finkelstein                  supra     note
+
+      at    317
+               partial           tender       offer        is    an     offer           to      buy       at    least             controlling           interest           in         corporation            but
+
+less       than     all    its    shares             See        Finkelstein                  supra             note           at    ags
+                  two-tiered             tender offer                  is              partial        tender offer                           coupled            with        an    announced                plan
+to      up with
+      follow       second-step merger at   lower price per share Mirvis                                                                                                         Two-Tier            Pricing
+Some Appraisal and Entire Fairness    Valuation Issues 38 Bus LAW 485                                                                                                           485        1983
+       U.S.C      78ne 1982
+ 1966                                                           HARVARD                      LAW REVIEW                                                                        971964
+
+
+substantive                         defensive                 maneuvers and                                 suggests                      that       defensive                 tactics
+
+such             as      the        issuance               of     poison-pill                        preferred                     stock          are       more properly
+regulated                     by state law
+
+
+                               PROTECTION                         AGAINST                    PARTIAL AND                                  TWO-TIERED
+                                                                       TENDER                 OFFERS
+
+           Any tender offer undeniably                                                  contains                  an element                      of coercion                     Even
+      shareholder     who opposes                                                    takeover                     bid          will          nevertheless                    usually
+tender his stock                                to      avoid          being              locked             into                  minority position under
+new management.12                                             The          two-tiered                      tender                  offer3 is an attempt to
+
+purchase one hundred percent of the target company in        manner that
+maximizes   the coercion  inherent in the tender  offer process  Instead
+of offering to buy all the targets  shares at price     the bidder offers
+
+to      buy           fifty-one            percent of the shares at price                                                                                and announces
+its        desire             to        acquire the remainder   in  second-step                                                                         merger           at        price
+                              Thus               the      targets               shareholders                           are          induced               to     tender            both
+by         carrot              the         premium                    offered              in        the         first            stage           and        by        stick            the
+lower price offered                                     in the         second.5                            The         coercive                   nature of the                    two-
+tiered tender offer                                     has     been            noted                by courts6 commentators7  and
+an advisory                         committee                   of the            Securities             and Exchange Commission.8
+           The          partial             tender offer presents  the targets shareholders   with
+similar               dilemma.9                 In the partial tender offer the potential   acquiring
+
+
+      12    See       Lipton            Takeover        Bids      in   the      Targets          Boardroom                    35     Bus      Lw tot 11314                      1979
+Lowenstein                   Pruning        Deadwood              in   Hostile            Takeovers                    Proposal           for Legislation               83     C0LuM
+      Rrv          249 307 1983                         Ohio      recently           moved            to    eliminate               the    coercion         inherent         in    tender
+offers      by      making approval                      by    holders          of         majority              of    the        common          shares          prerequisite                to
+
+acceptance              of      tender          offer     See     OHIO REV                 CODE        ANN                 1701.83.1          Page       Supp      1982            Under
+the     Ohio          rule         shareholders can               vote       not      to    accept          the        offer        and      then       tender    anyway               if   the
+
+majority disagrees                        Nevertheless               the   Ohio         approach            is    of    questionable               constitutionality              in    light
+
+of    Edgar                  MITE          Corp                   U.S        624      1982             in   which             the     Supreme            Court     held        that         the
+
+Illinois         Business           Takeover            Act    placed        an      undue           burden           on     interstate           commerce         thus        such          an
+
+approach           is    unlikely          to    remove        the     need       for     the    preferred
+      13
+            See       supra        note    to
+      14
+            The       right        of   dissenting        shareholders               to    an    equitable              appraisal            of   the    fair    market        value          of
+
+their      shares            see    e.g     DEL CODE ANN                          tit                262a 1983                      places          floor   on    the   second-tier
+
+price
+            See       Schneiderman                   New      Tender         Techniques               Key         Legislative             Concern           N.V.L.J            June
+
+1983        at    25     col
+
+           See     Martin           Marietta            Corp           Bendix           Corp                           Supp          623      630            Md        2982        R.adol
+
+      Thomas                              Supp       1302       7312       S.D Ohio                  1982
+           See        Brudney               Chirelstein Fair Shares                             in    Corporate              Mergers          and       Takeovers         88      NaRy
+      Rrv  297 337 1974 Finkelstein supra note  at 29193 Lowenstein   supra note  12 at
+o8 Minis supra note to at 489       n.8 But see Easterbrook   Fischel Corporate  Control
+
+Transactions   91 VALE L.J 698 727 1982
+      See ADvISORY COMM     ON TENDER   OFFERS SEC      EXCH COMMN Rzowr or R.EC
+OMMENDATIONS      2526 1983
+      19
+            See       Finkelstein               supra      note            at     29293          asserting                 that     minority shareholders                    will           fear
+
+unfavorable              second-step              merger
+ 5984                                                      POISON-PILL                             PREFERRED                                                                1967
+
+
+ entity               offers         to     buy             controlling                                  though             not complete                              interest
+
+ in        the         target             company                    Holders                  of      the        targets               shares            are     therefore
+
+ faced               with          the      choice             of     accepting                      the        takeover               premium                  or    risking
+ abuse               at      the      hands of              the           new          majority shareholder should                                              the      take
+ over            bid         succeed.2                  Although                     the        costs           of     refusing             to tender are                     less
+
+ precisely                   defined in the                         case          of      partial               tender offers than                             in     that       of
+
+two-tiered                      tender offers                    the           coercive               effect          is    nevertheless                  substantial
+
+            The             issuance             of     poison-pill                       preferred                  stock          inhibits             both         partial
+and             two-tiered                 takeover                  bids              The           redemption                     privilege              attached              to
+the             stock        discourages                   the        making                 of      partial tender                      offers by              giving           its
+
+
+holders                   the
+                                     power            to       deplete                the           target           companys                      assets        substan
+tially                    the       conversion                  privilege                    discourages                    two-tiered                   tender         offers
+
+by          equalizing                    the        prices               of     the         tiers              Redemption and conversion
+options                 neutralize                the      coercive                  effects              of    partial and two-tiered tender
+offers               by allowing                     shareholders to decline                                           to    tender              their shares                 yet
+still           receive            the     tender offer price                              in      cash or            its    equivalent                  if    the     tender
+
+offer            succeeds
+           The          issuance                of    preferred                   shares                 however                  should           not         discourage
+takeover                     bidders willing                         to        acquire               all        or          substantial                  majority                of
+
+the         targets shares                             For example                              in       the      case       of        Bell              Howell             Co
+whose                  preferred                stock           represents                         fifty        percent             of      the          corporations
+capital22                          bidder         willing             and            able          to acquire sixty-five                              percent          of the
+
+company                               half        the      common                         plus           eighty            percent            of      the       preferred
+stock                       can      take         absolutely             any action                             it   wants               Acquiring                   half     the
+
+common                      stock          gives        the          bidder control                             of     the        target              and obtaining
+eighty               percent              of the        preferred                    stock            allows the                   new        preferred               holder
+to         eliminate                 the        defensive                 terms of the                          preferred                by      charter             amend
+ment.23
+           There remains                          the       problem                    of       nontendering                        shareholders                       If     the
+
+bidder                is     willing            to     buy           all        of     the          preferred               shares               the      redemption
+terms present no obstacle                                            as        long as the                     tender offer succeeds                                  Share
+holders                desiring             to       liquidate                  their investments                             will simply                                     the
+                                                                                                                                                               accept
+tender offr                           If        shareholders                      instead                 hold         out        in       the        hope       that         the
+
+takeover  bid          and later decide to liquidate their investments
+                                     will fail
+
+the bidder need only redeem the shares out of the targets       treasury
+and replenish the treasury by repurchasing the shares from the trea
+                 at         the      redemption                      price                Because                    the     redemption                        price        will
+sury
+
+
+      20        In                        board                             block                              takeover                                       noted
+                     upholding                        action         to                       partial                         bid one            court                 that      an
+
+acquisition             of         r%      interest      would            subject            the     remaining         shareholders              to       captive      status
+Beebe                Pacific       Realty Trust            No         83-228          slip      op       at            Or Jan            52 1984
+      21
+            This       is    the    scorched          earth element                  of   the      preferred           See    Wall       St    Nov              28     1983      at
+
+      col              For instance             Superior        Oil       Co with working                       capital      of of       $6o       million would            have
+
+had        to    pay    $2     billion     to   redeem         all    its      preferred           shares        See       Wall     St           Nov       25    1983       at
+
+col
+      22    See       supra        note
+      23
+            See       Certificate          sufla note                           reprinted           in    Finkelstein             $ufrra    note          at   317
+ 1968                                                               HARVARD                    lAW REVIEW                                                                         971964
+
+
+almost always                                  equal            the     tender offer price24                                         the      result            will         be as         it
+
+
+would have been if                                            the     shareholders had                                  all       tendered
+   The conversion                                             privilege                 presents                  only                 small           obstacle                  to     the
+
+bidder                  willing                to         purchase                all     of     the          preferred                  stock                If     the         bidder
+desires  second-stage merger there is no                                                                               way to prevent                          nontendering
+shareholders from diluting the ownership                                                                            power of the acquiring com
+panys                   shareholders                           in     the          acquiring                      company   itself.25 But if the
+bidder                 is     willing                   to    purchase                  all    the           preferred                 shares           at            fair     price
+the         holders of the                                few        remaining                  untendered                         shares           will            not      be able
+to         effect                  substantial                        dilution                of        control.26                   Moreover                        dilution             of
+
+control                 is        not          an         unusual                 incident               to  mergers shareholders   of the
+
+expiring                    corporation                        are      commonly                        allowed to exchange   their shares
+for stock                    in     the            surviving                 corporation.27
+
+
+
+                                                               11      STATE              FIDUCIARY                          LAW
+           Corporate                     directors                  have                fiduciary          duty to act in the best interests
+of     the             corporations                            shareholders.28                           This duty requires the directors
+to     attempt                     to         block            takeovers                  that           would               be        harmful                 to     the         target
+company29                         and              to     refrain            from         acting               selfishly               to     preserve                    their       own
+                             30
+authority                            Because                        poison-pill                 preferred                    stock           can          thwart              partial
+and             two-tiered                     tender offers3                            directors                 who            issue such                  stock          may be
+charged                  with            seeking                to perpetuate                      their own                        and thus breach
+                                                                                                                                  control
+
+ing         their fiduciary                               duty.32            The         following                     analysis focuses  on the stan
+dard                 by which                      the        actions              of    directors                     should be judged    and then
+applies                that        standard                    to    directors                 issuance                 of the          poison-pill                   preferred
+
+      24
+            See        sufla note
+      25
+                This     dilution             is    the      poison         pill    element             of   the       preferred            See    Wall         St            Nov     28
+1983            at          col               For         instance      if    Brown-Forynan                    acquired                controlling            interest       in    Lenox
+conversions                 of    Lenox            preferred         into     Brown-Forman                     common             had       the   potential           to    reduce       the
+
+Brown            familys          control            of      Brown-Forman                from      62%        to       about      o% See Wall St                                 June     16
+1983            at      col
+      26
+                Although           the    Brown               family    was faced              with            substantial             dilution      of       control       in    Brown
+Formans                attempt           to        acquire Lenox see sufla note 25                                      it   was speculated               that       enough        shares
+
+would            be    tendered           to        allow the Brown  family to retain                                        53%       interest        after        the     second-step
+
+merger                Brown-Forinan                     was     therefore          reported        to    be       ready      to   proceed         with    its       offer     See       Wall
+
+St              June        20 1983                at         col
+
+                See     e.g        Sterling                    Mayflower           Hotel        Corp          33       Del        Ch    293       303         93     A.ld        107     112
+
+Del             1932        observing               that      merger          ordinarily         contemplates                  the     continuance              of    the    enterprise
+
+and        of    the    stockholders                    investment          therein           though         in    altered        form
+      28
+            See         e.g       Guth                  Loft     Inc         23    Del     Ch 255                 270     AId 503 510 Del 1939
+            See                   Treadway Cos                          Care        Corp                     F.2d      357 38 2d Cir 2980 Heit                                     Baird
+      29
+                        e.g                                                                      638
+
+567    F.2d            1157       xz6z        1st       Cir     1977         Northwest          Indus             sr    B.F Goodrich               Co                       Supp        706
+722        N.D          Ill       1969             Gerdes            Reynolds            28    N.Y.S.ad                622     Sup Ct             1941         holding           directors
+
+liable      in damages for neglecting  to prevent   harmful takeover
+
+            See e.g Schnell       Chris-Craft Indus  a8 A.zd 437 439 Del                                                                          2971
+      31    See        sufla             1967
+      32
+                See    National           Educ             Corp             Bell         Howell          Co No 7278                      slip     op     at          Del Ch Aug
+25     2983
+1984                                                POISON-PILL                        PREFERRED                                                            1969
+
+
+                                                 Judging               Fiduciary                  Duty           Claims
+
+           Courts            review        the         decisions             of        corporate                directors               under       the     busi
+ness judgment rule According    to the   rule directors   decisions  are
+
+presumed to be based on sound business judgment       this presumption
+
+can  be rebutted only by    showing    of fraud   bad faith or gross
+overreaching.33                           Courts are               willing              to    defer             to    directors             because             it    is
+
+
+the        boards duty to manage                                  the       affairs          of the           corporation34                  and because
+courts             often       consider            themselves                    ill-equipped                   to      second-guess                   business
+
+decisions.35                   The presumption                           of sound                  business                judgment               allows         the
+
+directors               to    prevail whenever                          they can                  articulate                      rational          unselfish
+
+business               purpose  for their actions.36   Not surprisingly                                                                   directors              de
+cisions              are seldom  overturned   when   subjected to review                                                                    under         such
+lenient              standard.37
+
+           The         business           judgment                rule       does     not apply when    the board  faces
+
+      conflict              of interest.38                En       such           cases  directors bear   the burden   of
+
+showing                the     intrinsic               fairness of their actions                                           Normally               this    show
+ing         entails                demonstration                       of    the         substantive                       fairness          of    the      chal
+lenged               transaction.39                   Nonetheless                       because               courts             are     ill-equipped                to
+
+decide               the     complex             business              questions                  posed           by takeover                     conflicts40
+
+courts             do not apply                  the     intrinsic                fairness                 test       in this           context           When
+      majority                of     the       board           consists                of    interested                    directors              the     courts
+
+typically               use       motive          as        surrogate                  for substance                        the        board       bears         the
+
+burden               of      proving           that     the       challenged                  defensive                    tactic    was motivated
+by               valid         business             purpose           and  that                         the       valid           purpose was the
+primary                motivation                for the          boards defensive                               maneuver.41
+           It    would seem that when directors act in response to hostile take
+over            bids an inherent conflict of interest exists.42 Nevertheless when
+
+      33
+            See       e.g     Panter           Marshall        Field         Co 646 F.2d 271                         293    7th    Cir cert         denied
+
+U.S         2092       g8i Warshaw                      Calhoun             43    Del        Ch         148     257        22     A.2d    487      49293        Del
+1966
+            See        e.g    DEL CODE ANN                  tit           141a  2983
+            See      e.g Auerbach                 Bennett         47    N.Y.zd 629 630                    393    N.E.ad           994    1000     419    N.Y.S.2d
+
+920        926       1979      GiLson             Structural         Approach           to   Corporations                  The    Case    Against        Defensive
+Tactics         in   Tender       Offers    33     StAN            Rr.v          829     82223           298
+            See       e.g     Johnson            Trueblood 629 F.2d 287                           292     jd Cir 1980               cr1      denied       450    U.S
+999    1981            Sinclair     Oil   Corp       Levien 280 A.2d 727      Del                                          97
+            See              FOLK        TuE     DELAWARE GENE1Ua    CoRPornIoN                                         Lw y58i 1972                      But        see
+
+Arsht Fiduciary                   Responsibilities        of      Directors            Officers         and     Key     Employees                DEL        CoRP
+      652        657    1979
+            See        e.g Cohen                  Ayers        596      F.2d       73L       73940             7th      Cir       2979      director-company
+
+contract
+
+            See      Moore         The    Isrjeskdn            Director           or   Officer          Transaction                DEL            Coia           674
+676    979
+            See      Gilson       supra    note     35 at      R$
+            See        e.g    Treadway Cos                  Care        Corp           638   F.2d        357      382      n.47    3d    Cir      ig8o
+      42    See      Easterbrook               Fischel    The Proper              Role       of         Targets       Management            in    Responding          to
+
+  Tender             Offer         bsv              REV ii6z ii75 z8x                              Note         Lock-Up           Options        Toward         State
+
+Law Standard                 96    H.utv           REV xo68 1077 1983
+  1970                                                       HARVARD                  LAW REVIEW                                                           971964
+
+
+ the      targets                board           includes                 majority of independent nonmanage
+ ment directors                           most courts                    hold that no conflict of interest exists and
+
+ thus          apply the                more            lenient           business             judgment                rule43               because             inde
+ pendent               directors     appear                         less       likely          than           inside            directors            to    devise
+
+ defensive                 strategies on the                        basis of self-interest                             Since            most boards                   of
+
+ directors              include                    majority of independent   directors   the primary
+
+ purpose                   test        can        be viewed   as    rather limited   exception  to the
+
+ generally            business judgment rule
+                        applicable
+        In practice
+                 moreover the primary purpose test differs little from
+ the business judgement rule Because proving primacy of purpose is
+ extremely difficult and because    strict application of the primary
+
+ purpose test would thus render the board virtually unable to block
+ any takeovers    including   undesirable ones courts are inclined to apply
+ the primary purpose         exception in   manner indistinguishable      from
+ the business  judgment     rule.44  Even when courts recognize       conflict
+ of interest and apply the primary purpose        test  they seem    satisfied
+
+ if   the       directors           merely articulate    rational basis for their actions.45
+
+        Yet          courts        need not be so lax in judging the conduct of directors
+ charged             with         breaching their fiduciary duty.46     middle position may
+ be     taken              between               presuming                  the         directors               good faith                  the         business
+
+judgment                   rule           and         requiring                directors              to       demonstrate                        legitimate
+primary               purpose                  the     directors             should            be required                      to articulate                    sub
+stantial               unselfish               business             purpose              for taking                defensive                action
+                                                                                                                                             during
+      takeover              attempt                   This       test       would             strike             proper            balance between
+limiting             the         danger           that        directors               will     act       selfishly              and       preserving              the
+
+directors               discretion                   to      fulfill       their         fiduciary              duty   by preventing                             un
+desirable                  takeovers                    Although    such                              test         would yield    finding
+
+against                    board               that      could  articulate                         only          trivial
+                                                                                                                                   purposes                for    its
+
+
+actions              the         test      would             pose         no        serious        impediment                      to     directors              who
+
+         See     Panter             Marshall          Field          Co 646 F.zd 271                     294    7th    Cir ten              denied        454    U.s
+1092     198 Treadway Cos 638 F.2d                                   at    383      Buffalo       Forge       Co        Ogden Corp 555                          Supp
+892     904     W.D.N.YJ                  affd       717     F.2d    757    2d Cir cert                denied         104          Ct 550 1983              Martin
+Marietta         Corp              Bendix         Corp                      Supp         623 634                 Md        1982         Whittaker         Corp
+Edgar          535          Supp        933       951      N.D Ill          1982          But see          Klaus            Hi-Shear         Corp         528    F.2d
+
+225     23334          9th Cir    2975
+         See                FLEIScHER                TENDER         OFFERS            DEFENSES             RESPONSES             AND      PLANNING          16366
+rev              2983      noting         that    primary        purpose         test    yields    same results            as    business     judgment           nile
+Gilson         supra    note              at
+
+         For     example           in   Cheff           Mathes 42 Del                 Ch              199 A.2d        548       Del 1964          the     Delaware
+
+Supreme Court purported to apply the primary purpose test See Id                                                                  at   50405         299 A.2d         at
+
+      But the court phrased the issue as whether or not defendants                                                               satisfied     the      burden        of
+
+proof of showing                 reasonable           grounds       to    believe            danger      to    corporate         policy     and   effectiveness
+
+existed          Id at 5o6             299     A.2d     at          emphasis          added           Upon      finding         such    reasonable        grounds
+the    court     approved           the      directors        conduct        without         considering           whether        their     business       purpose
+was primary                See    Id    at     o6o8           299 A.2d         at     55556
+         Application             of the        business      judgment          rule     to   defensive         takeover         tactics     has been       severely
+
+criticized           See     e.g        Noble         SEC      Position          on     Toiceovers         N.Y      Times          May            1984      at   D2
+col
+ 1984                                                   POISON-PILL                       PREFERRED                                                               1971
+
+
+ act     in good               faith             The          proposed                  standard              is     also sensitive                  to   institu
+
+ tional        considerations                           it    allows              courts         to focus               on      the      peculiarly            legal
+
+ inquiry           into        motive             rather           than            undertake              an inquiry                    into substantive
+ business            fairness and                        it       places           the      burden             of       proof on the                  directors
+ in     whose            possession                the        evidence                  of motive              lies
+
+
+                                       The Preferred Stock                                     and Fiduciary                      Duty
+
+        Directors              issuing              poison-pill                   preferred             stock             should          be able            to sat
+
+ isfy     the       substantial                   business            purpose                   test      When the preferred stock
+ is   issued         before                   specific             takeover  bid                   is    made the directors will be
+ able        to articulate         cogent                           unselfish                  business            purpose              for their action
+
+ protecting               shareholders from the                                       coercive           aspects               of     partial         and two-
+ tiered        takeover                 bids.47               Moreover                    because              the        issuance              of    preferred
+ stock         discourages                  only those                       takeover             bidders               interested              in    acquiring
+ less        than        sixty-five                percent               of        the      company                  and         those          inordinately
+ concerned               about             the     conversion                     privilege48                 it   is     only marginally useful
+ in preventing                    shifts         in control                       The      limited            deterrent             effect           constitutes
+
+ circumstantial                      evidence                 that           the        board          has         not     issued           the       preferred
+ stock       simply in order to maintain its control of the company.49                                                                                    There
+ fore        the board should   be able to withstand challenge   unless                                                                                   specific
+
+ evidence            demonstrates                        that        the          board          acted         for selfish               reasons
+        tAThen           the      board           issues           poison-pill                  preferred                 stock         in response               to
+
+ partial or              two-tiered  tender offer the board undeniably   is motivated
+
+ by          desire        to preserve  its control Yet that desire is not necessarily
+selfish           the     board            is     duty-bound                       to    preserve              its      control          when          passivity
+ would          threaten                the       interests                  of    its      shareholders.5                          In     the        case        of
+
+reactive            issuance                  the       increased                  danger              that        directors             may          be acting
+selfishlyappears to be balanced by the                                                             need to protect the                               sharehold
+ers interest in fending off the coercive                                                           takeover  tactics that                               the       pre
+ferred         stock       is        designed                to    prevent                it   would be anomalous                                to disallow
+the      preferred                stock          in the            situations               in which                 it   is    most        needed                The
+only real difference                              between                    prospective                and        reactive             issuance             of    the
+
+preferred            stock            is   that          in       the        latter      case          the     board            has an opportunity
+to      examine                   specific              takeover                   bid      before        acting  An obviously at
+tractive           bid         may provide                        circumstantial                       evidence of the boards bad
+faith in           opposing                it
+
+        If   the    terms of preferred stock are not narrowly tailored to prevent
+partial           and two-tiered    tender offers however   it should be deemed
+
+illegitimate                   Sometimes                      for instancd                      protection                 against          coercive              par-
+
+
+
+         See   sufla      pp 196667
+         See   sufla      pp 196768
+         The      Bell         Howell           court     found         it    significant       that    the    boards          action     was taken          prior     to
+
+the   existence      of any          particular         takeover         bid       See     National       Educ            Corp           Bell         Howell      Co
+No      7278      slip   op     at    10    Del         Ch Aug               25    1983
+         See    cases     cited       sufra      note        29
+ 1972                                                                          HARVARD                        LAW REVIEW                                                                                   971964
+
+
+ tial            and            two-tiered                      tender offers                                is     unneccessary                                   as          when                        bidder
+has              made                        cash         offer                for         all     The         targets    shares.5                                 Alternatively                                   the
+
+preferred                         stock              may                 contain                  extreme                      terms that                    make                   any              takeover
+impossible52 terms suggesting that                                                                                  the          board              acted         simply for                           its    own
+selfish ends  In both  such cases                                                                                      the         board              should                  be required                            to
+
+convince                         the           court                that          it       does          indeed                   possess                    substantial                             business
+
+purpose                         for its             actions
+
+
+
+                                        III           THE DELAWARE                                            CORPORATION                                  STATUTE
+
+            The             lenient                 standard                      of review                       applicable                       to questions                        of directors
+
+discharge                         of         their             fiduciary                     duty53                 has          created               pressure                      to find                 other
+
+grounds   on which to challenge      corporate    action   One such ground
+might be the Delaware       corporation     statute    and indeed there are
+several respects in which   the issuance     of preferred  stock with special
+
+redemption   and conversion   rights could be argued to violate      the stat
+
+ute              it    represents                         an improper                             use         of the               boards                  power to                   issue blank
+check                      stock                    the supermajority voting                                                           rights         it    confers55                      improperly
+alter              common                          voting rights on certain                                                        merger                  questions                       and it im
+properly discriminates56                                                         against                 controlling                          shareholders.57                               Delaware
+
+
+                 Lenoxs               preferred           was            issued        in    response               to         ioo%          cash      offer      by         Brown-Forman                          See
+
+Wall         St                 June         z6     1983            at           col              Lenox           argued            that      the    special       conversion                    rights       of    the
+
+preferred                  were         necessary               to        allow        target           shareholders                   to     maintain            an        equity          investment               of
+
+comparable                      value        after        any       second-step                  merger                See     Brown-Forman                    Distillers             Corp                   Lenox
+Inc          No            83-2216                slip    op         at       23 D.N.J                   June           20 1983   Since   holder of publicly   traded
+stock        has       little          interest          in    remaining                    stockholder                  for  own sake this would seem insufficient
+                                                                                                                                 its
+
+
+to     satisfy             the    substantial                  business              purpose            test           Lenoxs true motive  seems to have    been  dis
+
+couraging                  Brown-Forrnans                           bid        by    threatening                  to     dilute        the       Brown       familys                control           of    Brown
+Forman                  See           sufrra       note        25
+       52    It       would            be     manifestly                 improper                for    the       redemption                or     conversion               price     to        be         multiple
+
+of    the        tender          offer         price
+             See           supra        pp 196970
+                 Blank-check                      stock        is    stock           whose             terms           are     fixed        by     board         resolution                at    the        time     of
+
+issuance
+
+             See           sufla note
+       56
+             See           infra       notes        9293
+             In        addition              to    the        grounds            enumerated                    the       preferred               has been         challenged                    on    two other
+grounds                 First           it   has      been          argued           that        the    conversion                 privilege          would        unduly             limit the             boards
+
+discretion                 in    negotiating               mergers                   See     National               Educ           Corp               Bell             Howell          Co No                      7278
+slip        op        at          Del             Ch Aug                             2983              Although              the       conversion            privilege              requires               that    any
+
+merger            agreement                    allow          preferred              holders            to    convert            into        the    acquirers               stock          this       restriction
+
+on    the         board          is    less severe             than           others        allowed           by       the     Delaware             courts        See         Adams                   Clearance
+
+Corp              35       Del         Ch 459             221        A.d 302 Del                         2956           allowing             directors       to    place            into         voting           trust
+
+stock        that          constituted               substantially                   all    the        corporations                assets           Second             it    has been                argued        that
+
+the      redemption                     terms         are       improper                   because            the        redemption                price     would             not     be              matter        of
+
+public            record               See     Bell                 Howell             slip      op      at              Since         Delaware            law    merely              requires             that     the
+
+price        be       ascertainable                           see    DEL CODE ANN                                 Ut                   xia 1983                   this       view          would            seem     to
+
+add         an     unwarranted                     element               to    the     statutory              terms
+ 19841                                                         POISON-PiLL                         PREFERRED                                                            1973
+
+
+statutory                    law however                                suggests               that         each         of    these        arguments                   is    of
+doubtful                    validity
+
+
+                                                                             Blank-Check                     Stock
+
+             Blank-check                     stock             was           originally conceived                             as         device             to facilitate
+the           marketing                    of        securities                      Such           stock          allows           the        board          to       solicit
+
+capital               in      accordance                       with           prevailing                market                conditions                without              the
+
+delay               engendered                        by         charter                amendments                      and        shareholder votes.58
+One            could
+           argue therefore that blank-check       stock lacking   an invest
+ment purpose such as poison-pill preferred stock violates the Dela
+ware statute.59  Legislative   intent and certain statutory    analogies   in
+dicate  however   that  the  power  to issue blank-check   stock   should   be
+more expansive
+    Three factors in particular suggest that the Delaware         legislature
+intended                    to     confer             upon             corporate                boards             of directors                      broad         power
+to issue                  blank-check                        stock             First such                    preferred              stock         is        issued       pur
+suant               to      sections                 1o2a4                     and            iia of the                       Delaware                 corporation
+statute.60                    These            sections                allow                 corporations                    board        to    issue preferred
+
+stock              on such               terms as                 it   shall         fix      by resolution                   at   the     time of issuance
+provided                    the           power             to         do     so        is    reserved             in        the    corporate                 charter
+the          language                of the           statute               does not place                       any     limitations              on the           board
+This           language                   contrasts                    sharply               with       that       of other              state       statutes            that
+
+explicitly                   limit          the            power              of        boards              to     issue           blank-check                  stock.62
+
+Although                     this         unqualified                        language                should             not prevent                    courts           from
+creating                  limitations63                        it      suggests              that     such          limitations                should   be spar
+ing            Second    the Delaware corporation statute                                                                          should         be viewed  as
+
+an           enabling measure   rather   than   constraining                                                                       one.64            Its     terms are
+to           be liberally construed    in order to provide                                                                         maximum                   scope           for
+
+
+        58    See     xi             FLETcHER                 CYCLO5EDIA                   OF THE       LAW        OF    PRIVATE         CoIuoxt.kTIoNs                 5284.1
+
+rev          ed      97
+              See     Brief        for    Plaintiff         in    Support          of      Motion     for    Summary           Judgment         at     1517        National
+
+Educ           Corp                Bell         Howell            Co No              Del Ch Mar 12 1984
+                                                                                     7278
+        60    See     DEL CODE ANN                          tit                1o2aX4 zxa 1983
+        61
+              Section        zza states
+             Every  corporation may issue    or more classes   or series of stock        which           may
+        have   such  voting powers        and such  designations preferences              or other    special
+
+        rights       as  shall be stated     in the resolution  or  resolutions   providing   for  the  issue
+
+        of such           stock     adopted          by     the     board      of     directors      pursuant           to   authority     expressly          vested     in
+
+        it    by    the     provisions          of    its    certificate        of      incorporation
+
+Id       tit          xxa
+        62
+              See     e.g          Tnt Bus Coju Aer ANN                                      art    2.13    Vernon           xgSo  These  limitations                  protect
+
+the      vested           rights     of   other           preferred          series          When     the    rights      of    common stockholders                           who
+elect        the    directors              are       at    issue       the    case       for   limiting      the    blank-check           power        is   weaker
+        63
+              See    Berle         Investors          and        the   Revised          Delaware           Corporation         Act 29 COLIJM                     Rrv         563
+579          1929
+        645ee         Dodd          Statutory             Developments                in     Business       Corporation            Law          H.in               Rzv        27
+43    rt6
+1974                                                         HARVARD                    LAW REVIEW                                                                     971964
+
+
+managerial discretion.65  Finally the statute allows shareholders op
+posing an expansive blank-check  power to confine or deny that power
+when they vote on the charter provision from which the power de
+rives.66                  The          statute             therefore           contemplates                            that          substantive                       limita
+tions             on      the        boards power should be                                              set     by        the       shareholders                          them
+selves              rather           than by courts construing                                           the      terms of the                        statute
+           An affirmative                         reason for believing                              that         the        board              is   endowed                 with
+the          power              to     defend              against           partial               and          two-tiered                     takeover               bids       is
+
+
+suggested  by    comparison               statutory   powers  enjoyed by
+                                                                       to     other                                                                                            the
+
+board.67  The board enjoys veto power over transactions                such as
+
+mergers  and  liquidations   that  result  in    transfer  of all the corpora
+tions assets to another    party.68   It  would therefore seem proper to
+give           the        directors                 broad          discretion                 in     dealing                with           sale           by        takeover
+bid
+            Finally special                         preferred              stock             is   consistent                with           other           restrictions
+
+that          the         Delaware                  statute         allows              to    be placed                    on shareholders                                 From
+the          shareholders                        perspective                 the         preferred                    stock          is    functionally                     sim
+ilar         to           restraint              on    alienation                   Reasonable                             restraints on                        alienation
+
+are          authorized                     by      the      Delaware                   statute.69                    The        issuance                  of        the       pre
+ferred               stock        would               seem          to involve                    such                reasonable                    restriction                be
+cause shareholders are prevented from accepting partial and two-tiered
+takeover bids only in order to protect other shareholders  from being
+coerced                into       tendering.0
+           There           is          of      course                danger              that            the      board              will           use        the     blank-
+check               power            to        advantage             itself         at       the        expense             of those                 who            hold the
+existing               stock                Evaluating                the     boards actions                               in    this          context               requires
+an inquiry largely indistinguishable                                                              from         that        applicable                     to        claims       of
+
+breach                of        fiduciary              duty            In      view                of     the          laxity             of        fiduciary               duty
+standards71                          however                 the      courts            may             wish          to    fashion                       stricter             rule
+
+in         the       statutory                  context              This           Note has                     suggested                     that            to     prevail
+against               claims of breach                         of fiduciary                       duty in the                   takeover                  context              the
+
+board               should             be        required             to     demonstrate                               substantial                        rather            than
+
+
+      65
+             See           FOLK sure                note     37 at     xii
+
+             See     DEL CODE ANN                      tit          152a 1983                            LATrIN                 JENNINGS                             BTJxBALM
+CORPORATIONS                    1188        1968      stating       that    shareholders                who wish           to   limit      the      blank-check             power
+should         do    so    in    the      charter          The enabling            provision             in    Bell         Howells            charter          for    instance
+
+simply         mirrored          the        worth     of      152a           See    Brief          for    Defendant             in   Opposition                to    Motion     for
+
+Summary              Judgment             at   2425        National        Educ          Corp             Bell          Howell            Co No 7278 Del Ch
+Apr                 1984
+      67
+             The      preferred           stock     offers    protection           to    minority shareholders                       similar         to    that      offered     by
+
+supermajority               vote       requirements           for    mergers            which       have        been       upheld         by   the    Delaware             courts
+
+See        Seibert              Gulton         Indus        No 5362          Del Ch                June         21     2979          affd           424    A.zd       822      Del
+2980
+             See     DEL CODE ANN                      Ut              251b             272a 2983
+             See     id    tit                 2o2cX4
+             See     supre       pp 196667
+      71
+             See     sufle       pp 196970
+ 1984                                                             POISON-PILL                               PREFERRED                                                                                1975
+
+
+ merely                           rational                 business                     purpose.72                       It     has            also been                       argued                here
+ that             poison-pill                        preferred                     stock             meets               this          standard.3                                 Thus               such
+ preferred                         stock             should                  be          legitimate                      under                           more                rigorous                   test
+
+ whether                      that           test         is    applied                  under              the        broad             rubric                     of fiduciary                     duty
+ or         under              more            technical                     statutory                 requirements
+
+
+                                                                  Supet-majority                                 Voting Rights
+
+            The             poison-pill                    preferred                    stock          carries               with          itsupermajority voting
+ rights                 that           allow             its    holders                  to      block               mergers               with nonpublic  corpo
+ rations                    unless            four-fifths of the                                 holders               assent             to such   merger.4    In
+Telvest          Olson75     Inc                of Chancery   held6 that     the         Delaware Court
+it was improper to issue preferred   stock   with supermajority   voting
+rights fixed by board resolution because   such stock altered the voting
+rights                 attached                    to     common                     shares.7                        Although                    one                could        argue that
+Telvest                      invalidates                        the            poison-pill                           preferred8                                this           view    seems
+erroneous79 for two reasons                  rights attached to the pre                       First voting
+ferred        do not alter the voting rights attached to the common
+                        stock
+
+within the meaning of section   242c2 of the Delaware corporation
+statute.80  Second   even if one assumes    an alteration of the voting
+rights attached to the common    issuing the preferred  stock would still
+
+
+
+       72        See     supra                xgo
+             See         .supra               1971
+             See         supra         note
+
+                 No 5798               Del         Ch Mar                    2979
+       76
+                 This        was       an     alternative             holding                 The     preferred                 stock       at       issue           in     Telvest         carried       no
+
+distinctive                 rights      other than              supermajority                   voting          rights         Because              it    had        been         issued      as         pro
+rata        dividend              to   common             holders            the     stocks          sole    effect         was     to    raise          the        percentage            required         to
+
+approve             certain            mergers           from    51%         to     8o%          Therefore               the    Telvest             court           initially      disallowed            the
+
+issuance               on     the ground              that      the     counterfeit                 nature       of    the     preferred              dividend               was an           improper
+
+attempt             to       alter      common             voting           rights            See     id     at              By contrast                      the     poison-pill             preferred
+
+                                        on     dividends              see    Certificate              SUfrYC         note                  reprinted                  in    Finkelstein              sufrra
+possesses               priority
+
+note               at       318        and     on    dissolution              see        Id                reprinted           in     Finkelstein                    supra        note          at      323
+and         is    also       entitled         to          dividend           that        is    higher       than       the      commons                       see     Id               reprinted          in
+
+Finkelstein                   supra         note           at   3i5          These            privileges         clearly        establish            the        poison-pill              preferred        as
+
+     true        preferred             class        see    In    re    Louisville               Gas          Elec        Co                         Supp             276       178g                     Del
+1948 Starring                            American               Hair            Felt          Co      22    Del        Ch 380             385            291                887     890       affd
+Del Ch 431                             A.2d        249    Del         2937          and         remove          it    from      the      scope           of    Telvests           initial      holding
+             See         Telvest         No 5798                slip       op      at    i3x
+             See        National              Educ         Corp               Bell              Howell          Co No 7278                          slip       op      at         Del Ch Aug
+35      2983
+             See         Sparks              Fundamental               Corporate                Changes              Charter          Amendment                             DEL              Corn
+500         510        1981             Indeed            the    Bell              Howell           court       referred          to     Telvests              alternative             holding           see
+
+sufla note                        as    an unfortunate                  insinuation                 flowing          from perhaps               improvident                   language             hastily
+
+used        in     an        unreported             decision          on     an      emergency              injunction              application                       Bell            Howell             slip
+
+op     at
+
+                 DEL         CODE            ANN          tit               242cX2              2983             If    the     terms           of    newly             issued         stock        do    not
+
+alter             the       rights      of    preexisting          classes              the     adversely            affected          class        has no            right    to     vote     on       such
+
+terms            and        such       terms        may therefore                  be     created          by     board        resolution
+ 1976                                                       HARVARD                  LAW REVIEW                                                                       971964
+
+
+be valid               because            the         Delaware statute                               now         allows           the     board             to        amend
+the        charter            by     resolution                   in     the     case           of     newly               issued        stock
+          As           general         matter     board may materially change the preroga
+tives          associated             with preexisting  classes of stock by issuing new stock
+with           terms          that         operate                 to     the        detriment                       of     the         old        stock.8                 The
+Delaware Supreme Court has specifically                                                                     held          that     the         board         does not
+alter the rights attached to preexisting                                                                    classes              when         it    issues                 new
+class of stock                  with            superior                rights.82               Thus                 the     Delaware                 courts             have
+
+suggested               that          if    the           board          is    willing               to     commit               the     corporation                       to
+
+bona           fide      new         class            of     stock            the        board              may            adversely                affect            preex
+isting rights                  without    altering them within                                                            the     meaning                  of         section
+
+242c2                  of     the    Delaware corporation statute
+
+          There         is     good          reason               to     believe            that               the    boards              broad             power                to
+affect          the     rights attached                           to preexisting                     classes              of stock        by issuing new
+stock          allows          it    to     alter            the        voting           rights             attached               to    such preexisting
+stock            Under              Delaware law                              there        is             strong            presumption                     that           pre
+ferred          stock          will carry                   substantial                  voting                rights             If    the        board              resolu
+tion        creating                preferred                  stock           were             silent           on         the         matter             of         voting
+rights83               holders            of         preferred                stock        would                 be        entitled            to     vote            on        all
+
+
+matters of corporate governance.84                                                         Thus                the    presumption                     that            voting
+
+rights          attach          to       the         preferred                 stock            would                indicate            that         there            is       no
+reason not to extend                                 to    the     specific           question of voting rights the                                              general
+rule permitting the                             board             to burden                the       rights           attached                to the        common
+stock           through             the          terms            of      preferred                  stock                 Moreover                   if    common
+voting           rights          can            be         burdened                 to     the            extent            of     attaching                fifty-one
+
+percent            voting           rights                to the         preferred               stock               on     all    issues           of corporate
+
+governance                     arguably                     they         may          also           be         burdened                  to           somewhat
+greater          degree             eighty                percent         class          vote          of the              preferred               stock              on one
+issue of              special         interest               to the           preferred                   class        and        of minimal                     interest
+
+to the          common                shareholders                        mergers with nonpublic   corporations
+          Finally             even         if        the      preferred       stocks  supermajority voting rights
+alter common              voting rights within the meaning of section 242c2
+of    the       Delaware statute the board may still create such supermajority
+rights          by resolution Because the voting rights attached to common
+stock          are      always             fixed             in    the         charter                               alteration               of    these
+                                                                                                      any                                                              rights
+
+
+
+
+          See     Shanik             White           Sewing        Mach         Corp            25    Del        Ch 37       19 A.2d 83 Del 194
+Morris           American           Pub         Util       Co      14    Del        Ch 136            222            696  1923
+          See    Hartford           Accident                Indem         Co          W.S            Dickey          Clay Mfg Co 26 Del Ch 411
+
+24   A.2d       315    Del      1942
+          In    fact    the    holders               the                                                                                               on              matters
+                                                of           preferred        are    explicitly           ranted           the   right   to    vote             all
+
+
+of corporate           governance            See          Certificate         supra      note                    reprinted         in    Finkelstein            sup-Ta      note
+
+     at   316
+          See    Rice          Hutchins              Inc           Triplex          Shoe    Co            16    Del       Ch      298     313    47    327 324
+1929 affd 17 Del Ch                             356         152      M2 Del 1930                          Morris             American          Pub Util Co 14
+Del Ch 236 155 122                               696        705    1923
+1984                                                                            POISON-PILL                              PREFERRED                                                                                1977
+
+
+requires                           charter                       amendment.85                                      Section                ixa grants                               the        board              plen
+ary power to attach                                                        voting rights to blank-check                                                      stock                by resolution.86
+The               Delaware                             legislature                             has          recently                supplemented this power by
+specifying                             in        section                               ig that                          the        board can amend the charter
+simply                     by         filing                      copy              of         the          boards                  resolution                     setting                the         terms of
+newly                  issued                stock.87                            Notwithstanding                                        the     unambiguous language                                                    of
+
+section                     iig                   it        might                   be argued                           that        this        provision                        does              not permit
+the          board                 to        alter                    the        rights              of       those               who          hold              preexisting                        classes              of
+
+stock                  but only to                                    fix        the         rights               of the            shareholders                             of      the            new           class
+of      stock.88                        Nonetheless                                      because                    section               151g               appears                     to have                  been
+passed                     in      reaction                           to        the          holding                    of     Telvest89                    the         plain                 language                  of
+the           statute                   should                         be         taken                 seriously                       the         board               has          the            power                to
+amend                      the          charter                        by         issuing                   blank-check                         stock                  even              if        such         stock
+
+effectively                           alters                the             rights             attached                      to     preexisting                        classes                of      stock.9
+
+
+                                                                 Discrimination                                     Against the                       Acquirer
+
+            An             entity          acquiring control9                                                       of        the         corporation                            issuing               the         pre
+ferred                 stock             does not possess the                                                      same redemption92                                         and          conversion93
+
+
+       85     When              such        an        amendment                        is    accomplished                    by    shareholder vote                         it   must         be    approved             by
+
+      majority              of     the       common                        shares           voting          separately             as         class         See        DEL CODE ANN                               tit
+
+      242cX2                1983
+       86     See          id     tit                   iia
+       87
+              See          64     DEL LAWS                            212           10      1983 amending                          DEL         CODE          ANN             tit                   iig 1983
+              Cf           Berle         sufla              note            63      at       68         expressing                 concern           that        the    board            might            be    able     to
+
+change            the       terms           of    blank-check                       stock          at    any        time because                the    board            can        ordinarily             change         by
+resolution                 that        which           it     has provided                        by resolution
+              Telvesi             was decided                         in    1979         See      Telvest           Inc             Olson            No 5798 Del Ch Mar                                           1979
+and              i51g            was amended                               in   1983         see       64     DEL LAws                    xis xo 1983 amending                                        DEL         CoDE
+ANN           tit                  i5g 1983
+              The          doctrine              of    independent                           legal      significance                holds       that        if    action           can        be    accomplished
+
+in    either           of       two     ways                it    need           not        satisfy         the     prerequisites               of    both             See       Orzeck                   Engeihart
+       Del            Ch         36 36566                                        A.2d        373         377       Del         1963           Hariton                  Arco         Elec        Inc    Del
+Cli         74        76        188 A.2d               123            12$        Del         2963   Field                      Allyn        457 A.2d              zoSg           1098         Del Ch 1983
+affd          467          A.2d         1274           Del                 1983             The fact that                      charter        amendment                     accomplished                   by share
+holder            vote          would            have            to        be    approved                by       the    common             shares          as          class        see       supra           note
+
+should            not prevent                    the        board               from        amending               the       charter      by     resolution
+
+              For               discussion              of        control              see     note
+
+       92    For            description                 of the              redemption                  privilege            see          196$         Affording                 an acquiring               company
+this        privilege             would           lead            to            substantial              liquidation               of     company            assets              See      sufla                 1967
+note         21        Because               the        only               limitation             on     such           liquidation           would          be              companys                duty         not    to
+
+impair           its    capital          by redeeming                            stock         see      DEL CODE ANN                          tit                16oaXx             1983                  controlling
+
+entity           is    denied            the           redemption                      privilege                  See        Certificate             sufla            note                          reprinted            in
+
+Finkelstein                     supra       note                      at    319so
+              For               description                      of    the       conversion                 privilege              see           ig6             If    an        acquiring            entity          were
+
+freely        allowed              to    convert                  its       preferred             shares          into       common             it    would            be    able        to    circumvent               the
+
+defensive              mechanisms                       of        the       preferred              by       purchasing              all   the        preferred               converting              it    into       com
+mon and                    squeezing                  out        the        remaining              common                holders with                 the    control             thus obtained                        Con
+sequently                  for    one        year following                            acquisition                      controlling           entity        is    denied           the        right       to   convert
+its    preferred                 shares          into            common                     See    Certificate                 supra      note                          reprinted              in    Finkelstein
+
+supra         note                at    323
+ 1978                                                      HARVARD                  LAW REVIEW                                                               971964
+
+
+ privileges                  that       other         preferred               stockholders                     do         Because               section
+
+ of     the        Delaware                 statute           refers to             classes           and       series           and       suggests               that
+
+ the        terms relating to each                                share           within               class       must be uniform94                                the
+
+ preferred                 stocks             terms           arguably                  constitute         improper                       discrimination
+
+ against                   controlling                shareholder.95                           In     Providence                          Worcester               Co
+    Baker96 however       the Delaware Supreme  Court upheld     voting
+ scheme in which every common shareholder received         one vote for
+ each of his first fifty shares and one vote for every block of twenty
+ shares thereafter         scheme that limited  28% shareholder to 3%
+ of     the        voting             power.97
+                                         According   to the Court   limitations triggered
+
+ by         the       identity    and the ownership    power of     shareholder are not
+ improper                  because  these restrictions are limitations upon the voting
+ rights            of      the        shareholder                   not variations                     in the            voting            power             of     the
+
+stock          per se.98
+            Providence                        Worcester                 suggests                that     the       preferred               stocks             terms
+are         valid          because            the        discrimination                        against          the      acquirer               is    based         on
+its         status         as           controlling                   entity            and      does          not       affect           the        quality         of
+
+individual                   shares           Moreover                      the     Providence                         Worcester                court         noted
+that             section   Delaware corporation
+                                  212a              of
+                                                statute    the
+                                                        specifically
+
+empowers              to        from the one share-one vote stan
+                              the       board                    deviate
+
+dard.99 The provisions dealing with redemption and conversion0
+allow             the      board         similar              discretion
+
+
+
+
+                                                         IV THE                   WILLIAMS               AcT
+
+        The            object          of the         poison-pill                  preferred            is      to eliminate                the        coercive
+
+aspects               of partial and                     two-tiered                 takeover                bids.02             Because                this       ma
+neuver                forces          the     raider           to     bid         for    more          of    the       target         than           originally
+
+desired it might be argued                                            that        the    preferred              stock       distorts the                market
+and thus is manipulative                                              in violation               of section              14e         of the           Williams
+Act.3                 In Mobil Corp                              Marathon                  Oil        Co.4 the Sixth                        Circuit            held
+
+
+
+            See       DEL CODE ANN                  tit               zia 1983
+            See       National        Educ        Corp           Bell         Howell           Co No           7278      slip   op    at        Del Ch Aug
+25      1983
+            378       A.2d      121   Del     1977         revg       364    A.2d        838    Del Ch 1976
+            See       Baker           Providence              worcester           Co 364 A.2d               838       8404 Del Ch                     1976
+            Providence                 Worcester           378    A.2d       at    123
+            See       Id DEL CODE ANN                         tit             222a        1983 Unless                 otherwise provided                          each
+
+stockholder             shall    be    entitled     to        vot.e    for   each       share    of   capital     stock
+      100    See      DEL CODE ANN                   tit              szb 1983 providing                       that    redemption          rights      are    subject
+
+to    such         adjustments           as   shall      be    stated               in the      resolution        or   resolutions         providing          for   the
+
+issue       of   such      stock
+      101    See      Id   tAt                xe providing               that      conversion         rights    are    subject       to    such       adjustments
+as   shall       be    stated            in   the     resolution        or    resolutions           providing      for    the    issue     of   such    stock
+      102    See      supra      pp 196667
+                   U.S.C           78ne 2982
+             66g      F.2d      366    6th Cir 1982
+1984                                                         POISON-PiLL                         PREFERRED                                                               1979
+
+
+that          defensive                     takeover              tactics               even         if    fully          disclosed                   are    subject         to
+
+the          strictures                of      the          Williams                Act          Although                   the      recent            district         court
+opinion           Data Probe Acquisition Corp
+                        in                       Datatab Inc.05 followed
+the              Circuits lead Marathon has been rejected by most courts06
+             Sixth
+
+and          commentators.107  The accepted meaning of manipulation and
+the          legislative                     history              of    section               14e           suggest                that          substantive               de
+fensive              tactics                are      beyond              the        scope           of the          Williams                   Act
+
+
+                                The Supreme                        Courts               View            of the          General                 Problem
+
+                                                                       of Manipulation
+
+            Section              14e of                 the       Williams                  Act  prohibits manipulative  acts or
+
+practices                       in connection                      with     any               tender offer.08   As the Supreme
+Court              noted              in       Ernst                    Ernst                     Hochfelder9                             manipulation                        is
+
+virtually                          term of art                    when used                      in connection                      with             securities         mar
+kets            It      connotes                    intentional                or      willful conduct                            designed             to deceive            or
+
+defraud                   investors                  by      controlling                    or      artificially                  affecting             the       price      of
+
+securities.110 The Court clarified the meaning of manipulation                                                                                                               in
+
+Santa   Fe Industries Inc     Green the term refers generally to
+practices such as  wash sales matched  orders or rigged prices that
+
+are          intended                 to       mislead investors                              by artificially affecting market ac
+tivity.2                        Thus                the     core        notion              of  manipulation involves     the mis
+
+leading                 of       investors                  by causing                      them to buy or sell at inaccurate
+deceptive                    prices.113
+
+
+             68              Supp            1538     S.D.N.Y             revd          722      F.ad          2d     Cir      1983        cefl       denied      104       Ct
+1326         1984          Although            the      Second         Circuit      reversed         the       district      court        no    attempt       was made        to
+
+address        the      central        arguments             in   the    lower courts               opinion
+              .5cc      Dan        River          Inc
+                                  kahn 701 F.zd 278 28788              n.io 4th Cit 1983       Martin
+
+Marietta          Corp      Corp 549  Bendix Supp 623 630          Md 1982 Marshall Field         Co
+    Icahn          Supp 413 422 S.D.N.Y 1982 see also Panter              Marshall Field      Co 646
+F.2d 271 283 7th Cir taking         position  implicitly contrary to Marathon by making misrepre
+sentation   requisite  element of  any section   14e claim cert denied       454  U.S    1092  1981
+Lewis     McGraw 6 F.id 192 295 2d Cir same cert denied                       U.S 9i 19801
+             See        Nathan           Lock-Ups            and Leg-Ups                The       Search for Security                     in   the    Acquisitions        Mar
+ketplace           13     INsT   ON SEC REQ       3732  1982 Prentice Target Board Abuse of Defensive
+Tactics        Can         Federal Law Be Mobilized to Overcome the Business  Judgment  Ride     DEL
+CoRP                         35358  2983 Note sufra note 42 at 106974        Note Tender Offer Defensive
+Tactics       and         the    Business           Judgment           Rule             N.Y.U                   Rn 62 639 1983                                            cited
+
+as    Note         Tender            Offer     Tactics           Bialkin         Court        Casts       Cloud        over       Option        Tactics      in   Takeovers
+
+Legal        Times         of    Wash             Jan       II     1982        at      19     cal           But       see    Weiss         Defensive         Responses        to
+
+Tender        Offers         and      the     WiLliams        Acts      Prohibition              Against Manipulation                      35    vAIW             Rsv      1087
+
+1982 Note                  Target       Defensive            Tactics      as     Manipulative              under       Section        14e        84    CoLtms             Rn
+228     1984
+                   U.S.C                78ne 1982                  Thus          the    Williams           Act by           its   clear    terms        poses no        barrier
+
+to    the    issuance           of    poison-pill           preferred      stock        before            specific      takeover           bid   is    made
+             425     U.S i8 2976
+      110
+             Id      at    99
+      11
+             430        U.S      462        1977
+      112
+              id   476
+                     at
+
+       113
+             See Note  Tender                       Offer    Tactics       sufla note             107     at    634         The    prohibition          on   manipulation
+ 2980                                                              HARVARD                       LAW REViEW                                                                       971964
+
+
+             The         Marathon                        court              purporting                        to        rely on                Ernst                     Ernst          and
+Santa              Fe
+                    manipulationdefined                                 for                            as    an affecting                             of     the        market
+
+or price of            by art ificial means i.e
+                                     securities   means   unrelated  to  the
+
+natural forces of supply and demand.4 Marathon thereby construed
+
+the term to cover any artificial    market effect including   the blocking
+
+of            takeover                      in the               context              of        full        disclosure.5                              Yet        the       definition
+
+given              in     Ernst                        Ernst              and         the          examples                     discussed                    in         Santa       Fe6
+clearly             limit manipulation                                          to        actions                 that         deceptively                      affect           market
+price.7                       Because                  poison-pill                    preferred                     stock             does            not       deceive             inves
+
+tors           it       does              not qualify                     as     manipulation                                       under             the       Williams               Act
+Consequently                                Marathons                       unjustified                       extension                     of        the     term has                 been
+described                     by one                  court         as      an exceptionally                                        strained                interpretation                   of
+
+Santa              Fe8
+                                                                     Construing                        Section                 14e
+                   Legislative                        History                         Although                      Ernst                      Ernst            and Santa                   Fe
+were           decided                     under             rule          xob-9                       rather             than            under             section             14e          of
+
+the          Williams                     Act          the       Marathon                       court         made no attempt                                   to       distinguish
+the          purposes                     of     these        adminis
+                                                                 provisions                      based             upon              legislative                 and
+trative         Marathon was thus dismissed by one commentator as
+                    history
+an ex cathedra pronouncement on manipulation.2             The district
+court in Data Probe sought to remedy this defect  Judge   Sofaer noted
+that  Congress did not wish to discourage  tender offers and that    the
+
+Williams Act was intended   to be neutral as between   the bidder and
+
+the          targets             management.21    He therefore concluded that the Williams
+Act          had                purpose  beyond requiring  full disclosure   permitting share
+holders                 to      act on the information disclosed.22      This second purpose
+
+
+is    designed           to     prevent           devices          used         to    persuade              the     public           that     activity        in         security      is   the
+
+reflection          of           genuine              demand          instead         of          mirage                             Loss         SECURITIES              REGULATION
+154950             3d ed 196                    quoting               Rrp        No 2455                    73d    Cong 3d Sess                             1934          Manipulation
+in    the     context           of          tender         offer     is   illustrated             by    Atchley                 Qonaar Corp                     704      F.2d               7th
+Cu 1983                  in     which           the    court       held     that   management                       had        depressed              the    market       price     for     the
+
+
+target        companys                shares          and    had      then       made   tender                     offer       at    an     artificially        low      price      See     id
+at    356
+       14     Mobil Corp                          Marathon            Oil      Co 66g F.2d 366                          374         6th     Cir       1981
+       115
+              The Marathon                      court held          stock       and       asset    lock-up          options           invalid         because        they completely
+
+blockfedj           market                activity          Id
+       116    See       suftra              1979
+       II     To be sure                                              bidder                                                                      instead                       will   cause
+                                           requiring         the                     to    bid     for      65%      of    the       target                        of   51%
+the    stocks           price        to    rise       but    the    Williams              Act     is   intended           to    protect               targets       shareholders            not
+     takeover            bidder            See        Piper           Chris-Craft                Indus            430     U.S               28    1977             The shareholder
+                                                                                                             the
+only complaint                   may be           that       they have           been        denied                  opportunity                 to   tender
+       118    Martin          Marietta                Corp            Bendix          Corp                          Supp            623       630             Md         1982
+       19           C.F.R
+              17                           240.IOb-5             1q83
+       120
+              Note           supra         DOte       42    at     1082
+       121
+              See        Data             Probe        Acquisition              Corp                   Datatab             Inc            68                Supp         1538     154647
+S.D.N.Y                  revd             723     F.2d           3d       Cir    2983            cen        denied             204           Ct       1326      1984
+       122
+              See       id at         1545
+ 1984                                                         POISON-PILL                         PREFERRED                                                                       1981
+
+
+ required                 that           the     Acts           proscription                      of manipulation             apply to substan
+ tive defensive                           tactics           that        unduly                  obstruct             shareholder choice.23
+             The          legislative                    history              of      section               14e           does         not            support                Judge
+Sofaers                   construction                          The    Supreme Court has often noted                                                                   that         the
+
+basic              purpose                of     federal            securities law is the substitution of                                                              full        dis
+closure               for           the         principle               of        caveat             emptor.24                    When                  the        battle           for
+
+corporate                     control               is    waged               by proxy                    both        sides           must make                        full        dis
+closure               under               rule           14a-9.125                 With           the        emergence                     of    the         cash            tender
+offer as                     popular method                            of         waging corporate warfare26     significant
+
+gap          appeared                     in federal             securities            law       gap the Williams Act was
+designed                  to close               by requiring                        full       disclosure                in connection                       with tender
+offers.27                     Section                14e prohibited                              manipulation                     as       well          as     nondisclo
+sure           because                   such            practices                are         closely            related           variants                  of        common
+law          fraud.28                     Beyond               mere nondisclosure                                   or     verbal    deceptions                                   ma
+nipulation                         connotes                the      creation                    of   deceptive                  market situations                                   As
+Senator                   Williams                   noted                                  Williams                 Act         is        designed                 solely           to
+
+require      and fair disclosure for the benefit of investors.29
+                      full
+
+    The comments      on neutrality    in the  Williams   Acts legislative
+history do not indicate  that the Act was intended   to prohibit defensive
+takeover  tactics   Indeed the Act was originally conceived as          tool
+
+to      aid         management                           against              corporate                     raiders3                       it    contained                         20-
+
+day notice  provision to provide                                                              warning               of     tender offers and                                  allow
+time for defensive maneuvers.131                                                              The notice                  provision                was eliminated
+in      order              not           to     add         weapons                     to      managements                           arsenal                 in       its        final
+
+form               the       Act was                     neutral             in      the        sense        that         its    pro-management                                   bias
+
+had           been            eliminated.32                             Thus                  the       comments                   from               the       legislative
+
+       223
+              See       id     at        1559       Although        this          Note        argues      that      the    Willia.ns         Act        does       not      apply     to
+
+defensive           tactics         of   management              this        is   not    to     suggest      that    issuance         of   the   preferred             is    contrary
+to    Judge         Sofaers          standard             Because        the       preferred         places      only marginal              restrictions            on      takeover
+
+bids     and        provides         substantial           protection             against       abusive       takeover          practices          it    does not           unduly
+obstruct           shareholder             choice
+       124
+             See     Santa          Fe    Indus             Green 430 U.S 462                          477    1977         Affiliated           Ute     Citizens              United
+
+States        406       U.S 128               151     1972       SEC                  Capital        Gains       Research         Bureau           Inc 37 U.S z8o
+186     1963
+       125
+              17    C.F.R                 240.24a-9         1983
+       126
+              At    the      time he          introduced         the     williams               Act Senator          Withams noted                 that       there         had    been
+
+eight        cash     tender             companies in zg6o and 107 such offers
+                                     offers      involving          listed                                                                                        in     1966       See
+
+113   CoNG R.EC 24664 1967 remarks of Sen Harrison         Williams
+    127
+        See Piper    Chris-Craft Indus 430 U.S    22 1977 H.R   Rrp No 1711                                                                                         goth      Cong
+2d Sess      reprinted in 1968  U.S CODE Cowc       AD NEWS 2811 2812                                                                                         Rn No 550
+90th         Cong         ist      Sess          1967          113 CONG REc 24                          664      1967 remarks of Sen Williams
+       22$
+              See     Santa          Fe    Indus               Green 430 U.S 462                        477      1977 finding  14es proscription                                      of
+
+
+manipulation                 consistent          with      policy       of    full      disclosure          because        nondisclosure                is   usually         essential
+
+to    the     success         of any          manipulative          scheme
+       129
+              113     CONG REc 24664 1967 remarks of Sen Williams
+              See     iii CONG R.EC 28257 1965 remarks of Sen Williams
+       230
+
+
+       133    See     id      at     28259          original     bill        as   introduced           by    Sen      Williams
+       332    See     Note          The       Williams         Amendments                  23    V4tnn              Rrv      700       703      1970          Schneiderman
+
+zufla        note     15      at     39       cols       23
+1982                                                    HARVARD                 LAW REVIEW                                                            971964
+
+
+
+history             on        neutrality               are      stated          in    negative               terms             The         bill       avoids
+
+tipping             the        balance           of     regulation               either         in favor               of    management                    or    in
+
+favor          of the          person            making          the       takeover              bid         It     is       designed           to require
+
+full  and fair disclosure        133
+          Preemption        To  support his view   of the   Williams  Acts
+legislative   history   Judge Sofaer relied heavily on Edgar         MITE
+ Corp.34 in which the Supreme Court held that the Illinois Business
+Takeover     Act violated  the commerce clause.35   Justice White writing
+for           plurality               in    MITE Corp also declared                                          that            three       provisions              of
+the         Illinois          statute           were  preempted  by                        the     Williams                   Act      the      provision
+
+requiring                potential               takeover  bidders to                            notify           both          the       secretary              of
+
+state         of Illinois             and        the target company                            about         the        offer at least                twenty
+business             days before                   making such offer                            the     provision               empowering                      the
+
+secretary                to    hold         hearings on the                      substantive                 merits            of    the        offer       and
+the         provision                allowing            the        secretary             to     block         any            takeover              bid     that
+
+contains             inequitable                  terms.36
+        The         first   two grounds of preemption   do not suggest that the Wil
+liams Act                 was intended to prohibit defensive tactics   As noted the
+original             version               of    the     Act        contained                    20-day             notice           provision              that
+
+was specifically                        excised           to     prevent             the        statute           from         adding  weapons
+to managements                              arsenal             The        MITE             Corp             plurality           considered the
+
+provisions                    on      notification              and        administrative                     hearings                to       be     similar
+
+weapons and therefore                                   concluded               that      the     provisions                  conflicted            directly
+with         the     Williams               Act         as    construed               in light of            its       legislative             history.37
+The          plurality
+                gave                  however    no indication
+                                                that it sought to prohibit
+
+defensive   measures   not addressed by the statute
+    The third ground of preemption      is more troubling   Justice White
+stated  that the Williams   Act was not intended   to provide the investor
+
+with protection    at the  expense  of autonomy and that     there was no
+justification for allowing                                    the    fllinois             secretary           of        state       to     pass on the
+substantive                    fairness          of tender offers.38                           Although                Justice         Whites              com
+ments              might           be interpreted  to suggest that management should also
+be prevented                       from interfering with shareholder autonomy the finding
+of     preemption                     in    MITE              Corp         should              be understood                        instead           as    one
+defining             the        boundary                of permissible                    state        regulation.39                     Because            the
+
+
+      133
+             HR Rrp No                                 9oth   Cong         2d    Sess           reprinted         in    x8 U.s CODE               CoNG
+AD NEWS  2811 2813                              REP     No            9oth       Cong zst Sess                1967            113    Cowc       Rzc 24664
+1967 remarks of Sen                        Williams
+             457    U.S        624    1982       plurality      opinion
+      135
+             See    Id    at    643
+      13            Id
+             See          at    63440
+      137
+             The     plurality        agreed      with    the   Seventh         Circuits        holding      that      the    Illinois    Act    was uncon
+stitutional         under       the    supremacy          clause     see        Id   at   624     630     634       citing      with     approval          MITE
+Corp               Di.xon      633     F.2d      486    7th Cir       ig8o although               it   framed          its   own     holding     in   terms      of
+
+
+preemption            See       Id    at   639
+      138
+             See   Id at 63940
+             The      Second          Circuit      adopted       this      view      on    appeal       in    Data           Probe       See    Data       Probe
+ x984J                                                POISON-PiLL                 PREFERRED                                                  1983
+
+
+ targets            board            has          duty      to       protect        shareholders               against        undesirable
+
+ tender offers                      its    power       to      act    should         not be affected                   by the       Williams
+Acts          restrictions                 on state         legislation
+              Federalism                                    broad           reading of         MITE Corp                  would feder
+ alize        the       law         of fiduciary            duty          and      thus     conflict      with          the    established
+
+ notion           that        state        law should           govern internal corporate  affairs.4    Be
+ cause        the        Williams               Act    is    silent with regard to substantive   defensive
+
+measures                  states           should        retain           their traditional              authority             to    regulate
+ relations              between                shareholders and                    management                  under      section           28a
+of     the        Securities              Exchange             Act        of     j934.141        Thus          in   Santa       Fe Indus
+tries         Inc               Green42 the Supreme                                Court noted            that         actions        that    are
+
+essentially               claims for breach        must be resolved  of  ac fiduciary          duty
+cording to state law.43      Claims that  management      has improperly
+
+adopted defensive   tactics in order to deny shareholders    the ability  to
+
+tender their shares would seem to fall into this category       Therefore
+manipulation should be given the meaning it usually has in securities
+law and should not be construed to extend to defensive tactics such
+as the poison-pill preferred    Any suggestions  for revising   the law of
+
+fiduciary               duty          in       regard       to     takeovers             should        be      addressed              to    state
+
+courts            and     legislatures
+
+
+
+                                                            IV CONCLUSION
+        This           Note          has        argued         that         the    issuance        of    poison-pill                preferred
+stock         provides                    legitimate           protection            against          partial          and      two-tiered
+
+tender offers                and should therefore be deemed legitimate    under both
+state         fiduciary       law and the Delaware corporation    statute    The Wil
+liams Act                should not apply to issuance of such  preferred  stock  The
+multiplicity                  of challenges              to the           poison-pill          preferred            has resulted            from
+dissatisfaction                      with       the    lax standard                 for judicial            review        of        breach     of
+
+fiduciary              duty         claims            In response this Note has suggested that                                             board
+action            in    the     takeover               context should be judged under    substantial
+business               purpose                 test     The          application            of    this test             which         is    more
+rigorous               than         the        business        judgment              rule        should         do nothing             to    un
+dercut the                legitimacy              of the          poison-pill            preferred
+
+
+Acquisition            Corp           Datatab      Inc      722      F.ad          2d    Cit   2983     cert    denied        504      Ct i26
+1984
+            See        e.g wall           St     Mar      24      1984      at     col    comments        of    John    Shad        Chairman of
+the    SEC
+                  U.S.C             78bba 1982
+      142
+            430    U.S        462
+      243   See    14    at   47879

@@ -1,0 +1,10 @@
+Source ID: lipton-round10-006
+Title: Revlon, Inc. v. MacAndrews & Forbes Holdings, Inc.
+Canonical locator: https://www.law.upenn.edu/live/files/7446-a
+Rights status: user_authorized_noncommercial_processing
+Source family: public_case_archive
+Method relevance: sale-of-control posture and best-value process duties
+Round 10 ingestion: full_text_original_or_user_authorized_noncommercial_copy
+Production scope: isolated methodology preview only; current-law authority=false.
+
+

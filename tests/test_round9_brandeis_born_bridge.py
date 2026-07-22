@@ -83,13 +83,18 @@ def test_round9_state_keeps_router_production_disabled():
     router = load_json("skills/legal-methodology/router-registry.json")
     agents = {row["expert_id"]: row for row in router["agents"]}
 
-    assert state["current_phase"] == "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE"
+    assert state["current_phase"] in {
+        "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
+        "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
+    }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())
     assert agents["brandeis"]["frontend_availability"] == "isolated_preview_only"
     assert agents["born"]["frontend_availability"] == "isolated_preview_only"
     assert agents["brandeis"]["production_enabled"] is False
     assert agents["born"]["production_enabled"] is False
-    for expert_id in {"lipton", "takano", "zhang_sizhi"}:
+    assert agents["lipton"]["frontend_availability"] == "isolated_preview_only"
+    assert agents["lipton"]["production_enabled"] is False
+    for expert_id in {"takano", "zhang_sizhi"}:
         assert agents[expert_id]["frontend_availability"] == "visible_disabled_until_corpus_ready"
         assert agents[expert_id]["production_enabled"] is False

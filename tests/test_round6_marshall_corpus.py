@@ -83,6 +83,7 @@ def test_round6_marshall_router_and_state_are_isolated_preview_only():
         "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
+        "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert state["experts"]["marshall"]["skill_status"] == "isolated_runnable"
@@ -97,6 +98,9 @@ def test_round6_marshall_router_and_state_are_isolated_preview_only():
     assert card["production_enabled"] is False
     assert card["retrieval_stack"]["chunking_strategy"] == "pdf_structure_understanding_then_semantic_section_paragraph_sentence_window"
 
-    for expert_id in {"zhang_sizhi", "takano", "lipton"}:
+    assert agents["lipton"]["retrieval_available"] is True
+    assert agents["lipton"]["route_action"] == "execute_isolated_only_after_explicit_selection"
+
+    for expert_id in {"zhang_sizhi", "takano"}:
         assert agents[expert_id]["retrieval_available"] is False
         assert agents[expert_id]["route_action"] == "show_mode_explanation_and_block_execution"

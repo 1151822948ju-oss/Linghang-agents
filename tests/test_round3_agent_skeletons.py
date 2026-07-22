@@ -15,7 +15,6 @@ AGENTS = {
 STILL_SKELETON_AGENTS = {
     "zhang_sizhi": "zhang-sizhi-rights-procedure",
     "takano": "takano-criminal-evidence",
-    "lipton": "lipton-corporate-governance",
 }
 
 
@@ -112,6 +111,7 @@ def test_round3_state_registers_skeleton_agents_without_production():
         "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
+        "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert not any(state["feature_flags"].values())
@@ -137,3 +137,6 @@ def test_round3_state_registers_skeleton_agents_without_production():
     born = state["experts"]["born"]
     assert born["production_enabled"] is False
     assert born["skill_status"] in {"corpus_skeleton", "isolated_runnable"}
+    lipton = state["experts"]["lipton"]
+    assert lipton["production_enabled"] is False
+    assert lipton["skill_status"] in {"corpus_skeleton", "isolated_runnable"}

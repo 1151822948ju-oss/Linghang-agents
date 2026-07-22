@@ -4,9 +4,9 @@ from pathlib import Path
 ROOT = Path(__file__).parents[1]
 DATA = ROOT / "data/legal-methodology"
 CONTRACT_ID = "isolated_preview_agent_contract_v1"
-ISOLATED = {"brandeis", "marshall", "born"}
+ISOLATED = {"brandeis", "marshall", "born", "lipton"}
 ROUND7_ISOLATED = {"brandeis", "marshall"}
-BLOCKED = {"zhang_sizhi", "takano", "lipton"}
+BLOCKED = {"zhang_sizhi", "takano"}
 INTAKE_AGENTS = {"zhang_sizhi", "takano", "born", "lipton"}
 
 
@@ -176,6 +176,7 @@ def test_round7_current_law_and_production_paths_remain_closed():
         "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
+        "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())
@@ -194,4 +195,5 @@ def test_round7_current_law_and_production_paths_remain_closed():
             "round7_router_registry_blocked_until_corpus_ready",
             "round8_router_registry_blocked_until_corpus_ready",
             "round9_router_registry_blocked_until_corpus_ready",
+            "round10_router_registry_blocked_until_corpus_ready",
         }

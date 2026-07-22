@@ -139,3 +139,7 @@ linghang-methodology-lab/
 - `data/legal-methodology/reports/round9-brandeis-source-density-report.md` - Round 9 Brandeis source-density repair and rights boundary report.
 - `data/legal-methodology/reports/round9-permission-needed-links.md` - Direct human-readable list of downloaded and permission-needed source links.
 - `skills/legal-methodology/born-cross-border-arbitration/source-map.icsid-bridge.json` - Separate Born ICSID bridge source map.
+
+- `data/legal-methodology/reports/round10-lipton-corpus-report.md` - Round 10 Lipton corpus report.
+- `data/legal-methodology/reports/round10-six-agent-corpus-status.md` - Six-agent material/chunk/index/router status table.
+- `skills/legal-methodology/lipton-corporate-governance/source-map.real-corpus.json` - Lipton isolated preview source map.

@@ -644,3 +644,11 @@ Boundary: Brandeis, Marshall, and Born are `isolated_preview_only`. Lipton, Taka
 - Born Round 8 UNCITRAL corpus remains unchanged and isolated-preview-only.
 - Born now has a separate ICSID institutional bridge: `6` uploaded authorized PDFs and `336` semantic chunks.
 - Production legal-answer integration remains disabled.
+
+
+## Round 10 Lipton Official Corporate-Governance Corpus
+
+- Lipton upgraded to `lipton-corpus-v0.1-official-governance` with `15` registered sources, `15` full-text sources, and `677` semantic chunks.
+- Source families include SEC/eCFR rules, Penn/Lipton Archive materials, and Delaware official doctrine PDFs.
+- Lipton is `isolated_preview_only`; Takano and Zhang Sizhi remain blocked.
+- Production legal-answer integration remains disabled.

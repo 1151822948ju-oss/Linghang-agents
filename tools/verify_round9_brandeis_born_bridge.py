@@ -51,14 +51,23 @@ def main() -> None:
         failures.append("Born ICSID source map must be bridge-only, non-production, and non-current-law")
 
     agents = {row["expert_id"]: row for row in router["agents"]}
-    if state.get("current_phase") != "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE":
-        failures.append("Project state must record Round 9 completion")
+    if state.get("current_phase") not in {
+        "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
+        "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
+    }:
+        failures.append("Project state must record Round 9 completion or a verified later phase")
     if state.get("production_integration") or any(state.get("feature_flags", {}).values()):
         failures.append("Round 9 must not enable production integration or feature flags")
     for expert_id in ("brandeis", "born"):
         if agents[expert_id].get("frontend_availability") != "isolated_preview_only" or agents[expert_id].get("production_enabled"):
             failures.append(f"{expert_id} must remain isolated preview only and production disabled")
-    for expert_id in ("lipton", "takano", "zhang_sizhi"):
+    if state.get("current_phase") == "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE":
+        remaining_blocked = ("lipton", "takano", "zhang_sizhi")
+    else:
+        remaining_blocked = ("takano", "zhang_sizhi")
+        if agents["lipton"].get("frontend_availability") != "isolated_preview_only":
+            failures.append("Lipton must be isolated preview in verified later Round 10 phase")
+    for expert_id in remaining_blocked:
         if agents[expert_id].get("frontend_availability") != "visible_disabled_until_corpus_ready":
             failures.append(f"{expert_id} must remain blocked until corpus ready")
 

@@ -1,0 +1,226 @@
+{
+  "corpus_version": "lipton-corpus-v0.1-official-governance",
+  "current_law_retrieval_requests": [
+    "Retrieve current Delaware law and SEC tender-offer rules separately before any legal conclusion.",
+    "Check whether the user's transaction posture triggers Unocal, Revlon, controller-transaction, or tender-offer disclosure analysis."
+  ],
+  "expert_id": "lipton",
+  "forbidden_fields_absent": [
+    "final_answer",
+    "legal_conclusion",
+    "binding_law"
+  ],
+  "incremental_findings": [
+    {
+      "chunk_id": "lipton-round10-008-s1-c1",
+      "finding_id": "lipton-round10-f1",
+      "locator": {
+        "canonical_url": "https://theliptonarchive.org/wp-content/uploads/270-Share-Purchase-Rights-Plans-Poison-Pills-dated-November-21-1985.pdf",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-22T23:40:00+00:00",
+        "section": "1",
+        "section_title": "front_matter"
+      },
+      "observation": "Frame the board's defensive posture by separating threat, board authority, shareholder treatment, process record, and sale-of-control posture before any current-law conclusion.",
+      "source_id": "lipton-round10-008"
+    },
+    {
+      "chunk_id": "lipton-round10-010-s1-c1",
+      "finding_id": "lipton-round10-f2",
+      "locator": {
+        "canonical_url": "https://theliptonarchive.org/wp-content/uploads/WLRK.15658.84.pdf",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-22T23:40:00+00:00",
+        "section": "1",
+        "section_title": "front_matter"
+      },
+      "observation": "Frame the board's defensive posture by separating threat, board authority, shareholder treatment, process record, and sale-of-control posture before any current-law conclusion.",
+      "source_id": "lipton-round10-010"
+    },
+    {
+      "chunk_id": "lipton-round10-010-s9-c2",
+      "finding_id": "lipton-round10-f3",
+      "locator": {
+        "canonical_url": "https://theliptonarchive.org/wp-content/uploads/WLRK.15658.84.pdf",
+        "paragraph": 185,
+        "retrieved_at": "2026-07-22T23:40:00+00:00",
+        "section": "9",
+        "section_title": "1984 POISON-PILL PREFERRED 1971"
+      },
+      "observation": "Frame the board's defensive posture by separating threat, board authority, shareholder treatment, process record, and sale-of-control posture before any current-law conclusion.",
+      "source_id": "lipton-round10-010"
+    },
+    {
+      "chunk_id": "lipton-round10-010-s5-c1",
+      "finding_id": "lipton-round10-f4",
+      "locator": {
+        "canonical_url": "https://theliptonarchive.org/wp-content/uploads/WLRK.15658.84.pdf",
+        "paragraph": 86,
+        "retrieved_at": "2026-07-22T23:40:00+00:00",
+        "section": "5",
+        "section_title": "OMMENDATIONS 2526 1983 / 5984 POISON-PILL PREFERRED 1967"
+      },
+      "observation": "Frame the board's defensive posture by separating threat, board authority, shareholder treatment, process record, and sale-of-control posture before any current-law conclusion.",
+      "source_id": "lipton-round10-010"
+    },
+    {
+      "chunk_id": "lipton-round10-011-s46-c3",
+      "finding_id": "lipton-round10-f5",
+      "locator": {
+        "canonical_url": "https://courts.delaware.gov/opinions/download.aspx?ID=150850",
+        "paragraph": 1454,
+        "retrieved_at": "2026-07-22T23:40:00+00:00",
+        "section": "46",
+        "section_title": "had the potential to be abused or misunderstood, the professors explained"
+      },
+      "observation": "Frame the board's defensive posture by separating threat, board authority, shareholder treatment, process record, and sale-of-control posture before any current-law conclusion.",
+      "source_id": "lipton-round10-011"
+    }
+  ],
+  "methodology_evidence": [
+    {
+      "chunk_id": "lipton-round10-008-s1-c1",
+      "chunk_type": "semantic_paragraph_group",
+      "expert_id": "lipton",
+      "fusion_score": 0.58,
+      "index_version": "lipton-round10-bm25+local_lsa_svd",
+      "lexical_score": 1.0,
+      "locator": {
+        "canonical_url": "https://theliptonarchive.org/wp-content/uploads/270-Share-Purchase-Rights-Plans-Poison-Pills-dated-November-21-1985.pdf",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-22T23:40:00+00:00",
+        "section": "1",
+        "section_title": "front_matter"
+      },
+      "parent_chunk_id": "lipton-round10-008-s1",
+      "query": "How should a board justify a poison pill as negotiation leverage against a coercive tender offer?",
+      "rank": 1,
+      "rerank_score": 0.58,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "d9de9343edc4",
+      "rights_status": "user_authorized_noncommercial_processing",
+      "section_title": "front_matter",
+      "semantic_dense_score": 0.0,
+      "source_family": "lipton_archive_primary_method",
+      "source_id": "lipton-round10-008",
+      "structure_axis": "defensive measure",
+      "text": "Source ID: lipton-round10-008 Title: Share Purchase Rights Plans, Poison Pills Canonical locator: https://theliptonarchive.org/wp-content/uploads/270-Share-Purchase-Rights-Plans-Poison-Pills-dated-November-21-1985.pdf Rights status: user_authorized_noncommercial_processing Source family: lipton_archive_primary_method Method relevance: poison-pill post-Moran method statement and board negotiation stance Round 10 ingestion: full_text_original_or_user_authorized_noncommercial_copy Production scope: isolated methodology preview only; current-law authority=false.\n\nWAcHTELL LIPTON"
+    },
+    {
+      "chunk_id": "lipton-round10-010-s1-c1",
+      "chunk_type": "semantic_paragraph_group",
+      "expert_id": "lipton",
+      "fusion_score": 0.57629872,
+      "index_version": "lipton-round10-bm25+local_lsa_svd",
+      "lexical_score": 0.993618475695432,
+      "locator": {
+        "canonical_url": "https://theliptonarchive.org/wp-content/uploads/WLRK.15658.84.pdf",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-22T23:40:00+00:00",
+        "section": "1",
+        "section_title": "front_matter"
+      },
+      "parent_chunk_id": "lipton-round10-010-s1",
+      "query": "How should a board justify a poison pill as negotiation leverage against a coercive tender offer?",
+      "rank": 2,
+      "rerank_score": 0.57629872,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "d9de9343edc4",
+      "rights_status": "user_authorized_noncommercial_processing",
+      "section_title": "front_matter",
+      "semantic_dense_score": 0.0,
+      "source_family": "lipton_archive_primary_method",
+      "source_id": "lipton-round10-010",
+      "structure_axis": "defensive measure",
+      "text": "Source ID: lipton-round10-010 Title: Harvard Law Review Note - Poison Pills, Lipton client memo Canonical locator: https://theliptonarchive.org/wp-content/uploads/WLRK.15658.84.pdf Rights status: user_authorized_noncommercial_processing Source family: lipton_archive_primary_method Method relevance: academic critique response and defensive-measure theory Round 10 ingestion: full_text_original_or_user_authorized_noncommercial_copy Production scope: isolated methodology preview only; current-law authority=false.\n\nCHTELL LIPTON ROSEN KATZ September 1984\n\nTo Our Clients\n\nPoison Pills\n\nThe attached Harvard Law Review Note concludes\n\nthat our Convertible Preferred Stock Dividend Plan and\n\nour Warrant Dividend Plan provide legitimate protection\n\nagainst partial and twotiered tender offers and should\n\ntherefore be deemed legitimate under both state fiduciary\n\nlaw and the Delaware corporation statute\n\nLipton\n\nAttachment\n\n84-00 72"
+    },
+    {
+      "chunk_id": "lipton-round10-010-s9-c2",
+      "chunk_type": "semantic_paragraph_group",
+      "expert_id": "lipton",
+      "fusion_score": 0.51140464,
+      "index_version": "lipton-round10-bm25+local_lsa_svd",
+      "lexical_score": 0.8817321328616741,
+      "locator": {
+        "canonical_url": "https://theliptonarchive.org/wp-content/uploads/WLRK.15658.84.pdf",
+        "paragraph": 185,
+        "retrieved_at": "2026-07-22T23:40:00+00:00",
+        "section": "9",
+        "section_title": "1984 POISON-PILL PREFERRED 1971"
+      },
+      "parent_chunk_id": "lipton-round10-010-s9",
+      "query": "How should a board justify a poison pill as negotiation leverage against a coercive tender offer?",
+      "rank": 3,
+      "rerank_score": 0.51140464,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "d9de9343edc4",
+      "rights_status": "user_authorized_noncommercial_processing",
+      "section_title": "1984 POISON-PILL PREFERRED 1971",
+      "semantic_dense_score": 0.0,
+      "source_family": "lipton_archive_primary_method",
+      "source_id": "lipton-round10-010",
+      "structure_axis": "takeover threat",
+      "text": "reactive issuance the increased danger that directors may be acting selfishlyappears to be balanced by the need to protect the sharehold ers interest in fending off the coercive takeover tactics that the pre ferred stock is designed to prevent it would be anomalous to disallow the preferred stock in the situations in which it is most needed The only real difference between prospective and reactive issuance of the\n\npreferred stock is that in the latter case the board has an opportunity to examine specific takeover bid before acting An obviously at tractive bid may provide circumstantial evidence of the boards bad faith in opposing it\n\nIf the terms of preferred stock are not narrowly tailored to prevent partial and two-tiered tender offers however it should be deemed\n\nillegitimate Sometimes for instancd protection against coercive par-\n\nSee sufla pp 196667 See sufla pp 196768 The Bell Howell court found it significant that the boards action was taken prior to\n\nthe existence of any particular takeover bid See National Educ Corp Bell Howell Co No 7278 slip op at 10 Del Ch Aug 25 1983 See cases cited sufra note 29"
+    },
+    {
+      "chunk_id": "lipton-round10-010-s5-c1",
+      "chunk_type": "semantic_paragraph_group",
+      "expert_id": "lipton",
+      "fusion_score": 0.43991405,
+      "index_version": "lipton-round10-bm25+local_lsa_svd",
+      "lexical_score": 0.7584725069306013,
+      "locator": {
+        "canonical_url": "https://theliptonarchive.org/wp-content/uploads/WLRK.15658.84.pdf",
+        "paragraph": 86,
+        "retrieved_at": "2026-07-22T23:40:00+00:00",
+        "section": "5",
+        "section_title": "OMMENDATIONS 2526 1983 / 5984 POISON-PILL PREFERRED 1967"
+      },
+      "parent_chunk_id": "lipton-round10-010-s5",
+      "query": "How should a board justify a poison pill as negotiation leverage against a coercive tender offer?",
+      "rank": 4,
+      "rerank_score": 0.43991405,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "d9de9343edc4",
+      "rights_status": "user_authorized_noncommercial_processing",
+      "section_title": "OMMENDATIONS 2526 1983 / 5984 POISON-PILL PREFERRED 1967",
+      "semantic_dense_score": 0.0,
+      "source_family": "lipton_archive_primary_method",
+      "source_id": "lipton-round10-010",
+      "structure_axis": "takeover threat",
+      "text": "19 See Finkelstein supra note at 29293 asserting that minority shareholders will fear\n\nunfavorable second-step merger\n\nentity offers to buy controlling though not complete interest\n\nin the target company Holders of the targets shares are therefore\n\nfaced with the choice of accepting the takeover premium or risking abuse at the hands of the new majority shareholder should the take over bid succeed.2 Although the costs of refusing to tender are less\n\nprecisely defined in the case of partial tender offers than in that of\n\ntwo-tiered tender offers the coercive effect is nevertheless substantial\n\nThe issuance of poison-pill preferred stock inhibits both partial and two-tiered takeover bids The redemption privilege attached to the stock discourages the making of partial tender offers by giving its\n\nholders the power to deplete the target companys assets substan tially the conversion privilege discourages two-tiered tender offers\n\nby equalizing the prices of the tiers Redemption and conversion options neutralize the coercive effects of partial and two-tiered tender offers by allowing shareholders to decline to tender their shares yet still receive the tender offer price in cash or its equivalent if the tender\n\noffer succeeds The issuance of preferred shares however should not discourage takeover bidders willing to acquire all or substantial majority of\n\nthe targets shares For example in the case of Bell Howell Co whose preferred stock represents fifty percent of the corporations capital22 bidder willing and able to acquire sixty-five percent of the\n\ncompany half the common plus eighty percent of the preferred stock can take absolutely any action it wants Acquiring half the"
+    },
+    {
+      "chunk_id": "lipton-round10-011-s46-c3",
+      "chunk_type": "semantic_paragraph_group",
+      "expert_id": "lipton",
+      "fusion_score": 0.42302573,
+      "index_version": "lipton-round10-bm25+local_lsa_svd",
+      "lexical_score": 0.2514193330408261,
+      "locator": {
+        "canonical_url": "https://courts.delaware.gov/opinions/download.aspx?ID=150850",
+        "paragraph": 1454,
+        "retrieved_at": "2026-07-22T23:40:00+00:00",
+        "section": "46",
+        "section_title": "had the potential to be abused or misunderstood, the professors explained"
+      },
+      "parent_chunk_id": "lipton-round10-011-s46",
+      "query": "How should a board justify a poison pill as negotiation leverage against a coercive tender offer?",
+      "rank": 5,
+      "rerank_score": 0.42302573,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "d9de9343edc4",
+      "rights_status": "official_public",
+      "section_title": "had the potential to be abused or misunderstood, the professors explained",
+      "semantic_dense_score": 0.6600059974877563,
+      "source_family": "official_delaware_doctrine",
+      "source_id": "lipton-round10-011",
+      "structure_axis": "takeover threat",
+      "text": "331 Id. at 797-98. 332 The Chancellor cited a draft of the Gilson & Kraakman article, used its two other categories, and clearly chose not to deem an all shares, all cash offer coercive in any respect. Id. at 796 n.8 (citing Ronald Gilson & Reinier Kraakman, Delaware\u2019s Intermediate Standard for Defensive Tactics: Is There Substance to the Proportionality Review?, John M. Olin Program in Law & Economics, Stanford Law School (Working Paper No. 45, Aug. 1988); 44 Bus. Law. --- (forthcoming February, 1989)).\n\n89\n\neconomic interests posed by a \u201cnon-coercive\u201d offer that the board deemed to\n\nbe \u201cinadequate.\u201d333 As Gilson & Kraakman had suggested, the Chancellor\n\nthen held that, assuming the board\u2019s determination was made in good faith,\n\nsuch a determination could justify leaving a poison pill in place for some\n\nperiod of time while the board protects stockholder interests (either by\n\nnegotiating with the bidder, or looking for a white knight, or designing an\n\nalternative to the offer). But \u201c[o]nce that period has closed . . . and [the\n\nboard] has taken such time as it required in good faith to arrange an\n\nalternative value-maximizing transaction, then, in most instances, the\n\nlegitimate role of the poison pill in the context of a noncoercive offer will\n\nhave been fully satisfied.\u201d334 The only remaining function for the pill at that\n\npoint, he concluded, is to preclude a majority of the stockholders from\n\nmaking their own determination about whether they want to tender.\n\nThe Chancellor held that the \u201cmild threat\u201d posed by the tender offer (a\n\ndifference of approximately $2 per share, when the tender offer was for all"
+    }
+  ],
+  "production_enabled": false,
+  "query": "How should a board justify a poison pill as negotiation leverage against a coercive tender offer?",
+  "skill_id": "lipton-corporate-governance",
+  "status": "isolated_runnable"
+}

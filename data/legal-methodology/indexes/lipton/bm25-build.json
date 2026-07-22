@@ -1,0 +1,7 @@
+{
+  "build_time": "2026-07-22T23:40:00+00:00",
+  "chunk_count": 675,
+  "document_count": 13,
+  "notes": "BM25 baseline for Lipton isolated methodology preview; no production vector DB selected.",
+  "version": "lipton-round10-bm25-baseline"
+}
