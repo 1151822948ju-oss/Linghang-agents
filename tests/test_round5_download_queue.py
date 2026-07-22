@@ -68,6 +68,7 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
+        "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
     }
     assert state["production_integration"] is False
     for expert_id in {"zhang_sizhi", "takano", "lipton"}:
@@ -80,6 +81,7 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
             "round4_router_registry_blocked_until_corpus_ready",
             "round7_router_registry_blocked_until_corpus_ready",
             "round8_router_registry_blocked_until_corpus_ready",
+            "round9_router_registry_blocked_until_corpus_ready",
         }
 
     marshall = state["experts"]["marshall"]
@@ -89,12 +91,16 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
+        "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
     }:
         assert marshall["chunk_status"].startswith("built_v0.1_")
         assert marshall["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"
     born = state["experts"]["born"]
     assert born["production_enabled"] is False
     assert born["skill_status"] in {"corpus_skeleton", "isolated_runnable"}
-    if state["current_phase"] == "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE":
+    if state["current_phase"] in {
+        "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
+        "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
+    }:
         assert born["chunk_status"].startswith("built_v0.1_")
         assert born["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"

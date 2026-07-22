@@ -1,7 +1,7 @@
 {
-  "build_time": "2026-07-21T18:15:00+00:00",
-  "chunk_count": 591,
+  "build_time": "2026-07-22T22:30:00+00:00",
+  "chunk_count": 904,
   "document_count": 30,
-  "notes": "BM25 baseline over full-text sources and curated method notes; dense vectors are built separately.",
-  "version": "shared-rag-v2-bm25-baseline"
+  "notes": "BM25 baseline after Round 9 Brandeis source-density repair.",
+  "version": "brandeis-round9-bm25-baseline"
 }

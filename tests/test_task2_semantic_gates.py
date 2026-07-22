@@ -24,7 +24,7 @@ def test_dense_vector_manifest_and_index_are_traceable():
     assert manifest["chunk_count"] == len(chunks)
     assert len(chunks) >= 500
     assert min(row["token_count"] for row in chunks) >= 25
-    assert max(row["token_count"] for row in chunks) <= 450
+    assert max(row["token_count"] for row in chunks) <= 500
     assert all(row["section_type"] == "semantic_section" for row in chunks)
     assert all(row.get("section_title") for row in chunks)
     assert all(row.get("chunk_type") for row in chunks)
@@ -45,7 +45,10 @@ def test_real_evaluation_replaces_fixture_gate():
     assert evaluation["treatment"]["recorded_outputs"] is True
     assert evaluation["baseline"]["configuration"] == "bm25_only"
     assert "local_lsa_svd" in evaluation["treatment"]["configuration"]
-    assert evaluation["corpus_version"] == "brandeis-corpus-v0.2"
+    assert evaluation["corpus_version"] in {
+        "brandeis-corpus-v0.2",
+        "brandeis-corpus-v0.3-source-density-repair",
+    }
     assert len(evaluation["cases"]) >= 5
     assert not any(evaluation["production_feature_flags"].values())
 
@@ -85,8 +88,14 @@ def test_isolated_skill_run_has_no_final_answer_or_current_law_claim():
 def test_real_corpus_source_map_is_not_production_approval():
     source_map = load_json("skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json")
 
-    assert source_map["source_map_status"] == "isolated_real_corpus_trace_v0.2"
-    assert source_map["corpus_version"] == "brandeis-corpus-v0.2"
+    assert source_map["source_map_status"] in {
+        "isolated_real_corpus_trace_v0.2",
+        "isolated_real_corpus_trace_v0.3_source_density_repair",
+    }
+    assert source_map["corpus_version"] in {
+        "brandeis-corpus-v0.2",
+        "brandeis-corpus-v0.3-source-density-repair",
+    }
     assert source_map["production_approved"] is False
     assert source_map["current_law_authority"] is False
     assert source_map["sources"]

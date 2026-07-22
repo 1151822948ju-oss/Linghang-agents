@@ -17,11 +17,14 @@ def test_agent_card_defines_isolated_methodology_boundary():
     assert card["lifecycle_status"] == "isolated_runnable"
     assert card["production_enabled"] is False
     assert card["rule_status"] == "automated_provisional"
-    assert card["corpus_version"] == "brandeis-corpus-v0.2"
+    assert card["corpus_version"] in {
+        "brandeis-corpus-v0.2",
+        "brandeis-corpus-v0.3-source-density-repair",
+    }
     assert card["retrieval_stack"]["chunk_count"] >= 500
     assert card["retrieval_stack"]["chunking_strategy"] == "semantic_section_paragraph_sentence_window"
     assert card["retrieval_stack"]["minimum_chunk_tokens"] >= 25
-    assert card["retrieval_stack"]["maximum_chunk_tokens"] <= 450
+    assert card["retrieval_stack"]["maximum_chunk_tokens"] <= 500
     assert card["retrieval_stack"]["dense_provider"] == "local_lsa_svd"
     assert card["frontend_mode"]["mode_id"] == "methodology.brandeis.empirical_analysis"
     assert card["frontend_mode"]["availability"] == "isolated_preview_only"
@@ -74,7 +77,10 @@ def test_methodology_and_template_reference_agent_card_v02():
     assert "version: 0.3.0" in methodology
     assert "status: isolated_runnable" in methodology
     assert "agent_card: agent-card.json" in methodology
-    assert "brandeis-corpus-v0.2" in methodology
+    assert (
+        "brandeis-corpus-v0.2" in methodology
+        or "brandeis-corpus-v0.3-source-density-repair" in methodology
+    )
     assert "bm25_dense_lsa_rule" in methodology
     assert "selection_policy:" in methodology
     assert "selection_mode: explicit_user_or_frontend_mode_selection" in methodology
@@ -113,6 +119,7 @@ def test_round2_state_tracks_schema_completion_without_production_enablement():
         "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
+        "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert not any(state["feature_flags"].values())

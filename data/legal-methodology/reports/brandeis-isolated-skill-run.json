@@ -1,5 +1,5 @@
 {
-  "corpus_version": "brandeis-corpus-v0.2",
+  "corpus_version": "brandeis-corpus-v0.3-source-density-repair",
   "current_law_retrieval_requests": [
     "Retrieve current binding law separately before any legal conclusion.",
     "Check whether the user's jurisdiction treats historical Brandeis-style social facts as persuasive, irrelevant, or superseded."
@@ -12,25 +12,12 @@
   ],
   "incremental_findings": [
     {
-      "chunk_id": "brandeis-027-s3-c1",
-      "finding_id": "brandeis-v02-f1",
-      "locator": {
-        "canonical_url": "https://supreme.justia.com/cases/federal/us/285/262/",
-        "paragraph": 3,
-        "retrieved_at": "2026-07-21T18:15:00+00:00",
-        "section": "3",
-        "section_title": "Method axes"
-      },
-      "observation": "Identify the empirical premise, affected public, institutional actor, and current-law retrieval gap before producing any user-facing legal conclusion.",
-      "source_id": "brandeis-027"
-    },
-    {
       "chunk_id": "brandeis-004-s3-c1",
-      "finding_id": "brandeis-v02-f2",
+      "finding_id": "brandeis-round9-f1",
       "locator": {
         "canonical_url": "https://supreme.justia.com/cases/federal/us/208/412/",
         "paragraph": 3,
-        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "retrieved_at": "2026-07-22T22:30:00+00:00",
         "section": "3",
         "section_title": "Method axes"
       },
@@ -39,11 +26,11 @@
     },
     {
       "chunk_id": "brandeis-005-s2-c1",
-      "finding_id": "brandeis-v02-f3",
+      "finding_id": "brandeis-round9-f2",
       "locator": {
         "canonical_url": "https://www.oyez.org/cases/1900-1940/208us412",
         "paragraph": 3,
-        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "retrieved_at": "2026-07-22T22:30:00+00:00",
         "section": "2",
         "section_title": "Method axes"
       },
@@ -51,12 +38,25 @@
       "source_id": "brandeis-005"
     },
     {
+      "chunk_id": "brandeis-023-s3-c1",
+      "finding_id": "brandeis-round9-f3",
+      "locator": {
+        "canonical_url": "https://www.law.cornell.edu/constitution-conan/amendment-14/section-1/brown-v-board-of-education",
+        "paragraph": 3,
+        "retrieved_at": "2026-07-22T22:30:00+00:00",
+        "section": "3",
+        "section_title": "Method axes"
+      },
+      "observation": "Identify the empirical premise, affected public, institutional actor, and current-law retrieval gap before producing any user-facing legal conclusion.",
+      "source_id": "brandeis-023"
+    },
+    {
       "chunk_id": "brandeis-020-s3-c1",
-      "finding_id": "brandeis-v02-f4",
+      "finding_id": "brandeis-round9-f4",
       "locator": {
         "canonical_url": "https://www.jstor.org/stable/1289323",
         "paragraph": 3,
-        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "retrieved_at": "2026-07-22T22:30:00+00:00",
         "section": "3",
         "section_title": "Method axes"
       },
@@ -64,109 +64,113 @@
       "source_id": "brandeis-020"
     },
     {
-      "chunk_id": "brandeis-016-s3-c1",
-      "finding_id": "brandeis-v02-f5",
+      "chunk_id": "brandeis-019-s3-c1",
+      "finding_id": "brandeis-round9-f5",
       "locator": {
-        "canonical_url": "https://oll.libertyfund.org/titles/brandeis-other-people-s-money-and-how-the-bankers-use-it",
+        "canonical_url": "https://www.jstor.org/stable/1228527",
         "paragraph": 3,
-        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "retrieved_at": "2026-07-22T22:30:00+00:00",
         "section": "3",
         "section_title": "Method axes"
       },
       "observation": "Identify the empirical premise, affected public, institutional actor, and current-law retrieval gap before producing any user-facing legal conclusion.",
-      "source_id": "brandeis-016"
+      "source_id": "brandeis-019"
     }
   ],
   "methodology_evidence": [
     {
-      "chunk_id": "brandeis-027-s3-c1",
-      "chunk_type": "semantic_paragraph_group",
-      "expert_id": "brandeis",
-      "fusion_score": 0.95198727,
-      "index_version": "shared-rag-v2-bm25+local_lsa_svd",
-      "lexical_score": 1.0,
-      "locator": {
-        "canonical_url": "https://supreme.justia.com/cases/federal/us/285/262/",
-        "paragraph": 3,
-        "retrieved_at": "2026-07-21T18:15:00+00:00",
-        "section": "3",
-        "section_title": "Method axes"
-      },
-      "parent_chunk_id": "brandeis-027-s3",
-      "provisional_rule_applied": true,
-      "query": "empirical evidence economic facts affected workers public policy premise register",
-      "rank": 1,
-      "rerank_score": 0.95198727,
-      "retrieval_mode": "treatment_bm25_dense_lsa_rule",
-      "retrieval_run_id": "dd7d15940f05",
-      "section_title": "Method axes",
-      "semantic_dense_score": 0.8933050376852226,
-      "source_id": "brandeis-027",
-      "text": "institutional experimentation; federalism; economic regulation. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and later commentary. It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported, contested, outdated, or merely rhetorical."
-    },
-    {
+      "access_classification": "curated_method_note_usable",
       "chunk_id": "brandeis-004-s3-c1",
       "chunk_type": "semantic_paragraph_group",
       "expert_id": "brandeis",
-      "fusion_score": 0.86029143,
-      "index_version": "shared-rag-v2-bm25+local_lsa_svd",
-      "lexical_score": 0.8319576326751988,
+      "fusion_score": 0.91400561,
+      "index_version": "brandeis-round9-bm25+local_lsa_svd",
+      "lexical_score": 1.0,
       "locator": {
         "canonical_url": "https://supreme.justia.com/cases/federal/us/208/412/",
         "paragraph": 3,
-        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "retrieved_at": "2026-07-22T22:30:00+00:00",
         "section": "3",
         "section_title": "Method axes"
       },
       "parent_chunk_id": "brandeis-004-s3",
       "provisional_rule_applied": true,
       "query": "empirical evidence economic facts affected workers public policy premise register",
-      "rank": 2,
-      "rerank_score": 0.86029143,
+      "rank": 1,
+      "rerank_score": 0.91400561,
       "retrieval_mode": "treatment_bm25_dense_lsa_rule",
       "retrieval_run_id": "dd7d15940f05",
       "section_title": "Method axes",
-      "semantic_dense_score": 0.8949216289548542,
+      "semantic_dense_score": 0.8089013590777907,
       "source_id": "brandeis-004",
       "text": "empirical premise; labor context; constitutional fact. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and later commentary. It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported, contested, outdated, or merely rhetorical."
     },
     {
+      "access_classification": "curated_method_note_usable",
       "chunk_id": "brandeis-005-s2-c1",
       "chunk_type": "semantic_paragraph_group",
       "expert_id": "brandeis",
-      "fusion_score": 0.8346447,
-      "index_version": "shared-rag-v2-bm25+local_lsa_svd",
-      "lexical_score": 0.7880188638855609,
+      "fusion_score": 0.87904041,
+      "index_version": "brandeis-round9-bm25+local_lsa_svd",
+      "lexical_score": 0.9410235674471947,
       "locator": {
         "canonical_url": "https://www.oyez.org/cases/1900-1940/208us412",
         "paragraph": 3,
-        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "retrieved_at": "2026-07-22T22:30:00+00:00",
         "section": "2",
         "section_title": "Method axes"
       },
       "parent_chunk_id": "brandeis-005-s2",
       "provisional_rule_applied": true,
       "query": "empirical evidence economic facts affected workers public policy premise register",
-      "rank": 3,
-      "rerank_score": 0.8346447,
+      "rank": 2,
+      "rerank_score": 0.87904041,
       "retrieval_mode": "treatment_bm25_dense_lsa_rule",
       "retrieval_run_id": "dd7d15940f05",
       "section_title": "Method axes",
-      "semantic_dense_score": 0.8916318362173855,
+      "semantic_dense_score": 0.8032832146807019,
       "source_id": "brandeis-005",
       "text": "issue posture; affected group; police-power frame. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and later commentary. It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported, contested, outdated, or merely rhetorical."
     },
     {
+      "access_classification": "curated_method_note_usable",
+      "chunk_id": "brandeis-023-s3-c1",
+      "chunk_type": "semantic_paragraph_group",
+      "expert_id": "brandeis",
+      "fusion_score": 0.8674029,
+      "index_version": "brandeis-round9-bm25+local_lsa_svd",
+      "lexical_score": 0.9151757572401711,
+      "locator": {
+        "canonical_url": "https://www.law.cornell.edu/constitution-conan/amendment-14/section-1/brown-v-board-of-education",
+        "paragraph": 3,
+        "retrieved_at": "2026-07-22T22:30:00+00:00",
+        "section": "3",
+        "section_title": "Method axes"
+      },
+      "parent_chunk_id": "brandeis-023-s3",
+      "provisional_rule_applied": true,
+      "query": "empirical evidence economic facts affected workers public policy premise register",
+      "rank": 3,
+      "rerank_score": 0.8674029,
+      "retrieval_mode": "treatment_bm25_dense_lsa_rule",
+      "retrieval_run_id": "dd7d15940f05",
+      "section_title": "Method axes",
+      "semantic_dense_score": 0.8090138443222001,
+      "source_id": "brandeis-023",
+      "text": "social science evidence; education harm; methodological analogy. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and later commentary. It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported, contested, outdated, or merely rhetorical."
+    },
+    {
+      "access_classification": "curated_method_note_usable",
       "chunk_id": "brandeis-020-s3-c1",
       "chunk_type": "semantic_paragraph_group",
       "expert_id": "brandeis",
-      "fusion_score": 0.82357645,
-      "index_version": "shared-rag-v2-bm25+local_lsa_svd",
-      "lexical_score": 0.7636253576410559,
+      "fusion_score": 0.86709166,
+      "index_version": "brandeis-round9-bm25+local_lsa_svd",
+      "lexical_score": 0.9173827477430234,
       "locator": {
         "canonical_url": "https://www.jstor.org/stable/1289323",
         "paragraph": 3,
-        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "retrieved_at": "2026-07-22T22:30:00+00:00",
         "section": "3",
         "section_title": "Method axes"
       },
@@ -174,39 +178,40 @@
       "provisional_rule_applied": true,
       "query": "empirical evidence economic facts affected workers public policy premise register",
       "rank": 4,
-      "rerank_score": 0.82357645,
+      "rerank_score": 0.86709166,
       "retrieval_mode": "treatment_bm25_dense_lsa_rule",
       "retrieval_run_id": "dd7d15940f05",
       "section_title": "Method axes",
-      "semantic_dense_score": 0.8968500087863587,
+      "semantic_dense_score": 0.8056247766150061,
       "source_id": "brandeis-020",
       "text": "method limits; expert evidence; epistemic caution. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and later commentary. It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported, contested, outdated, or merely rhetorical."
     },
     {
-      "chunk_id": "brandeis-016-s3-c1",
+      "access_classification": "curated_method_note_usable",
+      "chunk_id": "brandeis-019-s3-c1",
       "chunk_type": "semantic_paragraph_group",
       "expert_id": "brandeis",
-      "fusion_score": 0.82270255,
-      "index_version": "shared-rag-v2-bm25+local_lsa_svd",
-      "lexical_score": 0.7595451945576874,
+      "fusion_score": 0.86538586,
+      "index_version": "brandeis-round9-bm25+local_lsa_svd",
+      "lexical_score": 0.9129797433669136,
       "locator": {
-        "canonical_url": "https://oll.libertyfund.org/titles/brandeis-other-people-s-money-and-how-the-bankers-use-it",
+        "canonical_url": "https://www.jstor.org/stable/1228527",
         "paragraph": 3,
-        "retrieved_at": "2026-07-21T18:15:00+00:00",
+        "retrieved_at": "2026-07-22T22:30:00+00:00",
         "section": "3",
         "section_title": "Method axes"
       },
-      "parent_chunk_id": "brandeis-016-s3",
+      "parent_chunk_id": "brandeis-019-s3",
       "provisional_rule_applied": true,
       "query": "empirical evidence economic facts affected workers public policy premise register",
       "rank": 5,
-      "rerank_score": 0.82270255,
+      "rerank_score": 0.86538586,
       "retrieval_mode": "treatment_bm25_dense_lsa_rule",
       "retrieval_run_id": "dd7d15940f05",
       "section_title": "Method axes",
-      "semantic_dense_score": 0.8998948667132199,
-      "source_id": "brandeis-016",
-      "text": "financial fact pattern; monopoly; public disclosure. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and later commentary. It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported, contested, outdated, or merely rhetorical."
+      "semantic_dense_score": 0.8072155614559645,
+      "source_id": "brandeis-019",
+      "text": "evidence reliability; social science in law; adversarial testing. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and later commentary. It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported, contested, outdated, or merely rhetorical."
     }
   ],
   "production_enabled": false,

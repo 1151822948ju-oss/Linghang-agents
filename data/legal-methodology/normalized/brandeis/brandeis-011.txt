@@ -1,316 +1,769 @@
-OCTOBER TERM, 1928.
-Counsel for Parties. 278 U. S.
-WASHINGTON EX REL SEATTLE TITLE TRUST
-COMPANY, TRUSTEE, ETC. V. ROBERGE, SU-
-PERINTENDENT OF BUILDING OF SEATTLE.
-ERROR TO THE SUPREME COURT OF WASHINGTON.
-No. 29. Argued October 11, 12, 1928.-Decided November 19, 1928.
-1. Zoning measures must find their justification in the police power
-exerted in the public interest; unnecessary and unreasonable restric-
-tions may not be imposed upon the use of private property or the
-pursuit of useful activities. P. 120.
-2. A trust company owning and maintaining, as trustee, a philan-
-thropic home for old people in a residential district, sought to
-replace the structure with a larger one for the same purposes, but
-was denied a permit under a zoning ordinance providing that such
-a building should be permitted "when the written consent shall
-have been obtained of the owners of two-thirds of the property
-within 400 feet of the proposed building." The denial was based
-upon the sole ground that such consent had not been obtained,
-there being nothing to show that the building and its use would
-constitute a nuisance or be otherwise objectionable in the com-
-munity or conflict with the public interest or the general zoning
-plan. Held:
-(1) That the condition requiring consent of property owners was
-repugnant to the due process clause of the Fourteenth Amend-
-ment. P. 121.
-(2) The condition being void, the trustee was entitled to a
-permit. P. 123.
-144 Wash. 74, reversed.
-ERROR to a judgment of the Supreme Court of Wash-
-ington, which affirmed the dismissal of an action for a
-writ of mandate to compel the Superintendent of Build-
-ing of the City of Seattle to issue a permit to the relator,
-the plaintiff in error.
-Mr. Corwin S. Shank, with whom Mr. Glenn J. Fair-
-brook was on the brief, for plaintiff in error.
-Mr. A. C. Van Soelen, with whom Mr. Thomas J. L.
-Kennedy was on the brief, for defendant in error.
+Source ID: brandeis-011
+Title: Buck v. Bell, 274 U.S. 200 (1927)
+Creator: Supreme Court of the United States
+Canonical locator: https://tile.loc.gov/storage-services/service/ll/usrep/usrep274/usrep274200/usrep274200.pdf
+Rights status: public_domain_official_pdf
+Round 9 ingestion: full_text_original_or_authorized_copy
+Full text mirror scope: Round 9 source-density repair; production remains disabled.
 
-SEATTLE TRUST CO. v. ROBERGE.
-116" Opinion of the Court.
-MR. JUSTICE BUTLER delivered the opinion of the Court.
-Since 1914, the above named trustee has owned and
-maintained a philanthropic home for aged poor. It is
-located about six miles from the business center of Seattle
-on a tract 267 feet wide, extending from Seward Park
-Avenue to Lake Washington, having an average depth of
-more than 700 feet and an area of about five acres. The
-home is a structure built for and formerly used as a pri-
-vate residence. It is large enough to accommodate about
-14 guests and usually it has had about that number. The
-trustee proposes to remove the old building and in its
-place at a cost of about $100,000 to erect an attractive
-two and one-half story fireproof house large enough to
-be a home for 30 persons. The structure would be located
-280 feet from the avenue on the. west and about 400 feet
-from the lake. on the east, cover four pier cent. of the
-tract and be mostly hidden by trees and shrubs. The
-distance between it and the nearest building on the south
-would be 110 feet, on the north 160 and on the west 365.
-A comprehensive zoning ordinance (No. 45382) passed
-in 1923 divided the city into six use districts and provided
-that, with certain exceptions not material here, no build-
-ing should be erected for any purpose other than that per-
--mitted in the district in which the site is located. § 2.
-The land in question is in the "First Residence District."
-The ordinance permitted in that district single family
-dwellings, public schools, certain private schools, churches,
-parks, and playgrounds, an art gallery, private conserva-
-tories for plants and flowers, railroad and shelter stations.
-§ 3 a. And, upon specified conditions, it also permitted
-garages, stables, buildings for domestic animals, the office
-of physician, dentist or other professional person when
-located in his or her dwelling (§ 3 b), fraternity, sorority
-and boarding houses, a community clubhouse, a memorial
-building, nurseries, greenhouses, and buildings necessary
+200                 OCTOBER TERM, 1926.
+                    OCTOBER
+                        Statement
+                        Statement of the Case.                   274 U. S.
+                                                                        S.
 
-118 OCTOBER TERM, 1928.
-Opinion of the Court. 278 U. S.
-for the operation of public utilities. § 3 c. It declared
-that the section should not be construed to prohibit the
-use of vacant property in such district for gardening or
-fruit raising, or its temporary use for fairs, circuses, or
-similar purposes. § 3 e. By an ordinance (No. 49179)
-passed in 1925, § 3 c was amended by adding: "A philan-
-thropic home for children or for old people shall be per-
-mitted in First Residence District when the written con-
-sent shall have been obtained of the owners of two-thirds
-of the property within four hundred (400) feet of the
-proposed building." *
-• The pertinent provisions of the ordinance as amended follow:
-The title is:
-An ordinance regulating and restricting the location of trades and
-industries; regulating and limiting the use of buildings and premises
-and the height and size of buildings; providing for yards, courts or
-other open spaces; and establishing districts for the said purposes.
-Section 2:
-(a) For the purpose of regulating, classifying and restricting the
-location of trades and industries and the location of buildings designed,
-erected or altered for specified uses, The City of Seattle is hereby
-divided into six (6) Use Districts, namely: First Residence District,
-Second Residence District, Business District, Commercial District,
-Manufacturing District and Industrial District.
-(b) The boundaries of the aforesaid districts are laid out and
-shown upon the map designated "Use Map," filed in the office of
-the City Comptroller and ex-officio City Clerk .... The Use Dis-
-tricts on said map are hereby established.
-(c) ... No building shall be erected, altered, or used, nor shall
-any premises be used, for any purpose other than that permitted in
-the use district in which such building or premises is located.
-(d) Where a use in any district is conditioned upon a public hear-
-ing or the consent of surrounding property, such use if existing at
-the time this ordinance becomes effective, shall be allowed repairs or
-rebuilding without such hearing or consent.
-Section 3. First Residence District.
-(a) The following uses only are permitted in a First Residence
-District:
-(1) Single Family Dwellings.
+   We do not consider the constitutionality
+                                constitutionality of the for-
+feiture under §§ 23. The court below in enumerating
+                                             enumerating the the
+questions raised and presented made no mention of the
+constitutional question. The assignment
+                                  assignment of errors below
+did not refer specifically
+               specifically to it as required by the rules of of
+that court, and so far as the record discloses, it           not
+                                                    it was not
+presented there. See United
+presented                 United States
+                                   States v. Gaffney, 10 F.
+ (2d)
+ (2d) 694, 696. This Court sits as a      a court of review.
+It is only in exceptional
+It            exceptional cases coming here from the fed-
+eral courts that questions not pressed or passed upon
+below are reviewed. See Montana
+                              Montana Ry. Co. v.   v. Warren,
+                                                        Warren,
+137 U. S. 348, 351; Old Old Jordan
+                             Jordan Mining               Societe
+                                      Mining Co. v. Socift6
+Anonyme
+Anonyme Des Des Mines,
+                Mines, 164 U. S. 261, 264, 265; Magruder
+                                                     Magruder
+   Drury, 235 U. S. 106,113;
+v. Drury,                        Gila Valley Ry. v. Hall,
+                      106, 113; Gila                  Hall, 232
+U. S. 94,      Grant Bros
+       94, 98; Grant  Bros v. United
+                               United States,
+                                        States, 232 U. S.S. 647,
+           Maria Sugar
+660; Ana Maria    Sugar Co. v. Quinones,                    251;
+                                Quinones, 254 U. S. 245, 251;
+cf. Nest
+    West v. Rutledge
+             Rutledge Timber
+                        Timber Co., 211        S. 90, 99, 100;
+                                       244 U. S.            100;
+United States v. Tennessee
+United               Tennessee &  & Coosa
+                                    Coosa R. R., 176 U. S.
+242, 256.
+                                             Decree affirmed.
+                                             Decree    affirmed.
 
-SEATTLE TRUST CO. v. ROBERGE.
-116 Opinion of the Court.
-Subsequently the trustee, without having obtained
-consents of other landowners in accordance with the
-provisions just quoted, applied for a permit to erect the
-new home. It is the superintendent's official duty to
-issue permits for buildings about to be erected in accord-
-ance with valid enactments and regulations. He denied
-the application solely because of the trustee's failure to
-furnish such consents. Then the trustee brought this
-suit in the superior court of King County to secure its
-judgment and writ commanding the superintendent, to
-issue the permit; and it maintained throughout that the
-ordinance, if construed to prevent the erection of the
-proposed building, is arbitrary and repugnant to the due
-process and equal protection clauses of the Fourteenth
-(2) Public Schools.
-(3) Private Schools in which prescribed courses of study only are
-given and are graded in a manner similar to public schools or are of
-a higher degree.
-(4) Churches.
-(5) Parks and Playgrounds (including usual park buildings).
-(6) Art Gallery or Library Building.
-(7) Private Conservatories for Plants and Flowers.
-(8) Railroad and Shelter Stations.
-(b) In a First Residence District, buildings and uses such as are
-ordinarily appurtenant to dwellings shall be permitted, subject to the
-limitations herein provided. A garage in a first residence district
-shall not occupy more than seven per cent (7%) of the area of the
-lot, and the business of repairing motor vehicles shall not be con-
-ducted therein. In the case of a private stable, the written consent
-must be obtained of the owners of fifty (50) per cent of the property
-within a radius of two hundred (200) feet of the proposed building.
-The number of animals, not counting sucklings, in a private stable
-shall not exceed one for every two thousand (2,000) square feet con-
-tained in the area. of the lot on which such building is located. Not
-more than one appurtenant building having a floor area of not to
-exceed thirty (30) square feet which is used for the housing of domes-
-tic animals or fowls shall be permitted on any lot in the First Resi-
-dence District, except that a building of greater area or a greater
-number of buildings shall be permitted when the written consent
+         RUCK
+         BUCK v. BELL, SUPERINTENDENT.
+ERROR TO
+ERROR TO THE SUPREME COURT
+         THE SUPREME  COURT OF
+                             OF APPEALS
+                                 APPEALS OF
+                                         OF THE
+                                            THE STATE
+                                                STATE
+                   OF VIRGINIA.'
+                   OF  VIRGINIA.
 
-OCTOBER TERM, 1928.
-Opinion of the Court. 278 U. S.
-Amendment. That court held that the amended ordi-
-nance so construed is valid and dismissed the case. Its
-judgment was affirmed by the highest court of the State.
-144 Wash. 74
-The trustee concedes that our recent decisions require
-that in its general scope the ordinance be held valid.
-Euclid v. Ambler Realty Co., 272 U. S. 365. Zahn v.
-Board of Public Works, 274 U. S. 325. Gorieb v. Fox,
-274 U. S. 603. Nectow v. Cambridge, 277 U. S. 183. Is
-the delegation of power to owners of adjoining land to
-make inoperative the permission, given by § 3 (c) as
-amended, repugnant to the due process clause? Zoning
-shall have been obtained of the owners of fifty (50) per cent of the
-dwellings within two hundred (200) feet of the proposed building;
-provided that such consent shall not be required if the number of
-said dwellings is less than four (4). The office of a physician, dentist,
-or other professional person when located in his or her dwelling, also
-home occupations engaged in by individuals within their dwellings
-shall be considered as accessory uses, provided that no window dis-
-play is made or any sign shown other than one not exceeding two (2)
-square feet in area and bearing only the name and occupation of the
-occupant. The renting of rooms for lodging purposes only, for the
-accommodation of not to exceed six (6) persons, in a single family
-dwelling shall be considered ai) accessory use.
-(c) A fraternity house, sorority house or boarding house when
-occupied by students and supervised by the authorities of a public
-educational institution, a private school other than one specified in
-paragraph (a) this section (3), a community club house, memorial
-building, nursery or greenhouse, or a building which is necessary for
-the proper operation of a public utility may be permitted by the
-Board of Public Works after a public hearing. A philanthropic home
-for children or for old people shall be permitted in First Residence
-District when the written consent shall have been obtained of the
-owners of two-thirds of the property within four hundred (400)
-feet of the proposed building.
-(e) Nothing in this section shall be construed to prohibit the use
-of vacant property for gardening or fruit raising or its temporary
-use, oonformab!e to Law, for fairs, circuses or similar purposes.
+      No. 292. Argued April 22, 1927.—Decided
+                                1927.--Decided May 2, 1927.
+1. The Virginia statute providing for the sexual sterilization ofof
+  inmates of institutions
+             institutions supported by the State who shall be found
+   to be afflicted with an hereditary
+                               hereditary form of insanity or imbecility,
+      within the power of the State under the Fourteenth Amendment.
+   is within
+   P. 207.
+2. Failure to extend
+                  extend the provision to persons outside the institutions
+  named does not render it obnoxious to the Equal Protection
+                                                       Protection Clause.
+   P. 208.
+143 Va._310,
+      Va. _ 310, affirmed.
+                 affirmed.
 
-SEATTLE TRUST CO. v. ROBERGE.
-116 Opinion of the Court.
-measures must find their justification in the police power
-exerted in the interest of the public. Euclid v. Ambler
-Realty Co., supra, 387. "The governmental power to
-interfere by zoning regulations with the general rights
-of the land owner by restricting the character of his use,
-is not unlimited and, other questions aside, such restriction
-cannot be imposed if it does not bear a substantial rela-
-tion to the public health, safety, morals, or general wel-
-fare." Nectow v. Cambridge, supra, p. 188. Legislatures
-may not, under the guise of the police power, impose
-restrictions that are unnecessary and unreasonable upon
-the use of private property or the pursuit of useful ac-
-tivities. Lawton v. Steele, 152 U. S. 133, 137. Adams
-v. Tanner, 244 U. S. 590, 594. Meyer v. Nebraska, 262
-U. S. 390, 399-400. Burns Baking Co. v. Bryan, 264
-U. S. 504, 513. Norfolk Ry. v. Public Service Comm'n,
-265 U. S. 70, 74. Pierce v. Society of Sisters, 268 U. S.
-510, 534-535. Weaver v. Palmer Bros. Co., 270 U. S.
-402, 412, 415. Tyson & Brother v. Banton, 273 U. S.
-418, 442.
-The right of the trustee to devote its land to any
-legitimate use is properly within the protection of the Con-
-stitution. The facts disclosed by the record make it clear
-that the exclusion of the new home from the first district
-is not indispensable to the general zoning plan. And there
-is no legislative determination that the proposed building
-and use would be inconsistent with public health, safety,
-morals or general welfare. The enactment itself plainly
-implies the contrary. The grant of permission for such
-building and use, although purporting to be subject
-to such consents, shows that the legislative body found
-that the construction and maintenance of the new home
-was in harmony with the public interest and with the
-general scope and plan of the zoning ordinance. The sec-
-tion purports to give the owners of less than one-half the
-land within 400 feet of the proposed building authority-
+  ERROR
+  ERROR toto ,a
+              a judgment of the Supreme Court of Appeals
+of the State of Virginia which affirmed a judgment order-
+                                        a judgment
+                       BUCK v. BELL.                           201
 
-OCTOBER TERM, 1928.
-Opinion of the Court. 278 U. S.
-uncontrolled by any standard or rule prescribed by legis-
-lative action-to prevent the trustee from using its land
-for the proposed home. The superintendent is bound by
-the decision or inaction of such owners. There is no pro-
-vision for review under the ordinance; their failure to
-give consent is final. They are not bound by any official
-duty, but are free to withhold consent for selfish reasons
-or arbitrarily and may subject the trustee to their will or
-caprice. Yick Wo v. Hopkins, 118 U. S. 356, 366, 368.
-The delegation of power so attempted is repugnant to
-the due process clause of the Fourteenth Amendment.
-Eubank v. Richmond, 226 U. S. 137, 143. Browning v.
-Hooper, 269 U. S. 396.
-Cusack Co. v. City of Chicago, 242 U. S. 526, involved
-an ordinance prohibiting the putting up of any billboard
-in a residential district without the consent of owners of
-a majority of the frontage on both sides of the street in
-the block where the board was to be erected The ques-
-tion was whether the clause requiring such consents was
-an unconstitutional delegation of power and operated to
-invalidate the prohibition. The case was held unlike
-Eubank v. Richmond, supra, and the ordinance was fully
-sustained. The facts found were sufficient to warrant the
-conclusion that such billboards would or were liable to
-endanger the safety and decency of such districts. Pp.
-529, 530. It is not suggested that the proposed new home
-for aged poor would be a nuisance. We find nothing in
-the record reasonably tending to show that its construc-
-tion or maintenance is liable to work any injury, incon-
-venience or annoyance to the community, the district or
-any person. The facts shown clearly distinguish the pro-
-posed building and use from such billboards or other uses
-which by reason of their nature are liable to be offensive.
-As the attempted delegation of power cannot be sus-
-tained, and the restriction thereby sought to be put upon
+200
+200               Argument
+                  Argument for
+                           for Plaintiff
+                               Plaintiff in
+                                         in Error.
+                                            Error.
 
-JORDAN v. TASHIRO.
-116 Syllabus.
-the permission is arbitrary and repugnant to the due
-process clause, it is the duty of the superintendent to
-issue, and the trustee is entitled to have, the permit
-applied for.
-We need not decide whether, consistently with the Four-
-teenth Amendment, it is within the power of the State
-or municipality by a general zoning law to exclude the
-proposed new home from a district defined as is the first
-district in the ordinance under consideration.
-Judgment rever8ed.
-JORDAN, SECRETARY OF STATE OF CALIFORNIA,
-ET AL. v. TASHIRO ET AL.
-CERTIORARI TO THE SUPREME COURT OF CALIFORNIA.
-No. 13. Argued April 13, 1928. Reargued October 9, 1928.-Decided
-November 19, 1928.
-1. Where, by the terms of a state law, aliens were entitled to file
-articles of incorporation for certain purposes if so privileged by a
-treaty of the United States, and not otherwise, and the highest
-court of the State granted them a writ of mandamus against state
-officers upon the ground that such privilege, specially set up and
-claimed, was secured by the treaty, a review of the case at the
-instance of the officers is within the jurisdiction of this Court under
-Jud. Code, § 237 (b). P. 126.
-2. Obligations of treaties should be liberally construed to effect the
-apparent intention of the parties to secure equality and reciprocity
-between them. Where a treaty admits of two constructions, one
-restricting the rights that may be claimed under it and the other
-enlarging them, the more liberal construction is to be preferred.
-P. 127.
-3. The treaty of commerce and navigation between the United States
-and Japan authorizes citizens of Japan to carry on trade within
-the United States and "to lease land for residential and commer-
-cial purposes, and generally to do anything incident to or necessary
-for trade upon the same terms as native citizens or subjects, sub-
-mitting themselves to the laws and regulations there established."
+        Superintendent of the State Colony of Epileptics
+ing the Superintendent
+and Feeble Minded
+           Minded to perform the operation
+                                   operation of salpingec-
+                                                salpingec-
+tomy on Carrie
+          Carrie Buck, the
+                       the plaintiff
+                           plaintiff in
+                                     in error.
+                                        error.
+
+   Mr.
+   Mr. I.I. P. Whitehead for plaintiff in error.
+                                                     operation of
+    The plaintiff in error contends that the operation            of
+ salpingectomy, as provided for in the Act of Assembly, is
+ illegal in
+         iMithat it  violates her constitutional right of bodily
+                  it violates
+ integrity and is therefore
+                     therefore repugnant
+                                repugnant to the due process of
+law clause of the Fourteenth
+                       Fourteenth Amendment.
+                                     Amendment. In Munn v.
+Illinois,
+Illinois, 94 U. S. 143, this Court, in defining the meaning
+                                                       meaning of of
+ " deprivation of life,"
+ "deprivation         life," said:
+                             said: ""The
+                                      The inhibition against its its
+deprivation extends to all those limbs and faculties by
+which life is enjoyed. The deprivation not only of life but     but
+whatever God has given to everyone with               life . . .
+                                                with life
+is protected by the provision in question."
+                                       question." The operation
+                                                         operation
+of salpingectomy
+    salpingectomy clearly comes within the definition. It         It
+is aasurgical
+      surgical   operation    consisting
+                              consisting   of the opening of the
+abdominal cavity and the cutting of the Fallopian tubes
+with the result that sterility is produced. It      It is true the
+         Assembly
+Act of Assembly      does  provide  for a
+                                        a hearing  before the ster-
+           operation can be performed, and that that hearing
+ilization operation
+may be in a   a court of law in case of appeal, but this fact  fact
+standing alone does not meet the constitutional require-
+ment of due process of law.
+   In determining
+       determining whether
+                       whether the constitutional     requirement
+                                      constitutional requirement
+has been observed we must look to the substance rather
+than the form of the law. Chicago   Chicago R. Co. v. Chicago',
+                                                          Chicago;
+166 U. S. 226-'Simmons v. Craft,  Craft, 182 U. S. 427; for form
+of the procedure cannot convert the process used into due
+process of law, if the result is to illegally deprive a   a citizen
+                                                            citizen
+of some constitutional
+           constitutional right. Chicago
+                                     Chicago R. Co. v. Chicago,
+                                                          Chicago,
+supra. Neither can the State make a
+supra.                                            proceeding due
+                                               a proceeding
+process of law by declaring it   it to be such. If this were notnot
+so, there could be no restraint
+                           restraint on the power of the legis-
+lature. Murry
+            Murry v. Hoboken L.     L. && I.
+                                           I. Co., 18 How. 272;
+202                 OCTOBER
+                    OCTOBER TERM, 1926.
+                   Argument for Plaintiff
+                   Argument for Plaintiff in
+                                          in Error.
+                                             Error.              274 U.
+                                                                 274    S.
+                                                                     U. S.
+
+Hurtado
+Hurtado v. California,
+                 California, 110 U. S. 516. The test of due
+process   of  law                   proceedings shall be legal, pre-
+                    is that the proceedings
+serving the liberty of the citizen. The inherent right of                of
+mankind to go through life without    without mutilation of organs
+    generation needs no constitutional
+of generation                    constitutional declaration.
+   The Act denies to the plaintiff and other inmates      inmates of the
+state colony
+       colony for for epileptics and feeble minded the equal
+protection of the laws guaranteed guaranteed by the Fourteenth
+                                                             Fourteenth
+Amendment.
+Amendment. ""The      The mere fact of classification is not           not
+sufficient to relieve aastatute of the reach of the equality     equality
+clause." Gulf,
+clause."     Gulf, Colo.
+                      Colo. R. R. R. Co. v. Ellis,
+                                                 Ellis, 165 U. S. 150;
+and the classification
+            classification must be based upon some reason-
+able
+able grounds in   in the light of the purpose sought to be at-
+                    legislature and must not be an arbitrary
+tained by the legislature
+selection.
+   The object of the Act is to prevent the reproduction reproduction of  of
+mentally defective        people. ""The
+             defective people.          The legislature
+                                               legislature cannot take
+what might be termed aanatural class of persons, split this
+class     two ,and
+class in two     and then arbitrarily
+                              arbitrarily designate
+                                             designate the dissevered
+                                                              dissevered
+factions of the original unit as two classes and thereupon    thereupon
+enact different rules for the government of each."                  State
+                                                           each." State
+v. Julow, 129 Mo. 163; State v. Walsh,          Walsh, 136 Mo. 400;   400;
+Alexander
+Alexander     v.
+              v.  Elizabeth,
+                  Elizabeth,    56  N.  J.
+                                        J.  L.  71;
+                                                71;  Haynes
+                                                     Haynes   v.  Lapeer,
+                                                                  Lapeer,
+201 Mich. 138; Smith v.           v. Command,
+                                      Command, 231 Mich. 409;         409;
+Smith v. Bd.Bd. of Examiners,
+                     Examiners, 85 N. J. L. 46.
+   If this Act be be ,a,
+                      a valid enactment, then the limits of the
+power of the State
+                 State (which
+                         (which in the end is nothingnothing more than
+the faction
+the  faction in in control
+                     control of of the   government) to
+                                    the government)         to rid
+                                                                rid itself
+                                                                     itself
+of those citizens deemed undesirable undesirable according to its
+standards,
+standards, by by means        surgical sterilization,
+                  means of surgical      sterilization, have not beenbeen
+set. We
+set.   We will
+             will have
+                  have ""established
+                            established in in the State
+                                                    State the science of
+medicine and
+medicine     and aa corresponding
+                      corresponding system of judicature."
+                                                        judicature." A   A
+reign of doctors will be inaugurated
+                                 inaugurated and in the name of          of
+science new
+science   new classes
+                  classes will
+                            will bebe added,
+                                       added, even        races may
+                                                   even races    may be
+brought within
+brought    within the
+                    the scope
+                          scope ofof such
+                                     such regulation,
+                                            regulation, and the     worst
+                                                               the worst
+forms
+forms   of  tyranny     practiced.     In  the   place  of the  constitu-
+                       BUCK v. BELL.                           203
+200                          Defendant in Error.
+                Argument for Defendant
+
+        government of the fathers we shall
+tional government                    shall have set
+                                                set up
+                                                    up
+Plato's
+Plato's Republic.
+         Republic.
+
+    Mr. Aubrey E. Strode for defendant in error.
+    Mr.
+    The act does not impose cruel and unusual punishment.
+ A constitutional
+ A   constitutional provision prohibiting the infliction of
+ cruel and unusual punishment is directed against punish-
+ ment of a abarbarous character, iinvolving
+                                      nvolving torture, such as   as
+ drawing and quartering
+ drawing        quartering the             burning at
+                             the culprit, burning    at the stake,
+                                                        the stake,
+ cutting off the nose, ears or limbs, and the like, and such
+ punishments as were regarded as cruel and unusual at the
+ time the Constitution
+            Constitution was adopted. Hart    Hart v. Common-
+ wealth, 131 Va. 741; In
+ wealth,131             In re
+                            re Kemmler,136
+                               Kemmler, 136 U. S. 436; Collins
+                                                           Collins
+    Johnson,
+ v. Johnson,   237  U. S.  509;  Weems    v. United States, 217
+                                             United   States,
+U.
+ U. S. 349. In State
+                 State v. Felin,
+                            Felin, 70 Wash. 65, which was aa
+ criminal case, it
+ criminal        it was expressly held that an asexualization
+                                                   asexualization
+             vasectomy in that case, was not a
+ operation, vasectomy                             acruel punish-
+ment. This Court held in the Weems Case,       Case, supra,   that
+                                                      supra, that
+the provision of the federal
+                          federal Constitution
+                                    Constitution (Amendment
+                                                    (Amendment
+VIII) does not apply to state legislatures.
+                                   legislatures.
+   The Act affords due process of law. Commission Commission v.
+Hampton
+Hampton     Co.,  109  Va.   565;  Mallory
+                                   Mallory   v.  Va. Colony for
+                                                 Va.
+Feeble Minded,
+Feeble   Minded, 123 Va. 205; Anthony v. Commonwealth,
+                                                 Commonwealth,
+142 Va. 577. The Act is a            a valid
+                                        valid exercise of the
+police power. The courts generally are indisposed to             to
+suffer the police power to be impaired or defeated   defeated by
+constitutional limitations. Barbier
+                                Barbier v. Connolly,
+                                             Connolly, 113 U.U. S.
+                                                                 S.
+     Shenandoah Lime Co. v. Governor,
+27; Shenandoah                    Governor, 115 Va. 875. Sec-
+                                   Virginia provides that"
+tion 159 of the Constitution of Virginia                that " the
+exercise of the police power of the State shall never be
+abridged." An exercise of the police power analogous to
+abridged."                                                       to
+that of the statute here in question may be found in the
+compulsory vaccination
+              vaccination statutes; for    there, as here, a
+                                       forthere,            asur-
+gical operation is required for the protection of the indi-
+vidual and of society; and that requirement
+                                         requirement has been
+upheld when imposed upon school children only, those at-        at-
+204
+204               OCTOBER,
+                  OCTOBER TERM,
+                           TER1M, 1926.
+                 Argument
+                 Argument for Defendant
+                              Defendant in Error.            274 U. S.
+
+tending public
+tending   public institutions
+                  institutions of learning, though not  not imposed
+                                                              imposed
+upon the public
+upon       public as aawhole.
+                        whole. Jacobson
+                                  Jacobsonv. v. Massachusetts,
+                                                Massachusetts,197
+U. S. 11; Viemester v. White,White, 179 N. Y. 235. The State
+may and does confine
+                  confine the feeble minded, thus depriving
+them
+them ofof their
+          their liberty.
+                liberty. When
+                            When so so confined
+                                        confined they
+                                                  they are  by segre-
+                                                        are by   segre-
+gation prohibited from       procreation—afurther
+                      from procreation-a        further deprivation
+                                                         deprivation
+ of
+ of liberty
+    liberty that
+            that goes
+                  goes unquestioned. The appellant
+                                                 appellant is under
+                                                                 under
+the Virginia statutes already by law prohibited    prohibited fromfrom
+procreation. The precise question therefore is whether        whether
+the State, in its judgment of what is best for appellant    appellant
+and
+and for society,
+           society, may through
+                           through the the medium
+                                            medium of the the opera-
+                                                                opera-.
+tion provided for by the sterilization statute restore her
+to
+to the
+     the liberty, freedom
+                   freedom and happiness
+                                     happiness which thereafter
+                                                           thereafter
+she might safely be allowed to find outside of institutional
+walls. No legal reason appearsappears why a    a person of full age
+and sound mind, and even though free from any disease
+making such operation
+                operation advisable or necessary, may not by
+ consent have the operation
+consent              operation performed
+                                  performed for the sole purpose
+of becoming sterile, thus voluntarily giving up the capacity  capacity
+to procreate.       The    operation     therefore   is  not    legally
+ malum in in se. It It can only be illegal when performed  performed
+ against the will or contrary
+against                 contrary to the interest of the patient.
+ Who then is to consent or decide for this appellant whether
+Who                                                           whether
+ it be best for her to have this operation?
+it                                        operation? She cannotcannot
+ determine the matter       for  herself
+                                herself    both  because   being    not
+of full age her judgment
+                   judgment is not to be accepted
+                                               accepted nor would
+    acquit the surgeon, and because she is further incapaci-
+it acquit                                                    incapaci-
+tated by congenital mental defect.
+    The statute is part of aageneral
+                                   general plan applicable to all
+ feeble-minded. It                sustained as based upon a
+                     It may be sustained                         area-
+ sonable classification. In Virginia, marriage marriage with the    the
+very class here involved, viz., feeble-minded
+                                        feeble-minded inmates of     of
+ state institutions, is prohibited, and its consummation
+                                                     consummation
+visited with heavy penalties of the law. In Wisconsin,
+aa statute requiring
+              requiring male applicants for marriage to
+file aa physician's
+         physician's certificate
+                         certificate of freedom from disease
+                     BUCK v. BELL.                       205
+
+200                 Opinion of the Court.
+
+was sustained
+was             in Peterson
+      sustained in Peterson v.v. Widule,
+                                 Widule, 157
+                                         157 Wis. 641.
+                                                   641. See
+also Maynard
+      Maynard v. Hill,
+                    Hill, 125 U. S. 190. The validity of
+aa statute prohibiting the marriage of epileptics
+                                         epileptics was sus-
+ tained
+ tained in
+         in Gould
+            Gould v. Gould,
+                     Gould, 78 Conn. 242. See Kinney v.
+ Conn,
+ Conn, 30 ,                         Board, 85 N. J. L. 46,
+             Grat. 858; Smith v. Board,
+ distinguished
+distinguished   and criticized.
+
+  Mr. JusTicF,  HOLMES delivered
+       JUSTICE. HOLMEs delivered the opinion of the
+Court.
+
+   This is a a writ of error to review a   a judgment of the
+Supreme Court of Appeals of the State of Virginia, affirm-
+ing a
+    ajudgment of the Circuit Court of Amherst County,
+by which the defendant
+                 defendant in error, the superintendent
+                                            superintendent of
+                                                            of
+the State Colony for Epileptics and Feeble Minded, was
+ordered to
+ordered      perform the
+         to perform         operation of salpingectomy
+                       the operation      salpingectomy upon
+Carrie Buck, the plaintiff in error, for the purpose
+                                                   purpose of
+making her sterile. 143 Va. 310. The case comes here
+upon the contention that the statute authorizing the
+judgment is void under the
+judgment                          Fourteenth Amendment
+                              the Fourteenth   Amendment as
+denying to the plaintiff in error due process of law and
+            protection of the laws.
+the equal protection
+   Carrie Buck is aafeeble minded whitewhite woman who was
+committed to the State Colony above mentioned
+committed                                   mentioned in due
+form. She is the daughter of a       a feeble minded mother
+                                                        mother
+in the same institution, and the motherof
+                                     mother.of an illegitimate
+                                                  illegitimate
+feeble minded child. She was eighteen years old at the
+feeble
+time of the trial of her case in the Circuit Court, in the
+latter part of 1924. An Act of Virginia, approved March  March
+20, 1924, recites
+            recites that the health of the patient and the
+welfare of society may be promoted in certain cases by
+the sterilization of mental defectives, under careful
+                                                 careful safe-
+guard, &c.;
+guard,  &c.; that the sterilization
+                        sterilization may be effected in males
+    vasectomy and in females,
+by vasectomy              females, by salpingectomy, without
+                                                       without
+serious pain or substantial danger to life; that the Com-
+monwealth is supporting in various institutions many
+monwealth
+defective *persons
+defective  *persons who if now discharged would become
+206               OCTOBER TERM, 1926.
+                       Opinion of the Court.
+                       Opinion        Court.               274 U. S.
+                                                           274
+
+aa menace but if incapable
+                     incapable of procreating
+                                      procreating might be dis-
+ charged with safety and become self-supporting
+                                            self-supporting with
+benefit to themselves
+            themselves and to society;
+                                   society; and that experience
+                                                        experience
+has shown that heredity
+                    heredity plays an important part in the
+transmission of insanity,
+transmission         insanity, imbecility,      &c. The
+                                  imbecility, &c.    The statute
+then enacts that whenever the superintendent
+                                       superintendent of certain
+institutions including
+              including the above named State Colony shall    shall
+be of opinion that it-  it is for
+                              for the best              of the
+                                        best interests of  the par
+                                                                pa-
+tients and of society that an inmate under his care should
+be sexually sterilized, he may have the operation per-
+formed upon any patient
+                      patient afflicted
+                                afflicted with hereditary forms
+of insanity, imbecility,      &c., on complying with the very
+               imbecility, &c.,
+careful provisions by which the act protectsprotects the patients
+from possible abuse.
+   The superintendent              presents a
+         superintendent first presents        a petition to the
+special board of directors of his hospital or colony, stating
+the facts and the grounds
+                        grounds for his opinion, verified by     by
+affidavit. Notice of the petition and of the time and
+place of the hearing in the institution is to be served
+upon the inmate, and also upon his guardian, and if there
+      guardian the superintendent
+is no guardian         superintendent is to apply to the Cir-
+cuit Court of the County
+                      County to appoint one. If the inmate
+is a
+   a minor notice also is to be given to his parents
+                                                   parents if any
+with aa copy of the petition. The board is to see to it           it
+that the inmate may attend the hearings if desired     desired   by
+him or his guardian. The evidence is all to be reduced     reduced
+to writing, and after the board has made its order for          for
+or against the -operation,
+                    operation, the superintendent, or the
+inmate, or his guardian, may appeal to the Circuit Court     Court
+of the County. The Circuit Court may consider the
+record of the board and the evidenceevidence before itit and such
+                                                              such
+other admissible evidence as may be offered, and may           may
+affirm, revise, or reverse
+                    reverse the order of the board and enter  enter
+such order as it   deems just. Finally any party may apply
+                it deems
+to the Supreme Court of Appeals, which, if it grants the
+appeal, is to hear the case upon the record of        of. the trial
+                       BUCK v. BELL.                          207
+
+200
+200                   Opinion of
+                      Opinion    the Court.
+                              of the Court.
+
+in the Circuit Court and may enter such order as it thinks
+ the Circuit Court should have entered. There can be no
+ doubt that so far as procedure is concerned
+                                       concerned the rights of
+ the patient are most carefully considered, and as every     every
+step in this case was taken in scrupulous compliance
+                                                compliance with
+ the statute and after months of observation, there is no
+ doubt that in that respect the plaintiff in error has had
+ due process of law.
+   The attack is not upon the procedure
+                                  procedure but upon the sub-
+stantive law. It It seems
+                     seems   to be  contended that in no cir-
+cumstances could such an order be justified. It certainly
+cumstances
+is contended that the order cannot be justified upon the
+existing grounds. -TheThe judgment finds the facts that have
+been recited and that Carrie BuckBuck ""isis the probable poten-
+tial parent of socially inadequate
+                           inadequate offspring, likewise af-
+flicted, that she may be sexually sterilized without detri-
+ment to her general health and that her welfare and that
+                                              sterilization," and
+of society will be promoted by her sterilization,"
+ thereupon makes the order. In view of the general   general dec-
+larations of the legislature
+larations           legislature and the specific findings of     of
+the Court, obviously we cannot say as matter of law that
+ the grounds do not exist, and if they exist they jus-
+tify the result. We have seen more than once that             that
+ the public welfare
+             welfare may call upon the best citizens for        for
+their lives. It would be strange if it could not call
+ upon those who already sap the strength of the State
+for these lesser sacrifices, often not felt to be such by those
+concerned, in order to prevent our being swamped with
+incompetence. It
+incompetence.     It is better for all the world, if instead of  of
+                       degenerate offspring
+waiting to execute degenerate       offspring   for  crime,  or  to
+let them starve for their imbecility, society can prevent
+                                                  prevent
+those who are manifestly unfit from continuing their kind.
+      principle that sustains compulsory
+The principle                  compulsory vaccination
+                                            vaccination is
+                                         Fallopian tubes.
+broad enough to cover cutting the Fallopian
+             Massachusetts, 197 U.
+Jacobson v. Massachusetts,       U. S. 11.
+                                       11. Three genera-
+tions of imbeciles are enough.
+208                OCTOBER TERM, 1926.
+                               Syllabus.
+                               Syllabus.                        274 U.
+                                                                274 U. S.
+                                                                       S.
+
+   But, it
+        it is said, however it might be if this reasoning were
+ applied generally, it fails when it  it is confined to the small
+number who are in the institutions named and is not ap-
+plied to the multitudes outside. It                          resort
+                                        It is the usual last resort
+of constitutional arguments
+                      arguments toto point out shortcomings of   of
+this sort. But the answeranswer is that the law does all that  that
+is needed when it   it does all that it can, indicates aapolicy,
+applies it to all within the lines, and seeks to bring within
+the lines all similarly situated so far and so fast as its
+means allow. Of course so far as the operations operations enable
+those who otherwise must be kept confined to be returned
+to the world, and thus open the asylum to others, the
+equality aimed at will be more nearly reached.
+equality
+                                              Judgment affirmed.
+                                              Judgment   affirmed.
+   M R. J
+   MR.   USTICE BUTLER
+        JUSTICE    BUTLER dissents.
+                            dissents.
+
+
+   BURNRITE COAL BRIQUETTE
+   BURNRITE      BRIQUETTE COMPANY
+                           COMPANY v.
+                                   v.
+                           RIGGS ET
+                           RIGGS ET AL.
+                                    AL.
+CERTIORARI TO THE
+CERTIORARI TO THE CIRCUIT
+                  CIRCUIT COURT
+                           COURT OFOF APPEALS
+                                      APPEALS FOR
+                                              FOR THE
+                                                  THE
+                   THIRD  CIRCUIT.
+                   THIRD CIRCUIT.
+
+   No. 227. Argued
+            Argued March 11, 14, 1927.—Decided
+                                 1927.-Decided May 2, 1927.
+1. The objection
+          objection to the bringing of a a suit, dependent on diversity
+   of citizenship, in the District Court in a  a State of which neither
+   party is aacitizen, goes to the venue, and may be waived
+                                                       waived by  general
+                                                               by general
+   appearance and other action. P. 211.
+   appearance
+2. AA federal District Court may, under its general equity powers
+   independently
+   independently of any state statute, entertain aa bill of aa stock-
+   holder against the corporation
+                         corporation for the appointment
+                                              appointment of at least a  a
+                receiver in order to prevent
+   temporary receiver                  prevent threatened
+                                                 threatened diversion oror
+   loss of assets through gross fraud and mismanagement of its
+   officers. P. 212.
+   officers.
+3. The fact that aa bill seeking
+                           seeking appointment of a  a receiver of a
+                                                                   a cor-
+                brought in a
+   poration is brought      aState other than that of the incorporation
+                                                            incorporation
+   may lead the court to decline to interfere
+                                        interfere as a
+                                                     a matter of comity
+   or for want of equity; or it may require the court  court to limit the
+                                                                      the
+   scope of the relief granted. But the fact of incorporation under
+                                          preclude jurisdiction. P. 212.
+   the laws of another State does not preclude

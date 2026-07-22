@@ -1,67 +1,162 @@
 {
-  "schema_version": "1.1.0",
-  "repository_ref": "refs/heads/main",
-  "last_verified_commit": "fede30c55e55436749532eacfff135fa8339444c",
-  "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
-  "execution_mode": "autonomous_fast_track",
-  "current_phase": "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
-  "production_integration": false,
-  "internet_access": true,
-  "corpus_downloaded": true,
-  "non_brandeis_round5_registered_sources": 25,
-  "non_brandeis_round5_downloaded_full_texts": 5,
-  "non_brandeis_round5_skipped_not_authorized": 20,
-  "vector_index_built": true,
-  "feature_flags": {
-    "LEGAL_METHODOLOGY_ENABLED": false,
-    "LEGAL_METHODOLOGY_BRANDEIS_ENABLED": false
+  "automated_gate_runs": [
+    {
+      "outcome": "quarantined",
+      "reproducible": true,
+      "ruleset_version": "source-policy-v1",
+      "run_id": "task-01-source-policy-v1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "shared-rag-v1",
+      "run_id": "task2-public-corpus-v1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "local-lsa-svd-v1",
+      "run_id": "task2-semantic-gates-v1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "brandeis-corpus-v0.2-local-lsa",
+      "run_id": "round1-brandeis-corpus-v0.2"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "brandeis-agent-card-v0.2",
+      "run_id": "round2-brandeis-agent-card-v0.2"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "shared-rag-v2-semantic-curated-notes",
+      "run_id": "round2-brandeis-semantic-chunking-repair-v0.2"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "agent-card-skeleton-v0.1",
+      "run_id": "round3-agent-skeletons-v0.1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "explicit-selection-router-registry-v0.1",
+      "run_id": "round4-router-registry-v0.1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "rights-gated-download-queue-v0.1",
+      "run_id": "round5-five-agent-download-queue-v0.1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "marshall-round6-structure-aware-semantic",
+      "run_id": "round6-marshall-semantic-corpus-v0.1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "isolated_preview_agent_contract_v1",
+      "run_id": "round7-isolated-agent-contract-and-intake-v0.1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "born-round8-uncitral-axis-aware-semantic",
+      "run_id": "round8-born-semantic-corpus-v0.1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "brandeis-v0.3-source-density-plus-born-icsid-bridge",
+      "run_id": "round9-brandeis-source-density-and-born-icsid-bridge-v0.1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "brandeis-v0.3-source-density-plus-born-icsid-bridge",
+      "run_id": "round9-brandeis-source-density-and-born-icsid-bridge-v0.1"
+    },
+    {
+      "outcome": "passed",
+      "reproducible": true,
+      "ruleset_version": "brandeis-v0.3-source-density-plus-born-icsid-bridge",
+      "run_id": "round9-brandeis-source-density-and-born-icsid-bridge-v0.1"
+    }
+  ],
+  "blockers": [],
+  "branch_consolidation": {
+    "canonical_branch": "main",
+    "merged_remote_tips": [
+      "15eb1c8",
+      "2037029",
+      "289a5d9"
+    ],
+    "published_base": "8e46ec7",
+    "safety_branch": "backup/pre-consolidation-8e46ec7",
+    "unmerged_remote_branch_count": 0
   },
+  "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
+  "corpus_downloaded": true,
+  "current_phase": "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
+  "execution_mode": "autonomous_fast_track",
   "experts": {
-    "brandeis": {
-      "manifest_status": "engineering_verified",
-      "source_policy_status": "mixed_full_text_and_curated_method_notes",
-      "corpus_status": "brandeis_corpus_v0.2_expanded",
-      "chunk_status": "built_v0.2_591_semantic_chunks",
-      "retrieval_status": "bm25_dense_lsa_ready_v0.2",
+    "born": {
+      "agent_card_status": "born_agent_card_v0.4_isolated_preview_complete",
       "candidate_status": "automated_provisional",
+      "chunk_status": "built_v0.1_381_semantic_chunks",
+      "corpus_status": "born_corpus_v0.1_uncitral_with_round9_icsid_bridge",
+      "evaluation_status": "recorded_real_retrieval_outputs_v0.1",
+      "integration_status": "round8_router_registry_isolated_preview",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1",
+      "manifest_status": "round8_source_support_updated_minimum_6",
+      "methodology_schema_status": "v0.3_explicit_selection_contract_reused",
+      "production_enabled": false,
+      "retrieval_status": "bm25_dense_lsa_ready_v0.1",
+      "round9_bridge_status": "icsid_uploaded_authorized_bridge_built",
       "rule_status": "automated_provisional",
       "skill_status": "isolated_runnable",
+      "source_policy_status": "official_public_uncitral_corpus_with_uploaded_icsid_bridge"
+    },
+    "brandeis": {
       "agent_card_status": "brandeis_agent_card_v0.3_explicit_selection_complete",
-      "methodology_schema_status": "v0.3_explicit_selection_contract_complete",
-      "evaluation_status": "recorded_real_retrieval_outputs_v0.2",
+      "candidate_status": "automated_provisional",
+      "chunk_status": "built_v0.3_904_semantic_chunks",
+      "corpus_status": "brandeis_corpus_v0.3_source_density_repaired",
+      "evaluation_status": "recorded_real_retrieval_outputs_v0.3",
       "integration_status": "round4_router_registry_defined",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1",
+      "manifest_status": "engineering_verified",
+      "methodology_schema_status": "v0.3_explicit_selection_contract_complete",
       "production_enabled": false,
-      "isolated_preview_contract": "isolated_preview_agent_contract_v1"
+      "retrieval_status": "bm25_dense_lsa_ready_v0.3",
+      "round9_curated_or_citation_leads": 17,
+      "round9_full_text_sources": 13,
+      "rule_status": "automated_provisional",
+      "skill_status": "isolated_runnable",
+      "source_policy_status": "round9_mixed_full_text_and_curated_leads"
     },
-    "zhang_sizhi": {
-      "manifest_status": "round8_source_support_updated_minimum_6",
-      "source_policy_status": "round8_rights_review_recorded",
-      "corpus_status": "registered_sources_no_full_text_download",
-      "chunk_status": "not_started",
-      "retrieval_status": "not_started",
-      "candidate_status": "not_started",
-      "rule_status": "not_started",
-      "skill_status": "corpus_skeleton",
+    "lipton": {
       "agent_card_status": "skeleton_v0.3_explicit_selection_created",
-      "methodology_schema_status": "not_started",
-      "evaluation_status": "not_started",
-      "integration_status": "round8_router_registry_blocked_until_corpus_ready",
-      "production_enabled": false
-    },
-    "takano": {
-      "manifest_status": "round8_source_support_updated_minimum_6",
-      "source_policy_status": "round8_rights_review_recorded",
+      "candidate_status": "not_started",
+      "chunk_status": "not_started",
       "corpus_status": "official_public_download_attempted_no_rag",
-      "chunk_status": "not_started",
-      "retrieval_status": "not_started",
-      "candidate_status": "not_started",
-      "rule_status": "not_started",
-      "skill_status": "corpus_skeleton",
-      "agent_card_status": "skeleton_v0.3_explicit_selection_created",
-      "methodology_schema_status": "not_started",
       "evaluation_status": "not_started",
       "integration_status": "round8_router_registry_blocked_until_corpus_ready",
-      "production_enabled": false
+      "manifest_status": "round8_source_support_updated_minimum_6",
+      "methodology_schema_status": "not_started",
+      "production_enabled": false,
+      "retrieval_status": "not_started",
+      "rule_status": "not_started",
+      "skill_status": "corpus_skeleton",
+      "source_policy_status": "round8_rights_review_recorded"
     },
     "marshall": {
       "agent_card_status": "marshall_agent_card_v0.4_isolated_preview_complete",
@@ -70,50 +165,68 @@
       "corpus_status": "marshall_corpus_v0.1_structure_understood",
       "evaluation_status": "recorded_real_retrieval_outputs_v0.1",
       "integration_status": "round6_router_registry_isolated_preview",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1",
       "manifest_status": "round5_source_queue_created",
       "methodology_schema_status": "v0.3_explicit_selection_contract_reused",
       "production_enabled": false,
       "retrieval_status": "bm25_dense_lsa_ready_v0.1",
       "rule_status": "automated_provisional",
       "skill_status": "isolated_runnable",
-      "source_policy_status": "public_domain_court_opinions_downloaded",
-      "isolated_preview_contract": "isolated_preview_agent_contract_v1"
+      "source_policy_status": "public_domain_court_opinions_downloaded"
     },
-    "born": {
-      "manifest_status": "round8_source_support_updated_minimum_6",
-      "source_policy_status": "official_public_uncitral_corpus_with_metadata_leads",
-      "corpus_status": "born_corpus_v0.1_uncitral_structure_understood",
-      "chunk_status": "built_v0.1_381_semantic_chunks",
-      "retrieval_status": "bm25_dense_lsa_ready_v0.1",
-      "candidate_status": "automated_provisional",
-      "rule_status": "automated_provisional",
-      "skill_status": "isolated_runnable",
-      "agent_card_status": "born_agent_card_v0.4_isolated_preview_complete",
-      "methodology_schema_status": "v0.3_explicit_selection_contract_reused",
-      "evaluation_status": "recorded_real_retrieval_outputs_v0.1",
-      "integration_status": "round8_router_registry_isolated_preview",
-      "production_enabled": false,
-      "isolated_preview_contract": "isolated_preview_agent_contract_v1"
-    },
-    "lipton": {
-      "manifest_status": "round8_source_support_updated_minimum_6",
-      "source_policy_status": "round8_rights_review_recorded",
-      "corpus_status": "official_public_download_attempted_no_rag",
-      "chunk_status": "not_started",
-      "retrieval_status": "not_started",
-      "candidate_status": "not_started",
-      "rule_status": "not_started",
-      "skill_status": "corpus_skeleton",
+    "takano": {
       "agent_card_status": "skeleton_v0.3_explicit_selection_created",
-      "methodology_schema_status": "not_started",
+      "candidate_status": "not_started",
+      "chunk_status": "not_started",
+      "corpus_status": "official_public_download_attempted_no_rag",
       "evaluation_status": "not_started",
       "integration_status": "round8_router_registry_blocked_until_corpus_ready",
-      "production_enabled": false
+      "manifest_status": "round8_source_support_updated_minimum_6",
+      "methodology_schema_status": "not_started",
+      "production_enabled": false,
+      "retrieval_status": "not_started",
+      "rule_status": "not_started",
+      "skill_status": "corpus_skeleton",
+      "source_policy_status": "round8_rights_review_recorded"
+    },
+    "zhang_sizhi": {
+      "agent_card_status": "skeleton_v0.3_explicit_selection_created",
+      "candidate_status": "not_started",
+      "chunk_status": "not_started",
+      "corpus_status": "registered_sources_no_full_text_download",
+      "evaluation_status": "not_started",
+      "integration_status": "round8_router_registry_blocked_until_corpus_ready",
+      "manifest_status": "round8_source_support_updated_minimum_6",
+      "methodology_schema_status": "not_started",
+      "production_enabled": false,
+      "retrieval_status": "not_started",
+      "rule_status": "not_started",
+      "skill_status": "corpus_skeleton",
+      "source_policy_status": "round8_rights_review_recorded"
     }
   },
+  "feature_flags": {
+    "LEGAL_METHODOLOGY_BORN_ENABLED": false,
+    "LEGAL_METHODOLOGY_BRANDEIS_ENABLED": false,
+    "LEGAL_METHODOLOGY_ENABLED": false
+  },
+  "internet_access": true,
+  "isolated_preview_agent_contract": "isolated_preview_agent_contract_v1",
+  "last_verified_at": "2026-07-22T22:30:00Z",
+  "last_verified_commit": "fede30c55e55436749532eacfff135fa8339444c",
+  "non_brandeis_round5_downloaded_full_texts": 5,
+  "non_brandeis_round5_registered_sources": 25,
+  "non_brandeis_round5_skipped_not_authorized": 20,
+  "non_brandeis_round6_marshall_normalized_sources": 5,
+  "non_brandeis_round6_marshall_semantic_chunks": 64,
+  "non_brandeis_round8_born_normalized_sources": 3,
+  "non_brandeis_round8_born_semantic_chunks": 381,
   "phases": {
     "P0": "DONE",
     "P1": "DONE",
+    "P10": "DONE",
+    "P11": "DONE",
+    "P12": "DEFERRED",
     "P2": "DONE",
     "P3": "DONE",
     "P4": "DONE",
@@ -121,110 +234,18 @@
     "P6": "DONE",
     "P7": "DONE",
     "P8": "DONE",
-    "P9": "DONE",
-    "P10": "DONE",
-    "P11": "DONE",
-    "P12": "DEFERRED"
+    "P9": "DONE"
   },
-  "blockers": [],
+  "production_integration": false,
   "quarantined_items": [
     "brandeis-muller-brief-1908",
     "brandeis-bunting-brief-1917",
     "brandeis-adams-brief-1917"
   ],
-  "automated_gate_runs": [
-    {
-      "run_id": "task-01-source-policy-v1",
-      "ruleset_version": "source-policy-v1",
-      "outcome": "quarantined",
-      "reproducible": true
-    },
-    {
-      "run_id": "task2-public-corpus-v1",
-      "ruleset_version": "shared-rag-v1",
-      "outcome": "passed",
-      "reproducible": true
-    },
-    {
-      "run_id": "task2-semantic-gates-v1",
-      "ruleset_version": "local-lsa-svd-v1",
-      "outcome": "passed",
-      "reproducible": true
-    },
-    {
-      "run_id": "round1-brandeis-corpus-v0.2",
-      "ruleset_version": "brandeis-corpus-v0.2-local-lsa",
-      "outcome": "passed",
-      "reproducible": true
-    },
-    {
-      "run_id": "round2-brandeis-agent-card-v0.2",
-      "ruleset_version": "brandeis-agent-card-v0.2",
-      "outcome": "passed",
-      "reproducible": true
-    },
-    {
-      "run_id": "round2-brandeis-semantic-chunking-repair-v0.2",
-      "ruleset_version": "shared-rag-v2-semantic-curated-notes",
-      "outcome": "passed",
-      "reproducible": true
-    },
-    {
-      "run_id": "round3-agent-skeletons-v0.1",
-      "ruleset_version": "agent-card-skeleton-v0.1",
-      "outcome": "passed",
-      "reproducible": true
-    },
-    {
-      "run_id": "round4-router-registry-v0.1",
-      "ruleset_version": "explicit-selection-router-registry-v0.1",
-      "outcome": "passed",
-      "reproducible": true
-    },
-    {
-      "run_id": "round5-five-agent-download-queue-v0.1",
-      "ruleset_version": "rights-gated-download-queue-v0.1",
-      "outcome": "passed",
-      "reproducible": true
-    },
-    {
-      "run_id": "round6-marshall-semantic-corpus-v0.1",
-      "ruleset_version": "marshall-round6-structure-aware-semantic",
-      "outcome": "passed",
-      "reproducible": true
-    },
-    {
-      "run_id": "round7-isolated-agent-contract-and-intake-v0.1",
-      "ruleset_version": "isolated_preview_agent_contract_v1",
-      "outcome": "passed",
-      "reproducible": true
-    },
-    {
-      "run_id": "round8-born-semantic-corpus-v0.1",
-      "ruleset_version": "born-round8-uncitral-axis-aware-semantic",
-      "outcome": "passed",
-      "reproducible": true
-    }
-  ],
-  "branch_consolidation": {
-    "canonical_branch": "main",
-    "published_base": "8e46ec7",
-    "safety_branch": "backup/pre-consolidation-8e46ec7",
-    "merged_remote_tips": [
-      "15eb1c8",
-      "2037029",
-      "289a5d9"
-    ],
-    "unmerged_remote_branch_count": 0
-  },
-  "last_verified_at": "2026-07-22T21:00:00Z",
-  "non_brandeis_round6_marshall_normalized_sources": 5,
-  "non_brandeis_round6_marshall_semantic_chunks": 64,
-  "isolated_preview_agent_contract": "isolated_preview_agent_contract_v1",
-  "round7_registered_sources": 20,
+  "repository_ref": "refs/heads/main",
+  "round7_contract_document": "docs/legal-methodology/12_ISOLATED_PREVIEW_AGENT_CONTRACT.md",
   "round7_downloaded_full_texts": 6,
   "round7_failed_downloads": 0,
-  "round7_skipped_not_authorized": 14,
   "round7_intake_summary": {
     "born": {
       "downloaded": 3,
@@ -242,13 +263,14 @@
       "skipped_not_authorized": 5
     }
   },
-  "round7_contract_document": "docs/legal-methodology/12_ISOLATED_PREVIEW_AGENT_CONTRACT.md",
-  "non_brandeis_round8_born_normalized_sources": 3,
-  "non_brandeis_round8_born_semantic_chunks": 381,
+  "round7_registered_sources": 20,
+  "round7_skipped_not_authorized": 14,
   "round8_support_sources_per_remaining_candidate": {
     "born": 6,
     "lipton": 6,
     "takano": 6,
     "zhang_sizhi": 6
-  }
+  },
+  "schema_version": "1.1.0",
+  "vector_index_built": true
 }

@@ -5,10 +5,10 @@ version: 0.3.0
 status: isolated_runnable
 engineering_verified: true
 production_enabled: false
-runnable_reason: "Brandeis corpus v0.2 has traceable chunks, BM25 + local LSA dense retrieval, and isolated MethodologyResult gates; production remains disabled."
+runnable_reason: "Brandeis corpus v0.3 source-density repair has traceable chunks, BM25 + local LSA dense retrieval, and isolated MethodologyResult gates; production remains disabled."
 purpose: "Audit material real-world premises in a base legal analysis and propose an evidence plan without determining current law."
 agent_card: agent-card.json
-corpus_version: brandeis-corpus-v0.2
+corpus_version: brandeis-corpus-v0.3-source-density-repair
 retrieval_stack:
   bm25_manifest: "../../../data/legal-methodology/indexes/brandeis/bm25-build.json"
   dense_manifest: "../../../data/legal-methodology/indexes/brandeis/dense-vector-build.json"

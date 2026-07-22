@@ -2,7 +2,7 @@ template_id: methodology.brandeis.empirical_analysis.template.v0.3.0
 visibility: auditable_workpaper_not_hidden_reasoning
 agent_card: agent-card.json
 methodology_version: 0.3.0
-corpus_version: brandeis-corpus-v0.2
+corpus_version: brandeis-corpus-v0.3-source-density-repair
 steps:
   - id: route
     action: "Confirm explicit user or frontend mode selection, then apply pre-execution checks without auto-invoking the agent from inferred intent."

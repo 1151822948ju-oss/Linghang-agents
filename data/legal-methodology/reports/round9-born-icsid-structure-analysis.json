@@ -1,0 +1,561 @@
+{
+  "generated_at": "2026-07-22T22:30:00+00:00",
+  "sources": [
+    {
+      "detected_axes": [
+        {
+          "axis": "consent / jurisdiction",
+          "marker_hits": [
+            "consent",
+            "jurisdiction",
+            "contracting state",
+            "national of another contracting state"
+          ],
+          "paragraph_count": 38
+        },
+        {
+          "axis": "institution / registration",
+          "marker_hits": [
+            "register",
+            "registration",
+            "secretary-general"
+          ],
+          "paragraph_count": 24
+        },
+        {
+          "axis": "tribunal constitution",
+          "marker_hits": [
+            "tribunal",
+            "arbitrators",
+            "conciliators",
+            "appointment"
+          ],
+          "paragraph_count": 41
+        },
+        {
+          "axis": "procedure / evidence / hearings",
+          "marker_hits": [
+            "procedure",
+            "evidence",
+            "witness",
+            "documents"
+          ],
+          "paragraph_count": 10
+        },
+        {
+          "axis": "award / annulment",
+          "marker_hits": [
+            "award",
+            "annulment",
+            "interpretation",
+            "revision"
+          ],
+          "paragraph_count": 20
+        },
+        {
+          "axis": "recognition / enforcement",
+          "marker_hits": [
+            "recognition",
+            "enforcement",
+            "pecuniary obligations"
+          ],
+          "paragraph_count": 7
+        },
+        {
+          "axis": "conciliation bridge",
+          "marker_hits": [
+            "conciliation",
+            "commission",
+            "settlement"
+          ],
+          "paragraph_count": 27
+        },
+        {
+          "axis": "institutional administration",
+          "marker_hits": [
+            "administrative",
+            "financial",
+            "fees",
+            "secretariat"
+          ],
+          "paragraph_count": 26
+        }
+      ],
+      "normalized_text_hash": "671edac4685f3b49828d81f1b97fd7a9de22b8ac58a97e8c7c839da9b120170c",
+      "raw_pdf_sha256": "7ae08ae7c47b361c553f5dfa786092cf42bd2e87ca27f69e72016bffe0bf404b",
+      "source_id": "born-round9-icsid-001",
+      "title": "ICSID Convention",
+      "understanding_before_chunking": {
+        "bridge_axes": [
+          "consent / jurisdiction",
+          "institution / registration",
+          "tribunal constitution",
+          "procedure / evidence / hearings",
+          "award / annulment",
+          "recognition / enforcement",
+          "conciliation bridge",
+          "institutional administration"
+        ],
+        "chunking_input": "normalized_text_with_icsid_bridge_scope",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "detected_axes": [
+        {
+          "axis": "consent / jurisdiction",
+          "marker_hits": [
+            "consent",
+            "jurisdiction",
+            "contracting state"
+          ],
+          "paragraph_count": 9
+        },
+        {
+          "axis": "institution / registration",
+          "marker_hits": [
+            "register",
+            "registration",
+            "secretary-general"
+          ],
+          "paragraph_count": 39
+        },
+        {
+          "axis": "tribunal constitution",
+          "marker_hits": [
+            "tribunal",
+            "arbitrators",
+            "conciliators",
+            "appointment"
+          ],
+          "paragraph_count": 18
+        },
+        {
+          "axis": "procedure / evidence / hearings",
+          "marker_hits": [
+            "procedure",
+            "hearing",
+            "witness",
+            "documents"
+          ],
+          "paragraph_count": 12
+        },
+        {
+          "axis": "award / annulment",
+          "marker_hits": [
+            "award",
+            "annulment",
+            "interpretation",
+            "revision"
+          ],
+          "paragraph_count": 6
+        },
+        {
+          "axis": "recognition / enforcement",
+          "marker_hits": [
+            "recognition",
+            "enforcement"
+          ],
+          "paragraph_count": 2
+        },
+        {
+          "axis": "conciliation bridge",
+          "marker_hits": [
+            "conciliation",
+            "commission",
+            "settlement"
+          ],
+          "paragraph_count": 15
+        },
+        {
+          "axis": "institutional administration",
+          "marker_hits": [
+            "administrative",
+            "financial",
+            "fees",
+            "secretariat"
+          ],
+          "paragraph_count": 55
+        }
+      ],
+      "normalized_text_hash": "7fd86646fd5779d1e58c4930e2b9f5ef6da0b4974099e12f4dddbde12697c1b7",
+      "raw_pdf_sha256": "55f5096749df750ca992f5c6c4ed92239ee92fa5dc3813fbf74d2f2adac2a8b3",
+      "source_id": "born-round9-icsid-002",
+      "title": "ICSID Administrative and Financial Regulations",
+      "understanding_before_chunking": {
+        "bridge_axes": [
+          "consent / jurisdiction",
+          "institution / registration",
+          "tribunal constitution",
+          "procedure / evidence / hearings",
+          "award / annulment",
+          "recognition / enforcement",
+          "conciliation bridge",
+          "institutional administration"
+        ],
+        "chunking_input": "normalized_text_with_icsid_bridge_scope",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "detected_axes": [
+        {
+          "axis": "consent / jurisdiction",
+          "marker_hits": [
+            "consent",
+            "jurisdiction",
+            "contracting state"
+          ],
+          "paragraph_count": 5
+        },
+        {
+          "axis": "institution / registration",
+          "marker_hits": [
+            "register",
+            "registration",
+            "secretary-general"
+          ],
+          "paragraph_count": 10
+        },
+        {
+          "axis": "tribunal constitution",
+          "marker_hits": [
+            "tribunal",
+            "arbitrators",
+            "conciliators",
+            "appointment"
+          ],
+          "paragraph_count": 3
+        },
+        {
+          "axis": "procedure / evidence / hearings",
+          "marker_hits": [
+            "procedure",
+            "documents"
+          ],
+          "paragraph_count": 6
+        },
+        {
+          "axis": "award / annulment",
+          "marker_hits": [
+            "award"
+          ],
+          "paragraph_count": 1
+        },
+        {
+          "axis": "recognition / enforcement",
+          "marker_hits": [],
+          "paragraph_count": 0
+        },
+        {
+          "axis": "conciliation bridge",
+          "marker_hits": [
+            "conciliation",
+            "commission",
+            "settlement"
+          ],
+          "paragraph_count": 7
+        },
+        {
+          "axis": "institutional administration",
+          "marker_hits": [
+            "administrative",
+            "fees"
+          ],
+          "paragraph_count": 2
+        }
+      ],
+      "normalized_text_hash": "601dc21e8391e5ffcd8fcc2ffdfa96c939f4d867d01e6202ded90e6051fdcf17",
+      "raw_pdf_sha256": "24b4f3b737e5e4145a08f7acd804148d82bd48ef808ba3a2f5071d200006e578",
+      "source_id": "born-round9-icsid-003",
+      "title": "ICSID Institution Rules",
+      "understanding_before_chunking": {
+        "bridge_axes": [
+          "consent / jurisdiction",
+          "institution / registration",
+          "tribunal constitution",
+          "procedure / evidence / hearings",
+          "award / annulment",
+          "recognition / enforcement",
+          "conciliation bridge",
+          "institutional administration"
+        ],
+        "chunking_input": "normalized_text_with_icsid_bridge_scope",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "detected_axes": [
+        {
+          "axis": "consent / jurisdiction",
+          "marker_hits": [
+            "consent",
+            "jurisdiction",
+            "contracting state"
+          ],
+          "paragraph_count": 18
+        },
+        {
+          "axis": "institution / registration",
+          "marker_hits": [
+            "register",
+            "registration",
+            "secretary-general"
+          ],
+          "paragraph_count": 53
+        },
+        {
+          "axis": "tribunal constitution",
+          "marker_hits": [
+            "tribunal",
+            "arbitrators",
+            "appointment"
+          ],
+          "paragraph_count": 128
+        },
+        {
+          "axis": "procedure / evidence / hearings",
+          "marker_hits": [
+            "procedure",
+            "evidence",
+            "hearing",
+            "witness",
+            "documents"
+          ],
+          "paragraph_count": 60
+        },
+        {
+          "axis": "award / annulment",
+          "marker_hits": [
+            "award",
+            "annulment",
+            "interpretation",
+            "revision"
+          ],
+          "paragraph_count": 41
+        },
+        {
+          "axis": "recognition / enforcement",
+          "marker_hits": [
+            "enforcement"
+          ],
+          "paragraph_count": 4
+        },
+        {
+          "axis": "conciliation bridge",
+          "marker_hits": [
+            "settlement"
+          ],
+          "paragraph_count": 4
+        },
+        {
+          "axis": "institutional administration",
+          "marker_hits": [
+            "administrative",
+            "financial",
+            "fees"
+          ],
+          "paragraph_count": 12
+        }
+      ],
+      "normalized_text_hash": "997ebd6f49760030111ff89199be0e8b4492ba238abbda0b9617e3eab85c5ef9",
+      "raw_pdf_sha256": "d93026087aa9da9192f0ede1ed640ca5cd1efaa0858382dc33bdf496ae7d0a89",
+      "source_id": "born-round9-icsid-004",
+      "title": "ICSID Arbitration Rules",
+      "understanding_before_chunking": {
+        "bridge_axes": [
+          "consent / jurisdiction",
+          "institution / registration",
+          "tribunal constitution",
+          "procedure / evidence / hearings",
+          "award / annulment",
+          "recognition / enforcement",
+          "conciliation bridge",
+          "institutional administration"
+        ],
+        "chunking_input": "normalized_text_with_icsid_bridge_scope",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "detected_axes": [
+        {
+          "axis": "consent / jurisdiction",
+          "marker_hits": [
+            "consent",
+            "jurisdiction"
+          ],
+          "paragraph_count": 3
+        },
+        {
+          "axis": "institution / registration",
+          "marker_hits": [
+            "registration",
+            "secretary-general"
+          ],
+          "paragraph_count": 23
+        },
+        {
+          "axis": "tribunal constitution",
+          "marker_hits": [
+            "conciliators",
+            "appointment"
+          ],
+          "paragraph_count": 14
+        },
+        {
+          "axis": "procedure / evidence / hearings",
+          "marker_hits": [
+            "procedure",
+            "witness",
+            "documents"
+          ],
+          "paragraph_count": 17
+        },
+        {
+          "axis": "award / annulment",
+          "marker_hits": [
+            "interpretation"
+          ],
+          "paragraph_count": 4
+        },
+        {
+          "axis": "recognition / enforcement",
+          "marker_hits": [],
+          "paragraph_count": 0
+        },
+        {
+          "axis": "conciliation bridge",
+          "marker_hits": [
+            "conciliation",
+            "commission",
+            "settlement"
+          ],
+          "paragraph_count": 58
+        },
+        {
+          "axis": "institutional administration",
+          "marker_hits": [
+            "administrative",
+            "financial",
+            "fees"
+          ],
+          "paragraph_count": 6
+        }
+      ],
+      "normalized_text_hash": "268df248c37a591bc7edbcce2a71f78f46a2722536d8cd464efb37b207ae2658",
+      "raw_pdf_sha256": "887a32cb68d253051538672c834a93467b42b0fef427111fcae491c257ac7490",
+      "source_id": "born-round9-icsid-005",
+      "title": "ICSID Conciliation Rules",
+      "understanding_before_chunking": {
+        "bridge_axes": [
+          "consent / jurisdiction",
+          "institution / registration",
+          "tribunal constitution",
+          "procedure / evidence / hearings",
+          "award / annulment",
+          "recognition / enforcement",
+          "conciliation bridge",
+          "institutional administration"
+        ],
+        "chunking_input": "normalized_text_with_icsid_bridge_scope",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "detected_axes": [
+        {
+          "axis": "consent / jurisdiction",
+          "marker_hits": [
+            "consent",
+            "jurisdiction",
+            "contracting state",
+            "national of another contracting state"
+          ],
+          "paragraph_count": 24
+        },
+        {
+          "axis": "institution / registration",
+          "marker_hits": [
+            "registration",
+            "secretary-general",
+            "institution of proceedings"
+          ],
+          "paragraph_count": 9
+        },
+        {
+          "axis": "tribunal constitution",
+          "marker_hits": [
+            "tribunal",
+            "arbitrators",
+            "conciliators",
+            "appointment"
+          ],
+          "paragraph_count": 10
+        },
+        {
+          "axis": "procedure / evidence / hearings",
+          "marker_hits": [
+            "procedure",
+            "evidence"
+          ],
+          "paragraph_count": 8
+        },
+        {
+          "axis": "award / annulment",
+          "marker_hits": [
+            "award",
+            "annulment",
+            "interpretation",
+            "revision"
+          ],
+          "paragraph_count": 8
+        },
+        {
+          "axis": "recognition / enforcement",
+          "marker_hits": [
+            "recognition",
+            "enforcement"
+          ],
+          "paragraph_count": 2
+        },
+        {
+          "axis": "conciliation bridge",
+          "marker_hits": [
+            "conciliation",
+            "commission",
+            "settlement"
+          ],
+          "paragraph_count": 18
+        },
+        {
+          "axis": "institutional administration",
+          "marker_hits": [
+            "administrative",
+            "financial",
+            "secretariat"
+          ],
+          "paragraph_count": 12
+        }
+      ],
+      "normalized_text_hash": "8be9e3b8d64106a561e9f15658db3613aff4da5f47eeb3e339064e8f1d64e8d2",
+      "raw_pdf_sha256": "cd08bad42c2931181e1a91ca514bd7db956b7e76d05ea2c1837b4b058932a341",
+      "source_id": "born-round9-icsid-006",
+      "title": "Report of the Executive Directors on the ICSID Convention",
+      "understanding_before_chunking": {
+        "bridge_axes": [
+          "consent / jurisdiction",
+          "institution / registration",
+          "tribunal constitution",
+          "procedure / evidence / hearings",
+          "award / annulment",
+          "recognition / enforcement",
+          "conciliation bridge",
+          "institutional administration"
+        ],
+        "chunking_input": "normalized_text_with_icsid_bridge_scope",
+        "not_hard_token_split": true
+      }
+    }
+  ]
+}

@@ -3,11 +3,12 @@
     {
       "agent_card": "skills/legal-methodology/brandeis-empirical-analysis/agent-card.json",
       "agent_id": "methodology.brandeis.empirical_analysis",
-      "corpus_version": "brandeis-corpus-v0.2",
+      "corpus_version": "brandeis-corpus-v0.3-source-density-repair",
       "display_label": "Brandeis empirical-premise review",
       "execution_availability": "isolated_runnable_not_production",
       "expert_id": "brandeis",
       "frontend_availability": "isolated_preview_only",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1",
       "lifecycle_status": "isolated_runnable",
       "mode_explanation": {
         "best_for": [
@@ -29,8 +30,7 @@
       "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/brandeis-empirical-analysis/SKILL.md",
-      "source_map": "skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json",
-      "isolated_preview_contract": "isolated_preview_agent_contract_v1"
+      "source_map": "skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json"
     },
     {
       "agent_card": "skills/legal-methodology/zhang-sizhi-rights-procedure/agent-card.json",
@@ -57,15 +57,15 @@
       "mode_id": "methodology.zhang_sizhi",
       "production_enabled": false,
       "retrieval_available": false,
+      "round7_intake_manifest": "data/legal-methodology/manifests/zhang_sizhi.sources.round7.jsonl",
+      "round7_rights_review": "data/legal-methodology/manifests/zhang_sizhi.rights-review.round7.jsonl",
+      "round8_intake_manifest": "data/legal-methodology/manifests/zhang_sizhi.sources.round8.jsonl",
+      "round8_rights_review": "data/legal-methodology/manifests/zhang_sizhi.rights-review.round8.jsonl",
       "route_action": "show_mode_explanation_and_block_execution",
       "rule_status": "not_started",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/zhang-sizhi-rights-procedure/SKILL.md",
-      "source_map": "skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.skeleton.json",
-      "round7_intake_manifest": "data/legal-methodology/manifests/zhang_sizhi.sources.round7.jsonl",
-      "round7_rights_review": "data/legal-methodology/manifests/zhang_sizhi.rights-review.round7.jsonl",
-      "round8_intake_manifest": "data/legal-methodology/manifests/zhang_sizhi.sources.round8.jsonl",
-      "round8_rights_review": "data/legal-methodology/manifests/zhang_sizhi.rights-review.round8.jsonl"
+      "source_map": "skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.skeleton.json"
     },
     {
       "agent_card": "skills/legal-methodology/takano-criminal-evidence/agent-card.json",
@@ -92,15 +92,15 @@
       "mode_id": "methodology.takano",
       "production_enabled": false,
       "retrieval_available": false,
+      "round7_intake_manifest": "data/legal-methodology/manifests/takano.sources.round7.jsonl",
+      "round7_rights_review": "data/legal-methodology/manifests/takano.rights-review.round7.jsonl",
+      "round8_intake_manifest": "data/legal-methodology/manifests/takano.sources.round8.jsonl",
+      "round8_rights_review": "data/legal-methodology/manifests/takano.rights-review.round8.jsonl",
       "route_action": "show_mode_explanation_and_block_execution",
       "rule_status": "not_started",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/takano-criminal-evidence/SKILL.md",
-      "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.skeleton.json",
-      "round7_intake_manifest": "data/legal-methodology/manifests/takano.sources.round7.jsonl",
-      "round7_rights_review": "data/legal-methodology/manifests/takano.rights-review.round7.jsonl",
-      "round8_intake_manifest": "data/legal-methodology/manifests/takano.sources.round8.jsonl",
-      "round8_rights_review": "data/legal-methodology/manifests/takano.rights-review.round8.jsonl"
+      "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.skeleton.json"
     },
     {
       "agent_card": "skills/legal-methodology/marshall-strategic-litigation/agent-card.json",
@@ -110,6 +110,7 @@
       "execution_availability": "isolated_runnable_not_production",
       "expert_id": "marshall",
       "frontend_availability": "isolated_preview_only",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1",
       "lifecycle_status": "isolated_runnable",
       "mode_explanation": {
         "best_for": [
@@ -131,8 +132,7 @@
       "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/marshall-strategic-litigation/SKILL.md",
-      "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json",
-      "isolated_preview_contract": "isolated_preview_agent_contract_v1"
+      "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json"
     },
     {
       "agent_card": "skills/legal-methodology/born-cross-border-arbitration/agent-card.json",
@@ -142,6 +142,7 @@
       "execution_availability": "isolated_runnable_not_production",
       "expert_id": "born",
       "frontend_availability": "isolated_preview_only",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1",
       "lifecycle_status": "isolated_runnable",
       "mode_explanation": {
         "best_for": [
@@ -159,16 +160,15 @@
       "mode_id": "methodology.born",
       "production_enabled": false,
       "retrieval_available": true,
-      "route_action": "execute_isolated_only_after_explicit_selection",
-      "rule_status": "automated_provisional",
-      "selection_mode": "explicit_user_or_frontend_mode_selection",
-      "skill_path": "skills/legal-methodology/born-cross-border-arbitration/SKILL.md",
-      "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.real-corpus.json",
       "round7_intake_manifest": "data/legal-methodology/manifests/born.sources.round7.jsonl",
       "round7_rights_review": "data/legal-methodology/manifests/born.rights-review.round7.jsonl",
       "round8_intake_manifest": "data/legal-methodology/manifests/born.sources.round8.jsonl",
       "round8_rights_review": "data/legal-methodology/manifests/born.rights-review.round8.jsonl",
-      "isolated_preview_contract": "isolated_preview_agent_contract_v1"
+      "route_action": "execute_isolated_only_after_explicit_selection",
+      "rule_status": "automated_provisional",
+      "selection_mode": "explicit_user_or_frontend_mode_selection",
+      "skill_path": "skills/legal-methodology/born-cross-border-arbitration/SKILL.md",
+      "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.real-corpus.json"
     },
     {
       "agent_card": "skills/legal-methodology/lipton-corporate-governance/agent-card.json",
@@ -195,15 +195,15 @@
       "mode_id": "methodology.lipton",
       "production_enabled": false,
       "retrieval_available": false,
+      "round7_intake_manifest": "data/legal-methodology/manifests/lipton.sources.round7.jsonl",
+      "round7_rights_review": "data/legal-methodology/manifests/lipton.rights-review.round7.jsonl",
+      "round8_intake_manifest": "data/legal-methodology/manifests/lipton.sources.round8.jsonl",
+      "round8_rights_review": "data/legal-methodology/manifests/lipton.rights-review.round8.jsonl",
       "route_action": "show_mode_explanation_and_block_execution",
       "rule_status": "not_started",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/lipton-corporate-governance/SKILL.md",
-      "source_map": "skills/legal-methodology/lipton-corporate-governance/source-map.skeleton.json",
-      "round7_intake_manifest": "data/legal-methodology/manifests/lipton.sources.round7.jsonl",
-      "round7_rights_review": "data/legal-methodology/manifests/lipton.rights-review.round7.jsonl",
-      "round8_intake_manifest": "data/legal-methodology/manifests/lipton.sources.round8.jsonl",
-      "round8_rights_review": "data/legal-methodology/manifests/lipton.rights-review.round8.jsonl"
+      "source_map": "skills/legal-methodology/lipton-corporate-governance/source-map.skeleton.json"
     }
   ],
   "call_chain": [
@@ -244,7 +244,7 @@
       "step": 6
     }
   ],
-  "generated_at": "2026-07-21T20:15:00+00:00",
+  "generated_at": "2026-07-22T22:30:00+00:00",
   "global_forbidden_outputs": [
     "final_answer",
     "legal_conclusion",
@@ -256,10 +256,10 @@
     "current_law_provider_required_before_methodology_execution": true,
     "final_answer_composer_remains_linghang_main_chain": true,
     "frontend_must_show_mode_explanations": true,
-    "router_may_suggest_modes": true,
-    "selection_mode": "explicit_user_or_frontend_mode_selection",
     "isolated_preview_contract": "isolated_preview_agent_contract_v1",
-    "production_methodology_agents_enabled": false
+    "production_methodology_agents_enabled": false,
+    "router_may_suggest_modes": true,
+    "selection_mode": "explicit_user_or_frontend_mode_selection"
   },
   "schema_version": "methodology-router-registry.v0.1"
 }

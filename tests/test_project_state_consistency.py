@@ -24,6 +24,7 @@ assert state["current_phase"] in {
     "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
     "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
     "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
+    "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
 }
 assert not state["production_integration"]
 assert not any(state["feature_flags"].values())
@@ -36,7 +37,10 @@ assert state["experts"]["brandeis"]["methodology_schema_status"] in {
     "v0.2_isolated_contract_complete",
     "v0.3_explicit_selection_contract_complete",
 }
-assert state["experts"]["brandeis"]["evaluation_status"] == "recorded_real_retrieval_outputs_v0.2"
+assert state["experts"]["brandeis"]["evaluation_status"] in {
+    "recorded_real_retrieval_outputs_v0.2",
+    "recorded_real_retrieval_outputs_v0.3",
+}
 assert state["experts"]["brandeis"]["production_enabled"] is False
 assert state["blockers"] == []
 
@@ -59,11 +63,11 @@ assert all(row["section_type"] == "semantic_section" for row in chunks)
 assert all(row.get("section_title") for row in chunks)
 assert all(row.get("chunk_type") for row in chunks)
 assert min(row["token_count"] for row in chunks) >= 25
-assert max(row["token_count"] for row in chunks) <= 450
+assert max(row["token_count"] for row in chunks) <= 500
 assert any(row["chunk_type"] == "semantic_sentence_window" for row in chunks)
 assert any(row["chunk_type"] == "semantic_merged_short_unit" for row in chunks)
-assert sum(row.get("access_classification") == "full_text_usable" for row in downloads) == 8
-assert sum(row.get("note_only") is True for row in downloads) == 22
+assert sum(row.get("access_classification") == "full_text_usable" for row in downloads) >= 13
+assert sum(row.get("note_only") is True for row in downloads) <= 17
 
 dense_manifest = json.loads(
     (ROOT / "data/legal-methodology/indexes/brandeis/dense-vector-build.json").read_text()

@@ -175,6 +175,7 @@ def test_round7_current_law_and_production_paths_remain_closed():
     assert state["current_phase"] in {
         "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
+        "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())
@@ -192,4 +193,5 @@ def test_round7_current_law_and_production_paths_remain_closed():
         assert expert["integration_status"] in {
             "round7_router_registry_blocked_until_corpus_ready",
             "round8_router_registry_blocked_until_corpus_ready",
+            "round9_router_registry_blocked_until_corpus_ready",
         }

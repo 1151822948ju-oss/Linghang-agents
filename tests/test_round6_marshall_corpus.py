@@ -82,6 +82,7 @@ def test_round6_marshall_router_and_state_are_isolated_preview_only():
         "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
         "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
+        "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert state["experts"]["marshall"]["skill_status"] == "isolated_runnable"

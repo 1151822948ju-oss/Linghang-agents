@@ -135,3 +135,7 @@ linghang-methodology-lab/
 5. 每条方法规则必须可追溯到来源；
 6. 先离线评估，后运行时接入；
 7. 默认关闭，不干扰现有领航。
+
+- `data/legal-methodology/reports/round9-brandeis-source-density-report.md` - Round 9 Brandeis source-density repair and rights boundary report.
+- `data/legal-methodology/reports/round9-permission-needed-links.md` - Direct human-readable list of downloaded and permission-needed source links.
+- `skills/legal-methodology/born-cross-border-arbitration/source-map.icsid-bridge.json` - Separate Born ICSID bridge source map.

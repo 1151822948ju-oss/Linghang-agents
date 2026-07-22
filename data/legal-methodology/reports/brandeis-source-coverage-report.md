@@ -1,31 +1,30 @@
-# Brandeis corpus v0.2 coverage report
+# Round 9 Brandeis source-density repair report
 
-**Generated:** 2026-07-21
-**Scope:** isolated Brandeis methodology RAG expansion; production integration remains disabled.
+**Generated:** 2026-07-22
+**Scope:** Brandeis isolated methodology RAG source-density repair; production remains disabled.
 
 ## Inventory
 
 | Measure | Count |
 |---|---:|
-| Registered candidates | 30 |
-| Normalized sources in RAG | 30 |
-| Full-text ingested sources retained from v0.1 | 8 |
-| Curated method notes added for v0.2 | 22 |
-| Chunks | 591 |
+| Registered sources | 30 |
+| Full-text ingested sources | 13 |
+| Curated note / citation lead sources retained | 17 |
+| Semantic chunks | 904 |
 | S1 core primary/archive candidates | 12 |
 | S2 case-result candidates | 10 |
 | S4 secondary/context/critique candidates | 8 |
 
-## Added Method Axes
+## Repair Applied
 
-v0.2 adds source-note coverage for privacy contextualism, constitutional avoidance,
-institutional experimentation, institutional authority, professional responsibility,
-archive navigation, and social-science caution. These notes are intentionally marked
-as `curated_method_note_usable` rather than full-text ingestion.
+- Downloaded and cached official LOC U.S. Reports PDFs for Muller, Southern Pacific, Abrams, Whitney, Olmstead, Buck, Brown, New State Ice, Ashwander, and Erie.
+- Corrected Round 9 locator mismatches for Southern Pacific, Abrams, Whitney, Buck, New State Ice, Ashwander, and Erie.
+- Downloaded the Archive text for Other People's Money.
+- Downloaded a public web copy of The Right to Privacy and a Louisville Brandeis Collection page for Business--A Profession context.
+- Kept JSTOR articles, Oyez/collection pages, and other secondary material as citation/context leads unless a user-authorized copy is provided.
 
 ## Boundary
 
-The Brandeis agent remains an isolated methodology agent. It may identify social
-fact premises, institutional competence questions, and evidence gaps. It may not
-provide current law conclusions, final answers, or binding-law claims without a
-separate current-law retrieval layer.
+This repair improves source density for isolated methodology retrieval. It does not
+approve production use, does not transform historical materials into current law,
+and does not authorize any final-answer/legal-conclusion output by the Brandeis agent.

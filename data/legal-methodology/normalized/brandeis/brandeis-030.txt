@@ -1,18 +1,176 @@
-BRANDEIS CORPUS V0.2 CURATED METHOD NOTE
 Source ID: brandeis-030
 Title: Business--A Profession
 Creator: Louis D. Brandeis
-Source type: book_context
 Canonical locator: https://law.louisville.edu/lawlibrary/special-collections/louis-d-brandeis-collection/writings-louis-d-brandeis/business-profession
+Rights status: public_access_context_html
+Round 9 ingestion: full_text_original_or_authorized_copy
+Full text mirror scope: Round 9 source-density repair; production remains disabled.
 
-Role in the Brandeis methodology agent:
-This curated method note treats the source as professional responsibility writings. Use this source to retrieve Brandeis's view that legal and business expertise carries public obligations.
-
-Method axes:
-professional duty; public service; anti-monopoly reform. The source is useful for Problem Framing because it helps identify the institutional setting and the affected public. It is useful for Issue Spotting because it points to facts that a purely doctrinal answer might miss. It is useful for Evidence Preference because it separates official court text, archive context, source metadata, social facts, and later commentary. It is useful for Adversarial Test because it reminds the agent to ask whether the empirical premise is supported, contested, outdated, or merely rhetorical.
-
-RAG use:
-When a query asks for Brandeis-style reasoning, this note can help route retrieval toward the relevant source family and method axis. It should produce methodology observations such as: identify the social fact premise, name the institution with competence to decide, separate historical method from current law, and request current legal authority before a user-facing legal conclusion.
-
-Boundary:
-It supplies method vocabulary, not an enforceable professional conduct rule. This note must not be used as final legal advice, current binding law, a personality simulation, or proof that Brandeis would decide a modern dispute in a specific way.
+Business–A Profession | Louis D. Brandeis School of Law Library
+Skip to main content
+Giving
+UofL GIVING:
+Areas to Support
+Read more
+about
+Ways to Give
+Read more
+about
+Accounts & Tools
+TOP TOOLS:
+Blackboard
+Read more
+about
+CardBox
+Read more
+about
+Email
+Read more
+about
+Parking
+Read more
+about
+ITS Helpdesk
+Read more
+about
+ULink
+Read more
+about
+STUDENTS:
+CardSmart
+Read more
+about
+Class schedule
+Read more
+about
+Housing portal
+Read more
+about
+Cardinal Careers
+Read more
+about
+Campus Store
+Read more
+about
+See all
+Read more
+about
+FACULTY & STAFF:
+Workday
+Read more
+about
+Human Resources
+Read more
+about
+Directory
+Read more
+about
+Campus Solutions
+Read more
+about
+UofL Folio
+Read more
+about
+See all
+Read more
+about
+Search
+Close
+Open
+Open
+Menu
+About the Law Library
+Expand
+Collapse
+Staff Directory
+Special Collections
+Expand
+Collapse
+The Louis D. Brandeis Collection
+The John Marshall Harlan Collection
+Kentucky Constitution Collection
+Kentucky Supreme Court Briefs
+Law Library Digital Collection
+Littell's Statutes
+Law Library Resources
+Weather Announcements
+Contact Us
+Louis D. Brandeis School of Law Library
+Site Search
+Louis D. Brandeis School of Law Library
+All of UofL
+Search
+Search
+Close Search Tray
+Business–A Profession
+Sidebar
+First published in 1914,
+Business—A Profession
+, Brandeis' second book, is a collection of speeches and magazine articles written before his ascension to the Supreme Court. The essays reflect a number of Brandeis' concerns: trusts, unionism, life insurance, scientific management, citizenship and the moral duty of lawyers.
+Table of Contents
+Chapter 1: Business–A Profession
+Read more
+about
+Chapter 2: The Employer and Trades Union
+Read more
+about
+Chapter 3: Hours of Labor
+Read more
+about
+Chapter 4: Organized Labor and Efficiency
+Read more
+about
+Chapter 5: Efficiency By Consent
+Read more
+about
+Chapter 6: The Road to Social Efficiency
+Read more
+about
+Chapter 7: Our New Peonage: Discretionary Pensions
+Read more
+about
+Chapter 8: The Incorporation of Trades Unions
+Read more
+about
+Chapter 9: How Boston Solved the Gas Problem
+Read more
+about
+Chapter 10: Life Insurance: The Abuses and the Remedies
+Read more
+about
+Chapter 11: Savings Bank Insurance
+Read more
+about
+Chapter 12: Successes of Savings Bank Life Insurance
+Read more
+about
+Chapter 13: Trusts and Efficiency
+Read more
+about
+Chapter 14: Trusts and the Export Trade
+Read more
+about
+Chapter 15: Competition That Kills
+Read more
+about
+Chapter 16: The New England Transportation Monopoly
+Read more
+about
+Chapter 17: The New Haven: An Unregulated Monopoly
+Read more
+about
+Chapter 18: An Aid to Railroad Efficiency
+Read more
+about
+Chapter 19: Interlocking Directors
+Read more
+about
+Chapter 20: The Opportunity in the Law
+Read more
+about
+Chapter 21: The Living Law
+Read more
+about
+Chapter 22: True Americanism
+Read more
+about

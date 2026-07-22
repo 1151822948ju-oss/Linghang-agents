@@ -1,0 +1,11 @@
+{
+  "bridge_version": "born-icsid-bridge-v0.1",
+  "chunk_path": "data/legal-methodology/chunks/born/born-icsid-bridge.chunks.jsonl",
+  "generated_at": "2026-07-22T22:30:00+00:00",
+  "normalized_dir": "data/legal-methodology/normalized/born_icsid_bridge",
+  "production_enabled": false,
+  "round8_uncitral_corpus_unchanged": true,
+  "semantic_chunks": 336,
+  "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.icsid-bridge.json",
+  "uploaded_sources": 6
+}

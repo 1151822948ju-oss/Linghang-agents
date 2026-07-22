@@ -1,0 +1,23 @@
+{
+  "build_time": "2026-07-22T22:30:00+00:00",
+  "chunk_count": 336,
+  "embedding_artifact_hash": "e99a4ab2cac87b0ef60d683b2cf1d5d2f903c6d67d630732d4cb9dc426384e99",
+  "input_chunk_manifest_hash": "4c7063f8832424d16986ea7d1abad926b6335b4949fb1d22450cd3c0b7d76043",
+  "is_neural_embedding_model": false,
+  "metric": "cosine",
+  "model_artifact_source": "local deterministic build; no network download",
+  "model_name": "local-lsa-tfidf-svd",
+  "model_type": "latent_semantic_analysis",
+  "model_version": "task2-lsa-v1",
+  "not_satisfied_by": [
+    "bm25",
+    "char_ngram",
+    "tfidf_without_svd",
+    "fuzzy_matching"
+  ],
+  "provider": "local_lsa_svd",
+  "reproducibility_notes": "Rebuild from Born ICSID bridge chunks; uploaded PDFs are user-authorized for noncommercial processing.",
+  "vector_dimension": 48,
+  "vocabulary_size": 1407,
+  "whether_model_artifact_is_local_or_downloaded": "local"
+}

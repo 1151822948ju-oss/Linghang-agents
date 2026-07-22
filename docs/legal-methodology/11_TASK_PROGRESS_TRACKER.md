@@ -636,3 +636,11 @@ Key results:
 
 Boundary: Brandeis, Marshall, and Born are `isolated_preview_only`. Lipton, Takano, and Zhang Sizhi remain blocked until corpus-ready. Born's Round 8 corpus is an official UNCITRAL arbitration-source layer, not a full-text mirror of Gary Born's copyrighted treatises or firm materials.
 
+
+
+## Round 9 Brandeis Source-Density Repair + Born ICSID Bridge
+
+- Brandeis upgraded to `brandeis-corpus-v0.3-source-density-repair` with `13` full-text sources, `17` note/citation leads, and `904` semantic chunks.
+- Born Round 8 UNCITRAL corpus remains unchanged and isolated-preview-only.
+- Born now has a separate ICSID institutional bridge: `6` uploaded authorized PDFs and `336` semantic chunks.
+- Production legal-answer integration remains disabled.
