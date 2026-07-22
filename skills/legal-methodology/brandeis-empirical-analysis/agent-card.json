@@ -11,6 +11,13 @@
     "sources_manifest": "data/legal-methodology/manifests/brandeis.sources.jsonl",
     "structure_analysis_report": "data/legal-methodology/reports/round7-brandeis-structure-analysis.json"
   },
+  "artifact_contract_v2": {
+    "chunk_schema": "methodology_chunk_schema_v2",
+    "chunks": "data/legal-methodology/chunks/brandeis/brandeis.chunks.jsonl",
+    "contract_id": "isolated_preview_agent_contract_v2",
+    "round13_report": "data/legal-methodology/reports/round13-unified-agent-contract-v2-report.json",
+    "source_map": "skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json"
+  },
   "corpus_version": "brandeis-corpus-v0.3-source-density-repair",
   "display_name": "Brandeis empirical-premise methodology agent",
   "evaluation_gates": [
@@ -94,6 +101,7 @@
     "privacy_contextualism",
     "social_science_caution"
   ],
+  "methodology_schema_status": "v0.4_unified_contract_v2_complete",
   "negative_boundaries": [
     "Do not claim that Brandeis would decide a present dispute in a particular way.",
     "Do not treat historical methodology sources as current law.",
@@ -203,6 +211,46 @@
     "router_may_suggest_mode": true,
     "router_must_respect_user_selection": true,
     "selection_mode": "explicit_user_or_frontend_mode_selection"
+  },
+  "unified_contract_v2": {
+    "automatic_invocation_allowed": false,
+    "chunk_count": 904,
+    "contract_id": "isolated_preview_agent_contract_v2",
+    "current_law_provider_primary": true,
+    "evaluation_metrics_required": [
+      "recall_at_5",
+      "mrr_at_10",
+      "citation_traceability_rate",
+      "expert_id_filter_correctness",
+      "rights_status_correctness",
+      "forbidden_field_absence",
+      "current_law_separation"
+    ],
+    "explicit_selection_only": true,
+    "forbidden_outputs": [
+      "final_answer",
+      "legal_conclusion",
+      "binding_law"
+    ],
+    "methodology_result_only": true,
+    "production_path_enabled": false,
+    "required_chunk_fields": [
+      "source_id",
+      "chunk_id",
+      "expert_id",
+      "source_family",
+      "rights_status",
+      "structure_axis",
+      "section_title",
+      "locator",
+      "normalized_sha256",
+      "raw_sha256",
+      "current_law_authority"
+    ],
+    "source_count": 30,
+    "status": "satisfied",
+    "verified_at": "2026-07-23T00:45:00+00:00",
+    "verified_for_agent": "brandeis"
   },
   "version": "0.3.0"
 }

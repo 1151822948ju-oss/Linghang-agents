@@ -1,0 +1,125 @@
+{
+  "agent_count": 6,
+  "agents": [
+    {
+      "chunk_count": 904,
+      "chunk_path": "data/legal-methodology/chunks/brandeis/brandeis.chunks.jsonl",
+      "expert_id": "brandeis",
+      "failures": [],
+      "rights_status_counts": {
+        "citation_or_context_only": 78,
+        "official_public_comparison_pdf": 24,
+        "public_access_context_html": 4,
+        "public_domain_archive_text": 327,
+        "public_domain_article_mirror": 21,
+        "public_domain_official_pdf": 450
+      },
+      "source_count": 30,
+      "source_family_counts": {
+        "book": 327,
+        "book_context": 4,
+        "court_opinion": 474,
+        "curated_method_note": 78,
+        "law_review_article": 21
+      }
+    },
+    {
+      "chunk_count": 64,
+      "chunk_path": "data/legal-methodology/chunks/marshall/marshall.chunks.jsonl",
+      "expert_id": "marshall",
+      "failures": [],
+      "rights_status_counts": {
+        "public_domain": 64
+      },
+      "source_count": 5,
+      "source_family_counts": {
+        "case_result": 64
+      }
+    },
+    {
+      "chunk_count": 381,
+      "chunk_path": "data/legal-methodology/chunks/born/born.chunks.jsonl",
+      "expert_id": "born",
+      "failures": [],
+      "rights_status_counts": {
+        "official_public": 381
+      },
+      "source_count": 3,
+      "source_family_counts": {
+        "official_instrument": 381
+      }
+    },
+    {
+      "chunk_count": 675,
+      "chunk_path": "data/legal-methodology/chunks/lipton/lipton.chunks.jsonl",
+      "expert_id": "lipton",
+      "failures": [],
+      "rights_status_counts": {
+        "official_public": 418,
+        "user_authorized_noncommercial_processing": 257
+      },
+      "source_count": 13,
+      "source_family_counts": {
+        "lipton_archive_primary_method": 97,
+        "official_delaware_doctrine": 418,
+        "public_case_archive": 160
+      }
+    },
+    {
+      "chunk_count": 436,
+      "chunk_path": "data/legal-methodology/chunks/takano/takano.chunks.jsonl",
+      "expert_id": "takano",
+      "failures": [],
+      "rights_status_counts": {
+        "official_public": 427,
+        "user_authorized_noncommercial_processing": 9
+      },
+      "source_count": 7,
+      "source_family_counts": {
+        "case_context_public_interest": 3,
+        "official_procedure_context": 302,
+        "official_trial_context": 125,
+        "primary_method_interview": 2,
+        "primary_method_lecture": 3,
+        "secondary_method_context": 1
+      }
+    },
+    {
+      "chunk_count": 240,
+      "chunk_path": "data/legal-methodology/chunks/zhang_sizhi/zhang_sizhi.chunks.jsonl",
+      "expert_id": "zhang_sizhi",
+      "failures": [],
+      "rights_status_counts": {
+        "official_public": 159,
+        "user_authorized_noncommercial_processing": 81
+      },
+      "source_count": 6,
+      "source_family_counts": {
+        "authorized_interview_excerpt_archive": 20,
+        "book_metadata_and_author_context": 4,
+        "official_lawyer_rights_context": 29,
+        "official_procedure_context": 130,
+        "primary_defense_record": 40,
+        "secondary_method_memorial": 17
+      }
+    }
+  ],
+  "contract_id": "isolated_preview_agent_contract_v2",
+  "gate_status": "passed",
+  "generated_at": "2026-07-23T00:45:00+00:00",
+  "production_integration": false,
+  "required_chunk_fields": [
+    "source_id",
+    "chunk_id",
+    "expert_id",
+    "source_family",
+    "rights_status",
+    "structure_axis",
+    "section_title",
+    "locator",
+    "normalized_sha256",
+    "raw_sha256",
+    "current_law_authority"
+  ],
+  "round": "round13"
+}

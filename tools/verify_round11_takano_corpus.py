@@ -50,18 +50,28 @@ def main() -> None:
         failures.append("Takano isolated run must be isolated_runnable with production disabled")
     if evaluation.get("gate_status") != "passed":
         failures.append("Takano evaluation gate must pass")
-    if state.get("current_phase") != "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE":
-        failures.append("Project state must record Round 11 completion")
+    if state.get("current_phase") not in {
+        "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
+        "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+    }:
+        failures.append("Project state must record Round 11 completion or a verified later phase")
     if state.get("production_integration") or any(state.get("feature_flags", {}).values()):
         failures.append("Round 11 must not enable production integration or feature flags")
     if agents["takano"].get("frontend_availability") != "isolated_preview_only" or not agents["takano"].get("retrieval_available"):
         failures.append("Router must promote Takano to isolated_preview_only retrieval")
     if agents["takano"].get("production_enabled") or agents["takano"].get("route_action") != "execute_isolated_only_after_explicit_selection":
         failures.append("Takano router entry must remain explicit-selection-only and production disabled")
-    if agents["zhang_sizhi"].get("frontend_availability") != "visible_disabled_until_corpus_ready":
-        failures.append("Zhang Sizhi must remain blocked")
-    if agents["zhang_sizhi"].get("retrieval_available") or agents["zhang_sizhi"].get("production_enabled"):
-        failures.append("Zhang Sizhi must not have retrieval or production enabled")
+    if state.get("current_phase") == "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE":
+        if agents["zhang_sizhi"].get("frontend_availability") != "visible_disabled_until_corpus_ready":
+            failures.append("Zhang Sizhi must remain blocked in Round 11")
+        if agents["zhang_sizhi"].get("retrieval_available") or agents["zhang_sizhi"].get("production_enabled"):
+            failures.append("Zhang Sizhi must not have retrieval or production enabled in Round 11")
+    else:
+        if agents["zhang_sizhi"].get("frontend_availability") != "isolated_preview_only":
+            failures.append("Zhang Sizhi must be isolated preview in verified later Round 12 phase")
+        if agents["zhang_sizhi"].get("production_enabled"):
+            failures.append("Zhang Sizhi must remain production disabled")
 
     if failures:
         raise SystemExit("Round 11 artifact verification failed:\n- " + "\n- ".join(failures))

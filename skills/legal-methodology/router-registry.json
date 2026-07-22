@@ -3,6 +3,7 @@
     {
       "agent_card": "skills/legal-methodology/brandeis-empirical-analysis/agent-card.json",
       "agent_id": "methodology.brandeis.empirical_analysis",
+      "chunk_schema": "methodology_chunk_schema_v2",
       "corpus_version": "brandeis-corpus-v0.3-source-density-repair",
       "display_label": "Brandeis empirical-premise review",
       "execution_availability": "isolated_runnable_not_production",
@@ -30,17 +31,20 @@
       "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/brandeis-empirical-analysis/SKILL.md",
-      "source_map": "skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json"
+      "source_map": "skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json",
+      "unified_contract_v2": "isolated_preview_agent_contract_v2"
     },
     {
       "agent_card": "skills/legal-methodology/zhang-sizhi-rights-procedure/agent-card.json",
       "agent_id": "methodology.zhang_sizhi",
-      "corpus_version": "zhang_sizhi-corpus-skeleton-v0.1",
+      "chunk_schema": "methodology_chunk_schema_v2",
+      "corpus_version": "zhang_sizhi-corpus-v0.1-rights-procedure",
       "display_label": "Zhang Sizhi rights-and-procedure methodology agent",
-      "execution_availability": "blocked_until_corpus_ready",
+      "execution_availability": "isolated_runnable_not_production",
       "expert_id": "zhang_sizhi",
-      "frontend_availability": "visible_disabled_until_corpus_ready",
-      "lifecycle_status": "corpus_skeleton",
+      "frontend_availability": "isolated_preview_only",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1",
+      "lifecycle_status": "isolated_runnable",
       "mode_explanation": {
         "best_for": [
           "A dispute turns on procedural fairness, defense rights, evidence sufficiency, or state-power constraints.",
@@ -56,20 +60,22 @@
       },
       "mode_id": "methodology.zhang_sizhi",
       "production_enabled": false,
-      "retrieval_available": false,
+      "retrieval_available": true,
       "round7_intake_manifest": "data/legal-methodology/manifests/zhang_sizhi.sources.round7.jsonl",
       "round7_rights_review": "data/legal-methodology/manifests/zhang_sizhi.rights-review.round7.jsonl",
       "round8_intake_manifest": "data/legal-methodology/manifests/zhang_sizhi.sources.round8.jsonl",
       "round8_rights_review": "data/legal-methodology/manifests/zhang_sizhi.rights-review.round8.jsonl",
-      "route_action": "show_mode_explanation_and_block_execution",
-      "rule_status": "not_started",
+      "route_action": "execute_isolated_only_after_explicit_selection",
+      "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/zhang-sizhi-rights-procedure/SKILL.md",
-      "source_map": "skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.skeleton.json"
+      "source_map": "skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.real-corpus.json",
+      "unified_contract_v2": "isolated_preview_agent_contract_v2"
     },
     {
       "agent_card": "skills/legal-methodology/takano-criminal-evidence/agent-card.json",
       "agent_id": "methodology.takano",
+      "chunk_schema": "methodology_chunk_schema_v2",
       "corpus_version": "takano-corpus-v0.1-criminal-evidence-trial-technique",
       "display_label": "Takano criminal-evidence and trial-technique methodology agent",
       "execution_availability": "isolated_runnable_not_production",
@@ -101,11 +107,13 @@
       "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/takano-criminal-evidence/SKILL.md",
-      "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.real-corpus.json"
+      "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.real-corpus.json",
+      "unified_contract_v2": "isolated_preview_agent_contract_v2"
     },
     {
       "agent_card": "skills/legal-methodology/marshall-strategic-litigation/agent-card.json",
       "agent_id": "methodology.marshall",
+      "chunk_schema": "methodology_chunk_schema_v2",
       "corpus_version": "marshall-corpus-v0.1",
       "display_label": "Thurgood Marshall strategic-litigation methodology agent",
       "execution_availability": "isolated_runnable_not_production",
@@ -133,11 +141,13 @@
       "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/marshall-strategic-litigation/SKILL.md",
-      "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json"
+      "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json",
+      "unified_contract_v2": "isolated_preview_agent_contract_v2"
     },
     {
       "agent_card": "skills/legal-methodology/born-cross-border-arbitration/agent-card.json",
       "agent_id": "methodology.born",
+      "chunk_schema": "methodology_chunk_schema_v2",
       "corpus_version": "born-corpus-v0.1",
       "display_label": "Gary Born cross-border arbitration methodology agent",
       "execution_availability": "isolated_runnable_not_production",
@@ -169,11 +179,13 @@
       "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/born-cross-border-arbitration/SKILL.md",
-      "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.real-corpus.json"
+      "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.real-corpus.json",
+      "unified_contract_v2": "isolated_preview_agent_contract_v2"
     },
     {
       "agent_card": "skills/legal-methodology/lipton-corporate-governance/agent-card.json",
       "agent_id": "methodology.lipton",
+      "chunk_schema": "methodology_chunk_schema_v2",
       "corpus_version": "lipton-corpus-v0.1-official-governance",
       "display_label": "Martin Lipton corporate-governance and transaction-strategy methodology agent",
       "execution_availability": "isolated_runnable_not_production",
@@ -205,7 +217,8 @@
       "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/lipton-corporate-governance/SKILL.md",
-      "source_map": "skills/legal-methodology/lipton-corporate-governance/source-map.real-corpus.json"
+      "source_map": "skills/legal-methodology/lipton-corporate-governance/source-map.real-corpus.json",
+      "unified_contract_v2": "isolated_preview_agent_contract_v2"
     }
   ],
   "call_chain": [
@@ -246,7 +259,7 @@
       "step": 6
     }
   ],
-  "generated_at": "2026-07-22T23:55:00+00:00",
+  "generated_at": "2026-07-23T00:45:00+00:00",
   "global_forbidden_outputs": [
     "final_answer",
     "legal_conclusion",
@@ -263,5 +276,12 @@
     "router_may_suggest_modes": true,
     "selection_mode": "explicit_user_or_frontend_mode_selection"
   },
-  "schema_version": "methodology-router-registry.v0.1"
+  "schema_version": "methodology-router-registry.v0.1",
+  "unified_contract_v2": {
+    "agent_count": 6,
+    "contract_id": "isolated_preview_agent_contract_v2",
+    "production_integration": false,
+    "status": "satisfied_for_all_isolated_preview_agents",
+    "verified_at": "2026-07-23T00:45:00+00:00"
+  }
 }

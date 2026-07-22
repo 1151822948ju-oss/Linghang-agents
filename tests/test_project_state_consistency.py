@@ -27,6 +27,8 @@ assert state["current_phase"] in {
     "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
     "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
     "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
+        "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
 }
 assert not state["production_integration"]
 assert not any(state["feature_flags"].values())
@@ -38,6 +40,7 @@ assert state["experts"]["brandeis"]["agent_card_status"] in {
 assert state["experts"]["brandeis"]["methodology_schema_status"] in {
     "v0.2_isolated_contract_complete",
     "v0.3_explicit_selection_contract_complete",
+    "v0.4_unified_contract_v2_complete",
 }
 assert state["experts"]["brandeis"]["evaluation_status"] in {
     "recorded_real_retrieval_outputs_v0.2",

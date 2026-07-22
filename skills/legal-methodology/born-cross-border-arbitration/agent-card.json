@@ -1,5 +1,22 @@
 {
   "agent_id": "methodology.born",
+  "artifact_contract": {
+    "evaluation_result": "evaluations/runs/2026-07-22-born-v0.1.0/baseline-treatment-comparison.json",
+    "isolated_methodology_result": "data/legal-methodology/reports/born-isolated-skill-run.json",
+    "normalized_dir": "data/legal-methodology/normalized/born",
+    "rights_review_manifest": "data/legal-methodology/manifests/born.rights-review.round8.jsonl",
+    "semantic_chunks": "data/legal-methodology/chunks/born/born.chunks.jsonl",
+    "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.real-corpus.json",
+    "sources_manifest": "data/legal-methodology/manifests/born.sources.round8.jsonl",
+    "structure_analysis_report": "data/legal-methodology/reports/round8-born-structure-analysis.json"
+  },
+  "artifact_contract_v2": {
+    "chunk_schema": "methodology_chunk_schema_v2",
+    "chunks": "data/legal-methodology/chunks/born/born.chunks.jsonl",
+    "contract_id": "isolated_preview_agent_contract_v2",
+    "round13_report": "data/legal-methodology/reports/round13-unified-agent-contract-v2-report.json",
+    "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.real-corpus.json"
+  },
   "corpus_version": "born-corpus-v0.1",
   "display_name": "Gary Born cross-border arbitration methodology agent",
   "evaluation_gates": [
@@ -27,6 +44,24 @@
       "Current treaty, institutional-rule, or seat-law retrieval has not yet been performed."
     ],
     "user_facing_summary": "Structure arbitration agreement, seat, governing-law, jurisdiction, non-signatory, interim-measure, award, and enforcement issues."
+  },
+  "isolated_preview_contract": {
+    "automatic_invocation_allowed": false,
+    "cannot_provide_current_legal_conclusion": true,
+    "citation_traceability_required": true,
+    "contract_document": "docs/legal-methodology/12_ISOLATED_PREVIEW_AGENT_CONTRACT.md",
+    "contract_id": "isolated_preview_agent_contract_v1",
+    "current_law_provider_primary": true,
+    "explicit_selection_only": true,
+    "methodology_result_only": true,
+    "normalized_source_required_before_chunking": true,
+    "production_path_enabled": false,
+    "router_blocks_production_use": true,
+    "source_rights_status_required": true,
+    "status": "satisfied",
+    "structure_understanding_required_before_chunking": true,
+    "verified_at": "2026-07-22T21:00:00+00:00",
+    "verified_for_agent": "born"
   },
   "lifecycle_status": "isolated_runnable",
   "linghang_chain_position": {
@@ -69,6 +104,7 @@
     "recognition",
     "enforcement"
   ],
+  "methodology_schema_status": "v0.4_unified_contract_v2_complete",
   "negative_boundaries": [
     "Use only Round 8 traceable UNCITRAL official-public chunks as methodology evidence.",
     "Do not treat UNCITRAL materials as Gary Born-authored treatise text.",
@@ -164,34 +200,46 @@
     "router_must_respect_user_selection": true,
     "selection_mode": "explicit_user_or_frontend_mode_selection"
   },
-  "version": "0.4.0-isolated-preview",
   "skill_status": "isolated_runnable",
-  "isolated_preview_contract": {
-    "contract_id": "isolated_preview_agent_contract_v1",
-    "contract_document": "docs/legal-methodology/12_ISOLATED_PREVIEW_AGENT_CONTRACT.md",
-    "status": "satisfied",
-    "explicit_selection_only": true,
+  "unified_contract_v2": {
     "automatic_invocation_allowed": false,
+    "chunk_count": 381,
+    "contract_id": "isolated_preview_agent_contract_v2",
     "current_law_provider_primary": true,
+    "evaluation_metrics_required": [
+      "recall_at_5",
+      "mrr_at_10",
+      "citation_traceability_rate",
+      "expert_id_filter_correctness",
+      "rights_status_correctness",
+      "forbidden_field_absence",
+      "current_law_separation"
+    ],
+    "explicit_selection_only": true,
+    "forbidden_outputs": [
+      "final_answer",
+      "legal_conclusion",
+      "binding_law"
+    ],
     "methodology_result_only": true,
-    "citation_traceability_required": true,
-    "source_rights_status_required": true,
-    "normalized_source_required_before_chunking": true,
-    "structure_understanding_required_before_chunking": true,
-    "router_blocks_production_use": true,
-    "cannot_provide_current_legal_conclusion": true,
     "production_path_enabled": false,
-    "verified_for_agent": "born",
-    "verified_at": "2026-07-22T21:00:00+00:00"
+    "required_chunk_fields": [
+      "source_id",
+      "chunk_id",
+      "expert_id",
+      "source_family",
+      "rights_status",
+      "structure_axis",
+      "section_title",
+      "locator",
+      "normalized_sha256",
+      "raw_sha256",
+      "current_law_authority"
+    ],
+    "source_count": 3,
+    "status": "satisfied",
+    "verified_at": "2026-07-23T00:45:00+00:00",
+    "verified_for_agent": "born"
   },
-  "artifact_contract": {
-    "sources_manifest": "data/legal-methodology/manifests/born.sources.round8.jsonl",
-    "rights_review_manifest": "data/legal-methodology/manifests/born.rights-review.round8.jsonl",
-    "normalized_dir": "data/legal-methodology/normalized/born",
-    "structure_analysis_report": "data/legal-methodology/reports/round8-born-structure-analysis.json",
-    "semantic_chunks": "data/legal-methodology/chunks/born/born.chunks.jsonl",
-    "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.real-corpus.json",
-    "evaluation_result": "evaluations/runs/2026-07-22-born-v0.1.0/baseline-treatment-comparison.json",
-    "isolated_methodology_result": "data/legal-methodology/reports/born-isolated-skill-run.json"
-  }
+  "version": "0.4.0-isolated-preview"
 }

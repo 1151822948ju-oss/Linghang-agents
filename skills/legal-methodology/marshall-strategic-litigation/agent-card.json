@@ -1,5 +1,22 @@
 {
   "agent_id": "methodology.marshall",
+  "artifact_contract": {
+    "evaluation_result": "evaluations/runs/2026-07-21-marshall-v0.1.0/baseline-treatment-comparison.json",
+    "isolated_methodology_result": "data/legal-methodology/reports/marshall-isolated-skill-run.json",
+    "normalized_dir": "data/legal-methodology/normalized/marshall",
+    "rights_review_manifest": "data/legal-methodology/manifests/marshall.rights-review.round5.jsonl",
+    "semantic_chunks": "data/legal-methodology/chunks/marshall/marshall.chunks.jsonl",
+    "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json",
+    "sources_manifest": "data/legal-methodology/manifests/marshall.sources.round5.jsonl",
+    "structure_analysis_report": "data/legal-methodology/reports/round6-marshall-structure-analysis.json"
+  },
+  "artifact_contract_v2": {
+    "chunk_schema": "methodology_chunk_schema_v2",
+    "chunks": "data/legal-methodology/chunks/marshall/marshall.chunks.jsonl",
+    "contract_id": "isolated_preview_agent_contract_v2",
+    "round13_report": "data/legal-methodology/reports/round13-unified-agent-contract-v2-report.json",
+    "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json"
+  },
   "corpus_version": "marshall-corpus-v0.1",
   "display_name": "Thurgood Marshall strategic-litigation methodology agent",
   "evaluation_gates": [
@@ -27,6 +44,24 @@
       "The request asks the agent to guarantee a court strategy or outcome."
     ],
     "user_facing_summary": "Plan test-case sequencing, factual record building, adverse-precedent control, and institutional-change litigation."
+  },
+  "isolated_preview_contract": {
+    "automatic_invocation_allowed": false,
+    "cannot_provide_current_legal_conclusion": true,
+    "citation_traceability_required": true,
+    "contract_document": "docs/legal-methodology/12_ISOLATED_PREVIEW_AGENT_CONTRACT.md",
+    "contract_id": "isolated_preview_agent_contract_v1",
+    "current_law_provider_primary": true,
+    "explicit_selection_only": true,
+    "methodology_result_only": true,
+    "normalized_source_required_before_chunking": true,
+    "production_path_enabled": false,
+    "router_blocks_production_use": true,
+    "source_rights_status_required": true,
+    "status": "satisfied",
+    "structure_understanding_required_before_chunking": true,
+    "verified_at": "2026-07-22T19:30:00+00:00",
+    "verified_for_agent": "marshall"
   },
   "lifecycle_status": "isolated_runnable",
   "linghang_chain_position": {
@@ -65,6 +100,7 @@
     "social_science",
     "remedy_and_enforcement"
   ],
+  "methodology_schema_status": "v0.4_unified_contract_v2_complete",
   "negative_boundaries": [
     "Use only Round 6 traceable public-domain court-opinion chunks as methodology evidence.",
     "Do not produce final legal advice, current-law conclusions, or binding-law claims.",
@@ -160,33 +196,45 @@
     "selection_mode": "explicit_user_or_frontend_mode_selection"
   },
   "skill_status": "isolated_runnable",
-  "version": "0.4.0-isolated-preview",
-  "isolated_preview_contract": {
-    "contract_id": "isolated_preview_agent_contract_v1",
-    "contract_document": "docs/legal-methodology/12_ISOLATED_PREVIEW_AGENT_CONTRACT.md",
-    "status": "satisfied",
-    "explicit_selection_only": true,
+  "unified_contract_v2": {
     "automatic_invocation_allowed": false,
+    "chunk_count": 64,
+    "contract_id": "isolated_preview_agent_contract_v2",
     "current_law_provider_primary": true,
+    "evaluation_metrics_required": [
+      "recall_at_5",
+      "mrr_at_10",
+      "citation_traceability_rate",
+      "expert_id_filter_correctness",
+      "rights_status_correctness",
+      "forbidden_field_absence",
+      "current_law_separation"
+    ],
+    "explicit_selection_only": true,
+    "forbidden_outputs": [
+      "final_answer",
+      "legal_conclusion",
+      "binding_law"
+    ],
     "methodology_result_only": true,
-    "citation_traceability_required": true,
-    "source_rights_status_required": true,
-    "normalized_source_required_before_chunking": true,
-    "structure_understanding_required_before_chunking": true,
-    "router_blocks_production_use": true,
-    "cannot_provide_current_legal_conclusion": true,
     "production_path_enabled": false,
-    "verified_for_agent": "marshall",
-    "verified_at": "2026-07-22T19:30:00+00:00"
+    "required_chunk_fields": [
+      "source_id",
+      "chunk_id",
+      "expert_id",
+      "source_family",
+      "rights_status",
+      "structure_axis",
+      "section_title",
+      "locator",
+      "normalized_sha256",
+      "raw_sha256",
+      "current_law_authority"
+    ],
+    "source_count": 5,
+    "status": "satisfied",
+    "verified_at": "2026-07-23T00:45:00+00:00",
+    "verified_for_agent": "marshall"
   },
-  "artifact_contract": {
-    "sources_manifest": "data/legal-methodology/manifests/marshall.sources.round5.jsonl",
-    "rights_review_manifest": "data/legal-methodology/manifests/marshall.rights-review.round5.jsonl",
-    "normalized_dir": "data/legal-methodology/normalized/marshall",
-    "structure_analysis_report": "data/legal-methodology/reports/round6-marshall-structure-analysis.json",
-    "semantic_chunks": "data/legal-methodology/chunks/marshall/marshall.chunks.jsonl",
-    "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json",
-    "evaluation_result": "evaluations/runs/2026-07-21-marshall-v0.1.0/baseline-treatment-comparison.json",
-    "isolated_methodology_result": "data/legal-methodology/reports/marshall-isolated-skill-run.json"
-  }
+  "version": "0.4.0-isolated-preview"
 }

@@ -125,6 +125,8 @@ def test_round8_router_promotes_only_born_and_keeps_remaining_agents_blocked():
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
+        "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
     }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())
@@ -140,10 +142,10 @@ def test_round8_router_promotes_only_born_and_keeps_remaining_agents_blocked():
     assert agents["born"]["production_enabled"] is False
 
     entry = agents["zhang_sizhi"]
-    assert entry["frontend_availability"] == "visible_disabled_until_corpus_ready"
-    assert entry["execution_availability"] == "blocked_until_corpus_ready"
-    assert entry["retrieval_available"] is False
-    assert entry["route_action"] == "show_mode_explanation_and_block_execution"
+    assert entry["frontend_availability"] == "isolated_preview_only"
+    assert entry["execution_availability"] == "isolated_runnable_not_production"
+    assert entry["retrieval_available"] is True
+    assert entry["route_action"] == "execute_isolated_only_after_explicit_selection"
     assert entry["production_enabled"] is False
-    assert state["experts"]["zhang_sizhi"]["chunk_status"] == "not_started"
-    assert state["experts"]["zhang_sizhi"]["retrieval_status"] == "not_started"
+    assert state["experts"]["zhang_sizhi"]["chunk_status"].startswith("built_v0.1_")
+    assert state["experts"]["zhang_sizhi"]["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"

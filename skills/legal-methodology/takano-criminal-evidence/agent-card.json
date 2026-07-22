@@ -7,6 +7,13 @@
     "round11_report": "data/legal-methodology/reports/round11-takano-corpus-report.md",
     "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.real-corpus.json"
   },
+  "artifact_contract_v2": {
+    "chunk_schema": "methodology_chunk_schema_v2",
+    "chunks": "data/legal-methodology/chunks/takano/takano.chunks.jsonl",
+    "contract_id": "isolated_preview_agent_contract_v2",
+    "round13_report": "data/legal-methodology/reports/round13-unified-agent-contract-v2-report.json",
+    "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.real-corpus.json"
+  },
   "corpus_version": "takano-corpus-v0.1-criminal-evidence-trial-technique",
   "display_name": "Takano criminal-evidence and trial-technique methodology agent",
   "evaluation_gates": [
@@ -89,6 +96,7 @@
     "closing_argument",
     "trial_sequence"
   ],
+  "methodology_schema_status": "v0.4_unified_contract_v2_complete",
   "negative_boundaries": [
     "Do not treat skeleton sources as retrievable evidence.",
     "Do not produce final legal advice, current-law conclusions, or binding-law claims.",
@@ -179,6 +187,46 @@
     "router_may_suggest_mode": true,
     "router_must_respect_user_selection": true,
     "selection_mode": "explicit_user_or_frontend_mode_selection"
+  },
+  "unified_contract_v2": {
+    "automatic_invocation_allowed": false,
+    "chunk_count": 436,
+    "contract_id": "isolated_preview_agent_contract_v2",
+    "current_law_provider_primary": true,
+    "evaluation_metrics_required": [
+      "recall_at_5",
+      "mrr_at_10",
+      "citation_traceability_rate",
+      "expert_id_filter_correctness",
+      "rights_status_correctness",
+      "forbidden_field_absence",
+      "current_law_separation"
+    ],
+    "explicit_selection_only": true,
+    "forbidden_outputs": [
+      "final_answer",
+      "legal_conclusion",
+      "binding_law"
+    ],
+    "methodology_result_only": true,
+    "production_path_enabled": false,
+    "required_chunk_fields": [
+      "source_id",
+      "chunk_id",
+      "expert_id",
+      "source_family",
+      "rights_status",
+      "structure_axis",
+      "section_title",
+      "locator",
+      "normalized_sha256",
+      "raw_sha256",
+      "current_law_authority"
+    ],
+    "source_count": 7,
+    "status": "satisfied",
+    "verified_at": "2026-07-23T00:45:00+00:00",
+    "verified_for_agent": "takano"
   },
   "version": "0.4.0-isolated-preview"
 }

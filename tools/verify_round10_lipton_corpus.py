@@ -51,6 +51,8 @@ def main() -> None:
     if state.get("current_phase") not in {
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
+        "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
     }:
         failures.append("Project state must record Round 10 completion or a verified later phase")
     if state.get("production_integration") or any(state.get("feature_flags", {}).values()):
@@ -69,10 +71,19 @@ def main() -> None:
             failures.append("takano must be isolated preview in verified later Round 11 phase")
         if agents["takano"].get("production_enabled"):
             failures.append("takano must remain production disabled")
-    if agents["zhang_sizhi"].get("frontend_availability") != "visible_disabled_until_corpus_ready":
-        failures.append("zhang_sizhi must remain blocked")
-    if agents["zhang_sizhi"].get("retrieval_available") or agents["zhang_sizhi"].get("production_enabled"):
-        failures.append("zhang_sizhi must not have retrieval or production enabled")
+    if state.get("current_phase") in {
+        "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
+        "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
+    }:
+        if agents["zhang_sizhi"].get("frontend_availability") != "visible_disabled_until_corpus_ready":
+            failures.append("zhang_sizhi must remain blocked before Round 12")
+        if agents["zhang_sizhi"].get("retrieval_available") or agents["zhang_sizhi"].get("production_enabled"):
+            failures.append("zhang_sizhi must not have retrieval or production enabled before Round 12")
+    else:
+        if agents["zhang_sizhi"].get("frontend_availability") != "isolated_preview_only":
+            failures.append("zhang_sizhi must be isolated preview in verified later Round 12 phase")
+        if agents["zhang_sizhi"].get("production_enabled"):
+            failures.append("zhang_sizhi must remain production disabled")
 
     if failures:
         raise SystemExit("Round 10 artifact verification failed:\n- " + "\n- ".join(failures))

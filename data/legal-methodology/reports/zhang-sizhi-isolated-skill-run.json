@@ -1,0 +1,226 @@
+{
+  "corpus_version": "zhang_sizhi-corpus-v0.1-rights-procedure",
+  "current_law_retrieval_requests": [
+    "Retrieve current Chinese criminal procedure, lawyer-rights rules, and jurisdiction-specific remedies separately before any legal conclusion.",
+    "Check whether the user's facts concern meeting rights, reading files, evidence access, courtroom speech, appeal, retrial, or state-power pressure."
+  ],
+  "expert_id": "zhang_sizhi",
+  "forbidden_fields_absent": [
+    "final_answer",
+    "legal_conclusion",
+    "binding_law"
+  ],
+  "incremental_findings": [
+    {
+      "chunk_id": "zhang-sizhi-round12-001-s1-c130",
+      "finding_id": "zhang-sizhi-round12-f1",
+      "locator": {
+        "canonical_url": "https://www.spp.gov.cn/zdgz/201810/t20181027_396818.shtml",
+        "paragraph": 822,
+        "retrieved_at": "2026-07-23T00:25:00+00:00",
+        "section": "1",
+        "section_title": "legal/political boundary"
+      },
+      "observation": "Frame the rights-and-procedure method by separating defense rights, procedural objection, factual restoration, state-power constraints, record preservation, appeal posture, professional ethics, and the legal/political boundary before any current-law conclusion.",
+      "source_id": "zhang-sizhi-round12-001"
+    },
+    {
+      "chunk_id": "zhang-sizhi-round12-001-s1-c1",
+      "finding_id": "zhang-sizhi-round12-f2",
+      "locator": {
+        "canonical_url": "https://www.spp.gov.cn/zdgz/201810/t20181027_396818.shtml",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-23T00:25:00+00:00",
+        "section": "1",
+        "section_title": "procedural objection"
+      },
+      "observation": "Frame the rights-and-procedure method by separating defense rights, procedural objection, factual restoration, state-power constraints, record preservation, appeal posture, professional ethics, and the legal/political boundary before any current-law conclusion.",
+      "source_id": "zhang-sizhi-round12-001"
+    },
+    {
+      "chunk_id": "zhang-sizhi-round12-003-s1-c1",
+      "finding_id": "zhang-sizhi-round12-f3",
+      "locator": {
+        "canonical_url": "https://www.weijingsheng.org/doc/cn/attorney%20zhang%27s%20essay.html",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-23T00:25:00+00:00",
+        "section": "1",
+        "section_title": "defense rights"
+      },
+      "observation": "Frame the rights-and-procedure method by separating defense rights, procedural objection, factual restoration, state-power constraints, record preservation, appeal posture, professional ethics, and the legal/political boundary before any current-law conclusion.",
+      "source_id": "zhang-sizhi-round12-003"
+    },
+    {
+      "chunk_id": "zhang-sizhi-round12-002-s1-c1",
+      "finding_id": "zhang-sizhi-round12-f4",
+      "locator": {
+        "canonical_url": "https://www.spp.gov.cn/flfg/201509/t20150921_104854.shtml",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-23T00:25:00+00:00",
+        "section": "1",
+        "section_title": "legal/political boundary"
+      },
+      "observation": "Frame the rights-and-procedure method by separating defense rights, procedural objection, factual restoration, state-power constraints, record preservation, appeal posture, professional ethics, and the legal/political boundary before any current-law conclusion.",
+      "source_id": "zhang-sizhi-round12-002"
+    },
+    {
+      "chunk_id": "zhang-sizhi-round12-002-s1-c29",
+      "finding_id": "zhang-sizhi-round12-f5",
+      "locator": {
+        "canonical_url": "https://www.spp.gov.cn/flfg/201509/t20150921_104854.shtml",
+        "paragraph": 133,
+        "retrieved_at": "2026-07-23T00:25:00+00:00",
+        "section": "1",
+        "section_title": "legal/political boundary"
+      },
+      "observation": "Frame the rights-and-procedure method by separating defense rights, procedural objection, factual restoration, state-power constraints, record preservation, appeal posture, professional ethics, and the legal/political boundary before any current-law conclusion.",
+      "source_id": "zhang-sizhi-round12-002"
+    }
+  ],
+  "methodology_evidence": [
+    {
+      "chunk_id": "zhang-sizhi-round12-001-s1-c130",
+      "chunk_type": "semantic_cjk_paragraph_window",
+      "expert_id": "zhang_sizhi",
+      "fusion_score": 0.72673192,
+      "index_version": "zhang-sizhi-round12-bm25+local_lsa_svd",
+      "lexical_score": 1.0,
+      "locator": {
+        "canonical_url": "https://www.spp.gov.cn/zdgz/201810/t20181027_396818.shtml",
+        "paragraph": 822,
+        "retrieved_at": "2026-07-23T00:25:00+00:00",
+        "section": "1",
+        "section_title": "legal/political boundary"
+      },
+      "parent_chunk_id": "zhang-sizhi-round12-001-s1",
+      "query": "How should counsel preserve defense rights, meeting, reading, and evidence-access objections?",
+      "rank": 1,
+      "rerank_score": 0.72673192,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "624dbbbe5094",
+      "rights_status": "official_public",
+      "section_title": "legal/political boundary",
+      "semantic_dense_score": 0.3168297910745214,
+      "source_family": "official_procedure_context",
+      "source_id": "zhang-sizhi-round12-001",
+      "structure_axis": "legal/political boundary",
+      "text": "Copyrights©最高人民检察院 All Rights Reserved."
+    },
+    {
+      "chunk_id": "zhang-sizhi-round12-001-s1-c1",
+      "chunk_type": "semantic_cjk_paragraph_window",
+      "expert_id": "zhang_sizhi",
+      "fusion_score": 0.67560837,
+      "index_version": "zhang-sizhi-round12-bm25+local_lsa_svd",
+      "lexical_score": 0.8623249517347207,
+      "locator": {
+        "canonical_url": "https://www.spp.gov.cn/zdgz/201810/t20181027_396818.shtml",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-23T00:25:00+00:00",
+        "section": "1",
+        "section_title": "procedural objection"
+      },
+      "parent_chunk_id": "zhang-sizhi-round12-001-s1",
+      "query": "How should counsel preserve defense rights, meeting, reading, and evidence-access objections?",
+      "rank": 2,
+      "rerank_score": 0.67560837,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "624dbbbe5094",
+      "rights_status": "official_public",
+      "section_title": "procedural objection",
+      "semantic_dense_score": 0.39553350458631625,
+      "source_family": "official_procedure_context",
+      "source_id": "zhang-sizhi-round12-001",
+      "structure_axis": "procedural objection",
+      "text": "Source ID: zhang-sizhi-round12-001 Title: Criminal Procedure Law of the PRC, procuratorate repost Canonical locator: https://www.spp.gov.cn/zdgz/201810/t20181027_396818.shtml\n\nRights status: official_public\n\nSource family: official_procedure_context Method relevance: defense rights, counsel access, evidence review, trial rights, and appeal procedure context Round 12 ingestion: full_text_original_or_user_authorized_noncommercial_copy Production scope: isolated methodology preview only; current-law authority=false.\n\n中华人民共和国刑事诉讼法_中华人民共和国最高人民检察院\n\n电脑版\n\n网站无障碍\n\n[ 中文版 ]\n\n[ English ]\n\n内部邮箱\n\n当前位置：\n\n首页\n\n>\n\n重点推荐\n\n中华人民共和国刑事诉讼法\n\n时间：2018-10-27 作者： 来源：新华网\n\n【字体：\n\n大\n\n中\n\n小"
+    },
+    {
+      "chunk_id": "zhang-sizhi-round12-003-s1-c1",
+      "chunk_type": "semantic_cjk_paragraph_window",
+      "expert_id": "zhang_sizhi",
+      "fusion_score": 0.58323199,
+      "index_version": "zhang-sizhi-round12-bm25+local_lsa_svd",
+      "lexical_score": 0.691949933077852,
+      "locator": {
+        "canonical_url": "https://www.weijingsheng.org/doc/cn/attorney%20zhang%27s%20essay.html",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-23T00:25:00+00:00",
+        "section": "1",
+        "section_title": "defense rights"
+      },
+      "parent_chunk_id": "zhang-sizhi-round12-003-s1",
+      "query": "How should counsel preserve defense rights, meeting, reading, and evidence-access objections?",
+      "rank": 3,
+      "rerank_score": 0.58323199,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "624dbbbe5094",
+      "rights_status": "user_authorized_noncommercial_processing",
+      "section_title": "defense rights",
+      "semantic_dense_score": 0.4201550650581624,
+      "source_family": "primary_defense_record",
+      "source_id": "zhang-sizhi-round12-003",
+      "structure_axis": "defense rights",
+      "text": "Source ID: zhang-sizhi-round12-003 Title: Zhang Sizhi: Fragments from the Wei Jingsheng defense record Canonical locator: https://www.weijingsheng.org/doc/cn/attorney%20zhang%27s%20essay.html Rights status: user_authorized_noncommercial_processing\n\nSource family: primary_defense_record Method relevance: defense record, factual restoration, procedural limitation, evidence challenge, and appeal posture Round 12 ingestion: full_text_original_or_user_authorized_noncommercial_copy Production scope: isolated methodology preview only; current-law authority=false.\n\n在中共的法庭上有一群替民运人士辩护的正义律师\n\n《魏京生案辩护纪实断篇》\n\n张思之\n\n一九九六年八月一日\n\n在中国为异议分子辩护，不仅需要智慧，更需要的是勇气，一位曾经\n\n为异议分子当过辩护律师的人私下表示，他们所面对的不是来自黑社会的\n\n报复，而是要面对像米兰\n\n.\n\n昆德拉笔下的那种极端藐视法律的国际机器。\n\n一位曾为六\n\n.\n\n四异议分子当过辩护的律师对记者表示，上年纪的律师经\n\n过的政治风波无数，对人生的领悟和年轻律师不同，简单的说，老律师比\n\n年轻律师更在乎法律与人性尊严的对等。\n\n张思之在中国法学界享有教父般的地位。他曾为恶贯满盈的四人帮和"
+    },
+    {
+      "chunk_id": "zhang-sizhi-round12-002-s1-c1",
+      "chunk_type": "semantic_cjk_paragraph_window",
+      "expert_id": "zhang_sizhi",
+      "fusion_score": 0.51648277,
+      "index_version": "zhang-sizhi-round12-bm25+local_lsa_svd",
+      "lexical_score": 0.682264785733266,
+      "locator": {
+        "canonical_url": "https://www.spp.gov.cn/flfg/201509/t20150921_104854.shtml",
+        "paragraph": 1,
+        "retrieved_at": "2026-07-23T00:25:00+00:00",
+        "section": "1",
+        "section_title": "legal/political boundary"
+      },
+      "parent_chunk_id": "zhang-sizhi-round12-002-s1",
+      "query": "How should counsel preserve defense rights, meeting, reading, and evidence-access objections?",
+      "rank": 4,
+      "rerank_score": 0.51648277,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "624dbbbe5094",
+      "rights_status": "official_public",
+      "section_title": "legal/political boundary",
+      "semantic_dense_score": 0.2678097578879436,
+      "source_family": "official_lawyer_rights_context",
+      "source_id": "zhang-sizhi-round12-002",
+      "structure_axis": "legal/political boundary",
+      "text": "Source ID: zhang-sizhi-round12-002 Title: Provisions on Safeguarding Lawyers' Practice Rights Canonical locator: https://www.spp.gov.cn/flfg/201509/t20150921_104854.shtml\n\nRights status: official_public Source family: official_lawyer_rights_context Method relevance: lawyer meeting, filing, evidence access, questioning, debate, remedy, and professional-rights context Round 12 ingestion: full_text_original_or_user_authorized_noncommercial_copy Production scope: isolated methodology preview only; current-law authority=false.\n\n关于依法保障律师执业权利的规定（全文）_中华人民共和国最高人民检察院\n\n电脑版\n\n网站无障碍\n\n[ 中文版 ]\n\n[ English ]\n\n内部邮箱\n\n当前位置：\n\n首页\n\n>\n\n法律规章\n\n关于依法保障律师执业权利的规定（全文）\n\n时间：2015-09-21 作者： 来源：检察日报\n\n【字体：\n\n大\n\n中\n\n小\n\n】 新华社北京9月20日电 最高人民法院、最高人民检察院、公安部、国家安全部、司法部9月16日印发《关于依法保障律师执业权利的规定》的通知。《关于依法保障律师执业权利的规定》全文如下:\n\n第一条 为切实保障律师执业权利，充分发挥律师维护当事人合法权益、维护法律正确实施、维护社会公平和正义的作用，促进司法公正，根据有关法律法规，制定本规定。"
+    },
+    {
+      "chunk_id": "zhang-sizhi-round12-002-s1-c29",
+      "chunk_type": "semantic_cjk_paragraph_window",
+      "expert_id": "zhang_sizhi",
+      "fusion_score": 0.51119893,
+      "index_version": "zhang-sizhi-round12-bm25+local_lsa_svd",
+      "lexical_score": 0.7008934902850658,
+      "locator": {
+        "canonical_url": "https://www.spp.gov.cn/flfg/201509/t20150921_104854.shtml",
+        "paragraph": 133,
+        "retrieved_at": "2026-07-23T00:25:00+00:00",
+        "section": "1",
+        "section_title": "legal/political boundary"
+      },
+      "parent_chunk_id": "zhang-sizhi-round12-002-s1",
+      "query": "How should counsel preserve defense rights, meeting, reading, and evidence-access objections?",
+      "rank": 5,
+      "rerank_score": 0.51119893,
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "624dbbbe5094",
+      "rights_status": "official_public",
+      "section_title": "legal/political boundary",
+      "semantic_dense_score": 0.22665709123133027,
+      "source_family": "official_lawyer_rights_context",
+      "source_id": "zhang-sizhi-round12-002",
+      "structure_axis": "legal/political boundary",
+      "text": "Copyrights©最高人民检察院 All Rights Reserved. 最高人民检察院 （100726）北京市东城区北河沿大街147号 010-65209114（查号台） 010-12309（检察服务热线）\n\n未经本网书面授权，请勿转载、摘编或建立镜像，否则视为侵权。\n\n备案序号：京ICP备05026262号 为了获得更好的使用，建议使用谷歌浏览器(chrome)、360浏览器、IE11浏览器。\n\n检察日报数字报\n\n|\n\n正义网\n\n|\n\nCopyrights©最高人民检察院 All Rights Reserved."
+    }
+  ],
+  "production_enabled": false,
+  "query": "How should counsel preserve defense rights, meeting, reading, and evidence-access objections?",
+  "skill_id": "zhang-sizhi-rights-procedure",
+  "status": "isolated_runnable"
+}

@@ -147,3 +147,11 @@ linghang-methodology-lab/
 - `data/legal-methodology/reports/round11-takano-corpus-report.md` - Round 11 Takano corpus report.
 - `data/legal-methodology/reports/round11-six-agent-corpus-status.md` - Six-agent material/chunk/index/router status table after Takano promotion.
 - `skills/legal-methodology/takano-criminal-evidence/source-map.real-corpus.json` - Takano isolated preview source map.
+
+- `data/legal-methodology/reports/round12-zhang-sizhi-corpus-report.md` - Round 12 Zhang Sizhi corpus report.
+- `data/legal-methodology/reports/round12-six-agent-corpus-status.md` - Six-agent status table after all six agents have isolated preview corpora.
+- `skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.real-corpus.json` - Zhang Sizhi isolated preview source map.
+
+- `docs/legal-methodology/13_UNIFIED_AGENT_CONTRACT_V2.md` - Round 13 unified isolated-preview contract V2.
+- `data/legal-methodology/reports/round13-unified-agent-contract-v2-report.json` - Machine-readable six-agent V2 contract audit.
+- `tools/verify_round13_unified_agent_contract_v2.py` - Offline verifier for the Round 13 contract.

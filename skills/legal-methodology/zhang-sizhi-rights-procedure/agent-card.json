@@ -1,6 +1,20 @@
 {
   "agent_id": "methodology.zhang_sizhi",
-  "corpus_version": "zhang_sizhi-corpus-skeleton-v0.1",
+  "artifact_contract": {
+    "chunks": "data/legal-methodology/chunks/zhang_sizhi/zhang_sizhi.chunks.jsonl",
+    "evaluation_result": "evaluations/runs/2026-07-22-zhang-sizhi-v0.1.0/baseline-treatment-comparison.json",
+    "isolated_skill_run": "data/legal-methodology/reports/zhang-sizhi-isolated-skill-run.json",
+    "round12_report": "data/legal-methodology/reports/round12-zhang-sizhi-corpus-report.md",
+    "source_map": "skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.real-corpus.json"
+  },
+  "artifact_contract_v2": {
+    "chunk_schema": "methodology_chunk_schema_v2",
+    "chunks": "data/legal-methodology/chunks/zhang_sizhi/zhang_sizhi.chunks.jsonl",
+    "contract_id": "isolated_preview_agent_contract_v2",
+    "round13_report": "data/legal-methodology/reports/round13-unified-agent-contract-v2-report.json",
+    "source_map": "skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.real-corpus.json"
+  },
+  "corpus_version": "zhang_sizhi-corpus-v0.1-rights-procedure",
   "display_name": "Zhang Sizhi rights-and-procedure methodology agent",
   "evaluation_gates": [
     "source_family_completeness",
@@ -12,13 +26,12 @@
   ],
   "expert_id": "zhang_sizhi",
   "frontend_mode": {
-    "availability": "visible_disabled_until_corpus_ready",
+    "availability": "isolated_preview_only",
     "best_for": [
       "A dispute turns on procedural fairness, defense rights, evidence sufficiency, or state-power constraints.",
       "The user needs to separate legal responsibility from political or moral characterization.",
       "The answer needs a record-preservation or appeal-oriented issue map."
     ],
-    "disabled_reason": "Round 3 created only source skeletons. This mode needs rights review, source ingestion, semantic chunking, indexing, and isolated evaluation before execution.",
     "display_label": "Zhang Sizhi rights-and-procedure methodology agent",
     "mode_id": "methodology.zhang_sizhi",
     "not_for": [
@@ -28,7 +41,25 @@
     ],
     "user_facing_summary": "Preserve procedural objections, rights claims, defense ethics, and state-power checks in legally difficult cases."
   },
-  "lifecycle_status": "corpus_skeleton",
+  "isolated_preview_contract": {
+    "automatic_invocation_allowed": false,
+    "cannot_provide_current_legal_conclusion": true,
+    "citation_traceability_required": true,
+    "contract_document": "docs/legal-methodology/12_ISOLATED_PREVIEW_AGENT_CONTRACT.md",
+    "contract_id": "isolated_preview_agent_contract_v1",
+    "current_law_provider_primary": true,
+    "explicit_selection_only": true,
+    "methodology_result_only": true,
+    "normalized_source_required_before_chunking": true,
+    "production_path_enabled": false,
+    "router_blocks_production_use": true,
+    "source_rights_status_required": true,
+    "status": "satisfied",
+    "structure_understanding_required_before_chunking": true,
+    "verified_at": "2026-07-23T00:25:00+00:00",
+    "verified_for_agent": "zhang_sizhi"
+  },
+  "lifecycle_status": "isolated_runnable",
   "linghang_chain_position": {
     "may_modify": [
       "methodology_observations",
@@ -65,6 +96,7 @@
     "appeal",
     "human_dignity"
   ],
+  "methodology_schema_status": "v0.4_unified_contract_v2_complete",
   "negative_boundaries": [
     "Do not treat skeleton sources as retrievable evidence.",
     "Do not produce final legal advice, current-law conclusions, or binding-law claims.",
@@ -120,19 +152,21 @@
     "base_legal_analysis"
   ],
   "retrieval_stack": {
-    "bm25_manifest": null,
-    "chunk_count": 0,
-    "chunking_strategy": "semantic_section_paragraph_sentence_window_planned",
-    "dense_manifest": null,
-    "dense_provider": null,
-    "fusion_mode": null,
-    "source_map": "skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.skeleton.json"
+    "bm25_manifest": "data/legal-methodology/indexes/zhang_sizhi/bm25-build.json",
+    "chunk_count": 240,
+    "chunking_strategy": "semantic_cjk_paragraph_window",
+    "dense_manifest": "data/legal-methodology/indexes/zhang_sizhi/dense-vector-build.json",
+    "dense_provider": "local_lsa_svd",
+    "fusion_mode": "bm25_plus_local_lsa_svd",
+    "maximum_chunk_tokens": 438,
+    "minimum_chunk_tokens": 4,
+    "source_map": "skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.real-corpus.json"
   },
-  "rule_status": "not_started",
+  "rule_status": "automated_provisional",
   "schema_version": "agent-card.v0.3",
   "selection_policy": {
     "automatic_invocation_allowed": false,
-    "execution_availability": "blocked_until_corpus_ready",
+    "execution_availability": "isolated_runnable_not_production",
     "pre_execution_checks": [
       {
         "description": "Proceed only when the user or frontend explicitly selects this methodology mode.",
@@ -140,24 +174,59 @@
         "status": "required"
       },
       {
-        "description": "Block execution because Round 3 only creates source skeletons and no executable corpus.",
-        "id": "no-source-corpus",
-        "status": "insufficient_sources"
+        "description": "Round 12 built normalized text, chunks, source map, index, and isolated evaluation.",
+        "id": "source-corpus-ready",
+        "status": "satisfied"
       },
       {
-        "description": "Defer methodology comparison when current-law retrieval is needed first.",
+        "description": "Defer legal conclusions until current Chinese law retrieval runs separately.",
         "id": "current-law-needed-first",
-        "status": "partial"
-      },
-      {
-        "description": "Block when the requested source would require non-public or restricted materials.",
-        "id": "private-or-restricted-material",
-        "status": "not_applicable"
+        "status": "required"
       }
     ],
     "router_may_suggest_mode": true,
     "router_must_respect_user_selection": true,
     "selection_mode": "explicit_user_or_frontend_mode_selection"
   },
-  "version": "0.3.0-skeleton"
+  "unified_contract_v2": {
+    "automatic_invocation_allowed": false,
+    "chunk_count": 240,
+    "contract_id": "isolated_preview_agent_contract_v2",
+    "current_law_provider_primary": true,
+    "evaluation_metrics_required": [
+      "recall_at_5",
+      "mrr_at_10",
+      "citation_traceability_rate",
+      "expert_id_filter_correctness",
+      "rights_status_correctness",
+      "forbidden_field_absence",
+      "current_law_separation"
+    ],
+    "explicit_selection_only": true,
+    "forbidden_outputs": [
+      "final_answer",
+      "legal_conclusion",
+      "binding_law"
+    ],
+    "methodology_result_only": true,
+    "production_path_enabled": false,
+    "required_chunk_fields": [
+      "source_id",
+      "chunk_id",
+      "expert_id",
+      "source_family",
+      "rights_status",
+      "structure_axis",
+      "section_title",
+      "locator",
+      "normalized_sha256",
+      "raw_sha256",
+      "current_law_authority"
+    ],
+    "source_count": 6,
+    "status": "satisfied",
+    "verified_at": "2026-07-23T00:45:00+00:00",
+    "verified_for_agent": "zhang_sizhi"
+  },
+  "version": "0.4.0-isolated-preview"
 }

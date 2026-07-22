@@ -85,6 +85,8 @@ def test_round6_marshall_router_and_state_are_isolated_preview_only():
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
+        "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
     }
     assert state["production_integration"] is False
     assert state["experts"]["marshall"]["skill_status"] == "isolated_runnable"
@@ -104,5 +106,6 @@ def test_round6_marshall_router_and_state_are_isolated_preview_only():
 
     assert agents["takano"]["retrieval_available"] is True
     assert agents["takano"]["route_action"] == "execute_isolated_only_after_explicit_selection"
-    assert agents["zhang_sizhi"]["retrieval_available"] is False
-    assert agents["zhang_sizhi"]["route_action"] == "show_mode_explanation_and_block_execution"
+    assert agents["zhang_sizhi"]["retrieval_available"] is True
+    assert agents["zhang_sizhi"]["route_action"] == "execute_isolated_only_after_explicit_selection"
+    assert agents["zhang_sizhi"]["production_enabled"] is False

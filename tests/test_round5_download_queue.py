@@ -71,20 +71,16 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
+        "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
     }
     assert state["production_integration"] is False
     expert = state["experts"]["zhang_sizhi"]
     assert expert["production_enabled"] is False
-    assert expert["chunk_status"] == "not_started"
-    assert expert["retrieval_status"] == "not_started"
-    assert expert["rule_status"] == "not_started"
-    assert expert["integration_status"] in {
-        "round4_router_registry_blocked_until_corpus_ready",
-        "round7_router_registry_blocked_until_corpus_ready",
-        "round8_router_registry_blocked_until_corpus_ready",
-        "round9_router_registry_blocked_until_corpus_ready",
-        "round10_router_registry_blocked_until_corpus_ready",
-    }
+    assert expert["chunk_status"].startswith("built_v0.1_")
+    assert expert["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"
+    assert expert["rule_status"] == "automated_provisional"
+    assert expert["integration_status"] == "round12_router_registry_isolated_preview"
 
     marshall = state["experts"]["marshall"]
     assert marshall["production_enabled"] is False
@@ -96,6 +92,8 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
+        "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
     }:
         assert marshall["chunk_status"].startswith("built_v0.1_")
         assert marshall["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"
@@ -107,6 +105,8 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
+        "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
     }:
         assert born["chunk_status"].startswith("built_v0.1_")
         assert born["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"

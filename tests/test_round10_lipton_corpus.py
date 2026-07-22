@@ -72,6 +72,8 @@ def test_round10_six_agent_status_report_and_router_state_are_consistent():
     assert state["current_phase"] in {
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
+        "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
     }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())
@@ -86,7 +88,7 @@ def test_round10_six_agent_status_report_and_router_state_are_consistent():
     assert agents["lipton"]["route_action"] == "execute_isolated_only_after_explicit_selection"
     assert agents["lipton"]["production_enabled"] is False
 
-    assert agents["zhang_sizhi"]["frontend_availability"] == "visible_disabled_until_corpus_ready"
-    assert agents["zhang_sizhi"]["execution_availability"] == "blocked_until_corpus_ready"
-    assert agents["zhang_sizhi"]["retrieval_available"] is False
+    assert agents["zhang_sizhi"]["frontend_availability"] == "isolated_preview_only"
+    assert agents["zhang_sizhi"]["execution_availability"] == "isolated_runnable_not_production"
+    assert agents["zhang_sizhi"]["retrieval_available"] is True
     assert agents["zhang_sizhi"]["production_enabled"] is False

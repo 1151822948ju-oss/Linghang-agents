@@ -660,3 +660,19 @@ Boundary: Brandeis, Marshall, and Born are `isolated_preview_only`. Lipton, Taka
 - Source families include Japanese official procedure context, Takano lecture/interview materials, public-interest detention context, and secondary method context.
 - Takano is `isolated_preview_only`; Zhang Sizhi remains blocked.
 - Production legal-answer integration remains disabled.
+
+
+## Round 12 Zhang Sizhi Rights-And-Procedure Corpus
+
+- Zhang Sizhi upgraded to `zhang_sizhi-corpus-v0.1-rights-procedure` with `8` registered sources, `5` full-text sources, and `236` semantic chunks.
+- Source families include official criminal procedure/lawyer-rights context, defense-record materials, lawyer-system interview excerpts, book metadata/context, and secondary method memorial material.
+- Zhang Sizhi is `isolated_preview_only`; all six methodology agents now have retrieval-backed isolated previews.
+- Production legal-answer integration remains disabled.
+
+
+## Round 13 Unified Agent Contract V2
+
+- Added `isolated_preview_agent_contract_v2` for all six isolated preview methodology agents.
+- Enriched every retrievable methodology chunk with V2 fields: source family, rights status, structure axis, normalized/raw hashes where available, and `current_law_authority=false`.
+- Router, agent cards, source maps, project state, and offline verifiers now recognize the V2 unified contract.
+- Production legal-answer integration remains disabled.

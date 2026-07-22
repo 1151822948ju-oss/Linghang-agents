@@ -122,6 +122,8 @@ def test_round2_state_tracks_schema_completion_without_production_enablement():
         "ROUND_9_BRANDEIS_SOURCE_DENSITY_AND_BORN_BRIDGE_COMPLETE",
         "ROUND_10_LIPTON_OFFICIAL_CORPORATE_GOVERNANCE_COMPLETE",
         "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
+        "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
     }
     assert state["production_integration"] is False
     assert not any(state["feature_flags"].values())
@@ -132,6 +134,7 @@ def test_round2_state_tracks_schema_completion_without_production_enablement():
     assert brandeis["methodology_schema_status"] in {
         "v0.2_isolated_contract_complete",
         "v0.3_explicit_selection_contract_complete",
+        "v0.4_unified_contract_v2_complete",
     }
     assert brandeis["skill_status"] == "isolated_runnable"
     assert brandeis["rule_status"] == "automated_provisional"

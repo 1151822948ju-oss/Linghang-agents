@@ -1,8 +1,8 @@
 # Zhang Sizhi rights-and-procedure methodology agent
 
-status: corpus_skeleton
+status: isolated_runnable
 production_enabled: false
-rule_status: not_started
+rule_status: automated_provisional
 
 ## Role
 
@@ -10,10 +10,9 @@ Preserve procedural objections, rights claims, defense ethics, and state-power c
 
 ## Round 3 Boundary
 
-This skill directory is a non-runnable skeleton. It defines source families,
+This skill directory is an isolated methodology preview. It defines source families,
 method axes, explicit frontend mode-selection metadata, and output prohibitions for future corpus
-work. It must not be called as a retrieval-backed agent until rights review,
-source ingestion, semantic chunking, indexing, and isolated evaluation pass.
+work. It may be called only after explicit user/frontend selection, and only to return a traceable MethodologyResult. It cannot produce final legal advice, current-law conclusions, or binding-law statements.
 
 ## Method Axes
 
@@ -32,3 +31,11 @@ source ingestion, semantic chunking, indexing, and isolated evaluation pass.
 - legal_conclusion
 - binding_law
 - current-law authority claims based on skeleton sources
+
+
+## Round 12 Corpus
+
+- corpus_version: `zhang_sizhi-corpus-v0.1-rights-procedure`
+- semantic_chunks: `240`
+- source_map: `skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.real-corpus.json`
+- boundary: isolated preview only; current-law retrieval remains separate.

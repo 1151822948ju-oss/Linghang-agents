@@ -64,11 +64,12 @@ def test_router_registry_blocks_skeleton_agents_until_corpus_ready():
     assert agents["takano"]["route_action"] == "execute_isolated_only_after_explicit_selection"
 
     entry = agents["zhang_sizhi"]
-    assert entry["retrieval_available"] is False
-    assert entry["lifecycle_status"] == "corpus_skeleton"
-    assert entry["frontend_availability"] == "visible_disabled_until_corpus_ready"
-    assert entry["execution_availability"] == "blocked_until_corpus_ready"
-    assert entry["route_action"] == "show_mode_explanation_and_block_execution"
+    assert entry["retrieval_available"] is True
+    assert entry["lifecycle_status"] == "isolated_runnable"
+    assert entry["frontend_availability"] == "isolated_preview_only"
+    assert entry["execution_availability"] == "isolated_runnable_not_production"
+    assert entry["route_action"] == "execute_isolated_only_after_explicit_selection"
+    assert entry["production_enabled"] is False
 
 
 def test_current_agent_cards_do_not_use_trigger_condition_contracts():

@@ -69,7 +69,11 @@ def test_round11_six_agent_status_report_and_router_state_are_consistent():
 
     assert "| Takano | 8 / 7 |" in report
     assert "| Zhang Sizhi | 6 / 0 | 0 | not built | visible_disabled_until_corpus_ready |" in report
-    assert state["current_phase"] == "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE"
+    assert state["current_phase"] in {
+        "ROUND_11_TAKANO_CRIMINAL_EVIDENCE_CORPUS_COMPLETE",
+        "ROUND_12_ZHANG_SIZHI_RIGHTS_PROCEDURE_CORPUS_COMPLETE",
+        "ROUND_13_UNIFIED_AGENT_CONTRACT_V2_COMPLETE",
+    }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())
 
@@ -77,13 +81,13 @@ def test_round11_six_agent_status_report_and_router_state_are_consistent():
         expert_id
         for expert_id, entry in agents.items()
         if entry["frontend_availability"] == "isolated_preview_only"
-    } == {"brandeis", "marshall", "born", "lipton", "takano"}
+    } == {"brandeis", "marshall", "born", "lipton", "takano", "zhang_sizhi"}
     assert agents["takano"]["retrieval_available"] is True
     assert agents["takano"]["execution_availability"] == "isolated_runnable_not_production"
     assert agents["takano"]["route_action"] == "execute_isolated_only_after_explicit_selection"
     assert agents["takano"]["production_enabled"] is False
 
-    assert agents["zhang_sizhi"]["frontend_availability"] == "visible_disabled_until_corpus_ready"
-    assert agents["zhang_sizhi"]["execution_availability"] == "blocked_until_corpus_ready"
-    assert agents["zhang_sizhi"]["retrieval_available"] is False
+    assert agents["zhang_sizhi"]["frontend_availability"] == "isolated_preview_only"
+    assert agents["zhang_sizhi"]["execution_availability"] == "isolated_runnable_not_production"
+    assert agents["zhang_sizhi"]["retrieval_available"] is True
     assert agents["zhang_sizhi"]["production_enabled"] is False
