@@ -617,3 +617,22 @@ Status: `COMPLETE`
 Round 7 established `isolated_preview_agent_contract_v1` for Brandeis and Marshall, added parity metadata across agent cards, source maps, structure analysis, semantic chunks, retrieval indexes, evaluations, isolated MethodologyResult artifacts, router state, and machine state. It also advanced Zhang Sizhi, Takano, Born, and Lipton to Round 7 intake manifests with explicit rights decisions, download eligibility, skip reasons, retry recommendations, and next-step ingestion recommendations.
 
 Boundary: only Brandeis and Marshall are `isolated_preview_only`. Zhang Sizhi, Takano, Born, and Lipton remain blocked until corpus-ready; any downloaded official-public materials are raw intake only and are not normalized, chunked, indexed, or runnable.
+
+## Round 8 - Born Official Arbitration Corpus
+
+Status: `COMPLETE`
+
+Round 8 promoted Born from source skeleton to isolated preview corpus using only the three Round 7 downloaded UNCITRAL official-public PDFs. The build extracted full normalized text, identified arbitration-structure axes before chunking, generated semantic chunks, built BM25 + local LSA/SVD indexes, and recorded an isolated MethodologyResult.
+
+Key results:
+
+- Round 8 support-source manifests: `6` sources each for Born, Lipton, Takano, and Zhang Sizhi.
+- Normalized Born sources: `3`
+- Semantic Born chunks: `381`
+- Chunking strategy: `uncitral_axis_understanding_then_semantic_section_paragraph_sentence_window`
+- Retrieval: `BM25 + local LSA/SVD`
+- Production integration: `false`
+- Current-law authority: `false`
+
+Boundary: Brandeis, Marshall, and Born are `isolated_preview_only`. Lipton, Takano, and Zhang Sizhi remain blocked until corpus-ready. Born's Round 8 corpus is an official UNCITRAL arbitration-source layer, not a full-text mirror of Gary Born's copyrighted treatises or firm materials.
+

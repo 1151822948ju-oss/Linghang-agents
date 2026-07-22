@@ -63,7 +63,9 @@
       "skill_path": "skills/legal-methodology/zhang-sizhi-rights-procedure/SKILL.md",
       "source_map": "skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.skeleton.json",
       "round7_intake_manifest": "data/legal-methodology/manifests/zhang_sizhi.sources.round7.jsonl",
-      "round7_rights_review": "data/legal-methodology/manifests/zhang_sizhi.rights-review.round7.jsonl"
+      "round7_rights_review": "data/legal-methodology/manifests/zhang_sizhi.rights-review.round7.jsonl",
+      "round8_intake_manifest": "data/legal-methodology/manifests/zhang_sizhi.sources.round8.jsonl",
+      "round8_rights_review": "data/legal-methodology/manifests/zhang_sizhi.rights-review.round8.jsonl"
     },
     {
       "agent_card": "skills/legal-methodology/takano-criminal-evidence/agent-card.json",
@@ -96,7 +98,9 @@
       "skill_path": "skills/legal-methodology/takano-criminal-evidence/SKILL.md",
       "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.skeleton.json",
       "round7_intake_manifest": "data/legal-methodology/manifests/takano.sources.round7.jsonl",
-      "round7_rights_review": "data/legal-methodology/manifests/takano.rights-review.round7.jsonl"
+      "round7_rights_review": "data/legal-methodology/manifests/takano.rights-review.round7.jsonl",
+      "round8_intake_manifest": "data/legal-methodology/manifests/takano.sources.round8.jsonl",
+      "round8_rights_review": "data/legal-methodology/manifests/takano.rights-review.round8.jsonl"
     },
     {
       "agent_card": "skills/legal-methodology/marshall-strategic-litigation/agent-card.json",
@@ -133,12 +137,12 @@
     {
       "agent_card": "skills/legal-methodology/born-cross-border-arbitration/agent-card.json",
       "agent_id": "methodology.born",
-      "corpus_version": "born-corpus-skeleton-v0.1",
+      "corpus_version": "born-corpus-v0.1",
       "display_label": "Gary Born cross-border arbitration methodology agent",
-      "execution_availability": "blocked_until_corpus_ready",
+      "execution_availability": "isolated_runnable_not_production",
       "expert_id": "born",
-      "frontend_availability": "visible_disabled_until_corpus_ready",
-      "lifecycle_status": "corpus_skeleton",
+      "frontend_availability": "isolated_preview_only",
+      "lifecycle_status": "isolated_runnable",
       "mode_explanation": {
         "best_for": [
           "The user has a cross-border contract, arbitration clause, seat, institution, enforcement, or non-signatory issue.",
@@ -154,14 +158,17 @@
       },
       "mode_id": "methodology.born",
       "production_enabled": false,
-      "retrieval_available": false,
-      "route_action": "show_mode_explanation_and_block_execution",
-      "rule_status": "not_started",
+      "retrieval_available": true,
+      "route_action": "execute_isolated_only_after_explicit_selection",
+      "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/born-cross-border-arbitration/SKILL.md",
-      "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.skeleton.json",
+      "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.real-corpus.json",
       "round7_intake_manifest": "data/legal-methodology/manifests/born.sources.round7.jsonl",
-      "round7_rights_review": "data/legal-methodology/manifests/born.rights-review.round7.jsonl"
+      "round7_rights_review": "data/legal-methodology/manifests/born.rights-review.round7.jsonl",
+      "round8_intake_manifest": "data/legal-methodology/manifests/born.sources.round8.jsonl",
+      "round8_rights_review": "data/legal-methodology/manifests/born.rights-review.round8.jsonl",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1"
     },
     {
       "agent_card": "skills/legal-methodology/lipton-corporate-governance/agent-card.json",
@@ -194,7 +201,9 @@
       "skill_path": "skills/legal-methodology/lipton-corporate-governance/SKILL.md",
       "source_map": "skills/legal-methodology/lipton-corporate-governance/source-map.skeleton.json",
       "round7_intake_manifest": "data/legal-methodology/manifests/lipton.sources.round7.jsonl",
-      "round7_rights_review": "data/legal-methodology/manifests/lipton.rights-review.round7.jsonl"
+      "round7_rights_review": "data/legal-methodology/manifests/lipton.rights-review.round7.jsonl",
+      "round8_intake_manifest": "data/legal-methodology/manifests/lipton.sources.round8.jsonl",
+      "round8_rights_review": "data/legal-methodology/manifests/lipton.rights-review.round8.jsonl"
     }
   ],
   "call_chain": [

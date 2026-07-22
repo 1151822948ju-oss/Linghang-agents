@@ -1,6 +1,6 @@
 {
   "agent_id": "methodology.born",
-  "corpus_version": "born-corpus-skeleton-v0.1",
+  "corpus_version": "born-corpus-v0.1",
   "display_name": "Gary Born cross-border arbitration methodology agent",
   "evaluation_gates": [
     "source_family_completeness",
@@ -12,13 +12,13 @@
   ],
   "expert_id": "born",
   "frontend_mode": {
-    "availability": "visible_disabled_until_corpus_ready",
+    "availability": "isolated_preview_only",
     "best_for": [
       "The user has a cross-border contract, arbitration clause, seat, institution, enforcement, or non-signatory issue.",
       "The answer needs to separate arbitral jurisdiction from court jurisdiction and enforcement venue.",
       "The analysis needs a treaty/rules/source-of-law checklist before current-law advice."
     ],
-    "disabled_reason": "Round 3 created only source skeletons. This mode needs rights review, source ingestion, semantic chunking, indexing, and isolated evaluation before execution.",
+    "disabled_reason": null,
     "display_label": "Gary Born cross-border arbitration methodology agent",
     "mode_id": "methodology.born",
     "not_for": [
@@ -28,7 +28,7 @@
     ],
     "user_facing_summary": "Structure arbitration agreement, seat, governing-law, jurisdiction, non-signatory, interim-measure, award, and enforcement issues."
   },
-  "lifecycle_status": "corpus_skeleton",
+  "lifecycle_status": "isolated_runnable",
   "linghang_chain_position": {
     "may_modify": [
       "methodology_observations",
@@ -70,7 +70,8 @@
     "enforcement"
   ],
   "negative_boundaries": [
-    "Do not treat skeleton sources as retrievable evidence.",
+    "Use only Round 8 traceable UNCITRAL official-public chunks as methodology evidence.",
+    "Do not treat UNCITRAL materials as Gary Born-authored treatise text.",
     "Do not produce final legal advice, current-law conclusions, or binding-law claims.",
     "Do not simulate the historical lawyer's personality or guarantee an outcome.",
     "Do not ingest private, restricted, or copyright-protected materials without rights review."
@@ -110,7 +111,7 @@
       "limitations",
       "run_provenance"
     ],
-    "traceability_requirement": "Every methodology observation must carry source_id, chunk_id, and locator after corpus ingestion. Skeleton sources are not executable evidence.",
+    "traceability_requirement": "Every methodology observation must carry source_id, chunk_id, and locator. Born remains isolated and cannot emit final legal advice.",
     "type": "MethodologyResult"
   },
   "primary_role": "Structure arbitration agreement, seat, governing-law, jurisdiction, non-signatory, interim-measure, award, and enforcement issues.",
@@ -124,19 +125,19 @@
     "base_legal_analysis"
   ],
   "retrieval_stack": {
-    "bm25_manifest": null,
-    "chunk_count": 0,
-    "chunking_strategy": "semantic_section_paragraph_sentence_window_planned",
-    "dense_manifest": null,
-    "dense_provider": null,
-    "fusion_mode": null,
-    "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.skeleton.json"
+    "bm25_manifest": "data/legal-methodology/indexes/born/bm25-build.json",
+    "chunk_count": 381,
+    "chunking_strategy": "uncitral_axis_understanding_then_semantic_section_paragraph_sentence_window",
+    "dense_manifest": "data/legal-methodology/indexes/born/dense-vector-build.json",
+    "dense_provider": "local_lsa_svd",
+    "fusion_mode": "bm25_plus_local_lsa_svd",
+    "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.real-corpus.json"
   },
-  "rule_status": "not_started",
+  "rule_status": "automated_provisional",
   "schema_version": "agent-card.v0.3",
   "selection_policy": {
     "automatic_invocation_allowed": false,
-    "execution_availability": "blocked_until_corpus_ready",
+    "execution_availability": "isolated_runnable_not_production",
     "pre_execution_checks": [
       {
         "description": "Proceed only when the user or frontend explicitly selects this methodology mode.",
@@ -144,9 +145,9 @@
         "status": "required"
       },
       {
-        "description": "Block execution because Round 3 only creates source skeletons and no executable corpus.",
-        "id": "no-source-corpus",
-        "status": "insufficient_sources"
+        "description": "Round 8 built a structure-understood UNCITRAL official-public corpus, semantic chunks, and isolated retrieval indexes.",
+        "id": "source-corpus-ready",
+        "status": "satisfied"
       },
       {
         "description": "Defer methodology comparison when current-law retrieval is needed first.",
@@ -163,5 +164,34 @@
     "router_must_respect_user_selection": true,
     "selection_mode": "explicit_user_or_frontend_mode_selection"
   },
-  "version": "0.3.0-skeleton"
+  "version": "0.4.0-isolated-preview",
+  "skill_status": "isolated_runnable",
+  "isolated_preview_contract": {
+    "contract_id": "isolated_preview_agent_contract_v1",
+    "contract_document": "docs/legal-methodology/12_ISOLATED_PREVIEW_AGENT_CONTRACT.md",
+    "status": "satisfied",
+    "explicit_selection_only": true,
+    "automatic_invocation_allowed": false,
+    "current_law_provider_primary": true,
+    "methodology_result_only": true,
+    "citation_traceability_required": true,
+    "source_rights_status_required": true,
+    "normalized_source_required_before_chunking": true,
+    "structure_understanding_required_before_chunking": true,
+    "router_blocks_production_use": true,
+    "cannot_provide_current_legal_conclusion": true,
+    "production_path_enabled": false,
+    "verified_for_agent": "born",
+    "verified_at": "2026-07-22T21:00:00+00:00"
+  },
+  "artifact_contract": {
+    "sources_manifest": "data/legal-methodology/manifests/born.sources.round8.jsonl",
+    "rights_review_manifest": "data/legal-methodology/manifests/born.rights-review.round8.jsonl",
+    "normalized_dir": "data/legal-methodology/normalized/born",
+    "structure_analysis_report": "data/legal-methodology/reports/round8-born-structure-analysis.json",
+    "semantic_chunks": "data/legal-methodology/chunks/born/born.chunks.jsonl",
+    "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.real-corpus.json",
+    "evaluation_result": "evaluations/runs/2026-07-22-born-v0.1.0/baseline-treatment-comparison.json",
+    "isolated_methodology_result": "data/legal-methodology/reports/born-isolated-skill-run.json"
+  }
 }

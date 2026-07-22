@@ -4,8 +4,10 @@ from pathlib import Path
 ROOT = Path(__file__).parents[1]
 DATA = ROOT / "data/legal-methodology"
 CONTRACT_ID = "isolated_preview_agent_contract_v1"
-ISOLATED = {"brandeis", "marshall"}
-BLOCKED = {"zhang_sizhi", "takano", "born", "lipton"}
+ISOLATED = {"brandeis", "marshall", "born"}
+ROUND7_ISOLATED = {"brandeis", "marshall"}
+BLOCKED = {"zhang_sizhi", "takano", "lipton"}
+INTAKE_AGENTS = {"zhang_sizhi", "takano", "born", "lipton"}
 
 
 def load_json(path):
@@ -37,7 +39,7 @@ def test_round7_brandeis_and_marshall_satisfy_isolated_preview_contract():
     registry = load_json(ROOT / "skills/legal-methodology/router-registry.json")
     agents = {entry["expert_id"]: entry for entry in registry["agents"]}
 
-    for expert_id in ISOLATED:
+    for expert_id in ROUND7_ISOLATED:
         entry = agents[expert_id]
         card = load_json(ROOT / entry["agent_card"])
         source_map = load_json(ROOT / entry["source_map"])
@@ -69,7 +71,7 @@ def test_round7_brandeis_and_marshall_satisfy_isolated_preview_contract():
         assert all(source["current_law_authority"] is False for source in source_map["sources"])
 
 
-def test_round7_only_two_agents_are_isolated_preview_and_four_remain_blocked():
+def test_round8_only_corpus_ready_agents_are_isolated_preview_and_three_remain_blocked():
     registry = load_json(ROOT / "skills/legal-methodology/router-registry.json")
     agents = {entry["expert_id"]: entry for entry in registry["agents"]}
 
@@ -106,7 +108,7 @@ def test_round7_no_trigger_or_activation_policy_anywhere_in_agent_contracts():
 def test_round7_downloaded_sources_have_required_audit_fields_and_citation_only_has_no_raw_file():
     audit = load_json(DATA / "manifests/round7.downloads.json")
     source_rows = []
-    for expert_id in BLOCKED:
+    for expert_id in INTAKE_AGENTS:
         source_rows.extend(load_jsonl(DATA / f"manifests/{expert_id}.sources.round7.jsonl"))
 
     by_id = {row["source_id"]: row for row in source_rows}
@@ -143,7 +145,7 @@ def test_round7_normalized_text_precedes_chunks_and_chunks_trace_to_source_map()
     registry = load_json(ROOT / "skills/legal-methodology/router-registry.json")
     agents = {entry["expert_id"]: entry for entry in registry["agents"]}
 
-    for expert_id in ISOLATED:
+    for expert_id in ROUND7_ISOLATED:
         card = load_json(ROOT / agents[expert_id]["agent_card"])
         artifacts = card["artifact_contract"]
         normalized = sorted((ROOT / artifacts["normalized_dir"]).glob("*.txt"))
@@ -170,7 +172,10 @@ def test_round7_current_law_and_production_paths_remain_closed():
     state = load_json(ROOT / "project-state/legal-methodology-state.json")
     registry = load_json(ROOT / "skills/legal-methodology/router-registry.json")
 
-    assert state["current_phase"] == "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE"
+    assert state["current_phase"] in {
+        "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
+        "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
+    }
     assert state["production_integration"] is False
     assert all(flag is False for flag in state["feature_flags"].values())
     assert registry["production_integration"] is False
@@ -184,4 +189,7 @@ def test_round7_current_law_and_production_paths_remain_closed():
         assert expert["chunk_status"] == "not_started"
         assert expert["retrieval_status"] == "not_started"
         assert expert["production_enabled"] is False
-        assert expert["integration_status"] == "round7_router_registry_blocked_until_corpus_ready"
+        assert expert["integration_status"] in {
+            "round7_router_registry_blocked_until_corpus_ready",
+            "round8_router_registry_blocked_until_corpus_ready",
+        }

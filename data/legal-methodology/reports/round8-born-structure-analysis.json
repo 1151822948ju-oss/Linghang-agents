@@ -1,0 +1,344 @@
+{
+  "generated_at": "2026-07-22T21:00:00+00:00",
+  "sources": [
+    {
+      "source_id": "born-round7-001",
+      "round8_source_id": "born-round8-001",
+      "title": "UNCITRAL Arbitration Rules 2013",
+      "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/uncitral-arbitration-rules-2013-e.pdf",
+      "raw_local_path": "data/legal-methodology/raw/born/born-round7-001.pdf",
+      "raw_pdf_sha256": "69f132dadbbee3408150a23aa1a3ebf34d37e64e333034d04a2c04b49967bb96",
+      "raw_text_hash": "d65b1221c6bd060a07b93dbdb7217bc4fd1572eb9aa1edc1d91710c7aa301bd6",
+      "normalized_text_hash": "6ff756e1815cfdcb04e1c9753eeee57c4a7561e8b3a560f33b6bcc002a8b17e5",
+      "detected_axes": [
+        {
+          "axis": "arbitration agreement",
+          "paragraph_count": 15,
+          "marker_hits": [
+            "agreement to arbitrate",
+            "arbitration agreement",
+            "article 7",
+            "article 8"
+          ]
+        },
+        {
+          "axis": "tribunal constitution",
+          "paragraph_count": 90,
+          "marker_hits": [
+            "appointing authority",
+            "appointment of arbitrators",
+            "arbitral tribunal",
+            "challenge of arbitrators",
+            "composition of the arbitral tribunal",
+            "number of arbitrators"
+          ]
+        },
+        {
+          "axis": "procedure",
+          "paragraph_count": 117,
+          "marker_hits": [
+            "commencement",
+            "place of arbitration",
+            "statement of claim",
+            "statement of defence"
+          ]
+        },
+        {
+          "axis": "evidence / hearings",
+          "paragraph_count": 22,
+          "marker_hits": [
+            "documents",
+            "evidence",
+            "expert",
+            "hearings",
+            "oral hearings",
+            "witness"
+          ]
+        },
+        {
+          "axis": "interim measures",
+          "paragraph_count": 3,
+          "marker_hits": [
+            "interim measure",
+            "interim measures",
+            "temporary measure"
+          ]
+        },
+        {
+          "axis": "award",
+          "paragraph_count": 33,
+          "marker_hits": [
+            "award",
+            "correction",
+            "interpretation",
+            "settlement",
+            "termination"
+          ]
+        },
+        {
+          "axis": "recognition / enforcement",
+          "paragraph_count": 1,
+          "marker_hits": [
+            "enforcement",
+            "recognition",
+            "recourse"
+          ]
+        },
+        {
+          "axis": "procedural discretion",
+          "paragraph_count": 19,
+          "marker_hits": [
+            "as it considers appropriate",
+            "consultation",
+            "determine",
+            "discretion",
+            "subject to",
+            "tribunal may"
+          ]
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "uncitral_official_text_axis_detection_then_semantic_chunking",
+        "required_axes": [
+          "arbitration agreement",
+          "tribunal constitution",
+          "procedure",
+          "evidence / hearings",
+          "interim measures",
+          "award",
+          "recognition / enforcement",
+          "procedural discretion"
+        ],
+        "chunking_input": "normalized_text_with_axis_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "born-round7-002",
+      "round8_source_id": "born-round8-002",
+      "title": "UNCITRAL Model Law on International Commercial Arbitration",
+      "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+      "raw_local_path": "data/legal-methodology/raw/born/born-round7-002.pdf",
+      "raw_pdf_sha256": "afe5a3d56dadb7b6839058d0e519179c8273dea6755d49f5fb8e4c890b56cc21",
+      "raw_text_hash": "749ba9e683113c83fb6548efcbbafb50b2a732a60fd8223db7fd978d9e3ad573",
+      "normalized_text_hash": "90b02e813136a9478aa4878df1c6c36193408a47870ed1995c01c9d1d83f281c",
+      "detected_axes": [
+        {
+          "axis": "arbitration agreement",
+          "paragraph_count": 25,
+          "marker_hits": [
+            "arbitration agreement",
+            "article 7",
+            "article 8",
+            "substantive claim before court"
+          ]
+        },
+        {
+          "axis": "tribunal constitution",
+          "paragraph_count": 39,
+          "marker_hits": [
+            "appointment of arbitrators",
+            "arbitral tribunal",
+            "composition of the arbitral tribunal",
+            "number of arbitrators"
+          ]
+        },
+        {
+          "axis": "procedure",
+          "paragraph_count": 65,
+          "marker_hits": [
+            "commencement",
+            "conduct of arbitral proceedings",
+            "place of arbitration",
+            "rules of procedure",
+            "statement of claim",
+            "statement of defence"
+          ]
+        },
+        {
+          "axis": "evidence / hearings",
+          "paragraph_count": 14,
+          "marker_hits": [
+            "documentary evidence",
+            "documents",
+            "evidence",
+            "expert",
+            "hearings",
+            "oral hearings",
+            "witness"
+          ]
+        },
+        {
+          "axis": "interim measures",
+          "paragraph_count": 4,
+          "marker_hits": [
+            "interim measure",
+            "interim measures"
+          ]
+        },
+        {
+          "axis": "award",
+          "paragraph_count": 30,
+          "marker_hits": [
+            "award",
+            "correction",
+            "form and contents",
+            "interpretation",
+            "settlement",
+            "termination"
+          ]
+        },
+        {
+          "axis": "recognition / enforcement",
+          "paragraph_count": 26,
+          "marker_hits": [
+            "enforcement",
+            "recognition",
+            "recourse",
+            "refusing recognition",
+            "set aside",
+            "setting aside"
+          ]
+        },
+        {
+          "axis": "procedural discretion",
+          "paragraph_count": 9,
+          "marker_hits": [
+            "as it considers appropriate",
+            "consultation",
+            "determine",
+            "discretion",
+            "subject to",
+            "tribunal may"
+          ]
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "uncitral_official_text_axis_detection_then_semantic_chunking",
+        "required_axes": [
+          "arbitration agreement",
+          "tribunal constitution",
+          "procedure",
+          "evidence / hearings",
+          "interim measures",
+          "award",
+          "recognition / enforcement",
+          "procedural discretion"
+        ],
+        "chunking_input": "normalized_text_with_axis_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "born-round7-003",
+      "round8_source_id": "born-round8-003",
+      "title": "UNCITRAL Notes on Organizing Arbitral Proceedings",
+      "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/arb-notes-2016-e.pdf",
+      "raw_local_path": "data/legal-methodology/raw/born/born-round7-003.pdf",
+      "raw_pdf_sha256": "53f1e1f543dc30e6622daa7b8801e509cbc82b08af866847de9aa37f3c89c32d",
+      "raw_text_hash": "c414fa0295c4ab58b3361a3a0cd1913ce1c6923473dd940df4911138cd49c400",
+      "normalized_text_hash": "51c2d44f43ad69e996ca7c83d4474ccd905ab5a398704e4050c9323496162531",
+      "detected_axes": [
+        {
+          "axis": "arbitration agreement",
+          "paragraph_count": 4,
+          "marker_hits": [
+            "agreement to arbitrate",
+            "arbitration agreement"
+          ]
+        },
+        {
+          "axis": "tribunal constitution",
+          "paragraph_count": 91,
+          "marker_hits": [
+            "arbitral tribunal",
+            "challenge of arbitrators"
+          ]
+        },
+        {
+          "axis": "procedure",
+          "paragraph_count": 89,
+          "marker_hits": [
+            "case management",
+            "commencement",
+            "conduct of arbitral proceedings",
+            "place of arbitration",
+            "procedural timetable",
+            "rules of procedure",
+            "statement of claim",
+            "statement of defence"
+          ]
+        },
+        {
+          "axis": "evidence / hearings",
+          "paragraph_count": 86,
+          "marker_hits": [
+            "documentary evidence",
+            "documents",
+            "evidence",
+            "expert",
+            "hearings",
+            "witness"
+          ]
+        },
+        {
+          "axis": "interim measures",
+          "paragraph_count": 7,
+          "marker_hits": [
+            "court-ordered interim",
+            "interim measure",
+            "interim measures"
+          ]
+        },
+        {
+          "axis": "award",
+          "paragraph_count": 15,
+          "marker_hits": [
+            "award",
+            "decision-making",
+            "interpretation",
+            "settlement",
+            "termination"
+          ]
+        },
+        {
+          "axis": "recognition / enforcement",
+          "paragraph_count": 3,
+          "marker_hits": [
+            "enforcement",
+            "recognition",
+            "setting aside"
+          ]
+        },
+        {
+          "axis": "procedural discretion",
+          "paragraph_count": 17,
+          "marker_hits": [
+            "as it considers appropriate",
+            "consultation",
+            "determine",
+            "discretion",
+            "organizing arbitral proceedings",
+            "subject to",
+            "tribunal may"
+          ]
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "uncitral_official_text_axis_detection_then_semantic_chunking",
+        "required_axes": [
+          "arbitration agreement",
+          "tribunal constitution",
+          "procedure",
+          "evidence / hearings",
+          "interim measures",
+          "award",
+          "recognition / enforcement",
+          "procedural discretion"
+        ],
+        "chunking_input": "normalized_text_with_axis_headings",
+        "not_hard_token_split": true
+      }
+    }
+  ]
+}

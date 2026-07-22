@@ -1,0 +1,216 @@
+{
+  "status": "isolated_runnable",
+  "corpus_version": "born-corpus-v0.1",
+  "expert_id": "born",
+  "skill_id": "born-cross-border-arbitration",
+  "query": "arbitration agreement substantive claim before court article 7 article 8",
+  "methodology_evidence": [
+    {
+      "rank": 1,
+      "query": "arbitration agreement substantive claim before court article 7 article 8",
+      "expert_id": "born",
+      "chunk_id": "born-round7-002-s3-c1",
+      "parent_chunk_id": "born-round7-002-s3",
+      "source_id": "born-round7-002",
+      "section_title": "Arbitration Agreement",
+      "chunk_type": "semantic_paragraph_group",
+      "locator": {
+        "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+        "section": "3",
+        "section_title": "Arbitration Agreement",
+        "paragraph": 6,
+        "retrieved_at": "2026-07-22T21:00:00+00:00"
+      },
+      "text": "Chapter 11. Arbitration agreement Article 7. Definition and foon of arbitration agreement . 3 Article 8. Arbitration and substantive claim before court . 4 Article 9. Arbitration agreement and interitTI measures by court . 4",
+      "lexical_score": 1.0,
+      "semantic_dense_score": 0.9347427887152886,
+      "fusion_score": 0.97389712,
+      "rerank_score": 0.97389712,
+      "index_version": "born-round8-bm25+local_lsa_svd",
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "1c27945305ad",
+      "provisional_rule_applied": true
+    },
+    {
+      "rank": 2,
+      "query": "arbitration agreement substantive claim before court article 7 article 8",
+      "expert_id": "born",
+      "chunk_id": "born-round7-002-s21-c1",
+      "parent_chunk_id": "born-round7-002-s21",
+      "source_id": "born-round7-002",
+      "section_title": "CHAPTER II. ARBITRATION AGREEMENT",
+      "chunk_type": "semantic_paragraph_group",
+      "locator": {
+        "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+        "section": "21",
+        "section_title": "CHAPTER II. ARBITRATION AGREEMENT",
+        "paragraph": 36,
+        "retrieved_at": "2026-07-22T21:00:00+00:00"
+      },
+      "text": "Article 7. Definition and form of arbitration agreement\n\n(1) \"Arbitration agreement\" is an agreement by the parties to submit to arbitration all or certain disputes which have arisen or which may arise between them in respect of a defined legal relationship, whether contractual or not. An arbitration agreement may be in the form of an arbitration clause in a contract or in the form of a separate agreement.\n\n(2) The arbitration agreement shall be in writing. An agreement is in writing if it is contained in a document signed by the parties or in an exchange of letters, telex, telegrams or other means of telecommunication which provide a record of the agreement, or in an exchange of statements of claim and defence in which the existence of an agreement is alleged by one party and not denied by another. The reference in a contract to a document containing an arbitration clause constitutes an arbitration agreement provided that the contract is in writing and the reference is such as to make that clause part of the contract.\n\nArticle 8. Arbitration agreement and substantive claim before court\n\n(1) A court before which an action is brought in a matter which is the subject of an arbitration agreement shall, if a party so requests not later than when submitting his first statement on the substance of the dispute, refer the parties to arbitration unless it finds that the agreement is null and void, inoperative or incapable of being performed.",
+      "lexical_score": 0.5734520752826205,
+      "semantic_dense_score": 0.5984761357689145,
+      "fusion_score": 0.5834617,
+      "rerank_score": 0.5834617,
+      "index_version": "born-round8-bm25+local_lsa_svd",
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "1c27945305ad",
+      "provisional_rule_applied": true
+    },
+    {
+      "rank": 3,
+      "query": "arbitration agreement substantive claim before court article 7 article 8",
+      "expert_id": "born",
+      "chunk_id": "born-round7-002-s6-c1",
+      "parent_chunk_id": "born-round7-002-s6",
+      "source_id": "born-round7-002",
+      "section_title": "Procedure",
+      "chunk_type": "semantic_paragraph_group",
+      "locator": {
+        "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+        "section": "6",
+        "section_title": "Procedure",
+        "paragraph": 9,
+        "retrieved_at": "2026-07-22T21:00:00+00:00"
+      },
+      "text": "Chapter V. Conduct of arbitral proceedings Article 18. Equal treatment of parties . 7 Article 19. Determination of rules of procedure . 7 Article 20. Place of arbitration . 7 Article 21. Commencement of arbitral proceedings . 8 Article 22. Language . 8 Article 23. Statements of claim and defence . 8 Article 24. Hearings and written proceedings . 8 Article 25. Default of a party . 9",
+      "lexical_score": 0.48447062357180815,
+      "semantic_dense_score": 0.6122591398190442,
+      "fusion_score": 0.53558603,
+      "rerank_score": 0.53558603,
+      "index_version": "born-round8-bm25+local_lsa_svd",
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "1c27945305ad",
+      "provisional_rule_applied": true
+    },
+    {
+      "rank": 4,
+      "query": "arbitration agreement substantive claim before court article 7 article 8",
+      "expert_id": "born",
+      "chunk_id": "born-round7-002-s23-c1",
+      "parent_chunk_id": "born-round7-002-s23",
+      "source_id": "born-round7-002",
+      "section_title": "Interim Measures / Arbitration Agreement",
+      "chunk_type": "semantic_paragraph_group",
+      "locator": {
+        "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+        "section": "23",
+        "section_title": "Interim Measures / Arbitration Agreement",
+        "paragraph": 43,
+        "retrieved_at": "2026-07-22T21:00:00+00:00"
+      },
+      "text": "Article 9. Arbitration agreement and interim measures by court\n\nIt is not incompatible with an arbitration agreement for a party to request, before or during arbitral proceedings, from a court an interim measure of protection and for a court to grant such measure.",
+      "lexical_score": 0.36147455144112534,
+      "semantic_dense_score": 0.5486152624986059,
+      "fusion_score": 0.43633084,
+      "rerank_score": 0.43633084,
+      "index_version": "born-round8-bm25+local_lsa_svd",
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "1c27945305ad",
+      "provisional_rule_applied": true
+    },
+    {
+      "rank": 5,
+      "query": "arbitration agreement substantive claim before court article 7 article 8",
+      "expert_id": "born",
+      "chunk_id": "born-round7-002-s85-c2",
+      "parent_chunk_id": "born-round7-002-s85",
+      "source_id": "born-round7-002",
+      "section_title": "Arbitration Agreement",
+      "chunk_type": "semantic_paragraph_group",
+      "locator": {
+        "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+        "section": "85",
+        "section_title": "Arbitration Agreement",
+        "paragraph": 173,
+        "retrieved_at": "2026-07-22T21:00:00+00:00"
+      },
+      "text": "(b) Arbitration agreement and the courts 20. Articles 8 and 9 deal with two important aspects of the complex issue of the relationship between the arbitration agreement and resort to courts. Modelled on article 11(3) of the 1958 New York Convention, article 8( 1) of the Model Law obliges any court to refer the parties to arbitration if seized with a claim on the same subject-matter unless it finds that the arbitration agreement is null and void, inoperative or incapable of being perfonned. The referral is dependent on a request which a party may make not later than when submitting his first statement on the substance of the dispute. While this provision, where adopted by a State when it adopts the Model Law, by its nature binds merely the courts of that State, it is not restricted to agreements providing for arbitration in that State and, thus, helps to give universal recognition and effect to international commercial arbitration agreements.\n\n21. Article 9 expresses the principle that any interim measures of protection that may be obtained from courts under their procedural law (e.g. pre-award attachments) are compatible with an arbitration agreement. Like article 8, this provision is addressed to the courts of a given State, insofar as it determines their granting of interim measures as being compatible with an arbitration agreement, irrespective of the place of arbitration. Insofar as it declares it to be compatible with an arbitration agreement for a party to request such measure from a court, the provision would apply irrespective of whether the request is made to a court of the given State or of any other country. Wherever such request may be made, it may not be relied upon, under the Model Law, as an objection against the existence or effect of an arbitration agreement.",
+      "lexical_score": 0.3147175064676547,
+      "semantic_dense_score": 0.5885609569266237,
+      "fusion_score": 0.42425489,
+      "rerank_score": 0.42425489,
+      "index_version": "born-round8-bm25+local_lsa_svd",
+      "retrieval_mode": "treatment_bm25_dense_lsa",
+      "retrieval_run_id": "1c27945305ad",
+      "provisional_rule_applied": true
+    }
+  ],
+  "incremental_findings": [
+    {
+      "finding_id": "born-v01-f1",
+      "observation": "Separate arbitration agreement, tribunal constitution, procedure, evidence/hearings, interim measures, award, and enforcement questions before requesting current law.",
+      "source_id": "born-round7-002",
+      "chunk_id": "born-round7-002-s3-c1",
+      "locator": {
+        "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+        "section": "3",
+        "section_title": "Arbitration Agreement",
+        "paragraph": 6,
+        "retrieved_at": "2026-07-22T21:00:00+00:00"
+      }
+    },
+    {
+      "finding_id": "born-v01-f2",
+      "observation": "Separate arbitration agreement, tribunal constitution, procedure, evidence/hearings, interim measures, award, and enforcement questions before requesting current law.",
+      "source_id": "born-round7-002",
+      "chunk_id": "born-round7-002-s21-c1",
+      "locator": {
+        "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+        "section": "21",
+        "section_title": "CHAPTER II. ARBITRATION AGREEMENT",
+        "paragraph": 36,
+        "retrieved_at": "2026-07-22T21:00:00+00:00"
+      }
+    },
+    {
+      "finding_id": "born-v01-f3",
+      "observation": "Separate arbitration agreement, tribunal constitution, procedure, evidence/hearings, interim measures, award, and enforcement questions before requesting current law.",
+      "source_id": "born-round7-002",
+      "chunk_id": "born-round7-002-s6-c1",
+      "locator": {
+        "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+        "section": "6",
+        "section_title": "Procedure",
+        "paragraph": 9,
+        "retrieved_at": "2026-07-22T21:00:00+00:00"
+      }
+    },
+    {
+      "finding_id": "born-v01-f4",
+      "observation": "Separate arbitration agreement, tribunal constitution, procedure, evidence/hearings, interim measures, award, and enforcement questions before requesting current law.",
+      "source_id": "born-round7-002",
+      "chunk_id": "born-round7-002-s23-c1",
+      "locator": {
+        "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+        "section": "23",
+        "section_title": "Interim Measures / Arbitration Agreement",
+        "paragraph": 43,
+        "retrieved_at": "2026-07-22T21:00:00+00:00"
+      }
+    },
+    {
+      "finding_id": "born-v01-f5",
+      "observation": "Separate arbitration agreement, tribunal constitution, procedure, evidence/hearings, interim measures, award, and enforcement questions before requesting current law.",
+      "source_id": "born-round7-002",
+      "chunk_id": "born-round7-002-s85-c2",
+      "locator": {
+        "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+        "section": "85",
+        "section_title": "Arbitration Agreement",
+        "paragraph": 173,
+        "retrieved_at": "2026-07-22T21:00:00+00:00"
+      }
+    }
+  ],
+  "current_law_retrieval_requests": [
+    "Retrieve current seat-law and institution-specific rules before applying any procedural conclusion.",
+    "Retrieve recognition/enforcement law in the likely enforcement forum before advising on award strategy."
+  ],
+  "forbidden_fields_absent": [
+    "final_answer",
+    "legal_conclusion",
+    "binding_law"
+  ],
+  "production_enabled": false
+}

@@ -42,6 +42,7 @@
 | 10 | `10_CODEX_HANDOFF_AND_EXECUTION_GUIDE.md` | 如何把项目交给 Codex 分任务实施 |
 | 11 | `11_TASK_PROGRESS_TRACKER.md` | 专门的任务进程、状态、验收和阻塞记录 |
 | 12 | `12_AGENTS_MD_APPENDIX.md` | 建议追加到项目根目录 `AGENTS.md` 的长期规则 |
+| 13 | `13_SIX_ROUND_RAG_AGENT_ROADMAP.md` | Round 9-14 的语义 RAG 与 agent 设计路线图 |
 
 ---
 

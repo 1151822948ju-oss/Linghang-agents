@@ -15,7 +15,6 @@ AGENTS = {
 STILL_SKELETON_AGENTS = {
     "zhang_sizhi": "zhang-sizhi-rights-procedure",
     "takano": "takano-criminal-evidence",
-    "born": "born-cross-border-arbitration",
     "lipton": "lipton-corporate-governance",
 }
 
@@ -82,6 +81,10 @@ def test_non_brandeis_agent_skeletons_have_safe_boundaries():
     assert marshall["expert_id"] == "marshall"
     assert marshall["production_enabled"] is False
     assert marshall["lifecycle_status"] in {"corpus_skeleton", "isolated_runnable"}
+    born = load_json(SKILLS / "born-cross-border-arbitration/agent-card.json")
+    assert born["expert_id"] == "born"
+    assert born["production_enabled"] is False
+    assert born["lifecycle_status"] in {"corpus_skeleton", "isolated_runnable"}
 
 
 def test_round3_source_skeletons_cover_required_categories():
@@ -107,6 +110,7 @@ def test_round3_state_registers_skeleton_agents_without_production():
         "ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE",
         "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
         "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
+        "ROUND_8_BORN_SEMANTIC_CORPUS_COMPLETE",
     }
     assert state["production_integration"] is False
     assert not any(state["feature_flags"].values())
@@ -118,6 +122,7 @@ def test_round3_state_registers_skeleton_agents_without_production():
             "metadata_and_citation_only_pending_rights_review",
             "public_domain_court_opinions_downloaded",
             "round7_rights_review_recorded",
+            "round8_rights_review_recorded",
         }
         assert expert["chunk_status"] == "not_started"
         assert expert["retrieval_status"] == "not_started"
@@ -127,3 +132,6 @@ def test_round3_state_registers_skeleton_agents_without_production():
     marshall = state["experts"]["marshall"]
     assert marshall["production_enabled"] is False
     assert marshall["skill_status"] in {"corpus_skeleton", "isolated_runnable"}
+    born = state["experts"]["born"]
+    assert born["production_enabled"] is False
+    assert born["skill_status"] in {"corpus_skeleton", "isolated_runnable"}

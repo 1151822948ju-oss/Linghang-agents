@@ -1,0 +1,7 @@
+{
+  "version": "born-round8-bm25-baseline",
+  "chunk_count": 381,
+  "document_count": 3,
+  "build_time": "2026-07-22T21:00:00+00:00",
+  "notes": "BM25 baseline over structure-understood UNCITRAL official arbitration texts."
+}
