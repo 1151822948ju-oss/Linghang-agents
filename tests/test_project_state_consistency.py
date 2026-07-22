@@ -22,6 +22,7 @@ assert state["current_phase"] in {
     "ROUND_4_ROUTER_REGISTRY_COMPLETE",
     "ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE",
     "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
+    "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
 }
 assert not state["production_integration"]
 assert not any(state["feature_flags"].values())

@@ -29,7 +29,8 @@
       "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/brandeis-empirical-analysis/SKILL.md",
-      "source_map": "skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json"
+      "source_map": "skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1"
     },
     {
       "agent_card": "skills/legal-methodology/zhang-sizhi-rights-procedure/agent-card.json",
@@ -60,7 +61,9 @@
       "rule_status": "not_started",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/zhang-sizhi-rights-procedure/SKILL.md",
-      "source_map": "skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.skeleton.json"
+      "source_map": "skills/legal-methodology/zhang-sizhi-rights-procedure/source-map.skeleton.json",
+      "round7_intake_manifest": "data/legal-methodology/manifests/zhang_sizhi.sources.round7.jsonl",
+      "round7_rights_review": "data/legal-methodology/manifests/zhang_sizhi.rights-review.round7.jsonl"
     },
     {
       "agent_card": "skills/legal-methodology/takano-criminal-evidence/agent-card.json",
@@ -91,7 +94,9 @@
       "rule_status": "not_started",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/takano-criminal-evidence/SKILL.md",
-      "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.skeleton.json"
+      "source_map": "skills/legal-methodology/takano-criminal-evidence/source-map.skeleton.json",
+      "round7_intake_manifest": "data/legal-methodology/manifests/takano.sources.round7.jsonl",
+      "round7_rights_review": "data/legal-methodology/manifests/takano.rights-review.round7.jsonl"
     },
     {
       "agent_card": "skills/legal-methodology/marshall-strategic-litigation/agent-card.json",
@@ -122,7 +127,8 @@
       "rule_status": "automated_provisional",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/marshall-strategic-litigation/SKILL.md",
-      "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json"
+      "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1"
     },
     {
       "agent_card": "skills/legal-methodology/born-cross-border-arbitration/agent-card.json",
@@ -153,7 +159,9 @@
       "rule_status": "not_started",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/born-cross-border-arbitration/SKILL.md",
-      "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.skeleton.json"
+      "source_map": "skills/legal-methodology/born-cross-border-arbitration/source-map.skeleton.json",
+      "round7_intake_manifest": "data/legal-methodology/manifests/born.sources.round7.jsonl",
+      "round7_rights_review": "data/legal-methodology/manifests/born.rights-review.round7.jsonl"
     },
     {
       "agent_card": "skills/legal-methodology/lipton-corporate-governance/agent-card.json",
@@ -184,7 +192,9 @@
       "rule_status": "not_started",
       "selection_mode": "explicit_user_or_frontend_mode_selection",
       "skill_path": "skills/legal-methodology/lipton-corporate-governance/SKILL.md",
-      "source_map": "skills/legal-methodology/lipton-corporate-governance/source-map.skeleton.json"
+      "source_map": "skills/legal-methodology/lipton-corporate-governance/source-map.skeleton.json",
+      "round7_intake_manifest": "data/legal-methodology/manifests/lipton.sources.round7.jsonl",
+      "round7_rights_review": "data/legal-methodology/manifests/lipton.rights-review.round7.jsonl"
     }
   ],
   "call_chain": [
@@ -238,7 +248,9 @@
     "final_answer_composer_remains_linghang_main_chain": true,
     "frontend_must_show_mode_explanations": true,
     "router_may_suggest_modes": true,
-    "selection_mode": "explicit_user_or_frontend_mode_selection"
+    "selection_mode": "explicit_user_or_frontend_mode_selection",
+    "isolated_preview_contract": "isolated_preview_agent_contract_v1",
+    "production_methodology_agents_enabled": false
   },
   "schema_version": "methodology-router-registry.v0.1"
 }

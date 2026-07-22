@@ -175,5 +175,33 @@
     "rule_status_not_approved",
     "non_fixture_retrieval_output",
     "methodology_current_law_separation"
-  ]
+  ],
+  "isolated_preview_contract": {
+    "contract_id": "isolated_preview_agent_contract_v1",
+    "contract_document": "docs/legal-methodology/12_ISOLATED_PREVIEW_AGENT_CONTRACT.md",
+    "status": "satisfied",
+    "explicit_selection_only": true,
+    "automatic_invocation_allowed": false,
+    "current_law_provider_primary": true,
+    "methodology_result_only": true,
+    "citation_traceability_required": true,
+    "source_rights_status_required": true,
+    "normalized_source_required_before_chunking": true,
+    "structure_understanding_required_before_chunking": true,
+    "router_blocks_production_use": true,
+    "cannot_provide_current_legal_conclusion": true,
+    "production_path_enabled": false,
+    "verified_for_agent": "brandeis",
+    "verified_at": "2026-07-22T19:30:00+00:00"
+  },
+  "artifact_contract": {
+    "sources_manifest": "data/legal-methodology/manifests/brandeis.sources.jsonl",
+    "rights_review_manifest": "data/legal-methodology/manifests/brandeis.rights-review.jsonl",
+    "normalized_dir": "data/legal-methodology/normalized/brandeis",
+    "structure_analysis_report": "data/legal-methodology/reports/round7-brandeis-structure-analysis.json",
+    "semantic_chunks": "data/legal-methodology/chunks/brandeis/brandeis.chunks.jsonl",
+    "source_map": "skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json",
+    "evaluation_result": "evaluations/runs/2026-07-21-brandeis-v0.2.0/baseline-treatment-comparison.json",
+    "isolated_methodology_result": "data/legal-methodology/reports/brandeis-isolated-skill-run.json"
+  }
 }

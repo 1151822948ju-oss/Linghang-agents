@@ -23,8 +23,8 @@
 ## 2. 当前总状态
 
 ```yaml
-project_status: ROUND_6_MARSHALL_SEMANTIC_CORPUS_DONE
-current_phase: ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE
+project_status: ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_DONE
+current_phase: ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE
 production_integration: false
 internet_access: true
 bulk_download: rights_gated_partial_only
@@ -55,6 +55,10 @@ round5_download_audit: data/legal-methodology/manifests/round5.downloads.json
 router_registry: skills/legal-methodology/router-registry.json
 router_selection_mode: explicit_user_or_frontend_mode_selection
 automatic_methodology_invocation: false
+
+round7_contract: isolated_preview_agent_contract_v1
+round7_registered_sources: 20
+round7_report: data/legal-methodology/reports/round7-isolated-agent-parity-and-intake-report.md
 ```
 
 ---
@@ -605,3 +609,11 @@ Key results:
 - Current-law authority: `false`
 
 Boundary: Marshall may now run only as an explicitly selected isolated methodology preview. It still cannot write final legal conclusions, binding-law statements, or production answers. Zhang Sizhi, Takano, Born, and Lipton remain blocked because they do not yet have full-text RAG corpora.
+
+## Round 7 - Isolated Agent Parity and Remaining Intake
+
+Status: `COMPLETE`
+
+Round 7 established `isolated_preview_agent_contract_v1` for Brandeis and Marshall, added parity metadata across agent cards, source maps, structure analysis, semantic chunks, retrieval indexes, evaluations, isolated MethodologyResult artifacts, router state, and machine state. It also advanced Zhang Sizhi, Takano, Born, and Lipton to Round 7 intake manifests with explicit rights decisions, download eligibility, skip reasons, retry recommendations, and next-step ingestion recommendations.
+
+Boundary: only Brandeis and Marshall are `isolated_preview_only`. Zhang Sizhi, Takano, Born, and Lipton remain blocked until corpus-ready; any downloaded official-public materials are raw intake only and are not normalized, chunked, indexed, or runnable.

@@ -1,0 +1,894 @@
+{
+  "generated_at": "2026-07-22T19:30:00+00:00",
+  "agent": "brandeis",
+  "note": "Brandeis normalized sources were already semantic/curated source notes; this report records the structure-understanding layer required by isolated_preview_agent_contract_v1.",
+  "sources": [
+    {
+      "source_id": "brandeis-001",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-001.txt",
+      "normalized_text_hash": "0f5146e37df02eb285a921d33887c444f078580e994b963f1388594091b75711",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-002",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-002.txt",
+      "normalized_text_hash": "ad3628fc4b3e43916771a6bc340c6f98d0af13148496d77945f451294e1c3bcf",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-003",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-003.txt",
+      "normalized_text_hash": "0d8f31b20b8747684a2520ad5197fda03d1ac30c7a354c2927f98df4a16dbba4",
+      "detected_sections": [
+        {
+          "section_title": "the brief",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "established, namely",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "which is in these words",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "the defendant, now plaintiff in error, are thus stated in his brief",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "provisionO of the Fourteenth Amendment, as follows",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "statutes of the State upon the subject",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "chusetts: chap. 221, 1874, Rev. Laws 1902, chap. 106, \u00a7 24; Rhode Island",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "art. 58, 1 729; North Dakota: 1877, Rev. Code 1905, 1 9440; South Dakota",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "In foreign .legilation Mr. Brandeis calls attention .to these statutes",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "still be true that she is so constituted that she will rest upon,",
+          "semantic_role": "semantic_section"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-004",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-004.txt",
+      "normalized_text_hash": "691942c9f0f20b4474ead6595ddc7ace493630852af00d958f9e7ed42971eb1e",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-005",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-005.txt",
+      "normalized_text_hash": "e5c55ff03eda8fd9443c0bb6621e0112369516c897fcfaf65c61ff1317d2c82f",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-006",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-006.txt",
+      "normalized_text_hash": "725ffeaf1b6392c873bf726d614ba5626dc79f8c49c75e5007bb6435d27373ce",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-007",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-007.txt",
+      "normalized_text_hash": "7a2ed6f3d919b6960a1d2d44e2b6bab176191b3ca8ea51d00f0dbc9edf0edb81",
+      "detected_sections": [
+        {
+          "section_title": "of the State on December 14, 1914",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "\"Be it enacted by the People of the State of Arizona",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "judgments, on separate writs, held that",
+          "semantic_role": "semantic_section"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-008",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-008.txt",
+      "normalized_text_hash": "23ad281ea4653c615dc508d85e6ee9980b5edad45372aaa840725b0a060bc2f5",
+      "detected_sections": [
+        {
+          "section_title": "was on the briefs, for plaintiff in error",
+          "semantic_role": "semantic_section"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-009",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-009.txt",
+      "normalized_text_hash": "deba39b192dfc2b90577cd42d57b188c5cbe7e86a6b206b88c31c28646589e30",
+      "detected_sections": [],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-010",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-010.txt",
+      "normalized_text_hash": "17aad60545fbca5dcb666a7e3d69437a02dfb74a3b8a73bd2bb9926e8600990e",
+      "detected_sections": [
+        {
+          "section_title": "of rights, of which \u00a7 10 was as follows",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "Justice Bradley said (page 621)",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "charge in the indictment then on file. The court said",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "of arrest, after his arrest, and seized there without a war-",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "149, declared",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "on evidence, vol. 1, 12th ed., by Redfield, \u00a7 254(a). says",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "Greenleaf's statement, and says",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "(Remington Compiled Statutes, 1922, \u00a7 2656-18) that",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "Judiciary Act, said",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "MR. JusTicE HoLms",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "of the History of Massachusetts Bay, Vol. II, p. 95",
+          "semantic_role": "semantic_section"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-011",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-011.txt",
+      "normalized_text_hash": "ebe8fa08bba86242152787fab48d497058515db1cba9ccea23fbc74e95116661",
+      "detected_sections": [
+        {
+          "section_title": "plan. Held",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "\u2022 The pertinent provisions of the ordinance as amended follow",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "The title is",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "Section 2",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "District",
+          "semantic_role": "semantic_section"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-012",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-012.txt",
+      "normalized_text_hash": "ce7c77f83a610d317a2f567480156f4e7e29acf76724e1508868da126eee7e85",
+      "detected_sections": [
+        {
+          "section_title": "West Virginia, 100 U. S. 303, 307-308 (1880)",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "plaintiffs",
+          "semantic_role": "semantic_section"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-013",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-013.txt",
+      "normalized_text_hash": "679c761f4376d5c508e0cdc66c1ff112758c4a73463dd9b0fba58a1897af71fe",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-014",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-014.txt",
+      "normalized_text_hash": "166b579f3a2a40561e056caff1e90e3fb2330cf427a6a9b318b1fae6e2baf8f7",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-015",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-015.txt",
+      "normalized_text_hash": "75ebbbaa5e100fb7fa3e20c0a2bf044c8fe67dc68b07dd1355308f5a89e2afad",
+      "detected_sections": [
+        {
+          "section_title": "letter  in  which  he  said",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "as  an  epitaph  or  obituary  notice",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "in  1911",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "found ",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "prehensive\u2014 advancing  on  three  distinct  lines",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "history  of  political  despotism  has  familiarized  us ",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "Committee  found",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "189.08.     As  the  Pujo  Committee  finds",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "Herbert  Knox  Smith,  found  that",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "Baker  saw  little  need  of  new  laws.     When  asked",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "He  answered",
+          "semantic_role": "semantic_section"
+        },
+        {
+          "section_title": "1.  Banks,  Trust,  and  Life  Insurance  Companies",
+          "semantic_role": "semantic_section"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-016",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-016.txt",
+      "normalized_text_hash": "43ac6b7be5dffb0cc50a8b54ed790a6db3b4bfca417725d75e783313f5528f72",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-017",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-017.txt",
+      "normalized_text_hash": "63450591b7d27dbcf8c62706edafe423168dc36972e0bf0ef007bc4996b126c8",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-018",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-018.txt",
+      "normalized_text_hash": "e77d7e8832dba323fcb20ef476153315ff04ced82f3b89e9596459c39e579d77",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-019",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-019.txt",
+      "normalized_text_hash": "75286785d572c966a7d8c580eca6d7f9c3c37602b6104052861883cddc5b7209",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-020",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-020.txt",
+      "normalized_text_hash": "cd7d08a2498d60b86bfd0f6f1f3e502bd381d3ff2c5b5179511ec670f85a52c8",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-021",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-021.txt",
+      "normalized_text_hash": "76041f9634765020a760eab00e7157b6d93166ba35c7c1c97de577f299e14ad4",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-022",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-022.txt",
+      "normalized_text_hash": "62470e73261e30d5da34ce089e2aa96fded1d761d9b54fdaabe667b37f320945",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-023",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-023.txt",
+      "normalized_text_hash": "906f6d37828d571d60b579d6e1c630127030e11dac9bd0b91dcf3294388621a7",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-024",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-024.txt",
+      "normalized_text_hash": "563e327b7cd968fcafc2add0a4da6595c43ee7c07120b9b63ce773bc7bdfeb52",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-025",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-025.txt",
+      "normalized_text_hash": "0631281cfb5c5ca86637b0687b9a4fc22c890204363908b296ebd4b187bea667",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-026",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-026.txt",
+      "normalized_text_hash": "253881c35473a5aced1997ad65e96f4f31e8f3b54bb395674c3a066c646eac22",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-027",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-027.txt",
+      "normalized_text_hash": "1d3e217888dfc2314c53dbfe60f320af5a4e943e87e4e57742cac47ae1058fe3",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-028",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-028.txt",
+      "normalized_text_hash": "a5c21c5860c5fffd1ded981e7ba80fbb20e652a5bb1069722014a73d156c1125",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-029",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-029.txt",
+      "normalized_text_hash": "ee7e081e7900d8bdb37bcfc47bcf0a5aa87b646fe73615e30bf90b8706c25186",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    },
+    {
+      "source_id": "brandeis-030",
+      "normalized_path": "data/legal-methodology/normalized/brandeis/brandeis-030.txt",
+      "normalized_text_hash": "f3832232351794bd1b822e0e1383a9068a51f6dad47714970e53df8eeb603493",
+      "detected_sections": [
+        {
+          "section_title": "Role in the Brandeis methodology agent",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "Method axes",
+          "semantic_role": "method_axis_context"
+        },
+        {
+          "section_title": "RAG use",
+          "semantic_role": "usage_boundary"
+        },
+        {
+          "section_title": "Boundary",
+          "semantic_role": "usage_boundary"
+        }
+      ],
+      "understanding_before_chunking": {
+        "strategy": "curated_source_metadata_and_semantic_headings_then_section_paragraph_sentence_window",
+        "chunking_input": "normalized_text_with_semantic_headings",
+        "not_hard_token_split": true
+      }
+    }
+  ]
+}

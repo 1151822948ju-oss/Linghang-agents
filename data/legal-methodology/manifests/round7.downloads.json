@@ -1,0 +1,172 @@
+[
+  {
+    "byte_size": 268953,
+    "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/uncitral-arbitration-rules-2013-e.pdf",
+    "download_status": "downloaded",
+    "expert_id": "born",
+    "local_path": "data/legal-methodology/raw/born/born-round7-001.pdf",
+    "mime_type": "application/pdf",
+    "retrieved_at": "2026-07-22T07:03:54.979026+00:00",
+    "rights_status": "official_public",
+    "sha256": "69f132dadbbee3408150a23aa1a3ebf34d37e64e333034d04a2c04b49967bb96",
+    "source_id": "born-round7-001"
+  },
+  {
+    "byte_size": 7569674,
+    "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/EN/Texts/UNCITRAL/Arbitration/06-54671_ebook.pdf",
+    "download_status": "downloaded",
+    "expert_id": "born",
+    "local_path": "data/legal-methodology/raw/born/born-round7-002.pdf",
+    "mime_type": "application/pdf",
+    "retrieved_at": "2026-07-22T07:03:59.285052+00:00",
+    "rights_status": "official_public",
+    "sha256": "afe5a3d56dadb7b6839058d0e519179c8273dea6755d49f5fb8e4c890b56cc21",
+    "source_id": "born-round7-002"
+  },
+  {
+    "byte_size": 358624,
+    "canonical_url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/arb-notes-2016-e.pdf",
+    "download_status": "downloaded",
+    "expert_id": "born",
+    "local_path": "data/legal-methodology/raw/born/born-round7-003.pdf",
+    "mime_type": "application/pdf",
+    "retrieved_at": "2026-07-22T07:04:02.669980+00:00",
+    "rights_status": "official_public",
+    "sha256": "53f1e1f543dc30e6622daa7b8801e509cbc82b08af866847de9aa37f3c89c32d",
+    "source_id": "born-round7-003"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "born",
+    "rights_status": "public_access_citation_only",
+    "skipped_reason": "public_access_does_not_establish_reuse_or_full_text_mirroring_rights",
+    "source_id": "born-round7-004"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "born",
+    "rights_status": "metadata_only",
+    "skipped_reason": "metadata_only_source_no_full_text_storage",
+    "source_id": "born-round7-005"
+  },
+  {
+    "byte_size": 10596,
+    "canonical_url": "https://www.ecfr.gov/current/title-17/chapter-II/part-240/section-240.14d-9",
+    "download_status": "downloaded",
+    "expert_id": "lipton",
+    "local_path": "data/legal-methodology/raw/lipton/lipton-round7-001.html",
+    "mime_type": "text/html; charset=utf-8",
+    "retrieved_at": "2026-07-22T07:04:14.891176+00:00",
+    "rights_status": "official_public",
+    "sha256": "44b4ac17ec0c02e7a2fccc75c1180ebd87bc4c8fc1de057b45fd98596b894e31",
+    "source_id": "lipton-round7-001"
+  },
+  {
+    "byte_size": 10596,
+    "canonical_url": "https://www.ecfr.gov/current/title-17/chapter-II/part-240/section-240.14d-10",
+    "download_status": "downloaded",
+    "expert_id": "lipton",
+    "local_path": "data/legal-methodology/raw/lipton/lipton-round7-002.html",
+    "mime_type": "text/html; charset=utf-8",
+    "retrieved_at": "2026-07-22T07:04:24.704943+00:00",
+    "rights_status": "official_public",
+    "sha256": "44b4ac17ec0c02e7a2fccc75c1180ebd87bc4c8fc1de057b45fd98596b894e31",
+    "source_id": "lipton-round7-002"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "lipton",
+    "rights_status": "metadata_only",
+    "skipped_reason": "metadata_only_source_no_full_text_storage",
+    "source_id": "lipton-round7-003"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "lipton",
+    "rights_status": "metadata_only",
+    "skipped_reason": "metadata_only_source_no_full_text_storage",
+    "source_id": "lipton-round7-004"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "lipton",
+    "rights_status": "metadata_only",
+    "skipped_reason": "metadata_only_source_no_full_text_storage",
+    "source_id": "lipton-round7-005"
+  },
+  {
+    "byte_size": 117572,
+    "canonical_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4369/en",
+    "download_status": "downloaded",
+    "expert_id": "takano",
+    "local_path": "data/legal-methodology/raw/takano/takano-round7-001.html",
+    "mime_type": "text/html; charset=UTF-8",
+    "retrieved_at": "2026-07-22T07:04:30.344124+00:00",
+    "rights_status": "official_public",
+    "sha256": "17f9a237802b6804a46a602a1211359c6af3e8b9bfcbd9a70c98d04590666c6d",
+    "source_id": "takano-round7-001"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "takano",
+    "rights_status": "public_access_citation_only",
+    "skipped_reason": "public_access_does_not_establish_reuse_or_full_text_mirroring_rights",
+    "source_id": "takano-round7-002"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "takano",
+    "rights_status": "public_access_citation_only",
+    "skipped_reason": "public_access_does_not_establish_reuse_or_full_text_mirroring_rights",
+    "source_id": "takano-round7-003"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "takano",
+    "rights_status": "metadata_only",
+    "skipped_reason": "metadata_only_source_no_full_text_storage",
+    "source_id": "takano-round7-004"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "takano",
+    "rights_status": "public_access_citation_only",
+    "skipped_reason": "public_access_does_not_establish_reuse_or_full_text_mirroring_rights",
+    "source_id": "takano-round7-005"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "zhang_sizhi",
+    "rights_status": "public_access_citation_only",
+    "skipped_reason": "public_access_does_not_establish_reuse_or_full_text_mirroring_rights",
+    "source_id": "zhang_sizhi-round7-001"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "zhang_sizhi",
+    "rights_status": "public_access_citation_only",
+    "skipped_reason": "public_access_does_not_establish_reuse_or_full_text_mirroring_rights",
+    "source_id": "zhang_sizhi-round7-002"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "zhang_sizhi",
+    "rights_status": "public_access_citation_only",
+    "skipped_reason": "public_access_does_not_establish_reuse_or_full_text_mirroring_rights",
+    "source_id": "zhang_sizhi-round7-003"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "zhang_sizhi",
+    "rights_status": "metadata_only",
+    "skipped_reason": "metadata_only_source_no_full_text_storage",
+    "source_id": "zhang_sizhi-round7-004"
+  },
+  {
+    "download_status": "skipped_not_authorized",
+    "expert_id": "zhang_sizhi",
+    "rights_status": "metadata_only",
+    "skipped_reason": "metadata_only_source_no_full_text_storage",
+    "source_id": "zhang_sizhi-round7-005"
+  }
+]

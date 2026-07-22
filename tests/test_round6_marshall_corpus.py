@@ -78,7 +78,10 @@ def test_round6_marshall_router_and_state_are_isolated_preview_only():
     card = load_json(ROOT / "skills/legal-methodology/marshall-strategic-litigation/agent-card.json")
     agents = {entry["expert_id"]: entry for entry in router["agents"]}
 
-    assert state["current_phase"] == "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE"
+    assert state["current_phase"] in {
+        "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
+        "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
+    }
     assert state["production_integration"] is False
     assert state["experts"]["marshall"]["skill_status"] == "isolated_runnable"
     assert state["experts"]["marshall"]["production_enabled"] is False

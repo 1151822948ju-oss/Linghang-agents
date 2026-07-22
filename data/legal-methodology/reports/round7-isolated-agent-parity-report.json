@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-07-22T19:30:00+00:00",
+  "contract_id": "isolated_preview_agent_contract_v1",
+  "isolated_preview_agents": {
+    "brandeis": {
+      "agent_card": "skills/legal-methodology/brandeis-empirical-analysis/agent-card.json",
+      "skill": "skills/legal-methodology/brandeis-empirical-analysis/SKILL.md",
+      "source_map": "skills/legal-methodology/brandeis-empirical-analysis/source-map.real-corpus.json",
+      "sources_manifest": "data/legal-methodology/manifests/brandeis.sources.jsonl",
+      "rights_review_manifest": "data/legal-methodology/manifests/brandeis.rights-review.jsonl",
+      "normalized_count": 30,
+      "structure_analysis_report": "data/legal-methodology/reports/round7-brandeis-structure-analysis.json",
+      "semantic_chunk_count": 591,
+      "retrieval_index": {
+        "bm25": "data/legal-methodology/indexes/brandeis/bm25-build.json",
+        "dense": "data/legal-methodology/indexes/brandeis/dense-vector-build.json"
+      },
+      "evaluation_gate": "passed",
+      "source_map_source_count": 30,
+      "production_approved": false
+    },
+    "marshall": {
+      "agent_card": "skills/legal-methodology/marshall-strategic-litigation/agent-card.json",
+      "skill": "skills/legal-methodology/marshall-strategic-litigation/SKILL.md",
+      "source_map": "skills/legal-methodology/marshall-strategic-litigation/source-map.real-corpus.json",
+      "sources_manifest": "data/legal-methodology/manifests/marshall.sources.round5.jsonl",
+      "rights_review_manifest": "data/legal-methodology/manifests/marshall.rights-review.round5.jsonl",
+      "normalized_count": 5,
+      "structure_analysis_report": "data/legal-methodology/reports/round6-marshall-structure-analysis.json",
+      "semantic_chunk_count": 64,
+      "retrieval_index": {
+        "bm25": "data/legal-methodology/indexes/marshall/bm25-build.json",
+        "dense": "data/legal-methodology/indexes/marshall/dense-vector-build.json"
+      },
+      "evaluation_gate": "passed",
+      "source_map_source_count": 5,
+      "production_approved": false
+    }
+  },
+  "remaining_agents": {
+    "born": {
+      "downloaded": 3,
+      "skipped_not_authorized": 2
+    },
+    "lipton": {
+      "downloaded": 2,
+      "skipped_not_authorized": 3
+    },
+    "takano": {
+      "downloaded": 1,
+      "skipped_not_authorized": 4
+    },
+    "zhang_sizhi": {
+      "skipped_not_authorized": 5
+    }
+  }
+}

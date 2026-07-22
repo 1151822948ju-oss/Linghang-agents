@@ -4,7 +4,7 @@
   "last_verified_commit": "fede30c55e55436749532eacfff135fa8339444c",
   "canonical_tracker": "docs/legal-methodology/11_TASK_PROGRESS_TRACKER.md",
   "execution_mode": "autonomous_fast_track",
-  "current_phase": "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
+  "current_phase": "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
   "production_integration": false,
   "internet_access": true,
   "corpus_downloaded": true,
@@ -30,11 +30,12 @@
       "methodology_schema_status": "v0.3_explicit_selection_contract_complete",
       "evaluation_status": "recorded_real_retrieval_outputs_v0.2",
       "integration_status": "round4_router_registry_defined",
-      "production_enabled": false
+      "production_enabled": false,
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1"
     },
     "zhang_sizhi": {
-      "manifest_status": "round5_source_queue_created",
-      "source_policy_status": "metadata_and_citation_only_pending_rights_review",
+      "manifest_status": "round7_source_intake_updated",
+      "source_policy_status": "round7_rights_review_recorded",
       "corpus_status": "registered_sources_no_full_text_download",
       "chunk_status": "not_started",
       "retrieval_status": "not_started",
@@ -44,13 +45,13 @@
       "agent_card_status": "skeleton_v0.3_explicit_selection_created",
       "methodology_schema_status": "not_started",
       "evaluation_status": "not_started",
-      "integration_status": "round4_router_registry_blocked_until_corpus_ready",
+      "integration_status": "round7_router_registry_blocked_until_corpus_ready",
       "production_enabled": false
     },
     "takano": {
-      "manifest_status": "round5_source_queue_created",
-      "source_policy_status": "metadata_and_citation_only_pending_rights_review",
-      "corpus_status": "registered_sources_no_full_text_download",
+      "manifest_status": "round7_source_intake_updated",
+      "source_policy_status": "round7_rights_review_recorded",
+      "corpus_status": "official_public_download_attempted_no_rag",
       "chunk_status": "not_started",
       "retrieval_status": "not_started",
       "candidate_status": "not_started",
@@ -59,7 +60,7 @@
       "agent_card_status": "skeleton_v0.3_explicit_selection_created",
       "methodology_schema_status": "not_started",
       "evaluation_status": "not_started",
-      "integration_status": "round4_router_registry_blocked_until_corpus_ready",
+      "integration_status": "round7_router_registry_blocked_until_corpus_ready",
       "production_enabled": false
     },
     "marshall": {
@@ -75,12 +76,13 @@
       "retrieval_status": "bm25_dense_lsa_ready_v0.1",
       "rule_status": "automated_provisional",
       "skill_status": "isolated_runnable",
-      "source_policy_status": "public_domain_court_opinions_downloaded"
+      "source_policy_status": "public_domain_court_opinions_downloaded",
+      "isolated_preview_contract": "isolated_preview_agent_contract_v1"
     },
     "born": {
-      "manifest_status": "round5_source_queue_created",
-      "source_policy_status": "metadata_and_citation_only_pending_rights_review",
-      "corpus_status": "registered_sources_no_full_text_download",
+      "manifest_status": "round7_source_intake_updated",
+      "source_policy_status": "round7_rights_review_recorded",
+      "corpus_status": "official_public_download_attempted_no_rag",
       "chunk_status": "not_started",
       "retrieval_status": "not_started",
       "candidate_status": "not_started",
@@ -89,13 +91,13 @@
       "agent_card_status": "skeleton_v0.3_explicit_selection_created",
       "methodology_schema_status": "not_started",
       "evaluation_status": "not_started",
-      "integration_status": "round4_router_registry_blocked_until_corpus_ready",
+      "integration_status": "round7_router_registry_blocked_until_corpus_ready",
       "production_enabled": false
     },
     "lipton": {
-      "manifest_status": "round5_source_queue_created",
-      "source_policy_status": "metadata_and_citation_only_pending_rights_review",
-      "corpus_status": "registered_sources_no_full_text_download",
+      "manifest_status": "round7_source_intake_updated",
+      "source_policy_status": "round7_rights_review_recorded",
+      "corpus_status": "official_public_download_attempted_no_rag",
       "chunk_status": "not_started",
       "retrieval_status": "not_started",
       "candidate_status": "not_started",
@@ -104,7 +106,7 @@
       "agent_card_status": "skeleton_v0.3_explicit_selection_created",
       "methodology_schema_status": "not_started",
       "evaluation_status": "not_started",
-      "integration_status": "round4_router_registry_blocked_until_corpus_ready",
+      "integration_status": "round7_router_registry_blocked_until_corpus_ready",
       "production_enabled": false
     }
   },
@@ -189,6 +191,12 @@
       "ruleset_version": "marshall-round6-structure-aware-semantic",
       "outcome": "passed",
       "reproducible": true
+    },
+    {
+      "run_id": "round7-isolated-agent-contract-and-intake-v0.1",
+      "ruleset_version": "isolated_preview_agent_contract_v1",
+      "outcome": "passed",
+      "reproducible": true
     }
   ],
   "branch_consolidation": {
@@ -202,7 +210,30 @@
     ],
     "unmerged_remote_branch_count": 0
   },
-  "last_verified_at": "2026-07-21T22:10:00Z",
+  "last_verified_at": "2026-07-22T19:30:00+00:00",
   "non_brandeis_round6_marshall_normalized_sources": 5,
-  "non_brandeis_round6_marshall_semantic_chunks": 64
+  "non_brandeis_round6_marshall_semantic_chunks": 64,
+  "isolated_preview_agent_contract": "isolated_preview_agent_contract_v1",
+  "round7_registered_sources": 20,
+  "round7_downloaded_full_texts": 6,
+  "round7_failed_downloads": 0,
+  "round7_skipped_not_authorized": 14,
+  "round7_intake_summary": {
+    "born": {
+      "downloaded": 3,
+      "skipped_not_authorized": 2
+    },
+    "lipton": {
+      "downloaded": 2,
+      "skipped_not_authorized": 3
+    },
+    "takano": {
+      "downloaded": 1,
+      "skipped_not_authorized": 4
+    },
+    "zhang_sizhi": {
+      "skipped_not_authorized": 5
+    }
+  },
+  "round7_contract_document": "docs/legal-methodology/12_ISOLATED_PREVIEW_AGENT_CONTRACT.md"
 }

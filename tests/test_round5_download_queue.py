@@ -66,6 +66,7 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
     assert state["current_phase"] in {
         "ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE",
         "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
+        "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
     }
     assert state["production_integration"] is False
     for expert_id in {"zhang_sizhi", "takano", "born", "lipton"}:
@@ -74,11 +75,17 @@ def test_round5_state_keeps_non_brandeis_agents_non_runnable():
         assert expert["chunk_status"] == "not_started"
         assert expert["retrieval_status"] == "not_started"
         assert expert["rule_status"] == "not_started"
-        assert expert["integration_status"] == "round4_router_registry_blocked_until_corpus_ready"
+        assert expert["integration_status"] in {
+            "round4_router_registry_blocked_until_corpus_ready",
+            "round7_router_registry_blocked_until_corpus_ready",
+        }
 
     marshall = state["experts"]["marshall"]
     assert marshall["production_enabled"] is False
     assert marshall["skill_status"] in {"corpus_skeleton", "isolated_runnable"}
-    if state["current_phase"] == "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE":
+    if state["current_phase"] in {
+        "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
+        "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
+    }:
         assert marshall["chunk_status"].startswith("built_v0.1_")
         assert marshall["retrieval_status"] == "bm25_dense_lsa_ready_v0.1"

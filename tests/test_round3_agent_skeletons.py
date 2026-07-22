@@ -106,6 +106,7 @@ def test_round3_state_registers_skeleton_agents_without_production():
         "ROUND_4_ROUTER_REGISTRY_COMPLETE",
         "ROUND_5_FIVE_AGENT_SOURCE_QUEUE_PARTIAL_DOWNLOAD_COMPLETE",
         "ROUND_6_MARSHALL_SEMANTIC_CORPUS_COMPLETE",
+        "ROUND_7_ISOLATED_AGENT_PARITY_AND_INTAKE_COMPLETE",
     }
     assert state["production_integration"] is False
     assert not any(state["feature_flags"].values())
@@ -116,6 +117,7 @@ def test_round3_state_registers_skeleton_agents_without_production():
             "rights_review_required",
             "metadata_and_citation_only_pending_rights_review",
             "public_domain_court_opinions_downloaded",
+            "round7_rights_review_recorded",
         }
         assert expert["chunk_status"] == "not_started"
         assert expert["retrieval_status"] == "not_started"
